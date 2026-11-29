@@ -1,0 +1,11 @@
+The data files in this directory (*.json) are derived from KanjiVG r20260714.
+
+KanjiVG, © Ulrich Apel, http://kanjivg.tagaini.net
+Licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+The KanjiVG SVG files were modified: converted into absolute cubic Bezier curves in 0.1 units
+(see SOURCE.md). These modified data files are distributed under the same license.
+
+This license applies only to the data files in this directory. It does not apply to the
+source code of textweaving, which keeps its own license.
