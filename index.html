@@ -5,13 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Text Weaving</title>
     <link rel="icon" href="data:," />
-    <style>html{color:#17221f;background:#6fcee2;font-family:system-ui,sans-serif}body{box-sizing:border-box;place-items:center;height:100dvh;margin:0;display:grid;overflow:hidden}details{z-index:1;box-sizing:border-box;background:#ffffff8c;border-radius:.75rem;width:max-content;max-width:calc(100vw - 1rem);max-height:33dvh;position:fixed;inset-block-start:.5rem;inset-inline-start:50%;overflow-y:auto;translate:-50%}details:not([open]){overflow-y:visible}summary{z-index:1;box-sizing:border-box;cursor:pointer;width:max-content;padding:.35rem .75rem;font-weight:600;position:sticky;inset-block-start:0}form{box-sizing:border-box;background:#ffffff8c;border-radius:.75rem;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;width:max-content;max-width:calc(100vw - 1rem);padding:.5rem;display:flex}fieldset{box-sizing:border-box;border:1px solid #17221f40;border-radius:.5rem;flex-wrap:wrap;align-items:center;gap:.5rem;max-width:min(100%,36rem);margin:0;padding:.35rem .5rem .5rem;display:flex}.control{grid-template-columns:auto minmax(0,8rem) auto;align-items:center;gap:.35rem;display:grid}.control:has(>input[type=text]){grid-template-columns:auto minmax(0,9.5rem) auto}.control:has(>output+.unit){grid-template-columns:auto minmax(0,8rem) auto auto}.unit{white-space:nowrap;font-size:.85em}.unit[hidden]{display:none}legend{padding:0 .15rem}.group-toggle{color:inherit;cursor:pointer;background:0 0;border:0;border-radius:.35rem;padding:.1rem .35rem;font-weight:600}.group-toggle:hover{background:#ffffff80}.group-toggle:after{content:"";vertical-align:middle;border-block-start:.38rem solid;border-inline:.28rem solid #0000;margin-inline-start:.35rem;transition:rotate .15s;display:inline-block}.group-toggle[aria-expanded=false]:after{rotate:-90deg}fieldset[data-collapsed]{padding-block:0 .2rem}fieldset[data-collapsed]>:not(legend),.control[hidden],fieldset[hidden]{display:none!important}.control.is-off>label,.control.is-off>output,.control.is-off>.unit{opacity:.5}.note{contain:inline-size;box-sizing:border-box;block-size:1.3em;inline-size:100%;color:inherit;cursor:pointer;text-align:start;text-overflow:ellipsis;white-space:nowrap;background:0 0;border:0;grid-column:1/-1;justify-self:stretch;margin:0;padding:0;font-size:.75rem;line-height:1.3;display:block;overflow:hidden}.note[aria-expanded=true]{white-space:normal;overflow-wrap:anywhere;block-size:auto}@media (pointer:coarse){.note{block-size:1.75rem;padding-block:calc(.875rem - .65em)}.note[aria-expanded=true]{block-size:auto;min-block-size:1.75rem}}.note[hidden]{display:none}.note[data-reserve][hidden]{visibility:hidden;display:block!important}.panel-foot{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.kanjivg-credit{opacity:.75;flex-basis:100%;font-size:.7rem}.stroke-source-credit{opacity:.75;font-size:.7rem;display:block}.build-version{opacity:.75;white-space:nowrap;font-size:.7rem}@media (width>=640px) and (height>=500px){details[open]{width:33.3333vw;max-width:none;height:100dvh;max-height:none;inset-block-start:0;inset-inline:auto 0;translate:none}details[open] form{width:100%;max-width:100%}details[open] fieldset{width:100%;min-width:0;max-width:100%}details[open] .control{flex:12rem;grid-template-columns:auto minmax(0,1fr) auto;min-width:0;max-width:100%}details[open] input[type=text]{box-sizing:border-box;width:100%}details[open] .control:has(>.unit){grid-template-columns:auto minmax(5rem,1fr) auto}details[open] .control:has(>output+.unit){grid-template-columns:auto minmax(5rem,1fr) auto auto}details[open] .unit{white-space:normal}}input,select,textarea,button,output{font:inherit}textarea,input[type=file]{box-sizing:border-box;width:100%;min-width:0}textarea{resize:none;overflow:hidden}output[for]{width:calc(var(--output-characters) * 1ch + .25em);min-width:calc(var(--output-characters) * 1ch + .25em);box-sizing:border-box;font-variant-numeric:tabular-nums;white-space:nowrap;display:inline-block}input[type=text]{width:9rem;min-width:0}input[type=color]{justify-self:start}input[type=number]{box-sizing:border-box;width:100%;min-width:0}button{justify-self:start}.stretch-actions{gap:.25rem;display:flex}.stretch-actions button{padding:.15rem .4rem}canvas{touch-action:none;max-width:none;display:block}</style>
-    <script type="module" crossorigin src="./assets/index-CC_A63HY.js"></script>
+    <style>html{color:#17221f;background:#6fcee2;font-family:system-ui,sans-serif}body{box-sizing:border-box;place-items:center;height:100dvh;margin:0;display:grid;overflow:hidden}details{z-index:1;box-sizing:border-box;background:#ffffff8c;border-radius:.75rem;width:max-content;max-width:calc(100vw - 1rem);max-height:33dvh;position:fixed;inset-block-start:.5rem;inset-inline-start:50%;overflow-y:auto;translate:-50%}details:not([open]){overflow-y:visible}summary{z-index:1;box-sizing:border-box;cursor:pointer;width:max-content;padding:.35rem .75rem;font-weight:600;position:sticky;inset-block-start:0}form{box-sizing:border-box;background:#ffffff8c;border-radius:.75rem;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;width:max-content;max-width:calc(100vw - 1rem);padding:.5rem;display:flex}fieldset{box-sizing:border-box;border:1px solid #17221f40;border-radius:.5rem;flex-wrap:wrap;align-items:flex-start;gap:.5rem;max-width:min(100%,36rem);margin:0;padding:.35rem .5rem .5rem;display:flex}.group-heading{flex:1 0 100%;margin:.25rem 0 0;font-size:.9em;font-weight:600}.control{grid-template-columns:auto minmax(0,8rem) auto;align-items:center;gap:.35rem;display:grid}.control:has(>input[type=text]){grid-template-columns:auto minmax(0,9.5rem) auto}.control:has(>output+.unit){grid-template-columns:auto minmax(0,8rem) auto auto}.unit{white-space:nowrap;font-size:.85em}.unit[hidden]{display:none}legend{padding:0 .15rem}.group-toggle{color:inherit;cursor:pointer;background:0 0;border:0;border-radius:.35rem;padding:.1rem .35rem;font-weight:600}.group-toggle:hover{background:#ffffff80}.group-toggle:after{content:"";vertical-align:middle;border-block-start:.38rem solid;border-inline:.28rem solid #0000;margin-inline-start:.35rem;transition:rotate .15s;display:inline-block}.group-toggle[aria-expanded=false]:after{rotate:-90deg}fieldset[data-collapsed]{padding-block:0 .2rem}fieldset[data-collapsed]>:not(legend),.control[hidden],fieldset[hidden]{display:none!important}.control.is-off>label,.control.is-off>output,.control.is-off>.unit{opacity:.5}.note{contain:inline-size;box-sizing:border-box;block-size:1.3em;inline-size:100%;color:inherit;cursor:pointer;text-align:start;text-overflow:ellipsis;white-space:nowrap;background:0 0;border:0;grid-column:1/-1;justify-self:stretch;margin:0;padding:0;font-size:.75rem;line-height:1.3;display:block;overflow:hidden}.note[aria-expanded=true]{white-space:normal;overflow-wrap:anywhere;block-size:auto}@media (pointer:coarse){.note{block-size:1.75rem;padding-block:calc(.875rem - .65em)}.note[aria-expanded=true]{block-size:auto;min-block-size:1.75rem}}.note[hidden]{display:none}.note[data-reserve][hidden]{visibility:hidden;display:block!important}.panel-foot{flex-wrap:wrap;align-items:center;gap:.5rem;display:flex}.kanjivg-credit{opacity:.75;flex-basis:100%;font-size:.7rem}.stroke-source-credit{opacity:.75;font-size:.7rem;display:block}.build-version{opacity:.75;white-space:nowrap;font-size:.7rem}@media (width>=640px) and (height>=500px){details[open]{width:33.3333vw;max-width:none;height:100dvh;max-height:none;inset-block-start:0;inset-inline:auto 0;translate:none}details[open] form{width:100%;max-width:100%}details[open] fieldset{width:100%;min-width:0;max-width:100%}details[open] .control{flex:12rem;grid-template-columns:auto minmax(0,1fr) auto;min-width:0;max-width:100%}details[open] input[type=text]{box-sizing:border-box;width:100%}details[open] .control:has(>.unit){grid-template-columns:auto minmax(5rem,1fr) auto}details[open] .control:has(>output+.unit){grid-template-columns:auto minmax(5rem,1fr) auto auto}details[open] .unit{white-space:normal}}input,select,textarea,button,output{font:inherit}textarea,input[type=file]{box-sizing:border-box;width:100%;min-width:0}textarea{resize:none;overflow:hidden}output[for]{width:calc(var(--output-characters) * 1ch + .25em);min-width:calc(var(--output-characters) * 1ch + .25em);box-sizing:border-box;font-variant-numeric:tabular-nums;white-space:nowrap;display:inline-block}input[type=text]{width:9rem;min-width:0}input[type=color]{justify-self:start}input[type=number]{box-sizing:border-box;width:100%;min-width:0}button{justify-self:start}.stretch-actions{gap:.25rem;display:flex}.stretch-actions button{padding:.15rem .4rem}canvas{touch-action:none;max-width:none;display:block}</style>
+    <script type="module" crossorigin src="./assets/index-BrT8ca5-.js"></script>
   </head>
   <body>
     <details>
       <summary>調整</summary>
       <form aria-label="見た目の調整">
+        <!--
+          P276(issue #539、計画 c31 の D-G1・D-G2): まとまりは 11(文字・糸・縫い目・表示・素材のつまみ・光と影・撚り・毛羽・
+          伸び・形と重力・視点)。前提のスイッチ(構成・量の前提が読む欄と断面)は、DOM の順で従属の欄より前に置く
+          (tests/unit/p276/order.test.ts が src/ui/dependencies.ts とこの順を突き合わせる)。縫い目は敷き方ごとに小見出しで分ける。
+        -->
         <fieldset>
           <legend><button type="button" class="group-toggle" aria-expanded="true">文字</button></legend>
           <div class="control">
@@ -29,18 +34,31 @@
         </fieldset>
 
         <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">線と帯</button></legend>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">糸</button></legend>
           <!--
-            P57(issue #86): 断面を先頭に置き(パネルの上の方)、続けて断面で決まる見た目(丸い線: 糸の色、帯: 帯の幅・表の色)、
-            そのあと断面に依らない線の並び。効かない断面の項目は hidden(src/ui/controls.ts の SECTION_ONLY)。
+            P57(issue #86): 断面を先頭に置き(パネルの上の方)、続けて断面で決まる見た目。効かない断面の項目は hidden
+            (src/ui/controls.ts の SECTION_ONLY)。P276(issue #539、計画 c31 の D-G1): 素材の select を断面の直後に置き、
+            糸の形の値(半径の上乗せ・下限・端の潜り)を糸のまとまりへ寄せた。
           -->
           <div class="control">
             <label for="section-control">断面</label>
             <select id="section-control" data-param="section"></select>
           </div>
+          <!--
+            P75(issue #130): 素材の select(選択肢は実装済みの素材だけ。src/ui/controls.ts の MATERIAL_LABELS)と、素材ごとのつまみ。
+            つまみは上限を決めない(type="number"、max を置かない)。WebGL で丸い線を描くときだけ効く(帯では隠す)。
+          -->
+          <div class="control">
+            <label for="material-control">素材</label>
+            <select id="material-control" data-param="material"></select>
+          </div>
           <div class="control">
             <label for="thread-color-control">糸の色</label>
             <input id="thread-color-control" data-param="threadColor" type="color" />
+          </div>
+          <div class="control">
+            <label for="width-control">糸の太さ</label>
+            <input id="width-control" data-param="width" type="number" min="0.5" step="any" />
           </div>
           <div class="control">
             <label for="band-width-control">帯の幅</label>
@@ -60,12 +78,28 @@
             <input id="band-thickness-control" data-param="bandThickness" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="pitch-control">糸の間隔</label>
-            <input id="pitch-control" data-param="pitch" type="number" min="1" step="any" />
+            <label for="thread-widen-control">太さの上乗せ</label>
+            <input id="thread-widen-control" data-param="threadWiden" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="width-control">糸の太さ</label>
-            <input id="width-control" data-param="width" type="number" min="0.5" step="any" />
+            <label for="thread-min-radius-control">太さの下限</label>
+            <input id="thread-min-radius-control" data-param="threadMinRadius" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="tuck-ratio-control">端の潜り</label>
+            <input id="tuck-ratio-control" data-param="tuckRatio" type="number" step="any" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">縫い目</button></legend>
+          <div class="control">
+            <label for="stitch-layout-control">縫い目の敷き方</label>
+            <select id="stitch-layout-control" data-param="stitchLayout"></select>
+          </div>
+          <div class="control">
+            <label for="pitch-control">糸の間隔</label>
+            <input id="pitch-control" data-param="pitch" type="number" min="1" step="any" />
           </div>
           <div class="control">
             <label for="angle-control">線の角度</label>
@@ -73,9 +107,18 @@
             <output for="angle-control"></output>
           </div>
           <div class="control">
-            <label for="stitch-layout-control">縫い目の敷き方</label>
-            <select id="stitch-layout-control" data-param="stitchLayout"></select>
+            <label for="step-control">線の細かさ</label>
+            <input id="step-control" data-param="step" type="number" min="0.05" step="any" />
           </div>
+          <div class="control">
+            <label for="merge-gap-control">線をつなぐ間隔</label>
+            <input id="merge-gap-control" data-param="mergeGap" type="number" min="0" step="any" />
+          </div>
+          <div class="control">
+            <label for="min-len-control">最短の線</label>
+            <input id="min-len-control" data-param="minLen" type="number" min="0" step="any" />
+          </div>
+          <h3 class="group-heading">流れ</h3>
           <div class="control">
             <label for="flow-sigma-control">流れのぼかし</label>
             <input id="flow-sigma-control" data-param="flowSigma" type="number" step="any" />
@@ -96,6 +139,18 @@
             <label for="flow-split-control">流線を分ける許し</label>
             <input id="flow-split-control" data-param="flowSplit" type="text" inputmode="decimal" />
           </div>
+          <h3 class="group-heading">画</h3>
+          <!--
+            P205(issue #397、計画 c25 の P7・D10): 'stroke' の画の出どころ(src/ui/controls.ts の STROKE_SOURCE_LABELS)と、書き順の
+            当てはめのつまみ 18 個(src/region/kanjivgFit.ts の KANJIVG_FIT_DEFAULTS の順。上限・下限なし。'Infinity' を受ける 2 つは
+            type="text")。つまみは 'stroke' かつ書き順のデータのときだけ効く。出典の一行は P201 の版の表示の下の一行と同じ文言
+            (link は版の表示の下の一行と同じ行き先なので、Tab の経路はそちらに任せ、ここでは tabindex="-1")。
+          -->
+          <div class="control">
+            <label for="stroke-source-control">画の出どころ</label>
+            <select id="stroke-source-control" data-param="strokeSource"></select>
+          </div>
+          <small class="stroke-source-credit" data-stroke-source-credit>書き順のデータ: <a href="http://kanjivg.tagaini.net" target="_blank" rel="noopener" tabindex="-1">KanjiVG</a>(© Ulrich Apel、<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" tabindex="-1">CC BY-SA 3.0</a>)を変換して使用</small>
           <div class="control">
             <label for="stroke-prune-control">画の枝を刈る長さ</label>
             <input id="stroke-prune-control" data-param="strokePrune" type="text" inputmode="decimal" />
@@ -113,16 +168,20 @@
             <input id="stroke-reach-control" data-param="strokeReach" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-over-control">交わりの上下</label>
-            <select id="stroke-over-control" data-param="strokeOver"></select>
-          </div>
-          <div class="control">
             <label for="stroke-row-control">画の順の段の幅</label>
             <input id="stroke-row-control" data-param="strokeRow" type="text" inputmode="decimal" />
           </div>
           <div class="control">
             <label for="stroke-sigma-control">画の向きのぼかし</label>
             <input id="stroke-sigma-control" data-param="strokeSigma" type="text" inputmode="decimal" />
+          </div>
+          <div class="control">
+            <label for="stroke-over-control">交わりの上下</label>
+            <select id="stroke-over-control" data-param="strokeOver"></select>
+          </div>
+          <div class="control">
+            <label for="stroke-over-trim-control">交わりの上の画を削る</label>
+            <select id="stroke-over-trim-control" data-param="strokeOverTrim"></select>
           </div>
           <div class="control">
             <label for="stroke-overlap-control">交わりの重ね</label>
@@ -141,8 +200,16 @@
             <input id="stroke-overlap-press-control" data-param="strokeOverlapPress" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-over-trim-control">交わりの上の画を削る</label>
-            <select id="stroke-over-trim-control" data-param="strokeOverTrim"></select>
+            <label for="stroke-t-cut-control">T・角で帰属を切る</label>
+            <select id="stroke-t-cut-control" data-param="strokeTCut"></select>
+          </div>
+          <div class="control">
+            <label for="stroke-t-back-control">T の帯の断面を戻す長さ</label>
+            <input id="stroke-t-back-control" data-param="strokeTBack" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-corner-min-sep-control">角を分ける余裕</label>
+            <input id="stroke-corner-min-sep-control" data-param="strokeCornerMinSep" type="number" step="any" />
           </div>
           <!-- P197(issue #384): 画の糸の位相の格子のつまみ 8 つ(上限・下限なし)。 -->
           <div class="control">
@@ -178,21 +245,83 @@
             <input id="stroke-tip-stop-control" data-param="strokeTipStop" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-t-cut-control">T・角で帰属を切る</label>
-            <select id="stroke-t-cut-control" data-param="strokeTCut"></select>
-          </div>
-          <div class="control">
-            <label for="stroke-t-back-control">T の帯の断面を戻す長さ</label>
-            <input id="stroke-t-back-control" data-param="strokeTBack" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="stroke-corner-min-sep-control">角を分ける余裕</label>
-            <input id="stroke-corner-min-sep-control" data-param="strokeCornerMinSep" type="number" step="any" />
-          </div>
-          <div class="control">
             <label for="stroke-run-len-control">走り縫いに切り替える長さ</label>
             <input id="stroke-run-len-control" data-param="strokeRunLen" type="number" step="any" />
           </div>
+          <h3 class="group-heading">書き順のデータ</h3>
+          <div class="control">
+            <label for="stroke-fold-bend-control">尖りで画を割る角</label>
+            <input id="stroke-fold-bend-control" data-param="strokeFoldBend" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-turn-max-control">曲がりの累積で割る角</label>
+            <input id="stroke-turn-max-control" data-param="strokeTurnMax" type="text" inputmode="decimal" />
+          </div>
+          <div class="control">
+            <label for="stroke-fold-window-control">尖りを測る窓</label>
+            <input id="stroke-fold-window-control" data-param="strokeFoldWindow" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fold-min-box-control">片の最短</label>
+            <input id="stroke-fold-min-box-control" data-param="strokeFoldMinBox" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-global-iter-control">字ごとの合わせの回数</label>
+            <input id="stroke-fit-global-iter-control" data-param="strokeFitGlobalIter" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-global-reach-control">字ごとの合わせの幅</label>
+            <input id="stroke-fit-global-reach-control" data-param="strokeFitGlobalReach" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-search-control">画ごとのずらしの幅</label>
+            <input id="stroke-fit-search-control" data-param="strokeFitSearch" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-search-cost-control">ずらしの代価</label>
+            <input id="stroke-fit-search-cost-control" data-param="strokeFitSearchCost" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-stroke-iter-control">画ごとの合わせの回数</label>
+            <input id="stroke-fit-stroke-iter-control" data-param="strokeFitStrokeIter" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-stroke-reach-control">画ごとの合わせの幅</label>
+            <input id="stroke-fit-stroke-reach-control" data-param="strokeFitStrokeReach" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-angle-control">向きのそろいの角</label>
+            <input id="stroke-fit-angle-control" data-param="strokeFitAngle" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-snap-iter-control">寄せの回数</label>
+            <input id="stroke-fit-snap-iter-control" data-param="strokeFitSnapIter" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-snap-reach-control">寄せの幅</label>
+            <input id="stroke-fit-snap-reach-control" data-param="strokeFitSnapReach" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-smooth-control">寄せのずれを均す幅</label>
+            <input id="stroke-fit-smooth-control" data-param="strokeFitSmooth" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-tip-control">端の延ばしを止める比</label>
+            <input id="stroke-fit-tip-control" data-param="strokeFitTip" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-join-reach-control">交わりを判じる幅</label>
+            <input id="stroke-fit-join-reach-control" data-param="strokeFitJoinReach" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-join-band-control">相手の帯の幅</label>
+            <input id="stroke-fit-join-band-control" data-param="strokeFitJoinBand" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stroke-fit-cross-tol-control">X の対の差の許し</label>
+            <input id="stroke-fit-cross-tol-control" data-param="strokeFitCrossTol" type="text" inputmode="decimal" />
+          </div>
+          <h3 class="group-heading">線に沿う縫い</h3>
           <div class="control">
             <label for="line-stitch-control">表の糸の長さ(線に沿って測る)</label>
             <input id="line-stitch-control" data-param="lineStitch" type="text" inputmode="decimal" />
@@ -245,6 +374,10 @@
             <label for="line-close-gap-control">端を閉じる隔たり</label>
             <input id="line-close-gap-control" data-param="lineCloseGap" type="text" inputmode="decimal" />
           </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">表示</button></legend>
           <div class="control">
             <label for="thread-show-control">糸を見せる</label>
             <select id="thread-show-control" data-param="threadShow"></select>
@@ -268,15 +401,7 @@
         </fieldset>
 
         <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">素材</button></legend>
-          <!--
-            P75(issue #130): 素材の select(選択肢は実装済みの素材だけ。src/ui/controls.ts の MATERIAL_LABELS)と、素材ごとのつまみ。
-            つまみは上限を決めない(type="number"、max を置かない)。WebGL で丸い線を描くときだけ効く(帯では隠す)。
-          -->
-          <div class="control">
-            <label for="material-control">素材</label>
-            <select id="material-control" data-param="material"></select>
-          </div>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">素材のつまみ</button></legend>
           <div class="control">
             <label for="silk-gloss-control">照りの強さ</label>
             <input id="silk-gloss-control" data-param="silkGloss" type="number" step="any" />
@@ -391,89 +516,86 @@
         </fieldset>
 
         <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">書き順のデータ</button></legend>
-          <!--
-            P205(issue #397、計画 c25 の P7・D10): 'stroke' の画の出どころ(src/ui/controls.ts の STROKE_SOURCE_LABELS)と、書き順の
-            当てはめのつまみ 18 個(src/region/kanjivgFit.ts の KANJIVG_FIT_DEFAULTS の順。上限・下限なし。'Infinity' を受ける 2 つは
-            type="text")。つまみは 'stroke' かつ書き順のデータのときだけ効く。出典の一行は P201 の版の表示の下の一行と同じ文言
-            (link は版の表示の下の一行と同じ行き先なので、Tab の経路はそちらに任せ、ここでは tabindex="-1")。
-          -->
+          <legend><button type="button" class="group-toggle" aria-expanded="true">光と影</button></legend>
+          <!-- P57: 陰影・艶の鋭さはどちらの断面でも効く面の明暗なので、光と影へ寄せた。 -->
           <div class="control">
-            <label for="stroke-source-control">画の出どころ</label>
-            <select id="stroke-source-control" data-param="strokeSource"></select>
-          </div>
-          <small class="stroke-source-credit" data-stroke-source-credit>書き順のデータ: <a href="http://kanjivg.tagaini.net" target="_blank" rel="noopener" tabindex="-1">KanjiVG</a>(© Ulrich Apel、<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener" tabindex="-1">CC BY-SA 3.0</a>)を変換して使用</small>
-          <div class="control">
-            <label for="stroke-fold-bend-control">尖りで画を割る角</label>
-            <input id="stroke-fold-bend-control" data-param="strokeFoldBend" type="number" step="any" />
+            <label for="light-azimuth-control">光の向き</label>
+            <input id="light-azimuth-control" data-param="lightAzimuth" type="range" min="0" max="360" step="1" />
+            <output for="light-azimuth-control"></output>
           </div>
           <div class="control">
-            <label for="stroke-turn-max-control">曲がりの累積で割る角</label>
-            <input id="stroke-turn-max-control" data-param="strokeTurnMax" type="text" inputmode="decimal" />
+            <label for="elevation-control">光の高さ</label>
+            <input id="elevation-control" data-param="elevation" type="range" min="10" max="80" step="1" />
+            <output for="elevation-control"></output>
           </div>
           <div class="control">
-            <label for="stroke-fold-window-control">尖りを測る窓</label>
-            <input id="stroke-fold-window-control" data-param="strokeFoldWindow" type="number" step="any" />
+            <label for="shadow-strength-control">影の強さ</label>
+            <input id="shadow-strength-control" data-param="shadowStrength" type="number" min="0" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fold-min-box-control">片の最短</label>
-            <input id="stroke-fold-min-box-control" data-param="strokeFoldMinBox" type="number" step="any" />
+            <label for="light-size-control">光源の大きさ</label>
+            <input id="light-size-control" data-param="lightSize" type="number" min="0" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fit-global-iter-control">字ごとの合わせの回数</label>
-            <input id="stroke-fit-global-iter-control" data-param="strokeFitGlobalIter" type="number" step="any" />
+            <!-- P235(issue #458): 糸の影の半影を描く target の縮小(縦横をこの数で割る。1 以下は全解像度。上限を置かない)。
+                 P260(issue #493): 毛の影は P258 の層(毛の影の縮小)で描くので、糸の影にだけ効く。 -->
+            <label for="shadow-penumbra-downscale-control">糸の影の半影の縮小</label>
+            <input id="shadow-penumbra-downscale-control" data-param="shadowPenumbraDownscale" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fit-global-reach-control">字ごとの合わせの幅</label>
-            <input id="stroke-fit-global-reach-control" data-param="strokeFitGlobalReach" type="number" step="any" />
+            <!-- P235(issue #458): 糸の影の硬い芯を描く target の縮小(同上。P260: 糸の影にだけ効く)。 -->
+            <label for="shadow-core-downscale-control">糸の影の芯の縮小</label>
+            <input id="shadow-core-downscale-control" data-param="shadowCoreDownscale" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fit-search-control">画ごとのずらしの幅</label>
-            <input id="stroke-fit-search-control" data-param="strokeFitSearch" type="number" step="any" />
+            <label for="shade-control">陰影</label>
+            <input id="shade-control" data-param="shade" type="range" min="0" max="1" step="0.05" />
+            <output for="shade-control"></output>
           </div>
           <div class="control">
-            <label for="stroke-fit-search-cost-control">ずらしの代価</label>
-            <input id="stroke-fit-search-cost-control" data-param="strokeFitSearchCost" type="number" step="any" />
+            <label for="shininess-control">艶の鋭さ</label>
+            <input id="shininess-control" data-param="shininess" type="number" min="1" step="any" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">撚り</button></legend>
+          <!-- P57: 丸い線でだけ効く。帯のときはまとまりごと出さない。 -->
+          <div class="control">
+            <label for="ply-control">撚りの濃さ</label>
+            <input id="ply-control" data-param="ply" type="range" min="0" max="1" step="0.05" />
+            <output for="ply-control"></output>
           </div>
           <div class="control">
-            <label for="stroke-fit-stroke-iter-control">画ごとの合わせの回数</label>
-            <input id="stroke-fit-stroke-iter-control" data-param="strokeFitStrokeIter" type="number" step="any" />
+            <label for="ply-pitch-control">撚りの間隔</label>
+            <input id="ply-pitch-control" data-param="plyPitch" type="number" min="1" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fit-stroke-reach-control">画ごとの合わせの幅</label>
-            <input id="stroke-fit-stroke-reach-control" data-param="strokeFitStrokeReach" type="number" step="any" />
+            <label for="ply-slope-control">撚りの傾き</label>
+            <input id="ply-slope-control" data-param="plySlope" type="range" min="-1" max="1" step="0.05" />
+            <output for="ply-slope-control"></output>
           </div>
           <div class="control">
-            <label for="stroke-fit-angle-control">向きのそろいの角</label>
-            <input id="stroke-fit-angle-control" data-param="strokeFitAngle" type="number" step="any" />
+            <label for="ply-contrast-control">撚りの明暗</label>
+            <input id="ply-contrast-control" data-param="plyContrast" type="range" min="0" max="1" step="0.05" />
+            <output for="ply-contrast-control"></output>
+          </div>
+          <!-- P110(issue #195): 撚りの表し方(明るさの縞・法線の揺らぎ)と、法線の揺らぎの溝の形・深さ・切れ込みの幅(上限を決めない)。 -->
+          <div class="control">
+            <label for="ply-mode-control">撚りの表し方</label>
+            <select id="ply-mode-control" data-param="plyMode"></select>
           </div>
           <div class="control">
-            <label for="stroke-fit-snap-iter-control">寄せの回数</label>
-            <input id="stroke-fit-snap-iter-control" data-param="strokeFitSnapIter" type="number" step="any" />
+            <label for="ply-profile-control">溝の形</label>
+            <select id="ply-profile-control" data-param="plyProfile"></select>
           </div>
           <div class="control">
-            <label for="stroke-fit-snap-reach-control">寄せの幅</label>
-            <input id="stroke-fit-snap-reach-control" data-param="strokeFitSnapReach" type="number" step="any" />
+            <label for="ply-gain-control">溝の深さ</label>
+            <input id="ply-gain-control" data-param="plyGain" type="number" step="any" />
           </div>
           <div class="control">
-            <label for="stroke-fit-smooth-control">寄せのずれを均す幅</label>
-            <input id="stroke-fit-smooth-control" data-param="strokeFitSmooth" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="stroke-fit-tip-control">端の延ばしを止める比</label>
-            <input id="stroke-fit-tip-control" data-param="strokeFitTip" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="stroke-fit-join-reach-control">交わりを判じる幅</label>
-            <input id="stroke-fit-join-reach-control" data-param="strokeFitJoinReach" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="stroke-fit-join-band-control">相手の帯の幅</label>
-            <input id="stroke-fit-join-band-control" data-param="strokeFitJoinBand" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="stroke-fit-cross-tol-control">X の対の差の許し</label>
-            <input id="stroke-fit-cross-tol-control" data-param="strokeFitCrossTol" type="text" inputmode="decimal" />
+            <label for="ply-notch-control">切れ込みの幅</label>
+            <input id="ply-notch-control" data-param="plyNotch" type="number" step="any" />
           </div>
         </fieldset>
 
@@ -557,52 +679,7 @@
         </fieldset>
 
         <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">撚り</button></legend>
-          <!-- P57: 丸い線でだけ効く。帯のときはまとまりごと出さない。 -->
-          <div class="control">
-            <label for="ply-control">撚りの濃さ</label>
-            <input id="ply-control" data-param="ply" type="range" min="0" max="1" step="0.05" />
-            <output for="ply-control"></output>
-          </div>
-          <div class="control">
-            <label for="ply-pitch-control">撚りの間隔</label>
-            <input id="ply-pitch-control" data-param="plyPitch" type="number" min="1" step="any" />
-          </div>
-          <div class="control">
-            <label for="ply-slope-control">撚りの傾き</label>
-            <input id="ply-slope-control" data-param="plySlope" type="range" min="-1" max="1" step="0.05" />
-            <output for="ply-slope-control"></output>
-          </div>
-          <div class="control">
-            <label for="ply-contrast-control">撚りの明暗</label>
-            <input id="ply-contrast-control" data-param="plyContrast" type="range" min="0" max="1" step="0.05" />
-            <output for="ply-contrast-control"></output>
-          </div>
-          <!-- P110(issue #195): 撚りの表し方(明るさの縞・法線の揺らぎ)と、法線の揺らぎの溝の形・深さ・切れ込みの幅(上限を決めない)。 -->
-          <div class="control">
-            <label for="ply-mode-control">撚りの表し方</label>
-            <select id="ply-mode-control" data-param="plyMode"></select>
-          </div>
-          <div class="control">
-            <label for="ply-profile-control">溝の形</label>
-            <select id="ply-profile-control" data-param="plyProfile"></select>
-          </div>
-          <div class="control">
-            <label for="ply-gain-control">溝の深さ</label>
-            <input id="ply-gain-control" data-param="plyGain" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="ply-notch-control">切れ込みの幅</label>
-            <input id="ply-notch-control" data-param="plyNotch" type="number" step="any" />
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">形と伸び</button></legend>
-          <div class="control">
-            <label for="model-control">形</label>
-            <select id="model-control" data-param="model"></select>
-          </div>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">伸び</button></legend>
           <div class="control">
             <label for="stretch-control">伸び</label>
             <input id="stretch-control" data-param="stretch" type="range" min="0" step="0.001" />
@@ -625,6 +702,29 @@
             <input id="stretch-unit-control" data-param="stretchUnit" type="number" step="any" />
           </div>
           <!--
+            P58(issue #88): 伸ばす・縮めるの順。順番は線の添字の順(線の角度 45° では頁の左上から。
+            角度が 45° でないと始まりは左上でない。135° では左下から)。P57 が並びを組み直すときは伸ばす・縮めると一緒に動かす。
+          -->
+          <div class="control">
+            <label for="stretch-order-control">伸びの順</label>
+            <select id="stretch-order-control" data-param="stretchOrder"></select>
+          </div>
+          <!-- P60(issue #93): 運針の流儀。機械 = 区画の中を入口の端から一方向、手 = 区画の中を中ほどから。順番のときだけ効く。 -->
+          <div class="control">
+            <label for="stitch-style-control">運針の流儀</label>
+            <select id="stitch-style-control" data-param="stitchStyle"></select>
+          </div>
+          <!-- P64(issue #106): 引かれの強さ r。順番の再生で次の線は r 倍、その次は r² 倍ほど先に動く。上限・下限なし。順番のときだけ効く。 -->
+          <div class="control">
+            <label for="stretch-pull-control">引かれの強さ</label>
+            <input id="stretch-pull-control" data-param="stretchPull" type="number" step="any" />
+          </div>
+          <!-- P92(issue #161): 引かれの遅れ δ(ms)。前の線の進みが δ 遅れて次の線に効く。上限・下限なし。順番で引かれ > 0 のときだけ効く。 -->
+          <div class="control">
+            <label for="stretch-pull-delay-control">引かれの遅れ</label>
+            <input id="stretch-pull-delay-control" data-param="stretchPullDelay" type="number" step="any" />
+          </div>
+          <!--
             P68(issue #115): 時間の決め方。同じ速さ = どの線も 1 秒に「伸びの速さ」px ずつ長さが変わる(線ごとに所要が違う)、
             一定の時間 = 伸ばす時間・1 本の時間(P68 の前の再生)。伸びの速さ(px/秒)は上限・下限なし。同じ速さのときだけ効く。
           -->
@@ -635,6 +735,14 @@
           <div class="control">
             <label for="stretch-speed-control">伸びの速さ</label>
             <input id="stretch-speed-control" data-param="stretchSpeed" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="stretch-duration-control">伸ばす時間</label>
+            <input id="stretch-duration-control" data-param="stretchDuration" type="number" min="500" step="any" />
+          </div>
+          <div class="control">
+            <label for="stretch-line-duration-control">1 本の時間</label>
+            <input id="stretch-line-duration-control" data-param="stretchLineDuration" type="number" step="any" />
           </div>
           <!--
             P93(issue #164): なめらかのつまみ(facilo の SmoothInOut の accel・decay・snap。単位は基準 60fps の 1 フレーム)。
@@ -668,46 +776,29 @@
             <label for="stretch-section-lag-control">区画の時差</label>
             <input id="stretch-section-lag-control" data-param="stretchSectionLag" type="number" step="any" />
           </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><button type="button" class="group-toggle" aria-expanded="true">形と重力</button></legend>
           <div class="control">
-            <label for="stretch-duration-control">伸ばす時間</label>
-            <input id="stretch-duration-control" data-param="stretchDuration" type="number" min="500" step="any" />
-          </div>
-          <!--
-            P58(issue #88): 伸ばす・縮めるの順。順番は線の添字の順(線の角度 45° では頁の左上から。
-            角度が 45° でないと始まりは左上でない。135° では左下から)。P57 が並びを組み直すときは伸ばす・縮めると一緒に動かす。
-          -->
-          <div class="control">
-            <label for="stretch-order-control">伸びの順</label>
-            <select id="stretch-order-control" data-param="stretchOrder"></select>
+            <label for="model-control">形</label>
+            <select id="model-control" data-param="model"></select>
           </div>
           <div class="control">
-            <label for="stretch-line-duration-control">1 本の時間</label>
-            <input id="stretch-line-duration-control" data-param="stretchLineDuration" type="number" step="any" />
-          </div>
-          <!-- P60(issue #93): 運針の流儀。機械 = 区画の中を入口の端から一方向、手 = 区画の中を中ほどから。順番のときだけ効く。 -->
-          <div class="control">
-            <label for="stitch-style-control">運針の流儀</label>
-            <select id="stitch-style-control" data-param="stitchStyle"></select>
-          </div>
-          <!-- P64(issue #106): 引かれの強さ r。順番の再生で次の線は r 倍、その次は r² 倍ほど先に動く。上限・下限なし。順番のときだけ効く。 -->
-          <div class="control">
-            <label for="stretch-pull-control">引かれの強さ</label>
-            <input id="stretch-pull-control" data-param="stretchPull" type="number" step="any" />
-          </div>
-          <!-- P92(issue #161): 引かれの遅れ δ(ms)。前の線の進みが δ 遅れて次の線に効く。上限・下限なし。順番で引かれ > 0 のときだけ効く。 -->
-          <div class="control">
-            <label for="stretch-pull-delay-control">引かれの遅れ</label>
-            <input id="stretch-pull-delay-control" data-param="stretchPullDelay" type="number" step="any" />
+            <label for="height-mode-control">高さの決め方</label>
+            <select id="height-mode-control" data-param="heightMode"></select>
           </div>
           <div class="control">
-            <label for="twist-control">輪の傾き</label>
-            <input id="twist-control" data-param="twist" type="range" min="0" max="90" step="1" />
-            <output for="twist-control"></output>
+            <label for="shadow-ratio-control">糸の浮き</label>
+            <input id="shadow-ratio-control" data-param="shadowRatio" type="number" min="0" step="any" />
           </div>
           <div class="control">
-            <label for="align-control">向きの揃い</label>
-            <input id="align-control" data-param="align" type="range" min="0" max="1" step="0.01" />
-            <output for="align-control"></output>
+            <label for="k-control">短い糸の浮き</label>
+            <input id="k-control" data-param="k" type="number" step="any" />
+          </div>
+          <div class="control">
+            <label for="height-max-control">高さの上限</label>
+            <input id="height-max-control" data-param="heightMax" type="text" inputmode="decimal" />
           </div>
           <div class="control">
             <label for="p-control">輪の丸み</label>
@@ -719,13 +810,10 @@
             <output for="phi-max-control"></output>
           </div>
           <div class="control">
-            <label for="phi-ref-control">倒れきる伸び</label>
-            <input id="phi-ref-control" data-param="phiRef" type="number" min="0.1" step="any" />
+            <label for="twist-control">輪の傾き</label>
+            <input id="twist-control" data-param="twist" type="range" min="0" max="90" step="1" />
+            <output for="twist-control"></output>
           </div>
-        </fieldset>
-
-        <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">重力</button></legend>
           <div class="control">
             <label for="gravity-beta-control">重力の向き</label>
             <input id="gravity-beta-control" data-param="gravityBeta" type="range" min="0" max="90" step="1" />
@@ -745,84 +833,18 @@
             <label for="wire-lref-control">たわみの基準の長さ</label>
             <input id="wire-lref-control" data-param="wireLref" type="number" min="10" step="any" />
           </div>
-        </fieldset>
-
-        <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">光と影</button></legend>
-          <!-- P57: 陰影・艶の鋭さはどちらの断面でも効く面の明暗なので、光と影へ寄せた。 -->
           <div class="control">
-            <label for="light-azimuth-control">光の向き</label>
-            <input id="light-azimuth-control" data-param="lightAzimuth" type="range" min="0" max="360" step="1" />
-            <output for="light-azimuth-control"></output>
-          </div>
-          <div class="control">
-            <label for="elevation-control">光の高さ</label>
-            <input id="elevation-control" data-param="elevation" type="range" min="10" max="80" step="1" />
-            <output for="elevation-control"></output>
-          </div>
-          <div class="control">
-            <label for="shadow-strength-control">影の強さ</label>
-            <input id="shadow-strength-control" data-param="shadowStrength" type="number" min="0" step="any" />
-          </div>
-          <div class="control">
-            <label for="light-size-control">光源の大きさ</label>
-            <input id="light-size-control" data-param="lightSize" type="number" min="0" step="any" />
-          </div>
-          <div class="control">
-            <!-- P235(issue #458): 糸の影の半影を描く target の縮小(縦横をこの数で割る。1 以下は全解像度。上限を置かない)。
-                 P260(issue #493): 毛の影は P258 の層(毛の影の縮小)で描くので、糸の影にだけ効く。 -->
-            <label for="shadow-penumbra-downscale-control">糸の影の半影の縮小</label>
-            <input id="shadow-penumbra-downscale-control" data-param="shadowPenumbraDownscale" type="number" step="any" />
-          </div>
-          <div class="control">
-            <!-- P235(issue #458): 糸の影の硬い芯を描く target の縮小(同上。P260: 糸の影にだけ効く)。 -->
-            <label for="shadow-core-downscale-control">糸の影の芯の縮小</label>
-            <input id="shadow-core-downscale-control" data-param="shadowCoreDownscale" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="height-mode-control">高さの決め方</label>
-            <select id="height-mode-control" data-param="heightMode"></select>
-          </div>
-          <div class="control">
-            <label for="shadow-ratio-control">糸の浮き</label>
-            <input id="shadow-ratio-control" data-param="shadowRatio" type="number" min="0" step="any" />
-          </div>
-          <div class="control">
-            <label for="k-control">短い糸の浮き</label>
-            <input id="k-control" data-param="k" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="height-max-control">高さの上限</label>
-            <input id="height-max-control" data-param="heightMax" type="text" inputmode="decimal" />
-          </div>
-          <div class="control">
-            <label for="shade-control">陰影</label>
-            <input id="shade-control" data-param="shade" type="range" min="0" max="1" step="0.05" />
-            <output for="shade-control"></output>
-          </div>
-          <div class="control">
-            <label for="shininess-control">艶の鋭さ</label>
-            <input id="shininess-control" data-param="shininess" type="number" min="1" step="any" />
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend><button type="button" class="group-toggle" aria-expanded="true">細部</button></legend>
-          <div class="control">
-            <label for="step-control">線の細かさ</label>
-            <input id="step-control" data-param="step" type="number" min="0.05" step="any" />
-          </div>
-          <div class="control">
-            <label for="merge-gap-control">線をつなぐ間隔</label>
-            <input id="merge-gap-control" data-param="mergeGap" type="number" min="0" step="any" />
-          </div>
-          <div class="control">
-            <label for="min-len-control">最短の線</label>
-            <input id="min-len-control" data-param="minLen" type="number" min="0" step="any" />
+            <label for="align-control">向きの揃い</label>
+            <input id="align-control" data-param="align" type="range" min="0" max="1" step="0.01" />
+            <output for="align-control"></output>
           </div>
           <div class="control">
             <label for="align-scale-control">揃いの広がり</label>
             <input id="align-scale-control" data-param="alignScale" type="number" min="10" step="any" />
+          </div>
+          <div class="control">
+            <label for="phi-ref-control">倒れきる伸び</label>
+            <input id="phi-ref-control" data-param="phiRef" type="number" min="0.1" step="any" />
           </div>
         </fieldset>
 
@@ -844,18 +866,6 @@
             <label for="camera-fov-control">視野角</label>
             <input id="camera-fov-control" data-param="cameraFov" type="range" min="0" step="1" />
             <output for="camera-fov-control"></output>
-          </div>
-          <div class="control">
-            <label for="thread-widen-control">太さの上乗せ</label>
-            <input id="thread-widen-control" data-param="threadWiden" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="thread-min-radius-control">太さの下限</label>
-            <input id="thread-min-radius-control" data-param="threadMinRadius" type="number" step="any" />
-          </div>
-          <div class="control">
-            <label for="tuck-ratio-control">端の潜り</label>
-            <input id="tuck-ratio-control" data-param="tuckRatio" type="number" step="any" />
           </div>
         </fieldset>
 
