@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shader の並びの準備の確かめ</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; margin: 16px; max-width: 40rem; }
+  table { border-collapse: collapse; width: 100%; }
+  td { border-bottom: 1px solid #ccc; padding: 4px 6px; vertical-align: top; }
+  td:first-child { white-space: nowrap; color: #555; }
+  .ok { color: #070; font-weight: bold; } .ng { color: #b00; font-weight: bold; }
+  button { font-size: 16px; padding: 8px 14px; }
+  #spin { display: inline-block; width: 1em; }
+</style>
+</head>
+<body>
+<h1>shader の並びの準備の確かめ</h1>
+<p>このブラウザで、WebGL の拡張 KHR_parallel_shader_compile が使えるか、使えたとき本当に画面を止めずに shader を準備できるかを確かめる頁である。「確かめる」を押し、終わったら表を写して(または画面を撮って)知らせてほしい。</p>
+<p><button id="go">確かめる</button> <span id="spin"></span></p>
+<table id="out"></table>
+<script>
+const out = document.getElementById('out');
+const row = (k, v, cls) => { const tr = out.insertRow(); tr.insertCell().textContent = k; const td = tr.insertCell(); td.textContent = v; if (cls) td.className = cls; };
+// 重い shader: 長い loop と多くの分岐で、compile・link に時間が掛かるようにする。毎回違う定数を入れて cache を避ける。
+function heavyFs(seed) {
+  let body = '';
+  for (let i = 0; i < 40; i++) body += `for (int j${i} = 0; j${i} < 32; j${i}++) { float t = float(j${i}) * ${(seed + i * 0.37).toFixed(4)}; acc += sin(t + acc) * cos(acc * 1.${i}) / (1.0 + abs(acc)); if (acc > ${i}.5) acc -= tan(t); }\n`;
+  return `#version 300 es\nprecision highp float;\nuniform float u;\nout vec4 o;\nvoid main() { float acc = u;\n${body} o = vec4(acc); }`;
+}
+const VS = '#version 300 es\nin vec2 p; void main() { gl_Position = vec4(p, 0.0, 1.0); }';
+function start(gl, seed) {
+  const vs = gl.createShader(gl.VERTEX_SHADER); gl.shaderSource(vs, VS); gl.compileShader(vs);
+  const fs = gl.createShader(gl.FRAGMENT_SHADER); gl.shaderSource(fs, heavyFs(seed)); gl.compileShader(fs);
+  const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  return pr;
+}
+// rAF の間隔を記録し、待つ間に画面が止まったかを見る。
+function watchFrames() {
+  const gaps = []; let last = performance.now(), on = true;
+  const loop = () => { const n = performance.now(); gaps.push(n - last); last = n; if (on) requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  return () => { on = false; return gaps.length ? Math.max(...gaps) : 0; };
+}
+const spin = document.getElementById('spin'); let k = 0; setInterval(() => { spin.textContent = '|/-\\'[k++ % 4]; }, 100);
+document.getElementById('go').onclick = async () => {
+  out.innerHTML = '';
+  row('ブラウザ', navigator.userAgent);
+  const c = document.createElement('canvas');
+  const gl = c.getContext('webgl2');
+  if (!gl) { row('WebGL2', '使えない', 'ng'); return; }
+  const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+  row('GPU', dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+  const ext = gl.getExtension('KHR_parallel_shader_compile');
+  row('KHR_parallel_shader_compile', ext ? 'ある' : '無い', ext ? 'ok' : 'ng');
+  const N = 4;
+  // (1) 待つ形: link の済みを LINK_STATUS で同期に問う。
+  await new Promise((r) => setTimeout(r, 300));
+  let stop = watchFrames();
+  let t0 = performance.now();
+  for (let i = 0; i < N; i++) { const pr = start(gl, Math.random() * 100); gl.getProgramParameter(pr, gl.LINK_STATUS); }
+  const tSync = performance.now() - t0;
+  await new Promise((r) => setTimeout(r, 200));
+  const gapSync = stop();
+  row(`待つ形: ${N} 本の準備の時間`, `${tSync.toFixed(0)} ms`);
+  row('待つ形: 画面が止まった最長', `${gapSync.toFixed(0)} ms`);
+  if (!ext) { row('結論', 'この拡張が無いので、待つ形でしか準備できない(準備の間、画面が止まる)', 'ng'); return; }
+  // (2) 待たない形: COMPLETION_STATUS_KHR を毎コマ問う。
+  await new Promise((r) => setTimeout(r, 300));
+  stop = watchFrames();
+  t0 = performance.now();
+  const prs = []; for (let i = 0; i < N; i++) prs.push(start(gl, Math.random() * 100));
+  const tIssue = performance.now() - t0;
+  let polls = 0;
+  await new Promise((resolve) => {
+    const tick = () => { polls++; if (prs.every((p) => gl.getProgramParameter(p, ext.COMPLETION_STATUS_KHR))) resolve(); else requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+  const tAsync = performance.now() - t0;
+  await new Promise((r) => setTimeout(r, 200));
+  const gapAsync = stop();
+  row(`待たない形: ${N} 本を出すまで`, `${tIssue.toFixed(0)} ms`);
+  row(`待たない形: 済むまで`, `${tAsync.toFixed(0)} ms(問い ${polls} 回)`);
+  row('待たない形: 画面が止まった最長', `${gapAsync.toFixed(0)} ms`, gapAsync < Math.max(100, gapSync / 3) ? 'ok' : 'ng');
+  row('結論', gapAsync < Math.max(100, gapSync / 3) ? '拡張が効いている(待たない形で画面が止まりにくい)' : '拡張はあるが、待たない形でも画面が止まる(効いていない)', gapAsync < Math.max(100, gapSync / 3) ? 'ok' : 'ng');
+};
+</script>
+</body>
+</html>
