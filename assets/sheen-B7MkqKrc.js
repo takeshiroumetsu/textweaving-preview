@@ -1,4 +1,4 @@
-import{It as e,Mt as t}from"./dependencies-CDyeBXM6.js";function n(n){return e(n)?b[n]??t(n)?.hair?.sheen:void 0}function r(t){let r=t.material?.name;return e(r)&&n(r)?r:`standard`}var i=3,a=6,o=e=>{let t=e.toPrecision(9);return/[.e]/.test(t)?t:`${t}.0`};function s(e){let t=[],n=[];for(let r=1;r<=e;r+=1){let i=Math.cos(Math.PI*(r-.25)/(e+.5)),a=1;for(let t=0;t<100;t+=1){let t=1,n=0;for(let r=1;r<=e;r+=1){let e=n;n=t,t=((2*r-1)*i*n-(r-1)*e)/r}a=e*(i*t-n)/(i*i-1);let r=i;if(i=r-t/a,Math.abs(i-r)<1e-15)break}t.push(i),n.push(2/((1-i*i)*a*a))}return{x:t,w:n}}var c=e=>{let{x:t,w:n}=s(e),r=n.reduce((e,t)=>e+t,0);return t.map((e,t)=>({u:o(e),c:o(Math.sqrt(Math.max(0,1-e*e))),gamma:o(Math.asin(e)),weight:o(n[t]/r)}))},l=`vec3 hairNormal(vec3 T, vec3 L, vec3 V) {
+import{It as e,Mt as t}from"./dependencies-DV7B7jCs.js";function n(n){return e(n)?y[n]??t(n)?.hair?.sheen:void 0}function r(t){let r=t.material?.name;return e(r)&&n(r)?r:`standard`}var i=3,a=6,o=e=>{let t=e.toPrecision(9);return/[.e]/.test(t)?t:`${t}.0`};function s(e){let t=[],n=[];for(let r=1;r<=e;r+=1){let i=Math.cos(Math.PI*(r-.25)/(e+.5)),a=1;for(let t=0;t<100;t+=1){let t=1,n=0;for(let r=1;r<=e;r+=1){let e=n;n=t,t=((2*r-1)*i*n-(r-1)*e)/r}a=e*(i*t-n)/(i*i-1);let r=i;if(i=r-t/a,Math.abs(i-r)<1e-15)break}t.push(i),n.push(2/((1-i*i)*a*a))}return{x:t,w:n}}var c=e=>{let{x:t,w:n}=s(e),r=n.reduce((e,t)=>e+t,0);return t.map((e,t)=>({u:o(e),c:o(Math.sqrt(Math.max(0,1-e*e))),gamma:o(Math.asin(e)),weight:o(n[t]/r)}))},l=`vec3 hairNormal(vec3 T, vec3 L, vec3 V) {
   vec3 lv = L + V;
   float lvLength = length(lv);
   vec3 H = lvLength > 1e-9 ? lv / lvLength : V;
@@ -79,20 +79,7 @@ ${c(t).map((e,t)=>`  sum += ${e.weight} * hairGlassAt(p, ${e.u}, ${e.c}, ${n?`uH
 vec4 hairSheen(vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading, vec2 across) {
   return vec4(0.0, 0.0, 0.0, 1.0);
 }
-`,p=`uniform vec3 uHairRubber;
-${l}
-vec4 hairSheenAt(vec3 N, vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading) {
-  float base = shading.x + shading.y * max(0.0, dot(N, L));
-  vec3 halfway = L + V;
-  float halfwayLength = length(halfway);
-  halfway = halfwayLength > 1e-6 ? halfway / halfwayLength : V;
-  float highlight = uHairRubber.x * pow(max(dot(N, halfway), 1e-6), uHairRubber.y);
-  float facing = clamp(dot(N, V), 0.0, 1.0);
-  float fresnel = 0.04 + 0.96 * pow(1.0 - facing, 5.0);
-  float rim = uHairRubber.z * fresnel * base;
-  return vec4(vec3(highlight + rim), 1.0);
-}
-${u}`,m=`uniform vec4 uHairGlass;
+`,p=`uniform vec4 uHairGlass;
 uniform vec4 uHairGlassB;
 uniform vec4 uHairGlassC;
 ${Array.from({length:i},(e,t)=>`uniform vec3 uHairGlassTrt${t};`).join(`
@@ -200,4 +187,4 @@ vec4 hairSheen(vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading, vec2 across) {
   if (k < 1.0) mean = p.second == 1 ? hairGlassMeanFine(p) : hairGlassMean(p);
   return mix(mean, point, k);
 }
-`;function h(e){return n(e)?.glsl??f}var g=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function _(e,t){let n=Math.max(e,.001),{x:r}=s(i),a={};return r.forEach((e,r)=>{a[`uHairGlassTrt${r}`]=[-1,0,1].map(r=>{let i=Math.max(n+t*r,.001);return 2*Math.asin(e)-4*Math.asin(Math.min(1,Math.max(-1,e/i)))})}),a}function v(e){let t=e.material,r=t?n(t.name):void 0;return t&&r?r.values(t):{}}function y(e){return n(e)?.uniforms??[]}var b={rubber:{glsl:p,uniforms:[`uHairRubber`],values:e=>({uHairRubber:[g(e.gloss,0),Math.max(0,g(e.sharpness,0)),g(e.rim,0)]})},glass:{glsl:m,uniforms:[`uHairGlass`,`uHairGlassB`,`uHairGlassC`,...Array.from({length:i},(e,t)=>`uHairGlassTrt${t}`)],values:e=>{let t=e.dispersionMode===`shift`;return{uHairGlass:[g(e.tint,0),g(e.edge,1),g(e.mirror,0),g(e.gloss,0)],uHairGlassB:[g(e.sharpness,1),g(e.eta,1),0,t?g(e.secondShift,0):0],uHairGlassC:[g(e.dispersion,0),g(e.secondGloss,0),g(e.secondWidth,0),+!!t],..._(g(e.eta,1),g(e.dispersion,0))}},fine:e=>e.dispersionMode===`shift`&&g(e.secondGloss,0)!==0}};export{y as a,h as i,b as n,v as o,l as r,r as s,u as t};
+`;function m(e){return n(e)?.glsl??f}var h=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function g(e,t){let n=Math.max(e,.001),{x:r}=s(i),a={};return r.forEach((e,r)=>{a[`uHairGlassTrt${r}`]=[-1,0,1].map(r=>{let i=Math.max(n+t*r,.001);return 2*Math.asin(e)-4*Math.asin(Math.min(1,Math.max(-1,e/i)))})}),a}function _(e){let t=e.material,r=t?n(t.name):void 0;return t&&r?r.values(t):{}}function v(e){return n(e)?.uniforms??[]}var y={glass:{glsl:p,uniforms:[`uHairGlass`,`uHairGlassB`,`uHairGlassC`,...Array.from({length:i},(e,t)=>`uHairGlassTrt${t}`)],values:e=>{let t=e.dispersionMode===`shift`;return{uHairGlass:[h(e.tint,0),h(e.edge,1),h(e.mirror,0),h(e.gloss,0)],uHairGlassB:[h(e.sharpness,1),h(e.eta,1),0,t?h(e.secondShift,0):0],uHairGlassC:[h(e.dispersion,0),h(e.secondGloss,0),h(e.secondWidth,0),+!!t],...g(h(e.eta,1),h(e.dispersion,0))}},fine:e=>e.dispersionMode===`shift`&&h(e.secondGloss,0)!==0}};export{v as a,m as i,y as n,_ as o,l as r,r as s,u as t};
