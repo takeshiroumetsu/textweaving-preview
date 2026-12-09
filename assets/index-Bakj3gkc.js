@@ -1,1 +1,0 @@
-import{t as e}from"./start-Cd_qxTEV.js";await e(`standard`);

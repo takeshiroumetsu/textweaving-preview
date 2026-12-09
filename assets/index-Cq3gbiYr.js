@@ -1,0 +1,1 @@
+import{t as e}from"./start-DZ0DldCD.js";await e(`standard`);
