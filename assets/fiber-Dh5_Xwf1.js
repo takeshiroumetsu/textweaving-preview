@@ -1,0 +1,1 @@
+import{t as e}from"./start-9fhCQw1u.js";import"./fiber-UOV2ysp8.js";await e(`fiber`);

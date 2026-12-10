@@ -1,4 +1,4 @@
-import{r as e,t}from"./sheen-C6RiLiBi.js";import{St as n,a as r,k as i,s as a}from"./dependencies-EtGRUZ8W.js";var o=`
+import{n as e,t}from"./sheen-B9rBRtOD.js";import{St as n,a as r,k as i,s as a}from"./dependencies-DSMj8K3g.js";var o=`
           <div class="control">
             <label for="rubber-gloss-control">ゴムの照りの強さ</label>
             <input id="rubber-gloss-control" data-param="rubberGloss" type="number" step="any" />
