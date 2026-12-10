@@ -1,1 +1,0 @@
-import{t as e}from"./start-C2vcOtpg.js";import"./fiber-UOV2ysp8.js";await e(`fiber`);

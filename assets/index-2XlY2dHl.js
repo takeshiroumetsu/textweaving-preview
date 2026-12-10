@@ -1,1 +1,0 @@
-import{t as e}from"./start-C2vcOtpg.js";await e(`standard`);
