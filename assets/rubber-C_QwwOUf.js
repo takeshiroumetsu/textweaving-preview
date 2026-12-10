@@ -1,4 +1,4 @@
-import{n as e,t}from"./sheen-B9rBRtOD.js";import{St as n,a as r,k as i,s as a}from"./dependencies-DSMj8K3g.js";var o=`
+import{K as e,a as t,jt as n,k as r,q as i,s as a}from"./dependencies-DffXV0c1.js";var o=`
           <div class="control">
             <label for="rubber-gloss-control">ゴムの照りの強さ</label>
             <input id="rubber-gloss-control" data-param="rubberGloss" type="number" step="any" />
@@ -24,7 +24,7 @@ vec3 shadeThread(vec3 N, vec3 T, vec3 V, float ply) {
   float rim = uRubber.z * fresnel * base;
   return clamp(uColor * base * ply + vec3(highlight + rim), 0.0, 1.0);
 }`,c=`uniform vec3 uHairRubber;
-${e}
+${i}
 vec4 hairSheenAt(vec3 N, vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading) {
   float base = shading.x + shading.y * max(0.0, dot(N, L));
   vec3 halfway = L + V;
@@ -36,4 +36,4 @@ vec4 hairSheenAt(vec3 N, vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading) {
   float rim = uHairRubber.z * fresnel * base;
   return vec4(vec3(highlight + rim), 1.0);
 }
-${t}`,l=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,u=e=>[l(e.gloss,0),Math.max(0,l(e.sharpness,0)),l(e.rim,0)],d=(e,t,n)=>{e.uniform3f(t,...u(n))},f={rubberGloss:.3,rubberSharpness:4,rubberRim:.2},p=[...r,a(`素材をゴムにする`,({params:e})=>i(e)===`rubber`,[`material`])];n({name:`rubber`,ui:{keys:[`rubberGloss`,`rubberSharpness`,`rubberRim`],defaults:f,normalize:e=>({rubberGloss:l(e.rubberGloss,f.rubberGloss),rubberSharpness:l(e.rubberSharpness,f.rubberSharpness),rubberRim:l(e.rubberRim,f.rubberRim)}),style:(e,t)=>{let n=e;t.material={name:`rubber`,gloss:n.rubberGloss,sharpness:n.rubberSharpness,rim:n.rubberRim}},dependencies:{rubberGloss:p,rubberSharpness:p,rubberRim:p},panels:[{slot:`material`,html:o}]},mesh:{light:{glsl:s,uniforms:[`uRubber`],apply:(e,[t],n)=>{t&&d(e,t,n)}}},band:{opaque:{vertex:`rubber`,fragment:`core-rubber`,uniforms:[`uRubber`],apply:(e,[t],n)=>d(e,t,n)}},hair:{sheen:{glsl:c,uniforms:[`uHairRubber`],values:e=>({uHairRubber:u(e)})}}});
+${e}`,l=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,u=e=>[l(e.gloss,0),Math.max(0,l(e.sharpness,0)),l(e.rim,0)],d=(e,t,n)=>{e.uniform3f(t,...u(n))},f={rubberGloss:.3,rubberSharpness:4,rubberRim:.2},p=[...t,a(`素材をゴムにする`,({params:e})=>r(e)===`rubber`,[`material`])];n({name:`rubber`,ui:{keys:[`rubberGloss`,`rubberSharpness`,`rubberRim`],defaults:f,normalize:e=>({rubberGloss:l(e.rubberGloss,f.rubberGloss),rubberSharpness:l(e.rubberSharpness,f.rubberSharpness),rubberRim:l(e.rubberRim,f.rubberRim)}),style:(e,t)=>{let n=e;t.material={name:`rubber`,gloss:n.rubberGloss,sharpness:n.rubberSharpness,rim:n.rubberRim}},dependencies:{rubberGloss:p,rubberSharpness:p,rubberRim:p},panels:[{slot:`material`,html:o}]},mesh:{light:{glsl:s,uniforms:[`uRubber`],apply:(e,[t],n)=>{t&&d(e,t,n)}}},band:{opaque:{vertex:`rubber`,fragment:`core-rubber`,uniforms:[`uRubber`],apply:(e,[t],n)=>d(e,t,n)}},hair:{sheen:{glsl:c,uniforms:[`uHairRubber`],values:e=>({uHairRubber:u(e)})}}});
