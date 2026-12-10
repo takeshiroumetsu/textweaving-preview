@@ -1,0 +1,1 @@
+import{t as e}from"./start-C2vcOtpg.js";import"./irid-BEgPnER1.js";await e(`irid`);
