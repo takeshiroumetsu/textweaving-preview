@@ -1,4 +1,4 @@
-import{A as e,J as t,Mt as n,a as r,q as i,s as a}from"./dependencies-DuHKomml.js";var o=`
+import{A as e,J as t,Mt as n,a as r,q as i,s as a}from"./dependencies-B-tzB6LE.js";var o=`
           <div class="control">
             <label for="rubber-gloss-control">ゴムの照りの強さ</label>
             <input id="rubber-gloss-control" data-param="rubberGloss" type="number" step="any" />
