@@ -1,4 +1,4 @@
-import{J as e,Mt as t,T as n,X as r,Y as i,a,h as o,i as s,r as c,s as l,t as u}from"./dependencies--Log58bU.js";import{S as d,_ as f,a as p,b as m,d as h,g,n as _,o as v,t as y,x as b}from"./invert4-d4QauN-_.js";var x=.001,S=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),C=e=>Number.isNaN(e)||!(e>0)?0:e,w=e=>Number.isNaN(e)?x:Math.min(1,Math.max(e,x));function T(e,t){return!(e>0)||t===1/0?0:e===1/0?1:S(e/(e+Math.max(0,t)))}function E(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}var ee=`#version 300 es
+import{J as e,Mt as t,T as n,X as r,Y as i,a,h as o,i as s,r as c,s as l,t as u}from"./dependencies-0i6AnOco.js";import{S as d,_ as f,a as p,b as m,d as h,g,n as _,o as v,t as y,x as b}from"./invert4-BkYcgvDf.js";var x=.001,S=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),C=e=>Number.isNaN(e)||!(e>0)?0:e,w=e=>Number.isNaN(e)?x:Math.min(1,Math.max(e,x));function T(e,t){return!(e>0)||t===1/0?0:e===1/0?1:S(e/(e+Math.max(0,t)))}function E(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}var ee=`#version 300 es
 layout(location = 0) in vec3 aPosition;
 layout(location = 1) in vec3 aNormal;
 layout(location = 2) in float aAcross;
