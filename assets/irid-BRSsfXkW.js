@@ -1,0 +1,1 @@
+import{t as e}from"./start-Can2Kg2R.js";import"./irid-lUhklhHp.js";await e(`irid`);
