@@ -1,1 +1,0 @@
-import{t as e}from"./start-BoHLi2Ov.js";await e(`standard`);
