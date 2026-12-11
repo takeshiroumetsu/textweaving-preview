@@ -1,1 +1,0 @@
-import{t as e}from"./start-DlwKfLyv.js";await e(`standard`);
