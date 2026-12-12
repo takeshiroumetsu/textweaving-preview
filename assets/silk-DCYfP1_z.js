@@ -1,4 +1,4 @@
-import{K as e,a as t,jt as n,k as r,o as i,q as a,s as o}from"./dependencies-DBKQaE2v.js";var s=`
+import{K as e,a as t,jt as n,k as r,o as i,q as a,s as o}from"./dependencies-PTOQxXSN.js";var s=`
           <div class="control">
             <label for="silk-gloss-control">シルクの照りの強さ</label>
             <input id="silk-gloss-control" data-param="silkGloss" type="number" step="any" />
