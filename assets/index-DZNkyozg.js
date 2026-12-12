@@ -1,0 +1,1 @@
+import{t as e}from"./start-BBCb1Na4.js";await e(`standard`);

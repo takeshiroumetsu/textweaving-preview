@@ -1,4 +1,4 @@
-import{A as e,J as t,Mt as n,Z as r,a as i,o as a,s as o}from"./dependencies-B-tzB6LE.js";var s=[650,532,450],c=.1;function l(e){let t=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;return{a:[t(e.thickness,0),t(e.range,0),t(e.eta,1),t(e.mix,0)],b:[t(e.layer,0),t(e.film,0),t(e.gloss,0),t(e.sharpness,0)]}}var u=`uniform vec4 uIridA;
+import{X as e,a as t,jt as n,k as r,o as i,q as a,s as o}from"./dependencies-DBKQaE2v.js";var s=[650,532,450],c=.1;function l(e){let t=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;return{a:[t(e.thickness,0),t(e.range,0),t(e.eta,1),t(e.mix,0)],b:[t(e.layer,0),t(e.film,0),t(e.gloss,0),t(e.sharpness,0)]}}var u=`uniform vec4 uIridA;
 uniform vec4 uIridB;
 
 // P343: 膜の照り返し R_λ(c)(3 波長 650 / 532 / 450 nm)。src/render/irid.ts の iridFilmReflect と同じ式。
@@ -31,7 +31,7 @@ vec3 iridShade(vec3 N, vec3 V, vec3 L, vec3 color, float ambient, float diffuse,
   vec3 filmPart = w * film * ply;
   return clamp(groundPart + filmPart + strength * glossColor * 2.0, 0.0, 1.0);
 }
-`,d={glsl:`${t}${u}
+`,d={glsl:`${a}${u}
 vec3 iridHairNormal(vec3 T, vec3 V, float vt) {
   vec3 f = cross(T, vec3(0.0, 0.0, 1.0));
   float fLength = length(f);
@@ -48,7 +48,7 @@ vec4 hairSheen(vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading, vec2 across) {
   vec3 film = iridFilmReflect(c);
   float layer = clamp(uIridB.x, 0.0, 1.0);
   float edge = 1.0 - c;
-  float W = uIridB.y * (${r(c)} + ${r(1-c)} * edge * edge);
+  float W = uIridB.y * (${e(c)} + ${e(1-c)} * edge * edge);
   float w = clamp(layer * W, 0.0, 1.0);
   float m = clamp(uIridA.w, 0.0, 1.0) * (1.0 - layer);
 
@@ -134,4 +134,4 @@ void main() {
   vec3 shaded = iridShade(N, V, uLight, surface.rgb, uAmbient, uDiffuse, 1.0);
   float opacity = coverage * surface.a;
   outColor = vec4(shaded * opacity, opacity);
-}`,h=(e,t,n,r)=>{let i=l(r);e.uniform4f(t,i.a[0],i.a[1],i.a[2],i.a[3]),e.uniform4f(n,i.b[0],i.b[1],i.b[2],i.b[3])},g={iridThickness:650,iridRange:0,iridEta:1.45,iridMix:.85,iridLayer:1,iridFilm:2,iridGloss:1,iridSharpness:24},_=[`iridThickness`,`iridRange`,`iridEta`,`iridLayer`,`iridMix`,`iridFilm`,`iridGloss`,`iridSharpness`],v=(e,t)=>{let n=e[t];return typeof n==`number`&&Number.isFinite(n)?n:g[t]},y=[...i,o(`素材を玉虫にする`,({params:t})=>e(t)===`irid`,[`material`])],b=e=>{let t=e.iridLayer;return typeof t==`number`&&Number.isFinite(t)?t:1},x={keys:_,defaults:g,normalize:e=>Object.fromEntries(_.map(t=>[t,v(e,t)])),style:(e,t)=>{let n=e;t.material={name:`irid`,thickness:n.iridThickness,range:n.iridRange,eta:n.iridEta,mix:n.iridMix,layer:n.iridLayer,film:n.iridFilm,gloss:n.iridGloss,sharpness:n.iridSharpness}},dependencies:{iridThickness:y,iridRange:y,iridEta:y,iridMix:[...y,a(`玉虫の膜の重ねを 1 より小さくする`,({params:e})=>b(e)<1)],iridLayer:y,iridFilm:[...y,a(`玉虫の膜の重ねを 0 より大きくする`,({params:e})=>b(e)>0)],iridGloss:y,iridSharpness:y},units:{iridThickness:`nm`},panels:[{slot:`material`,html:f}]};n({name:`irid`,ui:x,hair:{sheen:d},mesh:{light:{glsl:p,uniforms:[`uIridA`,`uIridB`],apply:(e,[t,n],r)=>h(e,t,n,r)}},band:{opaque:{vertex:`rubber`,fragment:m,uniforms:[`uIridA`,`uIridB`],apply:(e,[t,n],r)=>h(e,t,n,r)}}});
+}`,h=(e,t,n,r)=>{let i=l(r);e.uniform4f(t,i.a[0],i.a[1],i.a[2],i.a[3]),e.uniform4f(n,i.b[0],i.b[1],i.b[2],i.b[3])},g={iridThickness:650,iridRange:0,iridEta:1.45,iridMix:.85,iridLayer:1,iridFilm:2,iridGloss:1,iridSharpness:24},_=[`iridThickness`,`iridRange`,`iridEta`,`iridLayer`,`iridMix`,`iridFilm`,`iridGloss`,`iridSharpness`],v=(e,t)=>{let n=e[t];return typeof n==`number`&&Number.isFinite(n)?n:g[t]},y=[...t,o(`素材を玉虫にする`,({params:e})=>r(e)===`irid`,[`material`])],b=e=>{let t=e.iridLayer;return typeof t==`number`&&Number.isFinite(t)?t:1},x={keys:_,defaults:g,normalize:e=>Object.fromEntries(_.map(t=>[t,v(e,t)])),style:(e,t)=>{let n=e;t.material={name:`irid`,thickness:n.iridThickness,range:n.iridRange,eta:n.iridEta,mix:n.iridMix,layer:n.iridLayer,film:n.iridFilm,gloss:n.iridGloss,sharpness:n.iridSharpness}},dependencies:{iridThickness:y,iridRange:y,iridEta:y,iridMix:[...y,i(`玉虫の膜の重ねを 1 より小さくする`,({params:e})=>b(e)<1)],iridLayer:y,iridFilm:[...y,i(`玉虫の膜の重ねを 0 より大きくする`,({params:e})=>b(e)>0)],iridGloss:y,iridSharpness:y},units:{iridThickness:`nm`},panels:[{slot:`material`,html:f}]};n({name:`irid`,ui:x,hair:{sheen:d},mesh:{light:{glsl:p,uniforms:[`uIridA`,`uIridB`],apply:(e,[t,n],r)=>h(e,t,n,r)}},band:{opaque:{vertex:`rubber`,fragment:m,uniforms:[`uIridA`,`uIridB`],apply:(e,[t,n],r)=>h(e,t,n,r)}}});

@@ -1,4 +1,4 @@
-import{A as e,J as t,Mt as n,a as r,q as i,s as a}from"./dependencies-B-tzB6LE.js";var o=`
+import{K as e,a as t,jt as n,k as r,o as i,q as a,s as o}from"./dependencies-DBKQaE2v.js";var s=`
           <div class="control">
             <label for="silk-gloss-control">シルクの照りの強さ</label>
             <input id="silk-gloss-control" data-param="silkGloss" type="number" step="any" />
@@ -19,7 +19,7 @@ import{A as e,J as t,Mt as n,a as r,q as i,s as a}from"./dependencies-B-tzB6LE.j
             <label for="silk-dim-control">シルクの地の沈み</label>
             <input id="silk-dim-control" data-param="silkDim" type="number" step="any" />
           </div>
-`,s=`uniform vec4 uSilk;
+`,c=`uniform vec4 uSilk;
 uniform float uStreak;
 
 vec3 shadeThread(vec3 N, vec3 T, vec3 V, float ply) {
@@ -45,7 +45,7 @@ vec3 shadeThread(vec3 N, vec3 T, vec3 V, float ply) {
   }
   float highlight = uSilk.x * pow(max(sine, 1e-6), uSilk.y) * smoothstep(-0.2, 0.2, lit) * streakWindow;
   return clamp(uColor * brightness * (1.0 - uSilk.w * highlight) + vec3(highlight), 0.0, 1.0);
-}`,c=`#version 300 es
+}`,l=`#version 300 es
 precision highp float;
 
 in vec3 vNormal;
@@ -104,9 +104,9 @@ void main() {
   vec3 shaded = clamp(surface.rgb * brightness * (1.0 - uSilk.w * highlight) + vec3(highlight), 0.0, 1.0);
   float opacity = coverage * surface.a;
   outColor = vec4(shaded * opacity, opacity);
-}`,l=`uniform vec4 uHairSilk;
+}`,u=`uniform vec4 uHairSilk;
 uniform float uHairSilkStreak;
-${t}
+${a}
 vec4 hairSheenAt(vec3 N, vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading) {
   float lit = dot(N, L);
   vec3 shifted = T + uHairSilk.z * N;
@@ -130,4 +130,4 @@ vec4 hairSheenAt(vec3 N, vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading) {
   float highlight = uHairSilk.x * pow(max(sine, 1e-6), uHairSilk.y) * smoothstep(-0.2, 0.2, lit) * streakWindow;
   return vec4(vec3(highlight), 1.0 - uHairSilk.w * highlight);
 }
-${i}`,u=1e6,d=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,f=e=>({silk:[d(e.gloss,0),Math.max(0,d(e.sharpness,0)),d(e.shift,0),Math.min(1,Math.max(0,d(e.dim,0)))],streak:Math.max(0,d(e.streak,u))}),p=(e,t,n,r)=>{let i=f(r);e.uniform4f(t,i.silk[0],i.silk[1],i.silk[2],i.silk[3]),e.uniform1f(n,i.streak)},m={silkGloss:.8,silkSharpness:12,silkShift:.15,silkStreak:.5,silkDim:0},h=[`silkGloss`,`silkSharpness`,`silkShift`,`silkStreak`,`silkDim`],g=e=>typeof e==`number`&&Number.isFinite(e)?e:void 0,_=[...r,a(`素材をシルクにする`,({params:t})=>e(t)===`silk`,[`material`])];n({name:`silk`,ui:{keys:h,defaults:m,normalize:e=>{let t=g(e.silkStreak),n=g(e.silkDim);return{silkGloss:d(e.silkGloss,m.silkGloss),silkSharpness:d(e.silkSharpness,m.silkSharpness),silkShift:d(e.silkShift,m.silkShift),silkStreak:t===void 0?m.silkStreak:Math.max(0,t),silkDim:n===void 0?m.silkDim:Math.min(1,Math.max(0,n))}},style:(e,t)=>{let n=e;t.material={name:`silk`,gloss:n.silkGloss,sharpness:n.silkSharpness,shift:n.silkShift,dim:n.silkDim,streak:n.silkStreak}},dependencies:{silkGloss:_,silkSharpness:_,silkShift:_,silkStreak:_,silkDim:_},units:{silkDim:`割合`},panels:[{slot:`material`,html:o}]},mesh:{light:{glsl:s,uniforms:[`uSilk`,`uStreak`],apply:(e,[t,n],r)=>p(e,t,n,r)}},band:{opaque:{vertex:`tangent`,fragment:c,tangent:!0,uniforms:[`uSilk`,`uStreak`],apply:(e,[t,n],r)=>p(e,t,n,r)}},hair:{sheen:{glsl:l,uniforms:[`uHairSilk`,`uHairSilkStreak`],values:e=>{let t=f(e);return{uHairSilk:t.silk,uHairSilkStreak:[t.streak]}}}}});
+${e}`,d=1e6,f=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,p=e=>({silk:[f(e.gloss,0),Math.max(0,f(e.sharpness,0)),f(e.shift,0),Math.min(1,Math.max(0,f(e.dim,0)))],streak:Math.max(0,f(e.streak,d))}),m=(e,t,n,r)=>{let i=p(r);e.uniform4f(t,i.silk[0],i.silk[1],i.silk[2],i.silk[3]),e.uniform1f(n,i.streak)},h={silkGloss:.8,silkSharpness:12,silkShift:.15,silkStreak:.5,silkDim:0},g=[`silkGloss`,`silkSharpness`,`silkShift`,`silkStreak`,`silkDim`],_=e=>typeof e==`number`&&Number.isFinite(e)?e:void 0,v=[...t,o(`素材をシルクにする`,({params:e})=>r(e)===`silk`,[`material`])],y=[...v,i(`シルクの照りの強さを 0 以外にする`,({params:e})=>f(e.silkGloss,h.silkGloss)!==0)];n({name:`silk`,ui:{keys:g,defaults:h,normalize:e=>{let t=_(e.silkStreak),n=_(e.silkDim);return{silkGloss:f(e.silkGloss,h.silkGloss),silkSharpness:f(e.silkSharpness,h.silkSharpness),silkShift:f(e.silkShift,h.silkShift),silkStreak:t===void 0?h.silkStreak:Math.max(0,t),silkDim:n===void 0?h.silkDim:Math.min(1,Math.max(0,n))}},style:(e,t)=>{let n=e;t.material={name:`silk`,gloss:n.silkGloss,sharpness:n.silkSharpness,shift:n.silkShift,dim:n.silkDim,streak:n.silkStreak}},dependencies:{silkGloss:v,silkSharpness:y,silkShift:y,silkStreak:y,silkDim:y},units:{silkDim:`割合`},panels:[{slot:`material`,html:s}]},mesh:{light:{glsl:c,uniforms:[`uSilk`,`uStreak`],apply:(e,[t,n],r)=>m(e,t,n,r)}},band:{opaque:{vertex:`tangent`,fragment:l,tangent:!0,uniforms:[`uSilk`,`uStreak`],apply:(e,[t,n],r)=>m(e,t,n,r)}},hair:{sheen:{glsl:u,uniforms:[`uHairSilk`,`uHairSilkStreak`],values:e=>{let t=p(e);return{uHairSilk:t.silk,uHairSilkStreak:[t.streak]}}}}});
