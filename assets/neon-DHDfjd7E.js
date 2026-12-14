@@ -1,0 +1,1 @@
+import{t as e}from"./start-BrCLCYJb.js";import"./neon-Lno6ZrJr.js";await e(`neon`);
