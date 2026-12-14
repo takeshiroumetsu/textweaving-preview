@@ -1,1 +1,0 @@
-import{t as e}from"./start-BORiomVS.js";import"./irid-j6fc5mQj.js";await e(`irid`);
