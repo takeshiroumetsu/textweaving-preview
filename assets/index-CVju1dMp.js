@@ -1,0 +1,1 @@
+import{t as e}from"./start-Db4iu7UA.js";await e(`standard`);
