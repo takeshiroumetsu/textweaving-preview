@@ -1,0 +1,1 @@
+import{t as e}from"./start-BRMBZw4f.js";await e(`standard`);
