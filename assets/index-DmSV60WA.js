@@ -1,0 +1,1 @@
+import{t as e}from"./start-BORiomVS.js";await e(`standard`);

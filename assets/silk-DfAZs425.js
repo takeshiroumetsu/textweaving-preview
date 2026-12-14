@@ -1,0 +1,1 @@
+import{t as e}from"./start-BORiomVS.js";import"./silk-Cjxf4ig4.js";await e(`silk`);
