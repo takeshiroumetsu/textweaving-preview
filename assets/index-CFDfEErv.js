@@ -1,1 +1,0 @@
-import{t as e}from"./start-B5KezPGB.js";await e(`standard`);
