@@ -1,0 +1,1 @@
+import{t as e}from"./start-DqQpoPpL.js";import"./irid-gnAp_nOL.js";await e(`irid`);
