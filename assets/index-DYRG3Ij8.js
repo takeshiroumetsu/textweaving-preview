@@ -1,1 +1,0 @@
-import{t as e}from"./start-DqQpoPpL.js";await e(`standard`);

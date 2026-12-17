@@ -1,0 +1,1 @@
+import{t as e}from"./start-AetCdBqt.js";await e(`standard`);
