@@ -1,0 +1,1 @@
+import{t as e}from"./start-Cj45R45D.js";import"./irid-9itLK19x.js";await e(`irid`);

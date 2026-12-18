@@ -77,20 +77,61 @@ bool lastPoint(vec4 texel0) {
 }
 
 ${i}${n}
-// P212・P229(issue #413・#446): 交点 entry が、交点の区間 (i, j)(点・端の球なら i = j)の線の端の針の点の面の外にあるか。
-// 門と面は管の VS・縁の帯と同じ needleGateOfLine: 中心は潜りと端の沈めの後の軸の点(窓の texel 2 の xyz。管の VS の center・
-// axisAt と同じ点)、届きは needleReach(実効の半径。帯と同じく区間の後の点 j の r)。i か j の中心が門の内の端の面で切る。
-bool beyondNeedle(int i, int j, vec3 entry) {
+// P265: 管の環は潜りで傾けない。針の点の面から外へ出る幅は、環の半径を面の外向きに射影した長さ。
+float tuckRingSpread(vec4 center, int point, vec4 plane) {
+  float to = dot(pointAt(3 * point + 1).xy, plane.zw);
+  return center.w * sqrt(max(0.0, 1.0 - to * to));
+}
+
+// P527: 切り口の交点が、窓の管(区間の円柱と点の球)の内にあるか。軸の両端では点の球を判じる。
+bool insideTube(vec3 at, int lo, int hi) {
+  vec4 a = winAt(3 * lo + 2);
+  for (int k = lo; k <= hi; k++) {
+    vec4 b = lastPoint(winAt(3 * k)) ? a : winAt(3 * k + 3 + 2);
+    vec3 axis = b.xyz - a.xyz;
+    float axis2 = dot(axis, axis);
+    vec3 offset = at - a.xyz;
+    float t = axis2 > 1e-12 ? clamp(dot(offset, axis) / axis2, 0.0, 1.0) : 0.0;
+    vec3 radial = offset - t * axis;
+    float r = mix(a.w, b.w, t);
+    if (dot(radial, radial) <= r * r) return true;
+    a = b;
+  }
+  return false;
+}
+
+// P212・P229: 門は管の VS・縁の帯と同じ。潜りと端の沈めの後の中心 i か j が、後の点 j の半径で決まる門に入れば切る。
+// P527: 面を両端の環の出の大きい方だけ外へずらす。手前の交点が面の外なら、視線を奥へ戻して切り口を求める。
+bool clipNeedleEntry(int i, int j, int lo, int hi, vec3 ray, inout vec3 entry, out vec3 cutNormal) {
   int line = int(pointAt(3 * i + 1).w + 0.5) >> 1;
   vec4 ci = winAt(3 * i + 2);
   vec4 cj = winAt(3 * j + 2);
   float reach = needleReach(cj.w);
+  cutNormal = vec3(0.0);
+  float retreat = 0.0;
+  float limit = 1e30;
   for (int k = 0; k < 2; k++) {
     vec4 plane;
     if (!needleGateOfLine(line, k, ci.xyz, reach, plane) && !needleGateOfLine(line, k, cj.xyz, reach, plane)) continue;
-    if (beyondFace(plane, entry) > 0.0) return true;
+    float spread = max(tuckRingSpread(ci, i, plane), tuckRingSpread(cj, j, plane));
+    float beyond = beyondFace(plane, entry) - spread;
+    float facing = dot(ray.xy, plane.zw);
+    if (beyond > 0.0) {
+      if (facing <= 1e-6) return false;
+      float back = beyond / facing;
+      if (back > retreat) {
+        retreat = back;
+        cutNormal = vec3(plane.zw, 0.0);
+      }
+    } else if (facing < 0.0) {
+      // 片方の面へ戻した交点が、もう片方の面から外に出ないようにする。
+      limit = min(limit, beyond / facing);
+    }
   }
-  return false;
+  if (retreat <= 0.0) return true;
+  if (retreat > limit) return false;
+  entry -= retreat * ray;
+  return entry.z >= 0.0 && insideTube(entry, lo, hi);
 }
 
 float circleArea(float x) {
@@ -328,10 +369,10 @@ void main() {
   }
   // 布の切り口: 交点が布の面(z = 0)より下なら書かない。
   if (entry.z < 0.0) discard;
-  // P212: 針の点の面の外の交点も書かない(管の環・縁の帯の寄せと同じ面。糸の見える端を針の点で終える)。
   int needleI = hitPoint >= 0 ? hitPoint : hitSegment >= 0 ? hitSegment : endPoint >= 0 ? endPoint : m;
   int needleJ = hitPoint >= 0 || endPoint >= 0 && hitSegment < 0 || lastPoint(winAt(3 * needleI)) ? needleI : needleI + 1;
-  if (beyondNeedle(needleI, needleJ, entry)) discard;
+  vec3 cutNormal;
+  if (!clipNeedleEntry(needleI, needleJ, lo, hi, ray, entry, cutNormal)) discard;
 ${i?`  int line = int(pointAt(3 * needleI + 1).w + 0.5) >> 1;
   vec3 sewArc = sewArcOf(line);
   if (sewArc.z > 0.5) arc = sewArc.x + sewArc.y * arc;
@@ -368,7 +409,9 @@ ${i?`  int line = int(pointAt(3 * needleI + 1).w + 0.5) >> 1;
   //   円の法線を平均する(輪郭の画素で N·V が 0 へ落ちない)。T ⊥ V の円柱では断面の式と同じ値(σ = s、dir = ±across、V = front)。
   vec3 radial = entry - axisPoint;
   float radialLength = length(radial);
-  if (hit && radialLength > 1e-9) {
+  if (dot(cutNormal, cutNormal) > 0.0) {
+    N = cutNormal;
+  } else if (hit && radialLength > 1e-9) {
     vec3 g = radial / radialLength;
     vec3 gp = g - dot(g, T) * T;
     float gpLength = length(gp);
