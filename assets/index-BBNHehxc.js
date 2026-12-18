@@ -1,1 +1,0 @@
-import{t as e}from"./start-2w_NpGHu.js";await e(`standard`);
