@@ -1,0 +1,1 @@
+import{t as e}from"./start-C92Y9CQE.js";await e(`standard`);
