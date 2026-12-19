@@ -1,4 +1,4 @@
-import{Tt as e,a as t,i as n,m as r,o as i,r as a,s as o,t as s,w as ee}from"./dependencies-BQjvoscg.js";import{a as te,i as c,n as ne,o as re,r as ie,s as l,t as ae}from"./stages-dCvl8QAD.js";import{d as u,g as d,h as f,m as p,n as m,t as h,u as g}from"./bandGl-Du2_8Hcd.js";import{r as oe}from"./invert4-Cy6j9gGf.js";import{i as _,n as v,r as y}from"./sheen-BUseoCc_.js";var b=.001,x=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),S=e=>Number.isNaN(e)||!(e>0)?0:e,C=e=>Number.isNaN(e)?b:Math.min(1,Math.max(e,b));function w(e,t){return!(e>0)||t===1/0?0:e===1/0?1:x(e/(e+Math.max(0,t)))}function T(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function E(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return ie(e)?`image`:`procedural`;default:return`uniform`}}var D=e=>e===`uniform`?``:`
+import{Tt as e,a as t,i as n,m as r,o as i,r as a,s as o,t as s,w as ee}from"./dependencies-BQjvoscg.js";import{a as te,i as c,n as ne,o as re,r as ie,s as l,t as ae}from"./stages-DnlMB3PA.js";import{d as u,g as d,h as f,m as p,n as m,t as h,u as g}from"./bandGl-Du2_8Hcd.js";import{r as oe}from"./invert4-Cy6j9gGf.js";import{i as _,n as v,r as y}from"./sheen-BUseoCc_.js";var b=.001,x=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),S=e=>Number.isNaN(e)||!(e>0)?0:e,C=e=>Number.isNaN(e)?b:Math.min(1,Math.max(e,b));function w(e,t){return!(e>0)||t===1/0?0:e===1/0?1:x(e/(e+Math.max(0,t)))}function T(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function E(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return ie(e)?`image`:`procedural`;default:return`uniform`}}var D=e=>e===`uniform`?``:`
 ${te(e===`image`)}
 uniform bool uGlassUseSurround;
 
@@ -1132,9 +1132,9 @@ uniform vec4 uGlass;
 // ガラス: (照りの鋭さ, 屈折率 η, 線の数, P120: shift の形のずれの角 rad。trt では 0)。
 uniform vec4 uGlassB;
 // P118(issue #213、計画 c9 の D6): 分光 (Δη, 内の照りの強さ, 幅, P120: 1 = shift の形・0 = trt の形)。
-uniform vec4 uGlassC;${D(e)}`,shade:(t,n)=>`float acrossN = dot(N, across);
+uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
   float ply = 1.0;
-  if (uPlyNormal.w > 0.5) {
+  if (!cut && uPlyNormal.w > 0.5) {
     float plyPhase = 6.28318530718 * (arc / max(uPly.y, 1e-6) + uPly.w * acrossN);
     float plySlopeH;
     if (uPlyNormal.y < 0.5) {
@@ -1154,29 +1154,41 @@ uniform vec4 uGlassC;${D(e)}`,shade:(t,n)=>`float acrossN = dot(N, across);
     float aroundLength = length(aroundDir);
     aroundDir = aroundLength > 1e-6 ? aroundDir / aroundLength : vec3(0.0);
     float cosAround = sqrt(max(0.0, 1.0 - acrossN * acrossN));
-    vec3 phaseGrad = ${t?`sewArc.y * (T / max(uPly.y, 1e-6))`:`T / max(uPly.y, 1e-6)`} + aroundDir * (uPly.w * cosAround / max(rw, 1e-6));
+    vec3 phaseGrad = arcScale * (T / max(uPly.y, 1e-6)) + aroundDir * (uPly.w * cosAround / max(rw, 1e-6));
     float phaseGradLength = length(phaseGrad);
     vec3 grooveDir = phaseGradLength > 1e-9 ? phaseGrad / phaseGradLength : vec3(0.0);
-    float plyTilt = clamp(uPly.x * uPly.z * uPlyNormal.x * plySlopeH, -${n}, ${n});
+    float plyTilt = clamp(uPly.x * uPly.z * uPlyNormal.x * plySlopeH, -${t}, ${t});
     N = normalize(N - plyTilt * grooveDir);
-  } else {
+  } else if (!cut) {
     float plyWave = 0.5 + 0.5 * sin(6.28318530718 * (arc / max(uPly.y, 1e-6) + uPly.w * acrossN));
     ply = 1.0 - uPly.x * uPly.z * plyWave;
   }
-  // 透過(Beer–Lambert。厚み 2r√(1 − s²) / 2r)と縁(Schlick)。定義域の守り: η は max(·, 1e-3)。
-  float thick = sqrt(max(0.0, 1.0 - s * s));
+  // 透過(Beer–Lambert。厚みは通過距離 / 直径)と縁(Schlick)。
   vec3 transmit = pow(max(uColor, vec3(1e-3)), vec3(uGlass.x * thick)) * ply;
   float eta = max(uGlassB.y, 1e-3);
   float f0 = (eta - 1.0) * (eta - 1.0) / ((eta + 1.0) * (eta + 1.0));
   float facing = clamp(dot(N, V), 0.0, 1.0);
-  float fresnel = clamp(f0 + (1.0 - f0) * pow(max(1.0 - facing, 0.0), max(uGlass.y, 1e-3)), 0.0, 1.0);
-  vec3 factor = transmit * (1.0 - fresnel);
-  outAbsorb = vec4(-log(max(mix(vec3(1.0), factor, coverage), vec3(1e-6))), 0.0);
+  if (opening) facing = openingFacing(facing);
+  float edge = max(uGlass.y, 1e-3);
+  float fresnel = f0 + (1.0 - f0) * pow(1.0 - facing, edge);
+  factor = transmit * (1.0 - fresnel);
+  if (cut) {
+    // 切断面から入った光は、奥の曲面も通る。胴と同じ Schlick の式を出口の角度で評価する。
+    float exitFacing = openingFacing(clamp(dot(farN, V), 0.0, 1.0));
+    float exitFresnel = f0 + (1.0 - f0) * pow(1.0 - exitFacing, edge);
+    factor *= 1.0 - exitFresnel;
+  }
   vec3 halfway = uLight + V;
   float halfwayLength = length(halfway);
   halfway = halfwayLength > 1e-9 ? halfway / halfwayLength : V;
   float lit = dot(N, uLight);
   float highlight = uGlass.w * pow(max(dot(N, halfway), 0.0), max(uGlassB.x, 1e-3)) * smoothstep(-0.05, 0.05, lit);
+  reflected = ${O(e)};
+  // 切断面での表の照りに、奥の曲面で反射して戻る成分を足す。
+  if (cut) {
+    N = farN;
+    lit = dot(N, uLight);
+  }
   // P118(D6): 内の照り(TRT。円柱の中で 1 回反射して戻る光)。軸に垂直な面へ V・L・N を射影し、
   // 衝突係数 h = sin γi、光へ向かう方位 2γi − 4γt(sin γt = h / η_c)を channel ごとの η_c でずらす。1 次の照りは白のまま。
   vec3 second = vec3(0.0);
@@ -1226,7 +1238,7 @@ uniform vec4 uGlassC;${D(e)}`,shade:(t,n)=>`float acrossN = dot(N, across);
       second = uGlassC.y * lobe * along * (1.0 - fresnel) * pow(max(uColor, vec3(1e-3)), vec3(2.0 * uGlass.x));
     }
   }
-  outReflect = vec4((${O(e)} + second) * coverage, 0.0);`}),we=[{slot:`material`,html:`
+  reflected += second;`}),we=[{slot:`material`,html:`
           <!-- P153(issue #288): 帯のガラスの色(透け・影の色。表裏で同じ)。WebGL の帯のガラスでだけ効く。 -->
           <div class="control">
             <label for="glass-color-control">ガラスの色</label>
