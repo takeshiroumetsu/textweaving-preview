@@ -1,0 +1,1 @@
+import{t as e}from"./start-DZzdVDsC.js";import"./silk-DxCWhcqj.js";await e(`silk`);

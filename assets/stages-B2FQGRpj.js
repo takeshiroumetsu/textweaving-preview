@@ -1,4 +1,4 @@
-import{a as e,k as t,o as n,s as r}from"./dependencies-BQjvoscg.js";import{a as i,i as a,n as o,r as s,t as c}from"./invert4-Cy6j9gGf.js";var l=`
+import{a as e,k as t,o as n,s as r}from"./dependencies-C-SI1OB2.js";import{a as i,i as a,n as o,r as s,t as c}from"./invert4-BLcmlCOQ.js";var l=`
 uniform vec2 uSurroundRoomLight;
 uniform vec3 uSurroundRoomWall, uSurroundRoomFloor, uSurroundRoomCeiling, uSurroundRoomWindow;
 
@@ -304,13 +304,16 @@ float cutTubeGap(vec3 at, int lo, int hi, out vec3 gradient) {
   return best;
 }
 
-// P212・P229: 門は管の VS・縁の帯と同じ。潜りと端の沈めの後の中心 i か j が、後の点 j の半径で決まる門に入れば切る。
-// P527: 面を両端の環の出の大きい方だけ外へずらす。
-vec4 needleFace(int line, int k, int i, int j, vec4 ci, vec4 cj) {
+// 門は潜りの後の区間で調べる。切断面は針の点の環に固定する。
+// 視線が隣の球や円柱を選ぶたびに切断面を動かすと、同じ開口の中で胴と奥壁が入れ替わる。
+vec4 needleFace(int line, int k, vec4 ci, vec4 cj) {
   vec4 plane;
   float reach = needleReach(cj.w);
   if (!needleGateOfLine(line, k, ci.xyz, reach, plane) && !needleGateOfLine(line, k, cj.xyz, reach, plane)) return vec4(0.0);
-  float spread = max(tuckRingSpread(ci, i, plane), tuckRingSpread(cj, j, plane));
+  int lineEndInfo = ${n} * line + 2;
+  vec4 ends = texelFetch(uLines, ivec2(lineEndInfo & ${e}, lineEndInfo >> ${t}), 0);
+  int end = int(k == 0 ? ends.y : ends.z);
+  float spread = tuckRingSpread(winAt(3 * end + 2), end, plane);
   return vec4(plane.xy + spread * plane.zw, plane.zw);
 }
 
@@ -386,12 +389,12 @@ float cutOutlineDistance(float inside, vec3 gradient, mat2x3 footprint, float fa
 float clipNeedleEntry(int line, int i, int j, int lo, int hi, vec3 ray, vec3 entry, vec3 surfaceNormal,
                       mat2x3 pixel, mat2x3 rayStep, mat2x3 eyeStep,
                       inout float bodyCoverage, out vec3 cutAt, out vec3 cutNormal,
-                      out float geometricCap, out float openingWeight) {
+                      out vec4 otherFace, out float geometricCap, out float openingWeight) {
   vec4 ci = winAt(3 * i + 2);
   vec4 cj = winAt(3 * j + 2);
   vec4 faces[2];
-  faces[0] = needleFace(line, 0, i, j, ci, cj);
-  faces[1] = needleFace(line, 1, i, j, ci, cj);
+  faces[0] = needleFace(line, 0, ci, cj);
+  faces[1] = needleFace(line, 1, ci, cj);
   vec3 up = vec3(0.0, 0.0, 1.0);
   // 接線で交点の微分が発散する所は、画素の輪郭被覆も使って抑える。
   mat2x3 bodyPixel = surfaceFootprint(pixel, ray, surfaceNormal, max(dot(ray, surfaceNormal), 0.15));
@@ -428,6 +431,7 @@ float clipNeedleEntry(int line, int i, int j, int lo, int hi, vec3 ray, vec3 ent
   bodyCoverage = body * frontWeight;
   cutAt = entry;
   cutNormal = vec3(0.0);
+  otherFace = vec4(0.0);
   geometricCap = 0.0;
   openingWeight = 0.0;
   if (cut < 0) return 0.0;
@@ -437,10 +441,10 @@ float clipNeedleEntry(int line, int i, int j, int lo, int hi, vec3 ray, vec3 ent
   vec2 facingStep = pixelSlope(cutNormal, eyeStep);
   mat2x3 cutPixel = surfaceFootprint(pixel - retreat * rayStep, ray, cutNormal, cutFacing);
   float capDistance = cutOutlineDistance(cutAt.z, up, cutPixel, cutFacing, facingStep);
-  vec4 other = faces[1 - cut];
-  if (dot(other.zw, other.zw) > 0.0) {
-    capDistance = min(capDistance, cutOutlineDistance(-beyondFace(other, cutAt),
-                      vec3(other.zw, 0.0), cutPixel, cutFacing, facingStep));
+  otherFace = faces[1 - cut];
+  if (dot(otherFace.zw, otherFace.zw) > 0.0) {
+    capDistance = min(capDistance, cutOutlineDistance(-beyondFace(otherFace, cutAt),
+                      vec3(otherFace.zw, 0.0), cutPixel, cutFacing, facingStep));
   }
   vec3 gradient;
   float gap = cutTubeGap(cutAt, lo, hi, gradient);
@@ -508,10 +512,12 @@ float cylinderAlong(vec3 origin, vec3 ray, vec4 a, vec4 b, out float t) {
 }
 
 // 切り口から同じ窓を逆にたどる。薄膜では奥の一壁、ガラスでは出口と中を通る距離を得る。
-float cutBackWall(vec3 at, vec3 away, int lo, int hi, inout vec3 normal, inout float arc,
-                  out vec3 arcGradient, inout float radius) {
+float cutBackWall(vec3 at, vec3 away, int lo, int hi, out vec3 normal, out vec3 tangent,
+                  out float arc, out vec3 arcGradient, out float radius, out bool roundCap) {
+  int hitPoint = -1;
+  int hitSegment = -1;
+  float hitT = 0.0;
   float depth = -1e30;
-  arcGradient = vec3(0.0);
   vec4 a = winAt(3 * lo + 2);
   for (int k = lo; k <= hi; k++) {
     bool last = lastPoint(winAt(3 * k));
@@ -520,13 +526,9 @@ float cutBackWall(vec3 at, vec3 away, int lo, int hi, inout vec3 normal, inout f
     float along = cylinderAlong(at, away, a, b, t);
     if (along > depth) {
       depth = along;
-      normal = normalize(at + along * away - mix(a.xyz, b.xyz, t));
-      float from = pointAt(3 * k).w;
-      float to = pointAt(3 * k + 3).w;
-      arc = mix(from, to, t);
-      vec3 axis = b.xyz - a.xyz;
-      arcGradient = (to - from) * axis / dot(axis, axis);
-      radius = mix(a.w, b.w, t);
+      hitPoint = -1;
+      hitSegment = k;
+      hitT = t;
     }
     for (int e = 0; e < 2; e++) {
       if (e == 1 && (last || k < hi)) break;
@@ -534,15 +536,50 @@ float cutBackWall(vec3 at, vec3 away, int lo, int hi, inout vec3 normal, inout f
       along = sphereAlong(at, away, sphere);
       if (along > depth) {
         depth = along;
-        normal = normalize(at + along * away - sphere.xyz);
-        arc = pointAt(3 * (k + e)).w;
-        arcGradient = vec3(0.0);
-        radius = sphere.w;
+        hitPoint = k + e;
+        hitSegment = -1;
       }
     }
     a = b;
   }
-  return max(0.0, depth);
+  if (depth <= 0.0) return 0.0;
+  vec3 wall = at + depth * away;
+  arcGradient = vec3(0.0);
+  roundCap = false;
+  if (hitPoint >= 0) {
+    vec4 center = winAt(3 * hitPoint + 2);
+    normal = normalize(wall - center.xyz);
+    tangent = pointAt(3 * hitPoint + 1).xyz;
+    arc = pointAt(3 * hitPoint).w;
+    radius = center.w;
+    bool isLast = lastPoint(winAt(3 * hitPoint));
+    bool isFirst = hitPoint == 0 || lastPoint(winAt(3 * hitPoint - 3));
+    if (isFirst && isLast) {
+      roundCap = true;
+    } else if (isFirst || isLast) {
+      vec3 inner = winAt(3 * (isLast ? hitPoint - 1 : hitPoint + 1) + 2).xyz;
+      roundCap = dot(normal, tangent) * dot(tangent, center.xyz - inner) > 0.0;
+    }
+  } else {
+    vec4 start = winAt(3 * hitSegment + 2);
+    vec4 end = winAt(3 * hitSegment + 3 + 2);
+    normal = normalize(wall - mix(start.xyz, end.xyz, hitT));
+    tangent = mix(pointAt(3 * hitSegment + 1).xyz, pointAt(3 * hitSegment + 4).xyz, hitT);
+    float from = pointAt(3 * hitSegment).w;
+    float to = pointAt(3 * hitSegment + 3).w;
+    arc = mix(from, to, hitT);
+    vec3 axis = end.xyz - start.xyz;
+    arcGradient = (to - from) * axis / dot(axis, axis);
+    radius = mix(start.w, end.w, hitT);
+  }
+  return depth;
+}
+
+// 円柱と内側の球は同じ接線で塗る。線の端の外半球だけは球の法線を保つ。
+vec3 roundSurfaceNormal(vec3 radial, vec3 tangent, bool roundCap) {
+  vec3 projected = radial - dot(radial, tangent) * tangent;
+  float projectedLength = length(projected);
+  return roundCap || projectedLength < 1e-6 ? radial : projected / projectedLength;
 }
 
 // 開口の縁では画素の内側にある角度まで含める。接線では 0.325、0.65 で元の式へ滑らかに戻る。
@@ -553,7 +590,7 @@ float openingFacing(float cosine) {
 
 // 反射と透過は光量のまま返し、被覆を混ぜたあとに透過を吸光へ変換する。
 void shadeRound(vec3 N, vec3 farN, vec3 V, vec3 T, vec3 across, float arc, float arcScale,
-                float rw, float thick, int line, bool cut, bool opening, float openingWeight,
+                float rw, float thick, int line, bool cut, float openingWeight,
                 bool filterPhase, vec2 arcStep, vec2 angleStep,
                 out vec3 factor, out vec3 reflected) {
   ${o.shade(i)}
@@ -773,10 +810,11 @@ void main() {
   mat2x3 pixel = originStep + dot(entry - origin, ray) * rayStep;
   vec3 cutAt;
   vec3 cutNormal;
+  vec4 otherFace;
   float geometricCap;
   float openingWeight;
   float cutCoverage = clipNeedleEntry(line, needleI, needleJ, lo, hi, ray, entry, surfaceNormal,
-                                      pixel, rayStep, eyeStep, coverage, cutAt, cutNormal, geometricCap, openingWeight);
+                                      pixel, rayStep, eyeStep, coverage, cutAt, cutNormal, otherFace, geometricCap, openingWeight);
   float support = coverage + cutCoverage;
   if (support <= 0.0) discard;
   // 針の穴へ入る線の輪郭と、実際に開口／切断面が見える画素だけを帯域制限する。
@@ -815,11 +853,7 @@ void main() {
   //   円の法線を平均する(輪郭の画素で N·V が 0 へ落ちない)。T ⊥ V の円柱では断面の式と同じ値(σ = s、dir = ±across、V = front)。
   bool roundCap = capWhole || dot(radial, capOut) > 0.0;
   if (hit && radialLength > 1e-9) {
-    vec3 g = surfaceNormal;
-    vec3 gp = g - dot(g, T) * T;
-    float gpLength = length(gp);
-    vec3 n = roundCap || gpLength < 1e-6 ? g : gp / gpLength;
-    N = averageRoundNormal(n, V, inv);
+    N = averageRoundNormal(roundSurfaceNormal(surfaceNormal, T, roundCap), V, inv);
   }
   vec3 transmit = vec3(1.0);
   vec3 reflectLight = vec3(0.0);
@@ -836,7 +870,7 @@ void main() {
       angleStep = roundSlope(surfaceNormal, V, rw, pixel);
     }
     shadeRound(N, reflect(N, roundCap ? V : front), V, T, across, bodyArc, sewArc.y,
-               rw, thick, line, false, cutCoverage > 0.0, openingWeight,
+               rw, thick, line, false, openingWeight,
                filterBoundary, arcStep, angleStep, bodyTransmit, bodyReflect);
     if (!filterBoundary && coverage == 1.0) {
       outAbsorb = vec4(-log(max(bodyTransmit, vec3(1e-6))), 1.0);
@@ -852,13 +886,14 @@ void main() {
     vec3 cutTransmit = vec3(0.0);
     vec3 cutReflect = vec3(0.0);
     float cutWeight = 0.0;
-    for (int tap = 0; tap < ${o.openEnd?9:5}; tap++) {
+    for (int tap = 0; tap < 9; tap++) {
       vec3 at = cutAt;
       vec3 view = V;
       float weight = geometricCap;
       if (tap > 0) {
-        ${o.openEnd?`int cell = tap < 5 ? tap - 1 : tap;
-        vec2 offset = 0.85 * (vec2(float(cell % 3), float(cell / 3)) - 1.0);`:`vec2 offset = vec2(tap <= 2 ? -0.65 : 0.65, (tap & 1) == 1 ? -0.65 : 0.65);`}
+        int cell = tap < 5 ? tap - 1 : tap;
+        // 画素を 3 × 3 の等面積に分け、それぞれの中心を通る光線を使う。
+        vec2 offset = (vec2(float(cell % 3), float(cell / 3)) - 1.0) / 3.0;
         vec4 sampleNear = nearH + offset.x * dx + offset.y * dy;
         vec3 sampleOrigin = sampleNear.xyz / sampleNear.w;
         view = uEye.w > 0.5 ? normalize(uEye.xyz - sampleOrigin) : V;
@@ -871,34 +906,38 @@ void main() {
         vec2 facingStep = pixelSlope(cutNormal, eyeStep);
         weight = outlineRamp(min(cutOutlineDistance(-gap, -gradient, planePixel, facing, facingStep),
                                  cutOutlineDistance(at.z, vec3(0.0, 0.0, 1.0), planePixel, facing, facingStep)));
+        if (dot(otherFace.zw, otherFace.zw) > 0.0) {
+          weight = min(weight, outlineRamp(cutOutlineDistance(-beyondFace(otherFace, at),
+                       vec3(otherFace.zw, 0.0), planePixel, facing, facingStep)));
+        }
       }
       if (weight <= 0.0) continue;
-      // 中心の視線が奥壁を外れれば、接線側の法線を延ばす。
-      vec3 backNormal = reflect(surfaceNormal, view);
-      float backArc = arc;
-      float backRadius = rw;
+      vec3 backNormal;
+      vec3 backTangent;
+      float backArc;
+      float backRadius;
       vec3 backArcGradient;
-      float depth = cutBackWall(at, -view, lo, hi, backNormal, backArc, backArcGradient, backRadius);
-      if (tap > 0) {
-        // 視線が奥壁に掠る所では弦の長さも 0 へ向かう。足跡の寄与を連続に消す。
-        weight *= smoothstep(0.0, max(rw * inv, 1e-6), depth);
-        if (weight <= 0.0) continue;
-      }
-      vec3 farN = averageRoundNormal(-backNormal, view, inv);
+      bool backCap;
+      float depth = cutBackWall(at, -view, lo, hi, backNormal, backTangent, backArc, backArcGradient, backRadius, backCap);
+      if (depth <= 0.0) continue;
+      float backTangentLength = length(backTangent);
+      backTangent = backTangentLength > 1e-9 ? backTangent / backTangentLength : T;
+      vec3 backShadingNormal = roundSurfaceNormal(-backNormal, backTangent, backCap);
       if (sewArc.z > 0.5) backArc = sewArc.x + sewArc.y * backArc;
       mat2x3 rearPixel = originStep + (dot(at - origin, ray) - depth) * rayStep;
-      ${o.openEnd?`// 開口から遠い壁が当たりに加わる時、depth は 0 にならない。
-      // その壁の接線からの画面距離で、新しく見えた壁の寄与を徐々に立ち上げる。
-      float worldPixel = max(max(length(rearPixel[0]), length(rearPixel[1])), 1e-6);
-      float radialGap = backRadius * (1.0 - min(length(cross(backNormal, view)), 1.0));
-      weight *= mix(0.125, 1.0, smoothstep(0.0, worldPixel, radialGap));`:``}
+      vec3 backSide = backShadingNormal - dot(backShadingNormal, view) * view;
+      float sideLength = length(backSide);
+      float backInv = sideLength > 1e-6
+        ? length(pixelSlope(backSide / sideLength, rearPixel)) / max(backRadius, 1e-6)
+        : 0.0;
+      vec3 farN = averageRoundNormal(backShadingNormal, view, backInv / 3.0);
       mat2x3 rearSurface = surfaceFootprint(rearPixel, view, -backNormal, max(-dot(view, backNormal), 0.15));
       vec2 arcStep = sewArc.y * pixelSlope(backArcGradient, rearSurface);
       vec3 factor;
       vec3 reflected;
-      shadeRound(cutNormal, farN, view, T, across, backArc, sewArc.y,
-                 rw, depth / max(2.0 * rw, 1e-6), line, true, true, 1.0, true, arcStep,
-                 roundSlope(backNormal, view, backRadius, rearPixel), factor, reflected);
+      shadeRound(cutNormal, farN, view, backTangent, across, backArc, sewArc.y,
+                 backRadius, depth / max(2.0 * rw, 1e-6), line, true, 1.0, true, arcStep / 3.0,
+                 roundSlope(backShadingNormal, view, backRadius, rearPixel) / 3.0, factor, reflected);
       cutTransmit += weight * factor;
       cutReflect += weight * reflected;
       cutWeight += weight;

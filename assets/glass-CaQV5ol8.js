@@ -1,4 +1,4 @@
-import{Tt as e,a as t,i as n,m as r,o as i,r as a,s as o,t as s,w as ee}from"./dependencies-BQjvoscg.js";import{a as te,i as c,n as ne,o as re,r as ie,s as l,t as ae}from"./stages-DnlMB3PA.js";import{d as u,g as d,h as f,m as p,n as m,t as h,u as g}from"./bandGl-Du2_8Hcd.js";import{r as oe}from"./invert4-Cy6j9gGf.js";import{i as _,n as v,r as y}from"./sheen-BUseoCc_.js";var b=.001,x=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),S=e=>Number.isNaN(e)||!(e>0)?0:e,C=e=>Number.isNaN(e)?b:Math.min(1,Math.max(e,b));function w(e,t){return!(e>0)||t===1/0?0:e===1/0?1:x(e/(e+Math.max(0,t)))}function T(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function E(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return ie(e)?`image`:`procedural`;default:return`uniform`}}var D=e=>e===`uniform`?``:`
+import{Tt as e,a as t,i as n,m as r,o as i,r as a,s as o,t as s,w as ee}from"./dependencies-C-SI1OB2.js";import{a as te,i as c,n as ne,o as re,r as ie,s as l,t as ae}from"./stages-B2FQGRpj.js";import{d as u,g as d,h as f,m as p,n as m,t as h,u as g}from"./bandGl-C8FSI2RM.js";import{r as oe}from"./invert4-BLcmlCOQ.js";import{i as _,n as v,r as y}from"./sheen-BQEkY0qT.js";var b=.001,x=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),S=e=>Number.isNaN(e)||!(e>0)?0:e,C=e=>Number.isNaN(e)?b:Math.min(1,Math.max(e,b));function w(e,t){return!(e>0)||t===1/0?0:e===1/0?1:x(e/(e+Math.max(0,t)))}function T(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function E(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return ie(e)?`image`:`procedural`;default:return`uniform`}}var D=e=>e===`uniform`?``:`
 ${te(e===`image`)}
 uniform bool uGlassUseSurround;
 
@@ -1168,7 +1168,7 @@ uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
   float eta = max(uGlassB.y, 1e-3);
   float f0 = (eta - 1.0) * (eta - 1.0) / ((eta + 1.0) * (eta + 1.0));
   float facing = clamp(dot(N, V), 0.0, 1.0);
-  if (opening) facing = openingFacing(facing);
+  facing = mix(facing, openingFacing(facing), openingWeight);
   float edge = max(uGlass.y, 1e-3);
   float fresnel = f0 + (1.0 - f0) * pow(1.0 - facing, edge);
   factor = transmit * (1.0 - fresnel);

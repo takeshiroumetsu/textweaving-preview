@@ -1,0 +1,1 @@
+import{t as e}from"./start-DZzdVDsC.js";await e(`standard`);
