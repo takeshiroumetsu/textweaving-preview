@@ -1,0 +1,1 @@
+import{t as e}from"./start-z7rY2-pl.js";await e(`standard`);

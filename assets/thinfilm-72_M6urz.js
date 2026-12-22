@@ -1,4 +1,4 @@
-import{Tt as e}from"./dependencies-C-SI1OB2.js";import{i as t,n}from"./invert4-BLcmlCOQ.js";import{a as r,c as i,d as a,f as o,i as s,l as c,n as l,o as u,p as d,r as f,s as p,t as m,u as h}from"./stages-B2FQGRpj.js";var g=34028234663852886e22,_=e=>`
+import{Tt as e}from"./dependencies-ubRfBYx7.js";import{i as t,n}from"./invert4-DkzV8seK.js";import{a as r,c as i,d as a,f as o,i as s,l as c,n as l,o as u,p as d,r as f,s as p,t as m,u as h}from"./stages-BRuaqS45.js";var g=34028234663852886e22,_=e=>`
 uniform vec3 uLight;
 // 照り返しの明るさ、照りの強さ、照りの鋭さ。
 uniform vec3 uThinfilmGlint;
