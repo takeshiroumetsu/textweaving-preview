@@ -1,0 +1,6437 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./irid-DNeOJA2G.js","./irid-C48wcHlj.js","./dependencies-C-SI1OB2.js","./sheen-BQEkY0qT.js","./silk-CbyHPvi2.js","./silk-DxCWhcqj.js","./rubber-GajtxSWl.js","./rubber-DeVIk9dH.js","./neon-CLIBgZ1w.js","./neon-BSRQJGnX.js","./glass-CS6gDUPI.js","./glass-CeASb1mi.js","./stages-B2FQGRpj.js","./invert4-BLcmlCOQ.js","./bandGl-ZMXVnwkn.js","./thinfilm-DUVufsj1.js","./thinfilm-qdA_ZIQx.js"])))=>i.map(i=>d[i]);
+import{$ as e,A as t,At as n,B as r,C as i,Ct as a,D as o,Dt as s,E as c,Et as l,F as u,G as d,H as f,I as p,J as m,K as h,L as g,M as _,N as v,O as y,Ot as b,P as x,Q as S,R as C,S as w,St as T,T as E,U as D,V as O,W as k,X as A,Y as j,Z as M,_ as N,_t as P,at as F,b as I,bt as L,c as R,d as z,dt as ee,et as te,f as ne,ft as B,g as V,gt as H,h as U,ht as re,it as ie,j as ae,k as W,kt as oe,l as se,lt as G,mt as ce,n as le,nt as ue,ot as K,p as de,pt as fe,q as pe,rt as me,st as he,tt as ge,u as q,ut as _e,v as ve,vt as ye,wt as be,x as xe,xt as Se,y as Ce,yt as we,z as Te}from"./dependencies-C-SI1OB2.js";import{A as Ee,B as De,C as Oe,D as ke,E as Ae,F as je,H as J,I as Me,L as Ne,M as Pe,N as Fe,O as Ie,P as Y,R as Le,S as Re,T as ze,V as Be,_ as Ve,a as He,b as Ue,c as We,f as Ge,g as Ke,i as qe,j as Je,k as Ye,l as Xe,m as Ze,o as Qe,p as $e,r as et,s as tt,v as nt,w as rt,x as it,y as at,z as ot}from"./bandGl-ZMXVnwkn.js";import{a as st,i as X,n as ct,o as lt,r as ut,t as dt}from"./invert4-BLcmlCOQ.js";import{c as ft,l as pt,o as mt,s as ht}from"./sheen-BQEkY0qT.js";(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var gt={},_t=new Map,vt=new Set;function yt(e){gt=e}function bt(e){return typeof gt[e]==`function`}function xt(e){return vt.has(e)&&!_t.has(e)&&!a(e)}function St(e){if(a(e))return Promise.resolve(!0);let t=gt[e];if(typeof t!=`function`)return null;let n=_t.get(e);if(n)return n;vt.delete(e);let r=t().then(()=>a(e),()=>!1);return _t.set(e,r),r.then(t=>{!t&&_t.get(e)===r&&(_t.delete(e),vt.add(e))}),r}function Ct(e){return Array.isArray(e)?e.map(Ct):typeof e==`object`&&e?Object.fromEntries(Object.entries(e).map(([e,t])=>[e,Ct(t)])):e}var wt=new Set([`cameraTilt`,`cameraTurn`,`cameraZoom`,`cameraPanX`,`cameraPanY`]),Tt=new Set([`heightMax`,`flowTurn`,`flowSplit`,`lineStitch`,`lineGap`,`lineFlatten`,`lineCloseGap`,`strokeSigma`,`strokePrune`,`strokeRow`,`strokeOverlapBend`,`strokeTurnMax`,`strokeFitCrossTol`]);function Et(e,t){return Number.isFinite(t)||t===1/0&&(Tt.has(e)||l(n(e)??void 0)?.ui?.infinityKeys?.includes(e)===!0)}function Dt(e,t){let n=Ct(t),r=new URLSearchParams(e.startsWith(`?`)?e.slice(1):e);for(let e of Object.keys(t)){if(wt.has(String(e))||!r.has(String(e)))continue;let i=r.get(String(e));if(i===null)continue;let a=t[e];if(typeof a==`string`)n[e]=i;else if(typeof a==`number`&&i.trim()!==``){let t=Number(i);Et(String(e),t)&&(n[e]=t)}}return n}function Ot(e){return e.mesh===!0&&e.drawCamera&&!e.stacked&&e.threadShow!==`off`}function kt(e){return!e.band&&l(e.material?.name)?.traits?.cameraFast!==!1}var At=.2;function jt(e,t,n,r){return Math.min(n,Math.max(t,typeof e==`number`&&Number.isFinite(e)?e:r))}function Mt(e,t){let{k:n}=st(e),r=jt(e.plyPitch,1,1/0,6),i=typeof e.width==`number`&&Number.isFinite(e.width)?Math.max(2**-52,e.width):1,a=t??{ambient:0,diffuse:0,specular:0,ply:0,plyPitch:0,plyContrast:0,plySlope:0};return a.ambient=1-n,a.diffuse=n,a.specular=0,a.ply=jt(e.ply,0,1,0),a.plyPitch=r*i,a.plyContrast=jt(e.plyContrast,0,1,At),a.plySlope=jt(e.plySlope,-1,1,.35),a}var Nt=`この端末では素材の描き方を作れなかったので、標準で描いている`,Pt=3*Math.PI,Ft=.6,It=65536;function Lt(e,t,n){if(!(Number.isFinite(e)&&e>0)||!(Number.isFinite(t)&&t>0)||!(Number.isFinite(n)&&n>0))return 0;let r=e*t/n;return Number.isFinite(r)&&r>0?r:0}function Rt(e){if(!(Number.isFinite(e)&&e>0))return{count:0,fade:0};let t=Math.ceil(e);return{count:t,fade:e-(t-1)}}function zt(e,t){let n=0;for(let r=0;r<e.length;r+=1)t[e[r]]>0&&(n+=1);let r=new Int32Array(n*4),i=0,a=0;for(let n=0;n<e.length;n+=1){let o=e[n],s=t[o];s>0&&(r[a*4]=i,r[a*4+1]=o,r[a*4+2]=s,r[a*4+3]=0,i+=s,a+=1)}return{table:r,total:i}}function Bt(e,t){let n=e.count,r=new Int32Array(n),i=new Float32Array(n),a=new Float64Array(n),o=new Float32Array(n*4),{offsetX:s,offsetY:c,amount:l,threadWidth:u}=t;for(let t=0;t<n;t+=1){let n=e.start[t],d=e.start[t+1]-1;o[t*4]=e.center[n*3]-s,o[t*4+1]=e.center[n*3+1]-c,o[t*4+2]=e.center[d*3]-s,o[t*4+3]=e.center[d*3+1]-c;let f=Lt(l,Math.hypot(o[t*4+2]-o[t*4],o[t*4+3]-o[t*4+1]),u),p=Rt(f);a[t]=f,r[t]=p.count,i[t]=p.fade}let{table:d,total:f}=zt(t.order,r);return{count:r,fade:i,expect:a,needles:o,table:d,total:f}}function Vt(e,t,n,r){let i=[],a=n.threadWidth/n.amount,o=new Int32Array(t.count),s=0;if(Number.isFinite(a)&&a>0)for(let c=0;c<n.order.length&&s<r;c+=1){let l=n.order[c];if(t.start[l+1]-t.start[l]<2)continue;let u=e.visible[l],d=-(t.arcOrigin?.[l]??0),f=Math.max(0,d-u),p=Math.floor(f/a),m=Math.ceil(d/a);if(!Number.isSafeInteger(p)||!Number.isSafeInteger(m))continue;let h=Math.min(m-p,r-s);h<=0||(i.push(s,l,p,h),o[l]+=h,s+=h)}return{count:o,fade:new Float32Array(t.count),expect:new Float64Array(t.count),needles:e.needles,table:Int32Array.from(i),total:s}}var Ht=`
+bool fuzzSewnHair(uint seed, int kFirst, int offset, float pitch, float low, float high, float visible, out int k, out float t) {
+  k = kFirst + offset;
+  float m = (float(k) + fuzzRand(seed, k, 0u)) * pitch;
+  t = (high - m) / visible;
+  return low <= m && m < high;
+}
+`;function Ut(e,t){let n=Ft*Math.max(0,e.curl)*3*Math.max(0,e.length)*t;return Number.isFinite(n)?n:0}function Wt(e,t){return 2*Ut(e,t)}function Gt(e,t,n,r){let i=Ut(e,t);if(!(i>0))return 0;let a=Math.min(i*Pt*Pt/(8*r*r),4*i)*n;return Number.isNaN(a)?1/0:a}function Kt(e,t,n){let r=Ut(e,t);if(!(r>0))return 1;let i=e.tolerance;if(Gt(e,t,n,1)<=i)return 1;if(!(i>0)||!Number.isFinite(n))return It;let a=Math.sqrt(r*Pt*Pt*n/(8*i));if(!Number.isFinite(a))return It;let o=Math.max(2,Math.min(It,Math.ceil(a)));for(;o>1&&Gt(e,t,n,o-1)<=i;)--o;for(;o<It&&!(Gt(e,t,n,o)<=i);)o+=1;return o}var qt=`
+const float FUZZ_LENGTH_TAIL = ${3 .toFixed(1)};
+const float FUZZ_CURL_OMEGA = ${Pt.toPrecision(9)};
+const float FUZZ_CURL_GAIN = ${Ft.toFixed(2)};
+const float FUZZ_TAU = 6.28318531;
+
+uint fuzzMix(uint x) {
+  x ^= x >> 16u;
+  x *= 0x7feb352du;
+  x ^= x >> 15u;
+  x *= 0x846ca68bu;
+  x ^= x >> 16u;
+  return x;
+}
+
+uint fuzzBits(float x) {
+  return x == 0.0 ? 0u : floatBitsToUint(x);
+}
+
+uint fuzzLineSeed(vec4 needles) {
+  uint h = 0x9e3779b9u;
+  h = fuzzMix(h ^ fuzzBits(needles.x));
+  h = fuzzMix(h ^ fuzzBits(needles.y));
+  h = fuzzMix(h ^ fuzzBits(needles.z));
+  h = fuzzMix(h ^ fuzzBits(needles.w));
+  return h;
+}
+
+float fuzzRand(uint seed, int k, uint ch) {
+  uint x = fuzzMix(seed + fuzzMix(uint(k)) + ch * 0x9e3779b9u);
+  return float(x >> 8u) * (1.0 / 16777216.0);
+}
+
+ivec3 fuzzVertex(int v, int N) {
+  int per = 2 * N + 4;
+  int hair = v / per;
+  int j = clamp(v - hair * per, 1, 2 * N + 2);
+  int node = (j - 1) / 2;
+  int side = (j - 1) - node * 2 == 0 ? -1 : 1;
+  return ivec3(hair, node, side);
+}
+
+float fuzzHairT(vec4 needles, float c, int k) {
+  uint seed = fuzzLineSeed(needles);
+  float span = clamp(c - float(k), 0.0, 1.0);
+  return c > 0.0 ? clamp((float(k) + fuzzRand(seed, k, 0u) * span) / c, 0.0, 1.0) : 0.0;
+}
+
+vec3 fuzzSafeDir(vec3 v, vec3 fallback) {
+  float l = length(v);
+  return l > 1e-6 ? v / l : fallback;
+}
+
+vec3 fuzzLineTangent(vec3 t0, vec3 t1, vec3 c0, vec3 c1, float f) {
+  vec3 near = f < 0.5 ? t0 : t1;
+  vec3 far = f < 0.5 ? t1 : t0;
+  return fuzzSafeDir(mix(t0, t1, f), fuzzSafeDir(near, fuzzSafeDir(far, fuzzSafeDir(c1 - c0, vec3(1.0, 0.0, 0.0)))));
+}
+
+vec3 fuzzArchNormal(vec3 p0, vec3 pMid, vec3 pLast, float radius) {
+  vec3 ch = pLast - p0;
+  vec3 n = cross(ch, pMid - p0 + vec3(0.0, 0.0, radius));
+  return length(n) > 1e-9 ? normalize(n) : fuzzSafeDir(vec3(ch.y, -ch.x, 0.0), vec3(0.0, -1.0, 0.0));
+}
+
+// 毛 1 本の毛ごとの値(節 q に依らない部分)。center・tangent = 線の t(fuzzHairT)での補間(tangent は fuzzLineTangent)、
+// archN = fuzzArchNormal、shape = (length, curl, lean)。
+// 出力: root = 根元、lenDir = 長さ·dir、curlU・curlV = 縮れの半径·円の 2 軸、rootN = 根元の法線(root − center の向き。退きは archN)。
+// P221(issue #431): 前計算の pass はこれを 1 毛 = 1 texel に書き、毛の VS は fuzzHairCurve で曲線を評価するだけにする。
+void fuzzHairFrame(vec4 needles, float c, int k, vec3 center, vec3 tangent, vec3 archN, float radius, vec3 shape, float threadWidth,
+    out vec3 root, out vec3 lenDir, out vec3 curlU, out vec3 curlV, out vec3 rootN) {
+  uint seed = fuzzLineSeed(needles);
+  float L = max(0.0, shape.x * threadWidth);
+  float cut = 1.0 - exp(-FUZZ_LENGTH_TAIL);
+  float len = min(FUZZ_LENGTH_TAIL * L, -L * log(1.0 - fuzzRand(seed, k, 1u) * cut));
+  vec3 n0 = archN - dot(archN, tangent) * tangent;
+  n0 = length(n0) > 1e-6 ? normalize(n0) : normalize(cross(abs(tangent.z) < 0.9 ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0), tangent));
+  vec3 b0 = cross(tangent, n0);
+  float phi = FUZZ_TAU * fuzzRand(seed, k, 2u);
+  vec3 normal = normalize(cos(phi) * n0 + sin(phi) * b0);
+  root = center + radius * normal;
+  float sgn = fuzzRand(seed, k, 3u) < 0.5 ? -1.0 : 1.0;
+  vec3 dir = normalize(sgn * sin(shape.z) * tangent + cos(shape.z) * normal);
+  vec3 e1 = normalize(cross(tangent, normal));
+  vec3 e2 = cross(dir, e1);
+  float psi = FUZZ_TAU * fuzzRand(seed, k, 5u);
+  vec3 cu = cos(psi) * e1 + sin(psi) * e2;
+  vec3 cv = -sin(psi) * e1 + cos(psi) * e2;
+  float factor = 0.5 + 0.5 * fuzzRand(seed, k, 4u);
+  float a = FUZZ_CURL_GAIN * max(0.0, shape.y) * len * factor;
+  lenDir = len * dir;
+  curlU = a * cu;
+  curlV = a * cv;
+  rootN = fuzzSafeDir(root - center, archN);
+}
+
+// P218(issue #424): 帯の箱の断面の根元の、線の中心からの差(model.ts の bandRootOffset と同じ式)。n = 丸の根元の法線(単位)、
+// t = 接線、across = 補間した帯の横(接線 × 横 が面の法線の側を向くように揃えた値)、extent = (半幅, 厚み)(有限で正でなければ 0)。
+vec3 fuzzBandOffset(vec3 n, vec3 t, vec3 across, vec2 extent) {
+  float hw = extent.x > 0.0 && extent.x < 3.0e38 ? extent.x : 0.0;
+  float ht = extent.y > 0.0 && extent.y < 3.0e38 ? extent.y : 0.0;
+  vec3 p = across - dot(across, t) * t;
+  float l = length(p);
+  vec3 a = l > 1e-6 && l < 3.0e38 ? p / l : normalize(cross(n, t));
+  vec3 b = cross(t, a);
+  return hw * dot(n, a) * a + 0.5 * ht * (1.0 + dot(n, b)) * b;
+}
+
+// 毛の中心線の点 pos(q) = 根元 + q·長さ·dir + 縮れの円(半径 a、角 ω·q、q = 0 で 0)。引数は fuzzHairFrame の出力。
+vec3 fuzzHairCurve(vec3 root, vec3 lenDir, vec3 curlU, vec3 curlV, float q) {
+  float w = FUZZ_CURL_OMEGA * q;
+  return root + q * lenDir + sin(w) * curlU + (1.0 - cos(w)) * curlV;
+}
+
+// 毛 1 本の中心線の点(fuzzHairFrame → fuzzHairCurve)。q = 節 / N。
+vec3 fuzzHairPoint(vec4 needles, float c, int k, vec3 center, vec3 tangent, vec3 archN, float radius, vec3 shape, float threadWidth, float q) {
+  vec3 root;
+  vec3 lenDir;
+  vec3 curlU;
+  vec3 curlV;
+  vec3 rootN;
+  fuzzHairFrame(needles, c, k, center, tangent, archN, radius, shape, threadWidth, root, lenDir, curlU, curlV, rootN);
+  return fuzzHairCurve(root, lenDir, curlU, curlV, q);
+}
+`;function Jt(e){let t,n,r,i,a=()=>{let e=globalThis.requestAnimationFrame;return typeof e==`function`?e:void 0},o=()=>{let t=e.checkFramebufferStatus(e.FRAMEBUFFER),n=t===e.FRAMEBUFFER_COMPLETE;return i=n?void 0:t,n};return{made:i=>{let s=a();if(Ye(e)||!s||!ke(e)||Me(e))return r=void 0,n=o(),n;if(t!==void 0)return r=void 0,n=t,n;let c={framebuffer:i,armed:!1};r=c,n=void 0,s.call(globalThis,()=>{c.armed=!0})},status:()=>n,failureStatus:()=>i,pending:()=>r!==void 0,settle:()=>{let i=r;return i?i.armed?(r=void 0,e.bindFramebuffer(e.FRAMEBUFFER,i.framebuffer),t=o(),e.bindFramebuffer(e.FRAMEBUFFER,null),n=t,!0):!1:!0},reset:()=>{t=void 0,n=void 0,r=void 0,i=void 0}}}var Yt=Math.PI/180,Xt=16,Zt=8;function Qt(e,t,n){return Math.max(0,e)+2*Math.max(0,t)+2*Math.max(0,n)+Xt}function $t(e,t,n){let r=Math.max(0,e),i=Math.max(0,t),a=Math.max(0,n);if(!(r>0))return 0;let o=i+a+Xt+Zt;return Math.min(60,2*Math.atan(r/(r+i+a+o))/Yt)}function en(e){let t=1/0,n=1/0,r=-1/0,i=-1/0;for(let a=0;a<e.count;a+=1){let o=e.start[a],s=e.start[a+1];if(!(s<=o))for(let a of[o,s-1]){let o=e.center[a*3],s=e.center[a*3+1];o<t&&(t=o),o>r&&(r=o),s<n&&(n=s),s>i&&(i=s)}}return{minX:t,minY:n,maxX:r,maxY:i}}function tn(e,t){let{minX:n,minY:r,maxX:i,maxY:a}=e;if(!Number.isFinite(n+r+i+a))return 0;let o=Math.max(Math.abs(n-t.x),Math.abs(i-t.x)),s=Math.max(Math.abs(r-t.y),Math.abs(a-t.y));return Math.hypot(o,s)}function nn(e,t){return tn(en(e),t)}function rn(e){let{cssW:t,cssH:n,center:r}=e,i=Number.isFinite(e.zoom)&&e.zoom>0?e.zoom:1,a=Qe(e.tilt,e.turn),o=r.x,s=r.y,c=new Float64Array(16);for(let e=0;e<3;e+=1)c[e]=a[e*3],c[4+e]=a[e*3+1],c[8+e]=a[e*3+2],c[12+e]=-(a[e*3]*o+a[e*3+1]*s);c[15]=1;let l=$t(e.rScene,e.zLimit,e.width),u=Number.isFinite(e.fov)?Math.max(0,e.fov):0,d=Math.min(u,l),f=Qt(e.rScene,e.zLimit,e.width),p=new Float64Array(16),m=2*o/t-1,h=1-2*s/n;if(d>0){let r=e.rScene/Math.tan(d*Yt/2),a=Math.max(Zt,r-f),o=r+f,s=(o+a)/(o-a),l=2*o*a/(o-a);return p[0]=2*i*r/t,p[5]=-2*i*r/n,p[8]=-m,p[9]=-h,p[10]=-s,p[11]=-1,p[12]=m*r,p[13]=h*r,p[14]=s*r-l,p[15]=r,{view:c,proj:p,fov:d,eye:r,near:a,far:o,depthExtent:f}}return p[0]=2*i/t,p[5]=-2*i/n,p[10]=-1/f,p[12]=m,p[13]=h,p[15]=1,{view:c,proj:p,fov:0,eye:0,near:-f,far:f,depthExtent:f}}var an=1e-12;function on(e,t,n,r,i){let a=Math.abs(e),o=Math.abs(t),s=Math.abs(n),c=0;o<a&&(c=1),s<(c===0?a:o)&&(c=2);let l=c===0?e:c===1?t:n,u=+(c===0)-l*e,d=+(c===1)-l*t,f=+(c===2)-l*n,p=Math.hypot(u,d,f);u/=p,d/=p,f/=p,r[i]=u,r[i+1]=d,r[i+2]=f}var sn=new Float64Array,cn=new Uint8Array;function ln(e,t,n,r,i,a,o){if(n<=0)return;let s=Math.max(0,n-1);sn.length<s*3&&(sn=new Float64Array(s*3),cn=new Uint8Array(s));let c=sn,l=cn,u=-1,d=0;a[o]=0;for(let n=0;n<s;n+=1){let r=(t+n)*3,i=e[r+3]-e[r],s=e[r+4]-e[r+1],f=e[r+5]-e[r+2],p=Math.hypot(i,s,f);d+=p,a[o+n+1]=d,p>an?(c[n*3]=i/p,c[n*3+1]=s/p,c[n*3+2]=f/p,l[n]=1,u<0&&(u=n)):l[n]=0}let f=u;for(let e=0;e<s;e+=1)l[e]?f=e:f>=0?(c[e*3]=c[f*3],c[e*3+1]=c[f*3+1],c[e*3+2]=c[f*3+2]):(c[e*3]=1,c[e*3+1]=0,c[e*3+2]=0);for(let e=0;e<n;e+=1){let t=(o+e)*3,a,l,u;if(s===0)a=1,l=0,u=0;else if(e===0||e===n-1){let t=(e===0?0:s-1)*3;a=c[t],l=c[t+1],u=c[t+2]}else{let t=(e-1)*3,n=e*3;a=c[t]+c[n],l=c[t+1]+c[n+1],u=c[t+2]+c[n+2];let r=Math.hypot(a,l,u);r>1e-9?(a/=r,l/=r,u/=r):(a=c[n],l=c[n+1],u=c[n+2])}if(r[t]=a,r[t+1]=l,r[t+2]=u,e===0){on(a,l,u,i,t);continue}let d=t-3,f=i[d]*a+i[d+1]*l+i[d+2]*u,p=i[d]-f*a,m=i[d+1]-f*l,h=i[d+2]-f*u,g=Math.hypot(p,m,h);g>1e-6?(i[t]=p/g,i[t+1]=m/g,i[t+2]=h/g):on(a,l,u,i,t)}}function un(e){if(!(e<0))return 2;let t=Math.sqrt(Math.max(0,1-e*e))/-e;return Math.min(2,t)}function dn(e,t,n){return!(t>0)||!(e>0)||!(n>0)?0:Math.min(t*e,.5*n)}function fn(e,t,n){if(!(n>0)||!(t>0)||!(e<n))return 0;let r=Math.max(0,e)/n;return t*(1-r*r*(3-2*r))**4}var pn=`
+// P212: 潜りの区間の長さ min(比·r, L / 2)(比・r・L のどれかが正でなければ 0)。src/render/mesh/frames.ts の tuckSpan と同じ式。
+float tuckSpan(float r, float ratio, float total) {
+  if (!(ratio > 0.0) || !(r > 0.0) || !(total > 0.0)) return 0.0;
+  return min(ratio * r, 0.5 * total);
+}
+
+// P212: 潜りの量 r·(1 − s)^p(s = t²(3 − 2t)、t = d / span < 1、p = TUCK_POWER)。src/render/mesh/frames.ts の tuckDrop と同じ式。
+float tuckDrop(float d, float r, float len) {
+  if (!(len > 0.0) || !(r > 0.0) || !(d < len)) return 0.0;
+  float t = max(d, 0.0) / len;
+  return r * pow(1.0 - t * t * (3.0 - 2.0 * t), 4.0);
+}
+`;function mn(e,t,n){if(!(n>0)||!(t>0)||!(e<n)||!Number.isFinite(n))return 0;let r=Math.max(0,e)/n,i=t*4*(1-r*r*(3-2*r))**3*6*r*(1-r)/n;return i/Math.hypot(1,i)}function hn(e,t,n,r,i,a){let o=Math.sqrt(Math.max(0,1-r*r)),s=o*e,c=o*t,l=o*n+i*r,u=Math.hypot(s,c,l);u>1e-12?(s/=u,c/=u,l/=u):(s=e,c=t,l=n),a[0]=s,a[1]=c,a[2]=l}var gn=new Float64Array(3);function _n(e,t,n,r,i){return hn(e,t,n,r,i,gn),gn}function vn(e,t,n,r,i,a,o,s,c,l){let u=e[t]??0;for(let e=0;e<u*3;e+=1)s[e]=n[e],c[e]=r[e],l[e]=i[e];if(!(o>0)||!(a>0))return 0;let d=0;for(let r=0;r<t;r+=1){let t=e[r],i=e[r+1];if(i-t<3)continue;yn.length<i-t&&(yn=new Float64Array(i-t));let u=0;yn[0]=0;for(let e=t+1;e<i;e+=1)u+=Math.hypot(n[e*3]-n[e*3-3],n[e*3+1]-n[e*3-2],n[e*3+2]-n[e*3-1]),yn[e-t]=u;let f=dn(a,o,u);if(f>0)for(let e=t;e<i;e+=1){let r=yn[e-t],o=u-r,p=r<=o?r:o,m=r<=o?1:-1,h=fn(p,a,f);if(!(h>0))continue;d+=1,s[e*3+2]=n[e*3+2]-h;let g=e>t?e-1:e,_=e+1<i?e+1:e,v=n[_*3]-n[g*3],y=n[_*3+1]-n[g*3+1],b=n[_*3+2]-n[g*3+2],x=Math.hypot(v,y,b);if(x>0){hn(v/x,y/x,b/x,mn(p,a,f),m,gn),v=gn[0],y=gn[1],b=gn[2];for(let t of[c,l]){let n=t[e*3]*v+t[e*3+1]*y+t[e*3+2]*b,r=t[e*3]-n*v,i=t[e*3+1]-n*y,a=t[e*3+2]-n*b,o=Math.hypot(r,i,a);o>1e-9&&(t[e*3]=r/o,t[e*3+1]=i/o,t[e*3+2]=a/o)}}}}return d}var yn=new Float64Array,bn=new Float64Array,xn=new Float64Array,Sn=new Float64Array;function Cn(e,t){let n=e.start[e.count],r=t??new Float32Array(12*n);Sn.length<n&&(bn=new Float64Array(n*3),xn=new Float64Array(n*3),Sn=new Float64Array(n));let i=e.center;for(let t=0;t<e.count;t+=1){let n=e.start[t],a=e.start[t+1],o=a-n;ln(i,n,o,bn,xn,Sn,n);for(let e=n;e<a;e+=1){let s=e*12;r[s]=i[e*3],r[s+1]=i[e*3+1],r[s+2]=i[e*3+2],r[s+3]=Sn[e],r[s+4]=bn[e*3],r[s+5]=bn[e*3+1],r[s+6]=bn[e*3+2],r[s+7]=t,r[s+8]=xn[e*3],r[s+9]=xn[e*3+1],r[s+10]=xn[e*3+2];let c=0;o>=2&&e===n?c=-(1+un(-bn[e*3+2])):o>=2&&e===a-1&&(c=1+un(bn[e*3+2])),r[s+11]=c}}return r}var wn=0,Tn=1,En=2,Dn=3,On=4,kn=`#version 300 es
+void main() {
+  int k = gl_VertexID;
+  gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+}`;function An(e,t,n,r,i){return`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+uniform sampler2D uPoints;
+uniform sampler2D uLines;
+uniform sampler2D uScreen;
+uniform mat4 uViewProj;
+uniform float uPixelScale;
+uniform float uRadius;
+uniform float uWiden;
+uniform float uMinRadius;
+uniform float uTuck;
+uniform float uFringe;
+uniform vec2 uViewport;
+uniform int uKind;
+uniform int uCount;
+${i?`uniform int uSewLineBase;
+uniform int uScanStep;
+`:``}out vec4 outValue;
+${e}
+
+vec4 screenAt(int p) {
+  return texelFetch(uScreen, ivec2(p & ${t}, p >> ${n}), 0);
+}
+
+vec4 lineAt(int t) {
+  return texelFetch(uLines, ivec2(t & ${t}, t >> ${n}), 0);
+}
+
+// markEdges の tightAt と同じ式(点 s1 の画面の折れ線が、帯の届く範囲 reach できつく曲がるか)。
+bool tightAt(vec2 s0, vec2 s1, vec2 s2, float reach, bool head, bool tail) {
+  vec2 d0 = s1 - s0;
+  vec2 d1 = s2 - s1;
+  float l0 = length(d0);
+  float l1 = length(d1);
+  if (head || tail) return (head ? l1 : l0) < 0.5;
+  if (l0 < 0.5 || l1 < 0.5) return true;
+  float turnSin = abs(d0.x * d1.y - d0.y * d1.x) / (l0 * l1);
+  float turnCos = dot(d0, d1) / (l0 * l1);
+  return turnCos < 0.0 || reach * turnSin > 0.5 * min(l0, l1);
+}
+
+void main() {
+  int t = (int(gl_FragCoord.y) << ${n}) + int(gl_FragCoord.x);
+  if (t >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  if (uKind == ${wn}) {
+    // markEdges の S・R: 端を沈めた軸の点の画面の位置と、画面の半径(r は沈める前の点の実効の半径)+ 帯の幅。
+    vec3 at = fetchPoint(t * 3).xyz;
+    float r = effectiveRadius(at);
+    vec3 axis = axisAt(t);
+    outValue = vec4(screenOf(axis), r * pixelsAt(axis) + uFringe, 0.0);
+    return;
+  }
+${i?`  if (uKind == ${Dn} || uKind == ${On}) {
+    int line = int(fetchPoint(t * 3 + 1).w + 0.5) >> 1;
+    vec4 info = lineAt(${r} * line + 2);
+    int first = int(info.y + 0.5);
+    int last = int(info.z + 0.5);
+    if (t > last || !(last > first)) {
+      outValue = vec4(0.0, -3.0e38, 0.0, -3.0e38);
+      return;
+    }
+    if (uKind == ${Dn}) {
+      vec4 s = screenAt(t);
+      vec2 a = screenAt(max(t - 1, first)).xy;
+      vec2 b = screenAt(min(t + 1, last)).xy;
+      float reach = tightAt(a, s.xy, b, s.z, t == first, t == last) ? s.z : -3.0e38;
+      outValue = vec4(length(s.xy - a), reach, length(b - s.xy), reach);
+      return;
+    }
+    // xy は頭から、zw は尾からの累積(区間の長さ、今の点まで届く量)。
+    // 隣の区画の届きを、今ある区画を通る距離だけ減らしてから合わせる。
+    vec4 sums = screenAt(t);
+    if (t - uScanStep >= first) {
+      vec2 prev = screenAt(t - uScanStep).xy;
+      sums.xy = vec2(prev.x + sums.x, max(sums.y, prev.y - sums.x));
+    }
+    if (t + uScanStep <= last) {
+      vec2 next = screenAt(t + uScanStep).zw;
+      sums.zw = vec2(sums.z + next.x, max(sums.w, next.y - sums.z));
+    }
+    outValue = sums;
+    return;
+  }
+`:``}  if (uKind == ${Tn}) {
+    vec4 v = fetchPoint(t);
+    int p = t / 3;
+    if (t - p * 3 != 1) {
+      outValue = v;
+      return;
+    }
+    int line = int(v.w + 0.5) >> 1;
+    vec4 info = lineAt(${r} * line + 2);
+    int first = int(info.y + 0.5);
+    int last = int(info.z + 0.5);
+    float tight = 0.0;
+    ${i?`if (uSewLineBase > 0) {
+      if (p <= last && last > first) {
+        tight = screenAt(p).y >= 0.0 || screenAt(min(p + 1, last)).w >= 0.0 ? 1.0 : 0.0;
+      }
+    } else `:``}if (last > first) {
+      // 頭から走査: 画面の弧長 A、点 q のきつく曲がる印 T[q]。前向き: q ≤ p の T[q] の A[q] + R[q] の最大(A[p] が内なら印)。
+      // 後ろ向き: q ≥ next の T[q] の A[q] − R[q] の最小(A[next] が内なら印)。next = p + 1(尾は p)。
+      int next = p == last ? p : p + 1;
+      vec4 sPrev = screenAt(first);
+      vec4 sCur = sPrev;
+      float arc = 0.0;
+      float reachEnd = -3.0e38;
+      float reachStart = 3.0e38;
+      float arcP = 0.0;
+      float arcNext = 0.0;
+      for (int q = first; q <= last; q += 1) {
+        vec4 sNext = q < last ? screenAt(q + 1) : sCur;
+        if (q > first) arc += length(sCur.xy - sPrev.xy);
+        bool T = tightAt(sPrev.xy, sCur.xy, sNext.xy, sCur.z, q == first, q == last);
+        if (T && q <= p) reachEnd = max(reachEnd, arc + sCur.z);
+        if (q == p) arcP = arc;
+        if (q == next) arcNext = arc;
+        if (T && q >= next) reachStart = min(reachStart, arc - sCur.z);
+        sPrev = sCur;
+        sCur = sNext;
+      }
+      tight = arcP <= reachEnd || arcNext >= reachStart ? 1.0 : 0.0;
+    }
+    outValue = vec4(v.xyz, float(2 * line) + tight);
+    return;
+  }
+${i?`  if (uSewLineBase > 0 && t >= uSewLineBase) {
+    outValue = lineAt(t);
+    return;
+  }
+`:``}  int line = t / ${r};
+  int k = t - line * ${r};
+  vec4 base = lineAt(t);
+  if (${i?`k == 2 || (k >= 3 && uSewLineBase == 0)`:`k >= 2`}) {
+    outValue = base;
+    return;
+  }
+  vec4 info = lineAt(${r} * line + 2);
+  int first = int(info.y + 0.5);
+  int last = int(info.z + 0.5);
+${i?`  if (k >= 3) {
+    // 切りの後の頭と尾から、潜りの針の面を取り直す。
+    int end = k == 3 ? first : last;
+    int nearEnd = k == 3 ? first + 1 : last - 1;
+    vec2 at = fetchPoint(end * 3).xy;
+    vec2 outward = last > first ? at - fetchPoint(nearEnd * 3).xy : vec2(0.0);
+    float len = length(outward);
+    outValue = uTuck > 0.0 && len > 0.0 ? vec4(at, outward / len) : vec4(0.0);
+    return;
+  }
+`:``}  if (!(last > first)) {
+    outValue = vec4(0.0);
+    return;
+  }
+  outValue = k == 0
+    ? vec4(screenAt(first).xy, screenAt(first + 1).xy)
+    : vec4(screenAt(last).xy, screenAt(last - 1).xy);
+}`}function jn(e,t,n){let r=e.createProgram();if(!r)return null;let i=[];for(let[a,o]of[[e.VERTEX_SHADER,t],[e.FRAGMENT_SHADER,n]]){let t=it(e,a,o);if(!t)break;i.push(t),e.attachShader(r,t)}if(i.length!==2){for(let t of i)Pe(e,t);return e.deleteProgram(r),null}return e.linkProgram(r),{program:r,shaders:i}}function Mn(e,t){let{program:n,shaders:r}=t,i=e.getProgramParameter(n,e.LINK_STATUS)===!0;i||Je(e,n,`edgePass`,r);for(let t of r)Pe(e,t);return i?n:(e.deleteProgram(n),null)}function Nn(e,t,n,r,i=!1){let a=Math.log2(t),o=e.getExtension(`EXT_color_buffer_float`)!==null&&Number.isInteger(a),s=e.getExtension(`KHR_parallel_shader_compile`)!==null||Me(e),c=o?jn(e,kn,An(r,t-1,a,n,i)):null,l=null,u=c===null,d=()=>{if(u||!c)return;let r=Mn(e,c);c=null,u=!0,l=r?Pn(e,r,t,n,i):null};return{ready:()=>u?!0:c&&s&&!Ae(e,c.program)?!1:(d(),!0),pass:()=>(d(),l)}}function Pn(e,t,n,r,i){let a=e.createFramebuffer(),o=e.createVertexArray(),s=e.createTexture(),c=e.createTexture(),l=e.createTexture();if(!a||!o||!s||!c||!l)return e.deleteProgram(t),null;let[u,d,f]=ut.edgePass,p=[u,d,f].map(t=>X(e,t)),m=n=>e.getUniformLocation(t,n),h={points:m(`uPoints`),lines:m(`uLines`),screen:m(`uScreen`),viewProj:m(`uViewProj`),pixelScale:m(`uPixelScale`),radius:m(`uRadius`),widen:m(`uWiden`),minRadius:m(`uMinRadius`),tuck:m(`uTuck`),fringe:m(`uFringe`),viewport:m(`uViewport`),kind:m(`uKind`),count:m(`uCount`),...i?{sewLineBase:m(`uSewLineBase`),scanStep:m(`uScanStep`)}:{}};for(let t of[s,c,l])e.bindTexture(e.TEXTURE_2D,t),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE);e.bindTexture(e.TEXTURE_2D,null);let g=0,_,v=new WeakSet,y=t=>{g=t,e.bindTexture(e.TEXTURE_2D,l),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,n,t,0,e.RGBA,e.FLOAT,null),v.delete(l)};return{setBase:(t,r,i,a,o,l)=>{e.activeTexture(p[0]),e.bindTexture(e.TEXTURE_2D,s),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,n,r,0,e.RGBA,e.FLOAT,t),e.bindTexture(e.TEXTURE_2D,c),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,n,a,0,e.RGBA,e.FLOAT,i);let u=Math.max(1,Math.ceil(o/n));return u>g&&y(u),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),{points:s,lines:c,pointCount:o,lineCount:l}},run:(s,c,m,b=!1)=>{let{pointCount:x,lineCount:S}=s,C=Math.max(1,Math.ceil(x/n));C>g&&(e.activeTexture(p[2]),y(C),e.bindTexture(e.TEXTURE_2D,null)),e.useProgram(t),e.uniform1i(h.points,u),e.uniform1i(h.lines,d),e.uniform1i(h.screen,f);let w=i?s.sewnPoints:void 0;i&&e.uniform1i(h.sewLineBase??null,w===void 0?0:S*r),e.uniformMatrix4fv(h.viewProj,!1,c.viewProj),e.uniform1f(h.pixelScale,c.pixelScale),e.uniform1f(h.radius,c.radius),e.uniform1f(h.widen,c.widen),e.uniform1f(h.minRadius,c.minRadius),e.uniform1f(h.tuck,c.tuck),e.uniform1f(h.fringe,c.fringe),e.uniform2f(h.viewport,c.viewportW,c.viewportH),e.activeTexture(p[0]),e.bindTexture(e.TEXTURE_2D,s.points),e.activeTexture(p[1]),e.bindTexture(e.TEXTURE_2D,s.lines),e.activeTexture(p[2]),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),e.bindVertexArray(o),e.bindFramebuffer(e.FRAMEBUFFER,a),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.STENCIL_TEST),e.disable(e.CULL_FACE),e.disable(e.SCISSOR_TEST),e.disable(e.SAMPLE_ALPHA_TO_COVERAGE),e.colorMask(!0,!0,!0,!0);let T=[[wn,l,C,x,void 0],[Tn,m.points,m.pointRows,x*3,m.pointLayer],[En,m.lines,m.lineRows,S*(r+(w===void 0?0:1)),m.lineLayer]];for(let[t,r,i,a,o]of T){if(t===En&&w!==void 0&&(e.activeTexture(p[2]),e.bindTexture(e.TEXTURE_2D,l),e.activeTexture(e.TEXTURE0)),o===void 0?e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,r,0):e.framebufferTextureLayer(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,r,0,o),b&&!v.has(r)){if(e.checkFramebufferStatus(e.FRAMEBUFFER)!==e.FRAMEBUFFER_COMPLETE)throw Error(`edgePass: framebuffer が COMPLETE でない`);v.add(r)}if(e.viewport(0,0,n,i),e.uniform1i(h.kind,t),e.uniform1i(h.count,a),e.drawArrays(e.TRIANGLES,0,3),o!==void 0&&e.framebufferTextureLayer(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,null,0,0),t===wn){if(e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.activeTexture(p[2]),w!==void 0){if(!_){let t=e.createTexture(),n=e.createTexture();if(!t||!n)throw Error(`edgePass: 縁の累積の texture を作れない`);_={textures:[t,n],rows:0}}if(C>_.rows){for(let t of _.textures)e.bindTexture(e.TEXTURE_2D,t),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,n,C,0,e.RGBA,e.FLOAT,null);_.rows=C}let[t,r]=_.textures;e.bindTexture(e.TEXTURE_2D,l);let i=(n,i)=>{e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,t,0),e.uniform1i(h.kind,n),e.uniform1i(h.scanStep??null,i),e.drawArrays(e.TRIANGLES,0,3),e.bindTexture(e.TEXTURE_2D,t),[t,r]=[r,t]};i(Dn,0);for(let e=1;e<w;e*=2)i(On,e)}else e.bindTexture(e.TEXTURE_2D,l);e.activeTexture(e.TEXTURE0)}}e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),e.bindVertexArray(null);for(let t of p)e.activeTexture(t),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)}}}var Fn=`
+float hairSelfOcclusion(vec3 P, vec3 A, vec3 T, float r, vec3 L, float tanBeta) {
+  float axisLength = length(T);
+  if (!(r > 0.0) || isinf(r) || !(axisLength > 0.0) || isinf(axisLength)) return 0.0;
+
+  vec3 p = cross(P - A, T / axisLength);
+  vec3 l = cross(L, T) / axisLength;
+  float l2 = dot(l, l);
+  if (!(l2 > 0.0) || isinf(l2)) return 0.0;
+  float tStar = -dot(p, l) / l2;
+  if (!(tStar > 0.0) || isinf(tStar)) return 0.0;
+
+  float x = length(p + tStar * l);
+  if (isnan(x) || isinf(x)) return 0.0;
+  float w = tanBeta > 0.0 && !isinf(tanBeta) ? ${Ke($e)} * tStar * tanBeta : 0.0;
+  if (w == 0.0) return x < r ? 1.0 : 0.0;
+  return max(0.0, min(min(1.0, r / w), 0.5 + 0.5 * ((r - x) / w)));
+}
+
+float hairShadowedShade(float shade, float ambient, float occ) {
+  return ambient + (shade - ambient) * (1.0 - clamp(occ, 0.0, 1.0));
+}
+`;function In(e){let t=new Float64Array(e.count*6).fill(NaN);for(let n=0;n<e.count;n+=1){let r=e.start[n],i=e.start[n+1];if(!(i>r))continue;let a=1/0,o=1/0,s=1/0,c=-1/0,l=-1/0,u=-1/0,d=!0;for(let t=r;t<i;t+=1){let n=e.center[t*3],r=e.center[t*3+1],i=e.center[t*3+2];if(!(Number.isFinite(n)&&Number.isFinite(r)&&Number.isFinite(i))){d=!1;break}n<a&&(a=n),r<o&&(o=r),i<s&&(s=i),n>c&&(c=n),r>l&&(l=r),i>u&&(u=i)}d&&t.set([a,o,s,c,l,u],n*6)}return t}function Ln(e){let{items:t,slots:n}=e,r=e.boxes&&e.boxes.length===t.count*6?e.boxes:In(t),i=e.viewProj,a=Number.isFinite(e.pad)&&e.pad>0?e.pad:0,o=1+2*Math.max(0,e.marginPx)/Math.max(1,e.viewport[0]),s=1+2*Math.max(0,e.marginPx)/Math.max(1,e.viewport[1]),c=e.sections??null,l=new Uint8Array(t.count),u=!1;for(let e=0;e<t.count;e+=1){if(!c&&!(n[e]>0))continue;let t=e*6;if(!Number.isFinite(r[t]))continue;let d=0,f=0,p=0,m=0,h=0,g=!0;for(let e=0;e<8;e+=1){let n=e&1?r[t+3]+a:r[t]-a,c=e&2?r[t+4]+a:r[t+1]-a,l=e&4?r[t+5]+a:r[t+2]-a,u=i[0]*n+i[4]*c+i[8]*l+i[12],_=i[1]*n+i[5]*c+i[9]*l+i[13],v=i[3]*n+i[7]*c+i[11]*l+i[15];if(!(Number.isFinite(u)&&Number.isFinite(_)&&Number.isFinite(v))){g=!1;break}u<-o*v&&(d+=1),u>o*v&&(f+=1),_<-s*v&&(p+=1),_>s*v&&(m+=1),v>0||(h+=1)}!g||d<8&&f<8&&p<8&&m<8&&h<8||(l[e]=1,u=!0)}if(!u)return null;if(c){let e=c.starts;for(let n=0;n+1<e.length;n+=1){let r=Math.max(0,Math.floor(e[n])),i=Math.min(c.order.length,Math.floor(e[n+1])),a=!1;for(let e=r;e<i&&!a;e+=1){let n=c.order[e];n>=0&&n<t.count&&l[n]===0&&(a=!0)}if(a)for(let e=r;e<i;e+=1){let n=c.order[e];n>=0&&n<t.count&&(l[n]=0)}}}let d=null;for(let e=0;e<t.count;e+=1)l[e]!==0&&n[e]>0&&(d??=Int32Array.from(n),d[e]=0);return d}var Rn=`#version 300 es
+void main() {
+  int k = gl_VertexID;
+  gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+}`,zn=(e,t)=>`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+precision highp isampler2D;
+ivec2 texAt(int i) {
+  return ivec2(i & ${e}, i >> ${t});
+}
+`,Bn=e=>`
+uniform int uBlockRows;
+uniform int uCount;
+void blockOf(out int k, out int i) {
+  int row = int(gl_FragCoord.y);
+  k = row / uBlockRows;
+  i = ((row - k * uBlockRows) << ${e}) + int(gl_FragCoord.x);
+}
+ivec2 blockAt(int k, int i) {
+  return ivec2(i & ${(1<<e)-1}, k * uBlockRows + (i >> ${e}));
+}
+`,Vn=(e,t)=>`${zn(e,t)}${Bn(t)}
+uniform highp sampler2D uOrders;
+uniform highp sampler2D uLines;
+uniform int uLineTexels;
+layout(location = 0) out ivec4 outValue;
+void main() {
+  int k;
+  int i;
+  blockOf(k, i);
+  if (i >= uCount) {
+    outValue = ivec4(0);
+    return;
+  }
+  int line = int(texelFetch(uOrders, blockAt(k, i), 0).x + 0.5);
+  float c = texelFetch(uLines, texAt(uLineTexels * line + 1), 0).x;
+  int v = c > 0.0 && !isinf(c) ? int(ceil(c)) : 0;
+  outValue = ivec4(v, v > 0 ? 1 : 0, line, v);
+}`,Hn=(e,t)=>`${zn(e,t)}${Bn(t)}
+uniform highp isampler2D uIn;
+uniform int uStep;
+layout(location = 0) out ivec4 outValue;
+void main() {
+  int k;
+  int i;
+  blockOf(k, i);
+  ivec4 self = texelFetch(uIn, ivec2(gl_FragCoord.xy), 0);
+  if (i >= uCount || i < uStep) {
+    outValue = self;
+    return;
+  }
+  ivec4 other = texelFetch(uIn, blockAt(k, i - uStep), 0);
+  outValue = ivec4(self.x + other.x, self.y + other.y, self.z, self.w);
+}`,Un=(e,t,n)=>`${zn(e,t)}${Bn(t)}
+uniform highp isampler2D uScan;
+uniform int uLevel;
+uniform int uEntries;
+uniform int uTotal;
+layout(location = 0) out ivec4 outValue;
+ivec4 scanAt(int i) {
+  return texelFetch(uScan, blockAt(uLevel, i), 0);
+}
+// 毛 h を含む entry: 累積(含む)x > h の最初の i の、毛のある線の数の累積 y − 1。
+int entryOf(int h) {
+  int lo = 0;
+  int hi = uCount - 1;
+  while (lo < hi) {
+    int mid = (lo + hi) / 2;
+    if (scanAt(mid).x > h) hi = mid;
+    else lo = mid + 1;
+  }
+  return scanAt(lo).y - 1;
+}
+void main() {
+  int t = (int(gl_FragCoord.y) << ${t}) + int(gl_FragCoord.x);
+  if (t < uEntries) {
+    // entry t = 毛のある線の数の累積 y ≥ t + 1 の最初の i。
+    int lo = 0;
+    int hi = uCount - 1;
+    while (lo < hi) {
+      int mid = (lo + hi) / 2;
+      if (scanAt(mid).y >= t + 1) hi = mid;
+      else lo = mid + 1;
+    }
+    ivec4 s = scanAt(lo);
+    outValue = ivec4(s.x - s.w, s.z, s.w, 0);
+    return;
+  }
+  int b = t - uEntries;
+  if (b < (uTotal + ${(1<<n)-1}) >> ${n}) {
+    int h0 = b << ${n};
+    int h1 = min((b + 1) << ${n}, uTotal) - 1;
+    outValue = ivec4(entryOf(h0), entryOf(h1), 0, 0);
+    return;
+  }
+  outValue = ivec4(0);
+}`;function Wn(e,t,n,r,i){let a=t=>{let n=new Map;return{program:t,loc:r=>(n.has(r)||n.set(r,e.getUniformLocation(t,r)),n.get(r)??null)}},o=(t,n)=>{let r=Y(e,Rn,t,t=>e.linkProgram(t),n);if(!r)return null;let i=!0;for(let t of r.shaders)e.getShaderParameter(t,e.COMPILE_STATUS)||(Ee(e,t,n),i=!1);i&&!e.getProgramParameter(r.program,e.LINK_STATUS)&&(Je(e,r.program,n),i=!1),i||console.error(`hairOrderGpu: shader の compile に失敗`,e.getShaderInfoLog(r.shaders[1])??e.getProgramInfoLog(r.program));for(let t of r.shaders)Pe(e,t);return i?a(r.program):(e.deleteProgram(r.program),null)},s=(t,n)=>rt(e,{start:()=>Y(e,Rn,t,t=>e.linkProgram(t),n),adopt:a,sync:()=>o(t,n),failed:e=>console.error(`hairOrderGpu: shader の compile に失敗`,e)}),c={init:s(Vn(n,r),`hairOrderGpu/init`),scan:s(Hn(n,r),`hairOrderGpu/scan`),table:s(Un(n,r,i),`hairOrderGpu/table`)},l=[c.init,c.scan,c.table],u=()=>{let e=l.map(e=>e.poll());if(e.some(e=>e===null))return!1;if(!e.some(e=>e===void 0))return!0},d=null,f=[null,null],p=0,m=()=>ut.hairPrecompute.map(t=>X(e,t)),h=n=>{let r=e.createTexture();return r?(e.bindTexture(e.TEXTURE_2D,r),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32I,t,n,0,e.RGBA_INTEGER,e.INT,null),r):null},g=(n,r)=>{e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,n,0),e.viewport(0,0,t,r),e.drawArrays(e.TRIANGLES,0,3)},_=()=>{for(let t of m().slice(0,2))e.activeTexture(t),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)};return{ready:u,pending:()=>l.some(e=>e.pending()),settle:()=>l.map(e=>e.settle()).every(Boolean),build:(n,r,a,o,s,l,v,y)=>{if(u()!==!0||s<=0||r<=0)return!1;let b=c.init.peek(),x=c.scan.peek(),S=c.table.peek(),[C,w]=m(),T=n.blockRows*r;if(!f[0]||!f[1]||T>p){for(let t of f)t&&e.deleteTexture(t);if(e.activeTexture(C),f=[h(T),h(T)],p=T,e.bindTexture(e.TEXTURE_2D,null),!f[0]||!f[1])return!1}if(d??=e.createFramebuffer(),!d)return!1;e.bindVertexArray(null),e.bindFramebuffer(e.FRAMEBUFFER,d),e.drawBuffers([e.COLOR_ATTACHMENT0]),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.SCISSOR_TEST),e.colorMask(!0,!0,!0,!0);try{e.useProgram(b.program),e.uniform1i(b.loc(`uBlockRows`),n.blockRows),e.uniform1i(b.loc(`uCount`),s),e.uniform1i(b.loc(`uLineTexels`),o),e.uniform1i(b.loc(`uOrders`),ut.hairPrecompute[0]),e.uniform1i(b.loc(`uLines`),ut.hairPrecompute[1]),e.activeTexture(C),e.bindTexture(e.TEXTURE_2D,n.texture),e.activeTexture(w),e.bindTexture(e.TEXTURE_2D,a),g(f[0],T),_();let c=0;e.useProgram(x.program),e.uniform1i(x.loc(`uBlockRows`),n.blockRows),e.uniform1i(x.loc(`uCount`),s),e.uniform1i(x.loc(`uIn`),ut.hairPrecompute[0]);for(let t=1;t<s;t*=2)e.uniform1i(x.loc(`uStep`),t),e.activeTexture(C),e.bindTexture(e.TEXTURE_2D,f[c]),g(f[1-c],T),e.bindTexture(e.TEXTURE_2D,null),c=1-c;let u=l+Math.ceil(v/(1<<i)),d=Math.max(1,Math.ceil(Math.max(1,u)/t));e.useProgram(S.program),e.uniform1i(S.loc(`uBlockRows`),n.blockRows),e.uniform1i(S.loc(`uCount`),s),e.uniform1i(S.loc(`uEntries`),l),e.uniform1i(S.loc(`uTotal`),v),e.uniform1i(S.loc(`uScan`),ut.hairPrecompute[0]);for(let t=0;t<r;t+=1){let n=y[t];if((!n.tex||d>n.rows)&&(n.tex&&e.deleteTexture(n.tex),e.activeTexture(w),n.tex=h(d),n.rows=d,e.bindTexture(e.TEXTURE_2D,null),!n.tex))return!1;e.uniform1i(S.loc(`uLevel`),t),e.activeTexture(C),e.bindTexture(e.TEXTURE_2D,f[c]),g(n.tex,n.rows)}return _(),!0}finally{e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),_()}}}}var Gn=Math.SQRT1_2,Kn=`この端末では毛羽の描き方を作れなかったので、毛羽を描いていない`,qn=`この端末は層ごとの混ぜ(OES_draw_buffers_indexed)を持たないので、ガラスの毛は量に依らず 2 回の描きで描いている`;function Jn(e,t){return`${e===`rgba16f`?`毛の影の層は 16F`:`毛の影の層は RGBA8 の退き`}、${t===`precompute`?`毛の本体は前計算の路`:`毛の本体は vertex の路`}で描いている`}var Yn=ut.hairTable[0],Xn=ut.hairTable[1],Z=1024,{mask:Zn,shift:Qn}=qe(Z),$n=2,er=5,tr=32,nr=e=>Math.floor(e.getParameter(e.MAX_TEXTURE_SIZE)*Z/1.03125),rr=.4,ir=4,ar=(e,t,n)=>`${n?`${Ht}\nuniform float uSewnPitch;`:``}
+uniform sampler2D uPoints;
+${n?`uniform sampler2D uGeometryLines;
+uniform int uGeometryLineStride;
+`:``}uniform isampler2D uHairTable;
+uniform sampler2D uHairLines;
+uniform int uEntries;
+// (長さ × 太さの比, 縮れ, 寝かせ)。
+uniform vec3 uShape;
+uniform float uThreadWidth;
+uniform float uRadius;
+// P237(issue #460): 素材の流れ(0 = 流れも窓もない。今の版と同じ値)と穴の近さ ℓ_win(px。0 以下は窓なし)。
+uniform int uFlowOn;
+uniform float uHoleWindow;
+// P237: 素材の流れの表(unit HAIR_TARGET_UNIT 〜 +2。前計算の fill の時は target を束ねていない unit)。
+// uFlowIn: 運針の位置 x の 2 texel = (L0, 0, 線, P の上位)・(P の下位, 区画の始まり, 区画の終わり, 0)(P = 区画の内で x より前の L0 の和)。
+// uFlowLine: 線 i = (運針の位置(区画に属さなければ −1), 区画の内の L0 > 0 の最初の位置, 最後の位置 + 1, L0)。
+// uFlowMat: 位置 x = (m − L0, m, 穴の変位 d の上位, d の下位)(線の素材の pass の出力。d = 上位 + 下位)。
+uniform sampler2D uFlowIn;
+uniform sampler2D uFlowLine;
+uniform sampler2D uFlowMat;
+// P239(issue #462、計画 c28 の §2 B7・§3 P8): 毛の根元の潜りの下ろし。uTuck = 潜りの比(0 = 切。管の uTuck と同じ値)、
+// uTuckClipW = 写しの行列の 4 行目(clip の w)、uTuckRadius = (写しの倍率の分子 pixelScale, 上乗せ widen, 下限 minRadius)(管の実効の半径と同じ式)。
+uniform float uTuck;
+uniform vec4 uTuckClipW;
+uniform vec3 uTuckRadius;
+// P218(issue #424、計画 c26 の P5): 帯の箱の断面の根元 = (帯なら 1, 半幅, 厚み)。帯の frame の点の texture は、点の 3 つ目の texel の
+// xyz に帯の横の向き(接線 × 横 が面の法線の側を向くように揃えた値)を持つ(丸の frame の点の texture の 3 つ目の texel は読まない)。
+// x = 0 は丸(今の版と同じ値)。
+uniform vec3 uBandRoot;
+// P218: hairValues が最後に置いた毛の線(items の番号)。帯の frame の毛の深さ(真上は線の番号の slot)に使う。
+int hairValuesLine = 0;
+
+vec4 hairPoint(int texel) {
+  return texelFetch(uPoints, ivec2(texel & ${e}, texel >> ${t}), 0);
+}
+
+${n?`// 点の表を GPU が切ったときは、実際の尾の点を描き手の線の表から取る。
+ivec2 hairPointRange(int line, vec4 info) {
+  if (uGeometryLineStride > 0) {
+    int at = uGeometryLineStride * line + 2;
+    vec4 range = texelFetch(uGeometryLines, ivec2(at & ${e}, at >> ${t}), 0);
+    return ivec2(int(range.y), int(range.z - range.y) + 1);
+  }
+  return ivec2(int(info.z + 0.5), max(int(info.w + 0.5), 1));
+}
+
+`:``}${pn}
+
+// P239: 点 p(点の texture の番号)の潜りの下ろし。管の VS の tuckDropAt と同じ式: r = 点の実効の半径(下ろす前の点で)、
+// d = 近い方の端からの弧長、区間 = tuckSpan(r, uTuck, 全長)。切では 0(点が 3 つ未満の線は呼ぶ側が呼ばない)。
+float hairTuckDropAt(int p, float total) {
+  if (!(uTuck > 0.0)) return 0.0;
+  vec4 at = hairPoint(3 * p);
+  float w = dot(uTuckClipW, vec4(at.xyz, 1.0));
+  float px = uTuckRadius.x / max(w, 1e-6);
+  float r = px > 0.0 ? max(uRadius * px + uTuckRadius.y, uTuckRadius.z) / px : uRadius;
+  float back = total - at.w;
+  return tuckDrop(at.w <= back ? at.w : back, r, tuckSpan(r, uTuck, total));
+}
+
+ivec4 hairEntry(int e) {
+  return texelFetch(uHairTable, ivec2(e & ${Zn}, e >> ${Qn}), 0);
+}
+
+vec4 hairLine(int texel) {
+  return texelFetch(uHairLines, ivec2(texel & ${Zn}, texel >> ${Qn}), 0);
+}
+
+${or}
+
+vec4 flowLineOf(int line) {
+  return texelFetch(uFlowLine, ivec2(line & ${Zn}, line >> ${Qn}), 0);
+}
+
+vec4 flowMatAt(int x) {
+  return texelFetch(uFlowMat, ivec2(x & ${Zn}, x >> ${Qn}), 0);
+}
+
+// P237(計画 c28 の §2 B5・B8、src/render/fuzz/flow.ts の hairPlace の写し): 静止の基準の縫い目 base・素材の割合 tr の毛の、
+// 今の縫い目 line・素材の割合 t・穴の近さ w。差の形で書き、大きな座標を持たない(P の差は上位・下位の 2 つの float の差の和)。
+void hairPlace(int base, float tr, out int line, out float t, out float w) {
+  line = base;
+  t = tr;
+  w = 1.0;
+  if (uFlowOn == 0) return;
+  vec4 fl = flowLineOf(base);
+  int pos = int(fl.x);
+  float m = fl.w > 0.0 ? fl.w : 0.0;
+  bool placed = false;
+  if (fl.x < 0.0) {
+    placed = true;
+  } else {
+    vec4 mk = flowMatAt(pos);
+    m = mk.y;
+    if (mk.y > 0.0) {
+      float tt = tr + ((tr * -mk.x - mk.z) - mk.w) / mk.y;
+      if (tt >= 0.0 && tt <= 1.0) {
+        t = tt;
+        placed = true;
+      }
+    }
+  }
+  if (!placed) {
+    // 区画の内の L0 > 0 の線の最初と最後の位置(静的な表。m > 0 ⟺ L0 > 0。頭と尾の空の線を走らない)。
+    int first = int(fl.y);
+    int last = int(fl.z) - 1;
+    if (first <= last) {
+      vec4 kIn = flowIn(2 * pos);
+      vec4 kIn2 = flowIn(2 * pos + 1);
+      float inBase = tr * fl.w;
+      // 最後の rel ≥ 0 の位置を [first − 1, last] で探す(反復は ceil(log2(n_s + 1)) で尽きる)。
+      int lo = first - 1;
+      int hi = last;
+      while (lo < hi) {
+        int mid = lo + (hi - lo + 1) / 2;
+        vec4 midMat = flowMatAt(mid);
+        float rel = ((kIn.w - flowIn(2 * mid).w) - midMat.z) + ((kIn2.x - flowIn(2 * mid + 1).x) - midMat.w) + inBase;
+        if (rel >= 0.0) lo = mid;
+        else hi = mid - 1;
+      }
+      int x = max(lo, first);
+      vec4 xIn = flowIn(2 * x);
+      vec4 xMat = flowMatAt(x);
+      float rel = ((kIn.w - xIn.w) - xMat.z) + ((kIn2.x - flowIn(2 * x + 1).x) - xMat.w) + inBase;
+      line = int(xIn.z + 0.5);
+      m = xMat.y;
+      t = rel / m;
+    }
+  }
+  t = clamp(t, 0.0, 1.0);
+  float dMat = max(0.0, min(t, 1.0 - t) * m);
+  if (uHoleWindow > 0.0) {
+    float u = clamp(dMat / uHoleWindow, 0.0, 1.0);
+    w = u * u * (3.0 - 2.0 * u);
+  }
+}
+
+// 毛 hair の毛ごとの値(fuzzHairFrame の出力)・線の接線(向きの退き)・端数の薄め。
+void hairValues(int hair, out vec3 root, out vec3 lenDir, out vec3 curlU, out vec3 curlV, out vec3 rootN, out vec3 tangent, out float fade) {
+  // 累積の表の二分探索: 始まり ≤ hair の最後の entry(src/render/fuzz/model.ts の locateHair と同じ)。
+  // 探す範囲は、毛 ${tr} 本ごとの区画の索引(表の entry の後ろ、1 区画 1 texel = (区画の頭の毛の entry, 尾の毛の entry))で狭める。
+  ivec4 bucket = hairEntry(uEntries + (hair >> ${er}));
+  int lo = bucket.x;
+  int hi = bucket.y;
+  while (lo < hi) {
+    int mid = (lo + hi + 1) / 2;
+    if (hairEntry(mid).x <= hair) lo = mid;
+    else hi = mid - 1;
+  }
+  ivec4 entry = hairEntry(lo);
+  int base = entry.y;
+  int k${n?``:` = hair - entry.x`};
+  vec4 needles = hairLine(${$n} * base);
+  vec4 info = hairLine(${$n} * base + 1);
+  float c = info.x;
+  // P237: 毛の素性(種・長さ・向きの乱数・端数の薄め)は静止の基準 (base, k) のまま。根元・接線・弧の法線は今の縫い目 line の素材の割合 t の点。
+  int line;
+  float t;
+  float w;
+${n?`  line = base;
+  float visible = info.x;
+  float high = info.y;
+  float low = max(0.0, high - visible);
+  bool inside = fuzzSewnHair(fuzzLineSeed(needles), entry.z, hair - entry.x, uSewnPitch, low, high, visible, k, t);
+  t = inside ? clamp(t, 0.0, 1.0) : 0.0;
+  w = inside ? 1.0 : 0.0;`:`  hairPlace(base, fuzzHairT(needles, c, k), line, t, w);`}
+  vec4 now = line == base ? info : hairLine(${$n} * line + 1);
+${n?`  ivec2 range = hairPointRange(line, now);
+  int first = range.x;
+  int count = range.y;`:`  int first = int(now.z + 0.5);
+  int count = max(int(now.w + 0.5), 1);`}
+  // 線の補間(model.ts の lineAt と同じ): 点 i と i + 1 の間の f。
+  // P238(#461、c28 §2 B6): 弧長の割合で補間する。点の .w(頭で 0 の 3 次元の弧長の累積)を二分探索し、
+  // 目当て a = t·total を含む長さの正の区間を探す(a ≤ .w かつ .w > 0 の最初の点 j、i = j − 1)。total が正でなければ点の番号の割合。
+  int n = count - 1;
+  int i = 0;
+  float f = 0.0;
+  if (n > 0) {
+    float total = hairPoint(3 * (first + n)).w;
+    if (total > 0.0) {
+      float a = clamp(t, 0.0, 1.0) * total;
+      int lo = 1;
+      int hi = n;
+      while (lo < hi) {
+        int mid = (lo + hi) / 2;
+        float arc = hairPoint(3 * (first + mid)).w;
+        if (arc >= a && arc > 0.0) hi = mid;
+        else lo = mid + 1;
+      }
+      i = lo - 1;
+      float w0 = hairPoint(3 * (first + i)).w;
+      float len = hairPoint(3 * (first + lo)).w - w0;
+      f = len > 0.0 ? clamp((a - w0) / len, 0.0, 1.0) : 0.0;
+    } else {
+      float s = t * float(n);
+      i = min(n - 1, int(floor(s)));
+      f = s - float(i);
+    }
+  }
+  int j = min(i + 1, n);
+  vec3 c0 = hairPoint(3 * (first + i)).xyz;
+  vec3 c1 = hairPoint(3 * (first + j)).xyz;
+  vec3 t0 = hairPoint(3 * (first + i) + 1).xyz;
+  vec3 t1 = hairPoint(3 * (first + j) + 1).xyz;
+  vec3 center = mix(c0, c1, f);
+  // P239(§2 B7): 根元の中心を、管の中心と同じ潜りの下ろしで沈める(管の中心は点ごとに下ろした中心の折れ線なので、
+  // 挟む 2 点の下ろしを同じ f で混ぜる)。切・区間の外・点が 3 つ未満の線では何も変えない(今の版と bit で同じ)。
+  if (uTuck > 0.0 && n >= 2) {
+    float total = hairPoint(3 * (first + n)).w;
+    float drop = mix(hairTuckDropAt(first + i, total), hairTuckDropAt(first + j, total), f);
+    if (drop > 0.0) center.z -= drop;
+  }
+  tangent = n > 0 ? fuzzLineTangent(t0, t1, c0, c1, f) : fuzzSafeDir(t0, vec3(1.0, 0.0, 0.0));
+  vec3 archN = n > 0
+    ? fuzzArchNormal(hairPoint(3 * first).xyz, hairPoint(3 * (first + n / 2)).xyz, hairPoint(3 * (first + n)).xyz, uRadius)
+    : vec3(0.0, -1.0, 0.0);
+  if (uBandRoot.x > 0.5) {
+    // P218: 帯の断面の根元(model.ts の hairSampleBand)。種・長さ・向き・縮れは丸と同じ値で、根元だけを断面の内へ移す。
+    // 半径 1 で呼んで丸の根元の法線そのもの(rootN)を取り、帯の横を同じ区間・割合で補間して fuzzBandOffset で潰す。
+    fuzzHairFrame(needles, c, k, center, tangent, archN, 1.0, uShape, uThreadWidth, root, lenDir, curlU, curlV, rootN);
+    vec3 across = mix(hairPoint(3 * (first + i) + 2).xyz, hairPoint(3 * (first + j) + 2).xyz, f);
+    root = center + fuzzBandOffset(rootN, tangent, across, uBandRoot.yz);
+  } else {
+    fuzzHairFrame(needles, c, k, center, tangent, archN, uRadius, uShape, uThreadWidth, root, lenDir, curlU, curlV, rootN);
+  }
+  // P237(§2 B8): 穴の近さを長さと縮れの半径に掛ける(窓なしは w = 1 で値が変わらない)。
+  lenDir *= w;
+  curlU *= w;
+  curlV *= w;
+  fade = ${n?`1.0`:`k == entry.z - 1 ? info.y : 1.0`};
+  hairValuesLine = line;
+}
+`,or=`
+vec4 flowIn(int texel) {
+  return texelFetch(uFlowIn, ivec2(texel & ${Zn}, texel >> ${Qn}), 0);
+}`,sr=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+`,cr=`
+uniform float uOne;
+void flowAdd(inout vec2 acc, float v) {
+  float y = v - acc.y;
+  float t = acc.x + y;
+  acc.y = (t * uOne - acc.x) - y;
+  acc.x = t;
+}
+float flowSum(vec2 acc) {
+  return acc.x - acc.y;
+}`,lr=`${sr}
+uniform sampler2D uFlowIn;
+// P283(issue #546): 線の e。uEUniform = 1 は全線が同じ e(uE)、0 は線の e の表 uFlowE(1 線 = 1 texel の R32F。添字 = 線)。
+uniform sampler2D uFlowE;
+uniform int uEUniform;
+uniform float uE;
+uniform int uCount;
+uniform int uFlowMode;
+uniform float uReach;
+uniform int uCut;
+uniform int uRatio;
+uniform float uUnit;
+out vec4 outColor;
+${or}
+${cr}
+
+// 位置の texel v(v.z = 線)の線の e。
+float flowEOf(vec4 v) {
+  if (uEUniform == 1) return uE;
+  int line = int(v.z + 0.5);
+  return texelFetch(uFlowE, ivec2(line & ${Zn}, line >> ${Qn}), 0).r;
+}
+
+// 線の歪み s(main の lineStretchOf と同じ式。割合 s = e、絶対値 s = e·U/L0、有限の正でなければ 0)。
+float flowStrain(vec4 v) {
+  float e = flowEOf(v);
+  if (uRatio == 1 || e == 0.0) return e;
+  float s = v.x > 0.0 ? e * uUnit / v.x : 0.0;
+  return s > 0.0 && s < 3.0e38 ? s : 0.0;
+}
+
+void main() {
+  int x = (int(gl_FragCoord.y) << ${Qn}) + int(gl_FragCoord.x);
+  if (x >= uCount) {
+    outColor = vec4(0.0);
+    return;
+  }
+  vec4 v = flowIn(2 * x);
+  vec4 v2 = flowIn(2 * x + 1);
+  float si = flowStrain(v);
+  float sigma = si;
+  if (uFlowMode > 0) {
+    int a = int(v2.y);
+    int b = int(v2.z);
+    int lo = uFlowMode == 2 ? a : max(a, x - uCut);
+    int hi = uFlowMode == 2 ? b - 1 : min(b - 1, x + uCut);
+    vec2 num = vec2(0.0);
+    vec2 den = vec2(0.0);
+    for (int y = lo; y <= hi; y++) {
+      vec4 u = flowIn(2 * y);
+      float wk = uFlowMode == 2 ? u.x : u.x * exp(-abs(float(x - y)) / uReach);
+      flowAdd(num, wk * (flowStrain(u) - si));
+      flowAdd(den, wk);
+    }
+    float d = flowSum(den);
+    sigma = d > 0.0 ? si + flowSum(num) / d : si;
+  }
+  float gain = 0.0;
+  float mt = 0.0;
+  if (v.x > 0.0) {
+    float one = 1.0 + sigma;
+    mt = v.x * (1.0 + si) / one;
+    gain = v.x * (si - sigma) / one;
+  }
+  outColor = vec4(gain, mt, 0.0, 0.0);
+}`,ur=`${sr}
+uniform sampler2D uFlowIn;
+uniform sampler2D uFlowGain;
+uniform int uCount;
+uniform int uFlowMode;
+out vec4 outColor;
+${or}
+${cr}
+
+vec4 flowGainAt(int x) {
+  return texelFetch(uFlowGain, ivec2(x & ${Zn}, x >> ${Qn}), 0);
+}
+
+void main() {
+  int x = (int(gl_FragCoord.y) << ${Qn}) + int(gl_FragCoord.x);
+  if (x >= uCount) {
+    outColor = vec4(0.0);
+    return;
+  }
+  vec4 v = flowIn(2 * x);
+  vec4 v2 = flowIn(2 * x + 1);
+  int a = int(v2.y);
+  int b = int(v2.z);
+  float cm1 = 0.0;
+  vec2 shift = vec2(0.0);
+  if (uFlowMode > 0) {
+    vec2 sumGain = vec2(0.0);
+    vec2 sumMt = vec2(0.0);
+    for (int y = a; y < b; y++) {
+      vec4 g = flowGainAt(y);
+      flowAdd(sumGain, g.x);
+      flowAdd(sumMt, g.y);
+    }
+    float mtAll = flowSum(sumMt);
+    cm1 = mtAll > 0.0 ? -flowSum(sumGain) / mtAll : 0.0;
+    for (int y = a; y < x; y++) {
+      if (flowIn(2 * y).x > 0.0) {
+        vec4 g = flowGainAt(y);
+        flowAdd(shift, g.x + cm1 * g.y);
+      }
+    }
+  }
+  float excess = 0.0;
+  float material = 0.0;
+  if (v.x > 0.0) {
+    vec4 g = flowGainAt(x);
+    excess = uFlowMode > 0 ? g.x + cm1 * g.y : 0.0;
+    material = max(0.0, v.x + excess);
+  }
+  outColor = vec4(excess, material, shift.x, -shift.y);
+}`,dr=`
+uniform int uNodes;
+uniform mat4 uViewProj;
+// P223: uViewProj の逆(frame に 1 度、CPU で求める)。
+uniform mat4 uViewProjInv;
+uniform vec2 uViewport;
+// 毛の太さ(世界の太さ × 写しの倍率の分子。device px·clip.w。clip.w で割ると点の device px)と不透明。
+uniform vec2 uHairWidth;
+// P218(issue #424、計画 c26 の P5 のリスク): 帯の frame の毛の窓の深さ。帯の面と同じ写し(src/render/bandGl.ts の箱の VS)で置く。
+// uBandDepth = (0 = 丸(clip の深さのまま)・1 = 真上(線の番号の slot と高さ)・2 = 傾き(深さの範囲を写す), zMax, 深さの最大, 深さの最小)、
+// uBandSlot = 1 / (線の数 + 1)、uBandEye = 目の空間の z の行(view の 3 行目)。
+uniform vec4 uBandDepth;
+uniform float uBandSlot;
+uniform vec4 uBandEye;
+// P365(issue #701): 目(毛の FS と同じ uniform。幅の座標 u の符号を決める)。
+uniform vec4 uEye;
+// P428: (丸の糸の半径、tanβ)。帯では半径 0。
+uniform vec2 uHairSelfShadow;
+
+out vec3 vHairTangent;
+out vec3 vRootNormal;
+out vec3 vWorld;
+flat out vec3 vYarnAxisPoint;
+flat out vec3 vYarnAxis;
+// P223(issue #434): 頂点(画面で横へずらした帯の縁の点)の世界の高さ z。帯の縁の点を、中心線の点と同じ深さで世界へ戻した点の z。
+// 帯の三角形の上で世界の点は線形なので、画素ごとの補間は、その画素に写る帯の面の点の高さになる(真横では画面の Y と一対一)。
+out float vHeight;
+out float vQ;
+out float vAlpha;
+flat out int vHairFlat;
+out float vHairSmooth;
+// P365(issue #701): 毛の帯の幅の座標 u(頂点で ±1、芯 0。+ は断面の S = normalize(T × v⊥) の向きへ世界でずれた側。src/render/fuzz/sheen.ts)
+// と、その点の毛の画面の太さ(device px。1 px へ太らせる前の値)。
+out float vAcross;
+out float vWidthPx;
+
+// P261(issue #494): 1 毛 = 1 instance の strip(2N + 2 頂点、退化の頂点なし)。毛 = gl_InstanceID、毛の内の頂点 j = gl_VertexID → 節 j / 2・側 (j 偶数で −1、奇数で +1)。
+// 旧い 1 draw の路(fuzzVertex、毛ごとに 2N + 4)の頭と尾の退化の頂点を除いた並びと同じなので、strip の三角の組は変わらない。
+ivec3 hairInstanceVertex() {
+  int j = clamp(gl_VertexID, 0, 2 * uNodes + 1);
+  return ivec3(gl_InstanceID, j / 2, (j & 1) == 0 ? -1 : 1);
+}
+
+// P218: 帯の frame の毛の点 pos の窓の深さ(帯の箱の VS と同じ式)。真上は線 line の slot の内(高さは [0, zMax] に clamp。
+// slot の外へ出ない = 奥の線の毛が手前の帯を突き抜けない)、傾きは帯の深さの範囲の写し([0, 1] に clamp)。
+float hairBandDepth(vec3 pos, int line) {
+  if (uBandDepth.x < 1.5) {
+    float u = uBandDepth.y > 0.0 ? clamp(pos.z / uBandDepth.y, 0.0, 1.0) : 0.0;
+    return 1.0 - float(line + 1) * uBandSlot + uBandSlot * (0.5 - 0.45 * u);
+  }
+  float span = uBandDepth.z - uBandDepth.w;
+  float scale = span > 1e-9 && span <= 3.4e38 ? 0.98 / span : 0.0;
+  float mapped = scale == 0.0 ? 0.5 : 0.01 + (uBandDepth.z - (dot(uBandEye.xyz, pos) + uBandEye.w)) * scale;
+  return abs(mapped) <= 3.4e38 ? clamp(mapped, 0.0, 1.0) : 0.5;
+}
+
+// 毛 hair の節 node・側 side の頂点。along の退きは fallback(長さ 0 の毛だけ。そうした毛は画面に面積を持たない)。
+// line = 毛の線(帯の frame の深さだけが読む)。
+void hairEmit(int hair, int node, int side, vec3 root, vec3 lenDir, vec3 curlU, vec3 curlV, vec3 rootN, vec3 yarnAxis, vec3 fallback, float fade, int line) {
+  float q = float(node) / float(uNodes);
+  float h = 0.5 / float(uNodes);
+  vec3 pos = fuzzHairCurve(root, lenDir, curlU, curlV, q);
+  // 毛の向き: 隣の q(先の側。先では根元の側)との差。
+  float q2 = q + h <= 1.0 ? q + h : q - h;
+  vec3 other = fuzzHairCurve(root, lenDir, curlU, curlV, q2);
+  vec3 along = q + h <= 1.0 ? other - pos : pos - other;
+  vHairTangent = fuzzSafeDir(along, fallback);
+  vRootNormal = rootN;
+  vWorld = pos;
+  vYarnAxisPoint = root - uHairSelfShadow.x * normalize(rootN);
+  vYarnAxis = yarnAxis;
+  vQ = q;
+  // 画面の上で毛の向きに直交へ ±幅/2(device px)。
+  vec4 clip = uViewProj * vec4(pos, 1.0);
+  vec4 clipOther = uViewProj * vec4(other, 1.0);
+  vec2 sa = clip.xy / max(clip.w, 1e-6) * uViewport;
+  vec2 sb = clipOther.xy / max(clipOther.w, 1e-6) * uViewport;
+  vec2 d = q + h <= 1.0 ? sb - sa : sa - sb;
+  float dl = length(d);
+  vec2 dir = dl > 1e-6 ? d / dl : vec2(1.0, 0.0);
+  // P222: 画面の太さ = 世界の太さ × その点の写しの倍率(clip.w で割る。拡大・遠近で糸と一緒に太る)。
+  float widthPx = uHairWidth.x / max(clip.w, 1e-6) * mix(1.0, ${rr.toFixed(2)}, q);
+  float drawn = max(widthPx, 1.0);
+  clip.xy += vec2(-dir.y, dir.x) * float(side) * drawn / uViewport * clip.w;
+  gl_Position = clip;
+  if (uBandDepth.x > 0.5) gl_Position.z = (hairBandDepth(pos, line) * 2.0 - 1.0) * clip.w;
+  vec4 edge = uViewProjInv * clip;
+  vHeight = edge.z / edge.w;
+  // P365: 縁の u = ±1。この頂点(縁の点、世界)の中心からのずれを S ∝ T × V(目への向き)に当てた符号(画面の回り・射影の向きに依らない。
+  // 2 つの側の頂点はずれが逆向きなので、u は幅の上で −1 → +1 と補間される)。
+  vec3 toEye = uEye.w > 0.5 ? uEye.xyz - pos : uEye.xyz;
+  vAcross = dot(edge.xyz / edge.w - pos, cross(vHairTangent, toEye)) < 0.0 ? -1.0 : 1.0;
+  vWidthPx = widthPx;
+  vAlpha = uHairWidth.y * min(widthPx, 1.0) * fade;
+  vHairFlat = hair;
+  vHairSmooth = float(hair);
+}
+`,fr=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+precision highp isampler2D;
+`,pr=(e,t,n)=>`${fr}
+${qt}
+${ar(e,t,n)}
+${dr}
+
+void main() {
+  ivec3 hv = hairInstanceVertex();
+  vec3 root;
+  vec3 lenDir;
+  vec3 curlU;
+  vec3 curlV;
+  vec3 rootN;
+  vec3 tangent;
+  float fade;
+  hairValues(hv.x, root, lenDir, curlU, curlV, rootN, tangent, fade);
+  hairEmit(hv.x, hv.y, hv.z, root, lenDir, curlU, curlV, rootN, tangent, tangent, fade, hairValuesLine);
+}`,mr=`
+vec3 hairAxisBasis(vec3 N) {
+  vec3 ref = abs(N.z) < 0.9 ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0);
+  return normalize(cross(ref, N));
+}
+
+vec3 packHairAxis(vec3 N, vec3 T) {
+  // 0 に近い成分にも正規化数を使い、下位 bit が非正規化数として失われるのを防ぐ。
+  vec3 safeN = mix(N, vec3(1e-20), lessThan(abs(N), vec3(1e-20)));
+  uvec3 bits = (floatBitsToUint(safeN) + 64u) & 0xffffff80u;
+  vec3 n = normalize(uintBitsToFloat(bits));
+  vec3 U = hairAxisBasis(n);
+  float x = dot(T, U);
+  float y = dot(T, cross(n, U));
+  float angle = x == 0.0 ? sign(y) * (0.25 * FUZZ_TAU) : atan(y, x);
+  uint code = uint(round((angle / FUZZ_TAU + 0.5) * 2097151.0));
+  uvec3 chunks = (uvec3(code) >> uvec3(0u, 7u, 14u)) & 127u;
+  return uintBitsToFloat(bits | chunks);
+}
+
+vec3 unpackHairAxis(vec3 packedNormal, out vec3 rootN) {
+  uvec3 bits = floatBitsToUint(packedNormal);
+  rootN = normalize(uintBitsToFloat(bits & 0xffffff80u));
+  uvec3 chunks = bits & 127u;
+  uint code = chunks.x | (chunks.y << 7u) | (chunks.z << 14u);
+  float angle = (float(code) / 2097151.0 - 0.5) * FUZZ_TAU;
+  vec3 U = hairAxisBasis(rootN);
+  return cos(angle) * U + sin(angle) * cross(rootN, U);
+}
+`,hr=`${fr}
+uniform sampler2D uHairA;
+uniform sampler2D uHairB;
+uniform sampler2D uHairC;
+uniform sampler2D uHairD;
+
+${qt}
+${mr}
+${dr}
+
+void main() {
+  ivec3 hv = hairInstanceVertex();
+  ivec2 at = ivec2(hv.x & ${Zn}, hv.x >> ${Qn});
+  vec4 a = texelFetch(uHairA, at, 0);
+  vec4 b = texelFetch(uHairB, at, 0);
+  vec4 c = texelFetch(uHairC, at, 0);
+  vec4 d = texelFetch(uHairD, at, 0);
+  vec3 rootN = vec3(b.w, c.w, d.w);
+  vec3 yarnAxis = vec3(0.0);
+  if (uBandDepth.x < 0.5) yarnAxis = unpackHairAxis(vec3(b.w, c.w, d.w), rootN);
+  // P218: 帯の frame は A.w = 2·線 + 端数の薄め(前計算の FS が詰める。薄めは (0, 1])。丸の frame は薄めのまま。
+  int line = uBandDepth.x > 0.5 ? int(floor((a.w + 0.5) * 0.5)) : 0;
+  float fade = uBandDepth.x > 0.5 ? a.w - 2.0 * float(line) : a.w;
+  // along の退き(長さ 0 の毛だけ)は長さ·dir の向き → 根元の法線。
+  hairEmit(hv.x, hv.y, hv.z, a.xyz, b.xyz, c.xyz, d.xyz, rootN, yarnAxis, fuzzSafeDir(b.xyz, rootN), fade, line);
+}`,gr=`#version 300 es
+void main() {
+  vec2 p = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  gl_Position = vec4(p, 0.0, 1.0);
+}`,_r=(e,t,n)=>`${fr}
+uniform int uTotal;
+
+layout(location = 0) out vec4 outA;
+layout(location = 1) out vec4 outB;
+layout(location = 2) out vec4 outC;
+layout(location = 3) out vec4 outD;
+
+${qt}
+${mr}
+${ar(e,t,n)}
+
+void main() {
+  int hair = (int(gl_FragCoord.y) << ${Qn}) + int(gl_FragCoord.x);
+  if (hair >= uTotal) {
+    outA = vec4(0.0);
+    outB = vec4(0.0);
+    outC = vec4(0.0);
+    outD = vec4(0.0);
+    return;
+  }
+  vec3 root;
+  vec3 lenDir;
+  vec3 curlU;
+  vec3 curlV;
+  vec3 rootN;
+  vec3 tangent;
+  float fade;
+  hairValues(hair, root, lenDir, curlU, curlV, rootN, tangent, fade);
+  // P218: 帯の frame は毛の線も A.w に詰める(2·線 + 薄め。毛の VS が帯の深さの slot に使う)。
+  outA = vec4(root, uBandRoot.x > 0.5 ? 2.0 * float(hairValuesLine) + fade : fade);
+  vec3 packedNormal = uBandRoot.x > 0.5 ? rootN : packHairAxis(rootN, tangent);
+  outB = vec4(lenDir, packedNormal.x);
+  outC = vec4(curlU, packedNormal.y);
+  outD = vec4(curlV, packedNormal.z);
+}`,vr=`
+uniform int uNodes;
+uniform mat4 uViewProj;
+// 光の向きの比 L.xy / L.z と、光が布より上にあるか(0/1)。
+uniform vec3 uShadowShift;
+// (描き先の幅 px, 高さ px, 倍率 s, 余白 texel)。
+uniform vec4 uLayerMap;
+// P266: 格子の寄せ(texel、hairShadowLayer.ts の hairShadowLayerShift)。texel の座標 = device px / s + 余白 − 寄せ(格子を世界の錨に合わせる)。
+uniform vec2 uLayerShift;
+// (毛の半径(世界、根元), 不透明)。
+uniform vec2 uHairRadius;
+// 光の水平の向き(世界。法線の最後の退き)。
+uniform vec2 uLightDir;
+
+vec2 hairShadowPoint(vec3 p) {
+  return p.xy - uShadowShift.xy * p.z;
+}
+
+// 布の上の点 → 層の texel の座標(xy)と clip の w(z)。
+vec3 hairLayerTexel(vec2 s) {
+  vec4 c = uViewProj * vec4(s, 0.0, 1.0);
+  float w = c.w;
+  vec2 ndc = c.xy / (abs(w) > 1e-12 ? w : 1e-12);
+  return vec3((ndc * 0.5 + 0.5) * uLayerMap.xy / uLayerMap.z + uLayerMap.w - uLayerShift, w);
+}
+
+// 世界の xy の向き d を、布の点 s で層の texel の向きへ写す(長さ 0 なら 0)。
+vec2 hairLayerDir(vec2 s, vec2 d, vec2 at) {
+  float l = length(d);
+  if (!(l > 0.0)) return vec2(0.0);
+  vec2 g = hairLayerTexel(s + d / l * 1e-2).xy - at;
+  float gLen = length(g);
+  return gLen > 0.0 ? g / gLen : vec2(0.0);
+}
+
+float hairLayerHalfWidth(float q, vec2 sEnd, vec2 tEnd, vec2 nW, vec2 axis) {
+  float r = uHairRadius.x * mix(1.0, ${rr.toFixed(2)}, q);
+  vec2 off = hairLayerTexel(sEnd + r * nW).xy - tEnd;
+  return abs(off.x * axis.y - off.y * axis.x);
+}
+
+const int HAIR_LAYER_ARC = 8;
+
+float hairLayerRatio(vec3 root, vec3 lenDir, vec3 curlU, vec3 curlV) {
+  // 比 = 影の弧長(max(M, N_s) 区間)÷ 影の折れ線の長さ(N_s 区間)。N_s ≥ M は 1。
+  float ratio = 1.0;
+  if (uNodes < HAIR_LAYER_ARC) {
+    float arc = 0.0;
+    vec2 prev = hairShadowPoint(root);
+    for (int k = 1; k <= HAIR_LAYER_ARC; k++) {
+      vec2 next = hairShadowPoint(fuzzHairCurve(root, lenDir, curlU, curlV, float(k) / float(HAIR_LAYER_ARC)));
+      arc += length(next - prev);
+      prev = next;
+    }
+    float chord = 0.0;
+    prev = hairShadowPoint(root);
+    for (int k = 1; k <= uNodes; k++) {
+      vec2 next = hairShadowPoint(fuzzHairCurve(root, lenDir, curlU, curlV, float(k) / float(uNodes)));
+      chord += length(next - prev);
+      prev = next;
+    }
+    ratio = chord > 0.0 && arc > 0.0 ? arc / chord : 1.0;
+  }
+  return ratio;
+}
+`,yr=`
+  vec3 root;
+  vec3 lenDir;
+  vec3 curlU;
+  vec3 curlV;
+  vec3 rootN;
+  vec3 tangent;
+  float fade;
+  hairValues(hair, root, lenDir, curlU, curlV, rootN, tangent, fade);
+  float q0 = float(seg) / float(uNodes);
+  float q1 = float(seg + 1) / float(uNodes);
+  vec3 p0 = fuzzHairCurve(root, lenDir, curlU, curlV, q0);
+  vec3 p1 = fuzzHairCurve(root, lenDir, curlU, curlV, q1);
+  vec2 s0 = hairShadowPoint(p0);
+  vec2 s1 = hairShadowPoint(p1);
+  vec3 t0 = hairLayerTexel(s0);
+  vec3 t1 = hairLayerTexel(s1);
+  bool dead = uShadowShift.z < 0.5 || (p0.z < 0.0 && p1.z < 0.0) || !(t0.z > 1e-6) || !(t1.z > 1e-6);
+  vec2 d = t1.xy - t0.xy;
+  float len = length(d);
+  // 軸: 区間の差 → 毛の dir の影 → 光の水平の向きに直交する向き(弦 0 の区間は ∫ が 0 なので、向きは NaN を出さないためだけ)。
+  vec2 axis = len > 1e-6 ? d / len : hairLayerDir(s0, lenDir.xy - uShadowShift.xy * lenDir.z, t0.xy);
+  if (!(length(axis) > 0.5)) axis = hairLayerDir(s0, vec2(-uLightDir.y, uLightDir.x), t0.xy);
+  if (!(length(axis) > 0.5)) axis = vec2(1.0, 0.0);
+  if (!(len > 1e-6)) len = 0.0;
+  // 毛の半径を層へ写した、軸に直交する幅(世界の法線 nW の ±r を写した点の、軸からの距離)。
+  vec2 sw = s1 - s0;
+  float swl = length(sw);
+  vec2 nW = swl > 0.0 ? vec2(-sw.y, sw.x) / swl : vec2(-lenDir.y, lenDir.x);
+  if (!(length(nW) > 0.0)) nW = vec2(-uLightDir.y, uLightDir.x);
+  nW = length(nW) > 0.0 ? normalize(nW) : vec2(0.0, 1.0);
+`,br=`
+uniform vec2 uLayerSize;
+out float vAlong;
+out float vAcross;
+out float vHalf;
+out float vShadowZ;
+flat out float vLength;
+flat out vec2 vBox;
+flat out float vWeight;
+flat out float vRatio;
+`,xr=`
+  // P261(issue #494): 1 毛 = 1 instance(毛 = gl_InstanceID、毛の内の頂点 = gl_VertexID の 6·N_s)。区間ごとの四角は今のまま。
+  int hair = gl_InstanceID;
+  int rest = gl_VertexID;
+  int seg = rest / 6;
+  int corner = rest - seg * 6;
+  // 2 つの三角: (0,−)(1,−)(0,+) と (0,+)(1,−)(1,+)。
+  int end = corner == 1 || corner == 4 || corner == 5 ? 1 : 0;
+  float side = corner == 2 || corner == 3 || corner == 5 ? 1.0 : -1.0;
+`,Sr=`
+  vec2 n = vec2(-axis.y, axis.x);
+  float a = max(abs(axis.x), abs(axis.y));
+  float b = min(abs(axis.x), abs(axis.y));
+  float reach = 0.5 * (a + b) + 1e-3;
+  float along = end == 0 ? -reach : len + reach;
+  float across = side * (halfWidth + reach);
+  vec2 t = origin + along * axis + across * n;
+  gl_Position = dead ? vec4(-2.0, -2.0, 0.0, 1.0) : vec4(t / uLayerSize * 2.0 - 1.0, 0.0, 1.0);
+  vAlong = along;
+  vAcross = across;
+  vHalf = halfWidth;
+  vShadowZ = shadowZ;
+  vLength = len;
+  vBox = vec2(a, b);
+  vWeight = weight;
+`,Cr=(e,t,n)=>`${fr}
+${qt}
+${ar(e,t,n)}
+${vr}
+${br}
+
+void main() {
+${xr}
+${yr}
+  float q = end == 0 ? q0 : q1;
+  vec2 sEnd = end == 0 ? s0 : s1;
+  vec2 tEnd = end == 0 ? t0.xy : t1.xy;
+  float halfWidth = hairLayerHalfWidth(q, sEnd, tEnd, nW, axis);
+  vec2 origin = t0.xy;
+  float shadowZ = end == 0 ? p0.z : p1.z;
+  float weight = clamp(uHairRadius.y, 0.0, 1.0) * fade;
+${Sr}
+  vRatio = hairLayerRatio(root, lenDir, curlU, curlV);
+}`,wr=(e,t,n)=>`${fr}
+${qt}
+${ar(e,t,n)}
+${vr}
+
+uniform int uTotal;
+layout(location = 0) out vec4 outAxis;
+layout(location = 1) out vec4 outWidth;
+layout(location = 2) out vec4 outHeight;
+
+void main() {
+  int index = (int(gl_FragCoord.y) << ${Qn}) + int(gl_FragCoord.x);
+  int hair = index / uNodes;
+  if (hair >= uTotal) discard;
+  int seg = index - hair * uNodes;
+${yr}
+  float half0 = hairLayerHalfWidth(q0, s0, t0.xy, nW, axis);
+  float half1 = hairLayerHalfWidth(q1, s1, t1.xy, nW, axis);
+  // P321 の層が A.w から読んでいた薄め。帯では 2·線を足し引きするときの丸めも保つ。
+  float packedFade = uBandRoot.x > 0.5 ? 2.0 * float(hairValuesLine) + fade : fade;
+  float layerFade = packedFade - 2.0 * floor((packedFade + 0.5) * 0.5);
+  float weight = clamp(uHairRadius.y, 0.0, 1.0) * layerFade;
+  float ratio = seg == 0 ? hairLayerRatio(root, lenDir, curlU, curlV) : 1.0;
+  outAxis = vec4(t0.xy, axis);
+  outWidth = vec4(len, half0, half1, weight);
+  outHeight = vec4(p0.z, p1.z, ratio, dead ? 1.0 : 0.0);
+}`,Tr=`${fr}
+${qt}
+${br}
+uniform int uNodes;
+uniform sampler2D uSegmentAxis;
+uniform sampler2D uSegmentWidth;
+uniform sampler2D uSegmentHeight;
+
+ivec2 hairSegmentTexel(int index) {
+  return ivec2(index & ${Zn}, index >> ${Qn});
+}
+
+void main() {
+${xr}
+  int first = hair * uNodes;
+  ivec2 at = hairSegmentTexel(first + seg);
+  vec4 axisData = texelFetch(uSegmentAxis, at, 0);
+  vec4 widthData = texelFetch(uSegmentWidth, at, 0);
+  vec4 heightData = texelFetch(uSegmentHeight, at, 0);
+  vec2 origin = axisData.xy;
+  vec2 axis = axisData.zw;
+  float len = widthData.x;
+  float halfWidth = end == 0 ? widthData.y : widthData.z;
+  float weight = widthData.w;
+  float shadowZ = end == 0 ? heightData.x : heightData.y;
+  bool dead = heightData.w > 0.5;
+${Sr}
+  vRatio = seg == 0 ? heightData.z : texelFetch(uSegmentHeight, hairSegmentTexel(first), 0).z;
+}`,Er=`#version 300 es
+precision highp float;
+
+uniform vec2 uBand;
+uniform float uTauInv;
+
+in float vAlong;
+in float vAcross;
+in float vHalf;
+in float vShadowZ;
+flat in float vLength;
+flat in vec2 vBox;
+flat in float vWeight;
+flat in float vRatio;
+out vec4 outColor;
+
+${Ze}
+
+vec4 hairShadowBandWeights(float z, vec2 band) {
+  if (!(z >= 0.0)) return vec4(0.0);
+  vec4 weights = vec4(1.0, 0.0, 0.0, 0.0);
+  float z0 = band.x;
+  if (!(z0 > 0.0 && band.y > 0.0) || z <= z0) return weights;
+  float rho = exp(band.y);
+  if (rho <= 1.0) return weights;
+  float z1 = z0 * rho;
+  float z2 = z1 * rho;
+  vec4 knots = vec4(z0, z1, z2, z2 * rho);
+  const int lastBand = 3;
+  weights = vec4(0.0);
+  if (z >= knots[lastBand]) {
+    weights[lastBand] = 1.0;
+    return weights;
+  }
+  int k = z < z1 ? 0 : (z < z2 ? 1 : 2);
+  float lo = knots[k];
+  float hi = knots[k + 1];
+  // (z² − lo²)/(hi² − lo²) を因数分解し、和の項を hi で割る。
+  float f = clamp(((z - lo) / (hi - lo)) * ((z / hi + lo / hi) / (1.0 + lo / hi)), 0.0, 1.0);
+  weights[k] = 1.0 - f;
+  weights[k + 1] = f;
+  return weights;
+}
+
+
+void main() {
+  float across = pixelBelow(vHalf - vAcross, vBox.x, vBox.y) - pixelBelow(-vHalf - vAcross, vBox.x, vBox.y);
+  float along = pixelBelow(vLength - vAlong, vBox.x, vBox.y) - pixelBelow(-vAlong, vBox.x, vBox.y);
+  float c = vShadowZ >= 0.0 ? max(across, 0.0) * max(along, 0.0) * vWeight : 0.0;
+  float tau = c > 0.0 ? -log(1.0 - min(c, ${.999999.toFixed(7)})) * vRatio : 0.0;
+  outColor = hairShadowBandWeights(vShadowZ, uBand) * (tau * uTauInv);
+}`,Dr=(e,t)=>`#version 300 es
+precision highp float;
+precision highp int;
+
+uniform vec3 uLight;
+uniform vec3 uColor;
+uniform vec2 uHairSelfShadow;
+// (ambient, diffuse)。
+uniform vec2 uShading;
+// (根元の暗さ, 継ぎ目の口 0/1)。
+uniform vec2 uHairLook;
+uniform vec4 uEye;
+// P344(issue #669): 毛の透過(pass, 形, 厚み, 色の濃さ tint)。pass 0 = 通常の over で合成(link の後の値)、
+// 1 = 掛け(dst × 透過)、2 = 足し(反射 + 散った光り)。形 0 = 丸・1 = 帯。厚み = 毛の太さ(毛の径 / 糸の太さ)。
+// P350(issue #677): 3 = 層(MRT)へ 1 回で書く(層 0 = 掛けの項(rgb 透過・a 1 − 被覆)、層 1・2 = 足しの項)。
+uniform vec4 uTransmitPass;
+// P344: 毛の透過の光学(屈折率 η, 縁の冪, 霞 h, 0)。霞は帯の散乱の型だけ(ほかは 0)。
+uniform vec4 uTransmitOptics;
+
+in vec3 vHairTangent;
+in vec3 vRootNormal;
+in vec3 vWorld;
+flat in vec3 vYarnAxisPoint;
+flat in vec3 vYarnAxis;
+in float vHeight;
+in float vQ;
+in float vAlpha;
+flat in int vHairFlat;
+in float vHairSmooth;
+in float vAcross;
+in float vWidthPx;
+layout(location = 0) out vec4 outColor;
+${t?`layout(location = 1) out vec4 outEmission;`:`// P350: 層 1・2(足しの項。層 2 の a は被覆)。層の framebuffer へ描くときだけ読まれる(既定の framebuffer の描きでは捨てられる)。
+layout(location = 1) out vec4 outAdd;
+layout(location = 2) out vec4 outSat;`}
+
+${mt(e)}
+${Fn}
+void main() {
+  ${t?`outEmission = vec4(0.0);`:`outAdd = vec4(0.0);
+  outSat = vec4(0.0);`}
+  if (uHairLook.y > 0.5) {
+    bool seam = abs(vHairSmooth - float(vHairFlat)) > 0.25;
+    outColor = seam ? vec4(1.0, 0.0, 0.0, 1.0) : vec4(0.0, 1.0, 0.0, 1.0);
+    return;
+  }
+  // P223(issue #434): 布の面(世界の z = 0)より下の毛は描かない(毛の pass は深さを書かない混ぜなので、discard で重くならない)。
+  // 高さは帯の縁を含む、その画素に写る帯の面の点の高さ(vHeight。中心線の高さ vWorld.z では、帯の縁が布の線の下へはみ出す)。
+  if (vHeight < 0.0) discard;
+  vec3 T = normalize(vHairTangent);
+  vec3 L = normalize(uLight);
+  vec3 toEye = uEye.w > 0.5 ? uEye.xyz - vWorld : uEye.xyz;
+  float el = length(toEye);
+  vec3 V = el > 1e-9 ? toEye / el : vec3(0.0, 0.0, 1.0);
+  float a = clamp(vAlpha, 0.0, 1.0);
+  // P365(issue #701): 幅の座標 u と毛の画面の太さ(照り・陰りを、帯の幅の上で円柱のように回る法線で読む。細い毛は断面の平均へ)。
+  vec2 across = vec2(clamp(vAcross, -1.0, 1.0), vWidthPx);
+${t?``:`  // P344(issue #669): 毛は胴と同じ透過の式(素材のモジュールに検証用の TS 実装がある)。地の色 × 陰りは塗らない。
+  //   dst′ = dst·transmit + add、transmit = 1 − a(1 − Tb)、add = a·(照り + 散った光り G)。掛け(pass 1)と足し(pass 2)を別の draw にする。
+  if (uTransmitPass.x > 0.5) {
+    // P350: 掛けの項(pass 1・3)と足しの項(pass 2・3)。
+    bool wantMul = uTransmitPass.x < 1.5 || uTransmitPass.x > 2.5;
+    bool wantAdd = uTransmitPass.x > 1.5;
+    // 透過の視線の角は芯の法線(V を毛の向きに直交へ射影した向き)で取る: |N_芯·V| = |V − (V·T)T|(厚みを芯で取るのと同じ読み)。
+    float facing = clamp(length(V - dot(V, T) * T), 0.0, 1.0);
+    float eta = max(uTransmitOptics.x, 1e-3);
+    float f0 = (eta - 1.0) * (eta - 1.0) / ((eta + 1.0) * (eta + 1.0));
+    float fresnel = clamp(f0 + (1.0 - f0) * pow(max(1.0 - facing, 0.0), max(uTransmitOptics.y, 1e-3)), 0.0, 1.0);
+    vec3 C = clamp(uColor, vec3(1e-3), vec3(1.0));
+    float thick = max(uTransmitPass.z, 0.0);
+    float tint = uTransmitPass.w;
+    float h = clamp(uTransmitOptics.z, 0.0, 3.0e38);
+    // P348: 透過 Tb は掛けの pass だけが読む(足しの pass では求めない)。
+    vec3 Tb = vec3(1.0);
+    vec3 glow = vec3(0.0);
+    if (uTransmitPass.y > 0.5) {
+      // 帯の胴の式: 光路 p = 厚み / cosθt、Tb = clamp(C^(tint·p)·(1 − F))·e^{−h·p}(散乱の型の消散)。
+      float cosT = sqrt(clamp(1.0 - (1.0 - facing * facing) / (eta * eta), 0.0, 1.0));
+      float p = thick / max(cosT, 1e-3);
+      float through = h > 0.0 ? exp(-h * p) : 1.0;
+      if (wantMul) Tb = clamp(clamp(pow(C, vec3(tint * p)) * (1.0 - fresnel), 0.0, 1.0) * through, 0.0, 1.0);
+      // P348(issue #674): 散った光り G は足しの pass だけが読む(掛けの pass では法線も G も求めない)。
+      if (h > 0.0 && wantAdd) {
+        vec3 N = hairNormal(T, L, V);
+        if (dot(N, N) < 0.5) N = V;
+        vec3 absorb = max(tint, 0.0) * -log(C);
+        vec3 omega = 1.0 / (1.0 + absorb / h);
+        float nl = dot(N, L);
+        float E = uShading.x + uShading.y * (max(0.0, nl) + max(0.0, -nl) * exp(-h / max(abs(nl), 1e-3)));
+        glow = clamp(C * omega * E * (1.0 - 0.5 * through) * (1.0 - fresnel), 0.0, 1.0) * (1.0 - through);
+      }
+    } else {
+      // 丸の胴の式(芯の厚み): Tb = clamp(C^(tint·厚み)·(1 − F))。霞は読まない。
+      // P365(issue #701): 厚みは幅の座標 u の弦 √(1 − u²) で読まず、芯のまま(弦で読むと太い毛の縁が薄く、毛の画素の透過の平均が
+      // 上がり、P344 の「太い毛ほど濃い」(tests/e2e/p22/p344)が崩れる)。
+      if (wantMul) Tb = clamp(pow(C, vec3(tint * thick)) * (1.0 - fresnel), 0.0, 1.0);
+    }
+    vec4 mulOut = vec4(1.0 - a * (1.0 - Tb), a * (1.0 - (Tb.r + Tb.g + Tb.b) / 3.0));
+    vec4 addOut = vec4(0.0);
+    if (wantAdd) {
+      // P348(issue #674): 照りは足しの pass だけが読む(掛けの pass では求めない)。
+      vec4 sheen = hairSheen(T, L, V, uColor, uShading, across);
+      vec3 add = a * (max(sheen.rgb, vec3(0.0)) + glow);
+      addOut = vec4(add, max(add.r, max(add.g, add.b)));
+    }
+    if (uTransmitPass.x > 2.5) {
+      // P350: 層 0 の alpha は 1 − 被覆(掛けで溜めて Π(1 − a_i))。合わせで dst.a′ = 1 − (1 − dst.a)·Π(1 − a_i)(over の積み重ねと同じ)。
+      outColor = vec4(mulOut.rgb, 1.0 - mulOut.a);
+      outAdd = addOut;
+      outSat = vec4(addOut.rgb, 1.0);
+    } else {
+      outColor = uTransmitPass.x < 1.5 ? mulOut : addOut;
+    }
+    return;
+  }
+`}  float rootShade = uShading.x + uShading.y * max(0.0, dot(normalize(vRootNormal), L));
+  // P341(issue #659): 先の陰りは糸の標準の式を毛の法線で(hairShade。P341 の前は Kajiya–Kay の拡散 ambient + diffuse·sinL)。
+  float tipShade = hairShade(T, L, V, uShading, across);
+  float shade = mix(rootShade, tipShade, smoothstep(0.0, 1.0, vQ));
+  float occ = hairSelfOcclusion(vWorld, vYarnAxisPoint, vYarnAxis, uHairSelfShadow.x, L, uHairSelfShadow.y);
+  shade = hairShadowedShade(shade, uShading.x, occ);
+  shade *= 1.0 - clamp(uHairLook.x, 0.0, 1.0) * (1.0 - vQ);
+  // P341: 素材の照り(rgb = 足す項、a = 地の色の倍率。標準は (0, 0, 0, 1))。
+  vec4 sheen = hairSheen(T, L, V, uColor, uShading, across);
+  vec3 color = clamp(uColor * shade * sheen.a + sheen.rgb, 0.0, 1.0);
+  outColor = vec4(color * a, a);${t?`
+  outEmission = outColor;`:``}
+}`,Or=`#version 300 es
+void main() {
+  vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
+  gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
+}`,kr=`#version 300 es
+precision highp float;
+uniform highp sampler2D uLayerMul;
+uniform highp sampler2D uLayerAdd;
+uniform highp sampler2D uLayerSat;
+out vec4 outColor;
+void main() {
+  ivec2 at = ivec2(gl_FragCoord.xy);
+  vec4 b = texelFetch(uLayerSat, at, 0);
+  if (b.a <= 0.0) discard;
+  vec4 w = texelFetch(uLayerMul, at, 0);
+  vec4 a = texelFetch(uLayerAdd, at, 0);
+  outColor = vec4(min(w.rgb + a.rgb, b.rgb), min(1.0 - w.a + a.a, 1.0));
+}`,Ar=`#version 300 es
+precision highp float;
+uniform highp sampler2D uLayerDepth;
+uniform highp sampler2D uLayerDst;
+layout(location = 0) out vec4 outMul;
+layout(location = 1) out vec4 outAdd;
+layout(location = 2) out vec4 outSat;
+void main() {
+  ivec2 at = ivec2(gl_FragCoord.xy);
+  gl_FragDepth = texelFetch(uLayerDepth, at, 0).r;
+  vec4 dst = texelFetch(uLayerDst, at, 0);
+  outMul = vec4(dst.rgb, 1.0 - dst.a);
+  outAdd = vec4(0.0);
+  outSat = vec4(dst.rgb, 0.0);
+}`,jr=new WeakMap,Mr=e=>e.sheen?.material??`standard`,Nr=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function Pr(e,t,n,r){let i=it(e,t,n);return i?e.getShaderParameter(i,e.COMPILE_STATUS)?i:(Ee(e,i,r),Pe(e,i),null):null}var Fr=[`uLight`,`uColor`,`uShading`,`uHairLook`,`uEye`,`uTransmitPass`,`uTransmitOptics`,`uHairSelfShadow`],Ir=[`uNodes`,`uViewProj`,`uViewProjInv`,`uViewport`,`uHairWidth`,`uBandDepth`,`uBandSlot`,`uBandEye`],Lr=[`uEntries`,`uShape`,`uThreadWidth`,`uRadius`,`uFlowOn`,`uHoleWindow`,`uTuck`,`uTuckClipW`,`uTuckRadius`,`uBandRoot`],Rr=[`uGeometryLines`,`uGeometryLineStride`,`uSewnPitch`],zr=e=>e?[...Lr,...Rr]:Lr,Br=[`uCount`,`uFlowMode`,`uReach`,`uCut`,`uRatio`,`uUnit`,`uOne`,`uEUniform`,`uE`],Vr=[],Hr=[`uNodes`,`uViewProj`,`uShadowShift`,`uLayerMap`,`uLayerShift`,`uLayerSize`,`uHairRadius`,`uLightDir`,`uBand`,`uTauInv`],Ur=ut.hairPrecompute[0],Wr=ut.hairPrecompute.length,Gr=ut.hairPrecompute[0],Kr=ut.hairPrecompute[1],qr=ut.hairPrecompute[2],Jr=17,Yr=1<<30;function Xr(e,t,n,r){let i=new Map,a=new Map,o=new Map,s=new Map,c=new Map,l=new Map,u=new Map,d,f=[],p=!1,m={tex:null,rows:0},h={tex:null,rows:0},g=null,_=null,v=0,y=new Int32Array,b=new Float32Array,x=null,S=Jt(e),C=Jt(e),w=[],T=0,E=()=>ut.hairPrecompute.map(t=>X(e,t)),D=()=>X(e,Yn),O=()=>X(e,Xn),k=(t,n,r)=>{let i={};for(let r of n)i[r]=e.getUniformLocation(t,r);e.useProgram(t);for(let[n,i]of r)e.uniform1i(e.getUniformLocation(t,n),i);return{program:t,u:i}},A=(t,n,r,i,a)=>{let o=Pr(e,e.VERTEX_SHADER,n,t),s=o?Pr(e,e.FRAGMENT_SHADER,r,t):null,c=o&&s?e.createProgram():null;if(c&&o&&s){if(e.attachShader(c,o),e.attachShader(c,s),e.linkProgram(c),e.getProgramParameter(c,e.LINK_STATUS))return k(c,i,a);Je(e,c,t)}return o&&Pe(e,o),s&&Pe(e,s),c&&e.deleteProgram(c),null},j=(t,n,r,i,a)=>{let o=rt(e,{start:()=>Y(e,n,r,t=>e.linkProgram(t),t),adopt:e=>k(e,i,a),sync:()=>A(t,n,r,i,a)});return f.push(o),o},M=[[`uPoints`,0],[`uHairTable`,Yn],[`uHairLines`,Xn],[`uFlowIn`,Gr],[`uFlowLine`,Kr],[`uFlowMat`,qr]],N=(t,n)=>(!t||t.sheen||(t.sheen=new Map(ht(n).map(n=>[n,e.getUniformLocation(t.program,n)]))),t),P=(e,t=!1,a=!1)=>{let s=t?o:i,c=a?`sew/${e}`:e,l=s.get(c);return l||(l=j(`hair/vertex/${c}${t?`/emission`:``}`,pr(n,r,a),Dr(e,t),[...zr(a),...Ir,...Fr],M),s.set(c,l)),N(l.poll(),e)},F=(e,t=!1)=>{let n=t?s:a,r=n.get(e);return r||(r=j(`hair/pre/${e}${t?`/emission`:``}`,hr,Dr(e,t),[...Ir,...Fr],I()),n.set(e,r)),N(r.poll(),e)},I=()=>[`uHairA`,`uHairB`,`uHairC`,`uHairD`].map((e,t)=>[e,Ur+t]),L=e=>{let t=l.get(e);return t||(t=j(`hair/layer`,Cr(n,r,e),Er,[...zr(e),...Hr],M),l.set(e,t)),t.poll()},R=()=>(d??=j(`hair/layerPre`,Tr,Er,Hr,[[`uSegmentAxis`,Ur],[`uSegmentWidth`,Ur+1],[`uSegmentHeight`,Ur+2]]),d.poll()),z=e=>{let t=u.get(e);return t||(t=j(`hair/segmentFill`,gr,wr(n,r,e),[...zr(e),...Hr,`uTotal`],M),u.set(e,t)),t.poll()},ee=(e=!1)=>{let t=c.get(e);return t||(t=j(`hair/fill`,gr,_r(n,r,e),[...zr(e),`uTotal`],M),c.set(e,t)),t.poll()},te=(e,t)=>{let n=F(e,t);return t&&n===null?F(e):n},ne=(e,t,n)=>{let r=P(e,t,n);return t&&r===null?P(e,!1,n):r},B=e=>(e.path??`precompute`)===`precompute`&&!p,V=null,H=!1,U=!1,re=null,ie=!1,ae=!1,W=()=>{ie||(ie=!0,re=e.getExtension(`OES_draw_buffers_indexed`),re||de())},oe,se,G=Jt(e),ce=ut.hairPrecompute,le=()=>[e.COLOR_ATTACHMENT0,e.COLOR_ATTACHMENT1,e.COLOR_ATTACHMENT2],ue=()=>(oe??=j(`hair/compose`,Or,kr,Vr,[[`uLayerMul`,ce[0]],[`uLayerAdd`,ce[1]],[`uLayerSat`,ce[2]]]),oe.poll()),K=()=>(se??=j(`hair/init`,Or,Ar,[],[[`uLayerDepth`,ce[0]],[`uLayerDst`,ce[1]]]),se.poll()),de=()=>{if(H=!0,V){for(let t of new Set([V.draw,V.resolve,V.screenCopy]))e.deleteFramebuffer(t);for(let t of[...V.targets,V.depthTex,V.dstTex])e.deleteTexture(t);for(let t of V.buffers)e.deleteRenderbuffer(t);V=null}},fe=()=>e.getContextAttributes()?.stencil!==!1,pe=()=>e.getContextAttributes()?.alpha!==!1,me=(t,n,r,i,a,o)=>{e.bindTexture(e.TEXTURE_2D,t),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,i,n,r,0,a,o,null)},he=(t,n,r)=>{e.activeTexture(X(e,ce[0]));for(let i of t.targets)me(i,n,r,e.RGBA8,e.RGBA,e.UNSIGNED_BYTE);pe()?me(t.dstTex,n,r,e.RGBA8,e.RGBA,e.UNSIGNED_BYTE):me(t.dstTex,n,r,e.RGB8,e.RGB,e.UNSIGNED_BYTE),fe()?me(t.depthTex,n,r,e.DEPTH24_STENCIL8,e.DEPTH_STENCIL,e.UNSIGNED_INT_24_8):me(t.depthTex,n,r,e.DEPTH_COMPONENT24,e.DEPTH_COMPONENT,e.UNSIGNED_INT),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0);let[i,...a]=t.buffers;e.bindRenderbuffer(e.RENDERBUFFER,i),t.samples>0?e.renderbufferStorageMultisample(e.RENDERBUFFER,t.samples,e.DEPTH_COMPONENT24,n,r):e.renderbufferStorage(e.RENDERBUFFER,e.DEPTH_COMPONENT24,n,r);for(let i of a)e.bindRenderbuffer(e.RENDERBUFFER,i),e.renderbufferStorageMultisample(e.RENDERBUFFER,t.samples,e.RGBA8,n,r);e.bindRenderbuffer(e.RENDERBUFFER,null),t.width=n,t.height=r},ge=()=>{e.bindFramebuffer(e.FRAMEBUFFER,null);let t=Number(e.getParameter(e.SAMPLES))||0;if(t<=0)return 0;let n=e.getInternalformatParameter(e.RENDERBUFFER,e.RGBA8,e.SAMPLES);return Math.max(0,n?Math.min(t,n[0]??0):t)},q=()=>{if(H)return null;if(W(),!re)return de(),null;let t=ue(),n=K();if(t===null||n===null)return de(),null;if(t===void 0||n===void 0)return null;let r=e.drawingBufferWidth,i=e.drawingBufferHeight,a;if(V)a=G.status(),a&&(V.width!==r||V.height!==i)&&he(V,r,i);else{let t=ge(),n=e.createFramebuffer(),o=t>0?e.createFramebuffer():n,s=e.createFramebuffer(),c=Array.from({length:3},()=>e.createTexture()),l=e.createTexture(),u=e.createTexture(),d=Array.from({length:t>0?4:1},()=>e.createRenderbuffer());if(!n||!o||!s||!l||!u||c.some(e=>!e)||d.some(e=>!e))return H=!0,null;let f={draw:n,resolve:o,screenCopy:s,targets:c,depthTex:l,dstTex:u,buffers:d,samples:t,width:0,height:0};V=f,he(f,r,i);let p=le();if(e.bindFramebuffer(e.FRAMEBUFFER,s),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,u,0),e.framebufferTexture2D(e.FRAMEBUFFER,fe()?e.DEPTH_STENCIL_ATTACHMENT:e.DEPTH_ATTACHMENT,e.TEXTURE_2D,l,0),t>0){e.bindFramebuffer(e.FRAMEBUFFER,o);for(let[t,n]of f.targets.entries())e.framebufferTexture2D(e.FRAMEBUFFER,p[t],e.TEXTURE_2D,n,0)}e.bindFramebuffer(e.FRAMEBUFFER,n),e.drawBuffers(p);for(let n=0;n<3;n+=1)t>0?e.framebufferRenderbuffer(e.FRAMEBUFFER,p[n],e.RENDERBUFFER,f.buffers[1+n]):e.framebufferTexture2D(e.FRAMEBUFFER,p[n],e.TEXTURE_2D,f.targets[n],0);e.framebufferRenderbuffer(e.FRAMEBUFFER,e.DEPTH_ATTACHMENT,e.RENDERBUFFER,f.buffers[0]),a=G.made(n),e.bindFramebuffer(e.FRAMEBUFFER,null)}return a===!1?(de(),null):a?V:null},_e=t=>{let n=K();if(!n)return!1;let r=t.width,i=t.height;if(e.bindFramebuffer(e.FRAMEBUFFER,null),e.bindFramebuffer(e.DRAW_FRAMEBUFFER,t.screenCopy),!U)for(let t=0;t<16&&e.getError()!==0;t+=1);return e.blitFramebuffer(0,0,r,i,0,0,r,i,e.COLOR_BUFFER_BIT|e.DEPTH_BUFFER_BIT,e.NEAREST),!U&&(U=!0,e.getError()!==0)?(e.bindFramebuffer(e.FRAMEBUFFER,null),!1):(e.bindFramebuffer(e.FRAMEBUFFER,t.draw),e.useProgram(n.program),e.activeTexture(X(e,ce[0])),e.bindTexture(e.TEXTURE_2D,t.depthTex),e.activeTexture(X(e,ce[1])),e.bindTexture(e.TEXTURE_2D,t.dstTex),e.activeTexture(e.TEXTURE0),e.bindVertexArray(null),e.disable(e.BLEND),e.colorMask(!0,!0,!0,!0),e.enable(e.DEPTH_TEST),e.depthFunc(e.ALWAYS),e.depthMask(!0),e.drawArrays(e.TRIANGLES,0,3),e.depthFunc(e.LESS),e.disable(e.DEPTH_TEST),ve(),e.bindFramebuffer(e.FRAMEBUFFER,null),!0)},ve=()=>{for(let t of ce)e.activeTexture(X(e,t)),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)},ye=t=>{if(t.samples<=0)return;let n=le();e.bindFramebuffer(e.READ_FRAMEBUFFER,t.draw),e.bindFramebuffer(e.DRAW_FRAMEBUFFER,t.resolve);for(let r=0;r<3;r+=1)e.readBuffer(n[r]),e.drawBuffers(n.map((t,n)=>n===r?t:e.NONE)),e.blitFramebuffer(0,0,t.width,t.height,0,0,t.width,t.height,e.COLOR_BUFFER_BIT,e.NEAREST);e.bindFramebuffer(e.FRAMEBUFFER,null)},be=t=>{let n=ue();if(n){e.useProgram(n.program);for(let[n,r]of t.targets.entries())e.activeTexture(X(e,ce[n])),e.bindTexture(e.TEXTURE_2D,r);e.activeTexture(e.TEXTURE0),e.disable(e.BLEND),e.drawArrays(e.TRIANGLES,0,3),ve()}},xe=t=>{if(x&&t<=T)return S.status();if(!e.getExtension(`EXT_color_buffer_float`))return!1;for(let t of w)e.deleteTexture(t);w=[],T=t,e.activeTexture(E()[0]);for(let n=0;n<Wr;n+=1){let n=e.createTexture();if(!n)break;w.push(n),e.bindTexture(e.TEXTURE_2D,n),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,Z,t,0,e.RGBA,e.FLOAT,null)}if(e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),w.length<Wr||(x??=e.createFramebuffer(),!x))return!1;e.bindFramebuffer(e.FRAMEBUFFER,x);let n=[e.COLOR_ATTACHMENT0,e.COLOR_ATTACHMENT1,e.COLOR_ATTACHMENT2,e.COLOR_ATTACHMENT3];for(let t=0;t<Wr;t+=1)e.framebufferTexture2D(e.FRAMEBUFFER,n[t],e.TEXTURE_2D,w[t],0);e.drawBuffers(n);let r=S.made(x);return e.bindFramebuffer(e.FRAMEBUFFER,null),r},Se=()=>{p=!0;for(let t of w)e.deleteTexture(t);w=[],T=0,x&&e.deleteFramebuffer(x),x=null},Ce=(t,n,r,i)=>{let a=Math.ceil(i/tr),o=r+a,s=Math.max(1,Math.ceil(o/Z));e.activeTexture(D()),y.length<Z*s*4&&(y=new Int32Array(Z*s*4)),!t.tex||s>t.rows?(t.tex&&e.deleteTexture(t.tex),t.tex=e.createTexture(),t.rows=s,e.bindTexture(e.TEXTURE_2D,t.tex),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32I,Z,s,0,e.RGBA_INTEGER,e.INT,null)):e.bindTexture(e.TEXTURE_2D,t.tex),y.fill(0,0,Z*s*4),y.set(n.subarray(0,r*4));let c=0,l=e=>{for(;c+1<r&&n[(c+1)*4]<=e;)c+=1;return c};for(let e=0;e<a;e+=1){let t=(r+e)*4;y[t]=l(e*tr),y[t+1]=l(Math.min((e+1)*tr,i)-1)}e.texSubImage2D(e.TEXTURE_2D,0,0,0,Z,s,e.RGBA_INTEGER,e.INT,y.subarray(0,Z*s*4))},we=t=>{let n=Math.max(1,Math.ceil(t/Z));e.activeTexture(O()),!_||n>v?(_&&e.deleteTexture(_),_=e.createTexture(),v=n,e.bindTexture(e.TEXTURE_2D,_),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,Z,n,0,e.RGBA,e.FLOAT,null)):e.bindTexture(e.TEXTURE_2D,_),e.texSubImage2D(e.TEXTURE_2D,0,0,0,Z,n,e.RGBA,e.FLOAT,b.subarray(0,Z*n*4))},Te=(t,n,r,i,a)=>{let o=i.threadWidth;if(t.uGeometryLineStride!=null){let n=i.geometryLineStride??0;e.uniform1i(t.uGeometryLines??null,n>0?ct.lines:ct.points),e.uniform1i(t.uGeometryLineStride,n)}e.uniform1i(t.uEntries??null,Math.max(1,n)),e.uniform3f(t.uShape??null,r.length,r.curl,r.lean),e.uniform1f(t.uThreadWidth??null,o),t.uSewnPitch!=null&&e.uniform1f(t.uSewnPitch,o/r.amount),e.uniform1f(t.uRadius??null,o/2),e.uniform1i(t.uFlowOn??null,+!!a.on),e.uniform1f(t.uHoleWindow??null,a.on?a.window:0);let s=i.tuck,c=s&&typeof s.ratio==`number`&&Number.isFinite(s.ratio)&&s.ratio>0?s.ratio:0;if(e.uniform1f(t.uTuck??null,c),c>0&&s){let n=i.viewProj;e.uniform4f(t.uTuckClipW??null,n[3],n[7],n[11],n[15]),e.uniform3f(t.uTuckRadius??null,Nr(i.pixelScale,i.transform),Nr(s.widen,0),Nr(s.minRadius,0))}let l=i.band;e.uniform3f(t.uBandRoot??null,+!!l,l?Nr(l.halfWidth,0):0,l?Nr(l.thickness,0):0)},Ee={on:!1,window:0},De=!1,Oe,ke,Ae=null,je=null,J=null,Me=null,Ne=0,Fe=0,Ie=0,Le=null,Re=new Float32Array,ze=new Float32Array,Be=null,Ve=new Float32Array,He=null,Ue=null,We=0,Ge=null,Ke=(t,n,r,i,a)=>{e.activeTexture(X(e,t));let o=n,s=r;return!o||a>s?(o&&e.deleteTexture(o),o=e.createTexture(),s=a,e.bindTexture(e.TEXTURE_2D,o),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,Z,a,0,e.RGBA,e.FLOAT,null)):e.bindTexture(e.TEXTURE_2D,o),i&&e.texSubImage2D(e.TEXTURE_2D,0,0,0,Z,a,e.RGBA,e.FLOAT,i.subarray(0,Z*a*4)),e.bindTexture(e.TEXTURE_2D,null),[o,s]},qe=(e,t)=>{if(!e||t<=0||e.stretches.length!==t||e.l0.length!==t)return!1;let n=e.order.length;if(n<=0||e.starts.length<2)return!1;for(let r=0;r<n;r+=1){let n=e.order[r];if(!Number.isInteger(n)||n<0||n>=t)return!1}for(let t=0;t<e.starts.length;t+=1){let r=e.starts[t];if(!Number.isInteger(r)||r<0||r>n||t>0&&r<e.starts[t-1])return!1}return!0},Ye=(t,n)=>{let r=Be;if(r!==null&&r.n===n&&mt(r.l0,t.l0,n)&&mt(r.order,t.order,t.order.length)&&mt(r.starts,t.starts,t.starts.length))return!1;let i=t.order.length,a=Float64Array.from(t.l0),o=Int32Array.from(t.order),s=Int32Array.from(t.starts);Be={n,l0:a,order:o,starts:s};let c=Math.max(1,Math.ceil(2*i/Z));Re.length<Z*c*4&&(Re=new Float32Array(Z*c*4)),Re.fill(0);let l=Math.max(1,Math.ceil(n/Z));ze.length<Z*l*4&&(ze=new Float32Array(Z*l*4)),ze.fill(0);for(let e=0;e<n;e+=1)ze[e*4]=-1,ze[e*4+3]=a[e];for(let e=0;e<i;e+=1){let t=e*8;Re[t]=a[o[e]],Re[t+2]=o[e],Re[t+5]=e,Re[t+6]=e+1}for(let e=0;e+1<s.length;e+=1){let t=s[e],n=s[e+1],r=t;for(;r<n&&!(a[o[r]]>0);)r+=1;let i=n-1;for(;i>=r&&!(a[o[i]]>0);)--i;let c=0;for(let e=t;e<n;e+=1){let s=o[e],l=Math.fround(c),u=e*8;Re[u+3]=l,Re[u+4]=c-l,Re[u+5]=t,Re[u+6]=n,ze[s*4]=e,ze[s*4+1]=r,ze[s*4+2]=i+1,c+=a[s]}}return[je,Fe]=Ke(Kr,je,Fe,ze,l),[Ae,Ne]=Ke(Gr,Ae,Ne,Re,c),e.activeTexture(e.TEXTURE0),Ve=new Float32Array,He=null,!0},Xe=(t,n,r)=>{let i=Math.fround(t.stretches[0]),a=!0;for(let e=1;e<n;e+=1)if(!Object.is(Math.fround(t.stretches[e]),i)){a=!1;break}if(a){let e=r||He===null||!Object.is(He,i);return He=i,Ve=new Float32Array,e}let o=r||He!==null||Ve.length!==n;He=null,Ve.length!==n&&(Ve=new Float32Array(n));for(let e=0;e<n;e+=1){let n=Math.fround(t.stretches[e]);Object.is(Ve[e],n)||(Ve[e]=n,o=!0)}if(!o)return!1;let s=Math.max(1,Math.ceil(n/Z));e.activeTexture(X(e,Kr)),!Ue||s>We?(Ue&&e.deleteTexture(Ue),Ue=e.createTexture(),We=s,e.bindTexture(e.TEXTURE_2D,Ue),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texImage2D(e.TEXTURE_2D,0,e.R32F,Z,s,0,e.RED,e.FLOAT,null)):e.bindTexture(e.TEXTURE_2D,Ue);let c=Math.floor(n/Z),l=n-c*Z;return c>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,0,Z,c,e.RED,e.FLOAT,Ve,0),l>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,c,l,1,e.RED,e.FLOAT,Ve,c*Z),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),!0},Ze=t=>{if(Le&&J&&Me&&t<=Ie)return C.status();if(!e.getExtension(`EXT_color_buffer_float`)||([J]=Ke(qr,J,0,null,t),[Me]=Ke(qr,Me,0,null,t),e.activeTexture(e.TEXTURE0),Ie=t,Le??=e.createFramebuffer(),!J||!Me||!Le))return!1;e.bindFramebuffer(e.FRAMEBUFFER,Le),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,Me,0),e.drawBuffers([e.COLOR_ATTACHMENT0]);let n=C.made(Le);return e.bindFramebuffer(e.FRAMEBUFFER,null),n},Qe=()=>{Oe??=j(`hair/flowGain`,gr,lr,Br,[[`uFlowIn`,Gr],[`uFlowE`,Kr]]);let e=Oe.poll();ke??=j(`hair/flowMat`,gr,ur,Br,[[`uFlowIn`,Gr],[`uFlowGain`,Kr]]);let t=ke.poll();if(e!==void 0&&t!==void 0)return e&&t?{gain:e,mat:t}:null},$e=(t,n)=>{let r=t.flow,i=t.items.count;if(De||!qe(r,i))return Ee;let a=Qe();if(a===void 0)return Ee;let o=r.order.length,s=Math.max(1,Math.ceil(o/Z)),c=a?Ze(s):!1;if(c===void 0)return e.activeTexture(e.TEXTURE0),Ee;if(!a||!c)return De=!0,e.activeTexture(e.TEXTURE0),Ee;let l=Ye(r,i),u=Xe(r,i,l),d=typeof t.flowReach==`number`?t.flowReach:NaN,f=d>0?d===1/0?2:1:0,p=f===1?Math.min(Yr,Math.floor(Jr*d)):0,m=r.mode===`ratio`,h=r.unit,g={mode:f,reach:f===1?d:0,cut:p,ratio:m,unit:m?0:h},_=Ge;if(!(!u&&_!==null&&_.mode===g.mode&&Object.is(_.reach,g.reach)&&_.cut===g.cut&&_.ratio===g.ratio&&Object.is(_.unit,g.unit))){Ge=null,e.bindFramebuffer(e.FRAMEBUFFER,Le),e.viewport(0,0,Z,s),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.SCISSOR_TEST),e.colorMask(!0,!0,!0,!0),e.activeTexture(X(e,Gr)),e.bindTexture(e.TEXTURE_2D,Ae);let t=He!==null;e.activeTexture(X(e,Kr)),e.bindTexture(e.TEXTURE_2D,t?null:Ue),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,J,0),e.useProgram(a.gain.program);let r=a.gain.u;e.uniform1i(r.uEUniform??null,+!!t),e.uniform1f(r.uE??null,t?He:0),e.uniform1i(r.uCount??null,o),e.uniform1i(r.uFlowMode??null,f),e.uniform1f(r.uReach??null,f===1?d:1),e.uniform1i(r.uCut??null,p),e.uniform1i(r.uRatio??null,+!!m),e.uniform1f(r.uUnit??null,Number.isFinite(h)?h:0),e.uniform1f(r.uOne??null,1),n||e.drawArrays(e.TRIANGLES,0,3),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,Me,0),e.activeTexture(X(e,Kr)),e.bindTexture(e.TEXTURE_2D,J),e.useProgram(a.mat.program);let i=a.mat.u;e.uniform1i(i.uCount??null,o),e.uniform1i(i.uFlowMode??null,f),e.uniform1f(i.uOne??null,1),n||e.drawArrays(e.TRIANGLES,0,3),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(X(e,Gr)),e.bindTexture(e.TEXTURE_2D,null),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),n||(Ge=g)}return e.activeTexture(e.TEXTURE0),{on:!0,window:typeof t.holeWindow==`number`&&Number.isFinite(t.holeWindow)&&t.holeWindow>0?t.holeWindow:0}},et=t=>{t.on&&(e.activeTexture(X(e,Gr)),e.bindTexture(e.TEXTURE_2D,Ae),e.activeTexture(X(e,Kr)),e.bindTexture(e.TEXTURE_2D,je),e.activeTexture(X(e,qr)),e.bindTexture(e.TEXTURE_2D,Me),e.activeTexture(e.TEXTURE0))},tt=t=>{if(t.on){for(let t of[Gr,Kr,qr])e.activeTexture(X(e,t)),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)}},nt=null,it=null,at=!!e.getExtension(`EXT_color_buffer_float`),ot=null,st=null,lt=null,ft=null,pt=new Float32Array,mt=(e,t,n)=>{if(e.length!==n||t.length<n)return!1;for(let r=0;r<n;r+=1)if(!Object.is(e[r],t[r]))return!1;return!0},gt=(e,t,n)=>{if(e.length!==n||t.length<n)return!1;let r=new Uint32Array(e.buffer,e.byteOffset,n),i=new Uint32Array(t.buffer,t.byteOffset,n);for(let e=0;e<n;e+=1)if(r[e]!==i[e])return!1;return!0},_t=(e,t)=>{let{items:n,fuzz:r}=e,i=n.count;pt.length<i*4&&(pt=new Float32Array(i*4));for(let t=0;t<i;t+=1){let r=n.start[t],i=n.start[t+1]-1;pt[t*4]=n.center[r*3]-e.offsetX,pt[t*4+1]=n.center[r*3+1]-e.offsetY,pt[t*4+2]=n.center[i*3]-e.offsetX,pt[t*4+3]=n.center[i*3+1]-e.offsetY}let a=ot;return a!==null&&a.count===i&&Object.is(a.amount,r.amount)&&Object.is(a.threadWidth,t)&&mt(a.start,n.start,i+1)&&gt(a.needles,pt,i*4)},vt=new Float32Array(16),yt=()=>{for(let t=0;t<Wr;t+=1)e.activeTexture(E()[t]),e.bindTexture(e.TEXTURE_2D,w[t])},bt=t=>{if(e.activeTexture(D()),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(O()),e.bindTexture(e.TEXTURE_2D,null),t)for(let t=0;t<Wr;t+=1)e.activeTexture(E()[t]),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)},xt=null,St=null,Ct,wt=()=>(Ct===void 0&&(Ct=e.getExtension(`EXT_color_buffer_float`)?Wn(e,Z,n,r,er):null),Ct),Tt=!1,Et=(t,n,r,i)=>{let{orders:a,index:o}=t;if(!(Number.isInteger(o)&&o>=0&&o<a.length)||a.some(e=>e.length<r))return null;let s=xt;if(!(s!==null&&s.n===r&&s.orders.length===a.length&&s.orders.every((e,t)=>e===a[t])&&mt(s.slots,n,n.length))){let t=s?.tables??[];for(let n=a.length;n<t.length;n+=1)t[n].tex&&e.deleteTexture(t[n].tex);t.length=Math.min(t.length,a.length);for(let e=0;e<a.length;e+=1)t[e]??={tex:null,rows:0,entries:0,total:0};let o=`cpu`,c=St!==null&&St.orders===a&&St.orders.length===a.length?St.source:null,l=c&&i&&Tt&&_&&r>0?wt():null;if(l){let e=l.ready();if(e===void 0)return`pending`;if(e){let e=0,i=0;for(let t=0;t<r;t+=1)n[t]>0&&(e+=1,i+=n[t]);if(l.build(c,a.length,_,$n,r,e,i,t)){for(let n of t)n.entries=e,n.total=i;o=`gpu`}}}if(o===`cpu`)for(let e=0;e<a.length;e+=1){let i=zt(a[e].length===r?a[e]:Array.prototype.slice.call(a[e],0,r),n),o=i.table.length/4,s=t[e];Ce(s,i.table,Math.max(1,o),i.total),s.entries=o,s.total=i.total}e.activeTexture(D()),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),xt={orders:a.slice(),n:r,slots:Int32Array.from(n),tables:t,built:o}}return xt.tables[o]},Dt=(t,n)=>{let{items:r,fuzz:i}=t,a=t.threadWidth,o=a/2+3*Math.max(0,Nr(i.length,0))*a+Wt({amount:i.amount,length:Nr(i.length,0),curl:Nr(i.curl,0),lean:Nr(i.lean,0),width:Nr(i.width,0),tolerance:Nr(i.tolerance,0)},a)+Math.max(0,Nr(i.width,0))*a,s=qe(t.flow,r.count)?t.flow:null,c=e.drawingBufferWidth,l=e.drawingBufferHeight,u=t.lineBoxes&&t.lineBoxes.length===r.count*6?t.lineBoxes:In(r),d=ft;if(d&&mt(d.boxes,u,u.length)&&mt(d.slots,n,n.length)&&(s?d.order!==null&&d.starts!==null&&mt(d.order,s.order,s.order.length)&&mt(d.starts,s.starts,s.starts.length):d.order===null)&&d.width===c&&d.height===l&&Object.is(d.pad,o)&&mt(d.viewProj,t.viewProj,16))return d.result;let f=Ln({sections:s?{order:s.order,starts:s.starts}:null,items:r,slots:n,viewProj:t.viewProj,pad:o,viewport:[c,l],marginPx:4,boxes:u});return ft={boxes:Float64Array.from(u),slots:Int32Array.from(n),order:s?Float64Array.from(s.order):null,starts:s?Float64Array.from(s.starts):null,viewProj:Float32Array.from(t.viewProj),width:c,height:l,pad:o,result:f},f},Ot=(n,r,i=!1,a=!1,o)=>{nt=null;let{items:s,fuzz:c}=n,l=n.threadWidth,u={offsetX:n.offsetX,offsetY:n.offsetY,amount:c.amount,threadWidth:l,order:n.order},d=s.sew&&s.arcOrigin?Vt(s.sew,s,u,nr(e)):null;if(d?.total===0)return null;let f=d??(_t(n,l)?null:Bt(s,u)),v=f?f.count:ot.slots,y=!d&&n.orderSet?Et(n.orderSet,v,s.count,f===null):null;if(y===`pending`)return null;let S=y,C=!d&&i&&!n.exact&&S===null&&!n.orderSet?Dt(n,v):null,w=C??v,T=C?h:m,E=C?lt:st,k=!d&&(S!==null||E!==null&&mt(E.slots,w,w.length)&&mt(E.order,n.order,n.order.length))?null:f&&!C?{table:f.table,total:f.total}:zt(n.order,w),A=S?S.entries:k?k.table.length/4:E.entries,j=S?S.total:k?k.total:E.total,M=null,N=null;if(!o&&B(n)){let e=te(Mr(n),a),t=e===null?null:ee(d!==null);if(e===void 0||t===void 0)return null;M=e,N=t,M&&N||(M=null,N=null,p=!0)}let P=Math.max(1,Math.ceil(Math.max(1,j)/Z)),F=!M||xe(P);if(F===void 0)return null;M&&!F&&(Se(),M=null,N=null);let I=o??M??ne(Mr(n),a,d!==null);if(!I)return null;let L={amount:c.amount,length:Nr(c.length,0),curl:Nr(c.curl,0),lean:Nr(c.lean,0),width:Nr(c.width,0),tolerance:Nr(c.tolerance,0)},R=n.probe?.nodes,z=typeof R==`number`&&Number.isInteger(R)&&R>0?R:Math.min(Kt(L,l,n.nearScale),ir*Kt(L,l,1)),V=2*z+2,H=s.count,U=Math.max(1,$n*H);if(e.bindVertexArray(t),S)g=S.tex,e.activeTexture(D()),e.bindTexture(e.TEXTURE_2D,g);else if(k){Ce(T,k.table,Math.max(1,A),j);let e={order:Float64Array.from(n.order),slots:Int32Array.from(w),entries:A,total:j};C?lt=e:st=d?null:e,g=T.tex}else g=T.tex,e.activeTexture(D()),e.bindTexture(e.TEXTURE_2D,g);if(f){let e=Math.max(1,Math.ceil(U/Z));b.length<Z*e*4&&(b=new Float32Array(Z*e*4)),b.fill(0,0,Z*e*4);for(let e=0;e<H;e+=1){let t=e*$n*4;b[t]=f.needles[e*4],b[t+1]=f.needles[e*4+1],b[t+2]=f.needles[e*4+2],b[t+3]=f.needles[e*4+3],b[t+4]=d?s.sew.visible[e]:f.expect[e],b[t+5]=d?-s.arcOrigin[e]:f.fade[e],b[t+6]=s.start[e],b[t+7]=s.start[e+1]-s.start[e]}we(U),Tt=!0;for(let e=0;e<H;e+=1){let t=Math.fround(f.expect[e]);if((t>0&&Number.isFinite(t)?Math.ceil(t):0)!==f.count[e]){Tt=!1;break}}ot=d?null:{count:H,start:Float64Array.from({length:H+1},(e,t)=>s.start[t]),needles:pt.slice(0,H*4),amount:c.amount,threadWidth:l,slots:Int32Array.from(f.count)}}else e.activeTexture(O()),e.bindTexture(e.TEXTURE_2D,_);e.activeTexture(e.TEXTURE0);let re=$e(n,r);if(et(re),M&&N&&x){e.useProgram(N.program),Te(N.u,A,L,n,re),e.uniform1i(N.u.uTotal??null,j),e.bindFramebuffer(e.FRAMEBUFFER,x),e.viewport(0,0,Z,P),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.SCISSOR_TEST),e.colorMask(!0,!0,!0,!0);let t=!r&&j>0&&n.probe?.precompute!==!1;t&&e.drawArrays(e.TRIANGLES,0,3),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),tt(re),yt(),e.activeTexture(e.TEXTURE0),t&&n.onPrecompute&&n.onPrecompute({framebuffer:x,width:Z,rows:P,total:j,order:n.order})}return nt={frame:n,hair:I,pre:M!==null,entries:A,total:j,shape:L,nodes:z,perHair:V,flow:re},nt},kt=(e,t)=>{let n=Nr(e.pixelScale,e.transform);return Math.max(0,t.width)*e.threadWidth*n},At=n=>{e.bindVertexArray(t),e.activeTexture(D()),e.bindTexture(e.TEXTURE_2D,g),e.activeTexture(O()),e.bindTexture(e.TEXTURE_2D,_),n.pre?yt():et(n.flow),e.activeTexture(e.TEXTURE0)},jt=(t,n,r)=>{let i=r?.emissionTarget,a=t.transmission!==void 0&&!n;a&&W(),n||(ae=a&&re===null);let o;if(nt&&nt.frame===t?(o=nt,At(o)):o=Ot(t,n,!0,i!==void 0),nt=r?.keep&&o?o:null,it=null,!o)return;let{hair:s,pre:c,shape:l,nodes:u,perHair:d,total:f}=o,p=null;a&&re&&!H&&f>0&&d*f>(t.layerAbove??NaN)&&(p=q(),p&&!_e(p)&&(de(),p=null),At(o)),it=c?`precompute`:`vertex`;let{fuzz:m}=t,h=s.u;e.useProgram(s.program),c||Te(h,o.entries,l,t,o.flow),e.uniform1i(h.uNodes??null,u),e.uniformMatrix4fv(h.uViewProj??null,!1,t.viewProj),dt(t.viewProj,vt),e.uniformMatrix4fv(h.uViewProjInv??null,!1,vt);let g=e.drawingBufferWidth,_=e.drawingBufferHeight,v=kt(t,l),y=Math.min(1,Math.max(0,Nr(m.opacity,1)));e.uniform2f(h.uViewport??null,g,_),e.uniform2f(h.uHairWidth??null,v,y),e.uniform3f(h.uLight??null,t.light[0],t.light[1],t.light[2]),e.uniform2f(h.uHairSelfShadow??null,t.band||t.transmission?0:t.threadWidth/2,t.lightSizeTangent??0),e.uniform3f(h.uColor??null,t.color[0],t.color[1],t.color[2]),e.uniform2f(h.uShading??null,t.ambient,t.diffuse),e.uniform2f(h.uHairLook??null,Nr(m.rootDark,0),+!!t.seam);for(let[n,r]of Object.entries(t.sheen?.uniforms??{})){let t=s.sheen?.get(n);t&&(r.length===1?e.uniform1f(t,r[0]):r.length===2?e.uniform2f(t,r[0],r[1]):r.length===3?e.uniform3f(t,r[0],r[1],r[2]):r.length===4&&e.uniform4f(t,r[0],r[1],r[2],r[3]))}e.uniform4f(h.uEye??null,t.eye[0],t.eye[1],t.eye[2],t.eye[3]);let b=t.transmission,x=Math.max(0,Nr(l.width,0)),S=+(b?.form===`band`),C=b?Nr(b.tint,0):0;if(b){let t=Number.isNaN(b.haze)||!(b.haze>0)?0:Math.min(b.haze,3e38);e.uniform4f(h.uTransmitOptics??null,Nr(b.eta,1),Nr(b.edge,1),t,0)}let w=t=>{let n=t>0?[t,S,x,C]:[0,0,0,0],r=n.join(`,`);(jr.get(s.program)??`0,0,0,0`)!==r&&(jr.set(s.program,r),e.uniform4f(h.uTransmitPass??null,n[0],n[1],n[2],n[3]))},T=t.band?.depth;e.uniform4f(h.uBandDepth??null,T?T.top?1:2:0,T?T.zMax:0,T?T.hi:0,T?T.lo:0),e.uniform1f(h.uBandSlot??null,T?T.slot:0),e.uniform4f(h.uBandEye??null,T?T.row[0]:0,T?T.row[1]:0,T?T.row[2]:0,T?T.row[3]:0);let E=t=>{e.enable(e.DEPTH_TEST),e.depthFunc(t?e.GREATER:e.LESS),e.depthMask(!1),e.colorMask(!0,!0,!0,!0),e.enable(e.BLEND),e.blendEquation(e.FUNC_ADD)},D=()=>{if(n||f<=0)return;let r=t.probe?.raster;r===`discard`&&e.enable(e.RASTERIZER_DISCARD),r===`pixel`&&e.viewport(0,0,1,1),e.drawArraysInstanced(e.TRIANGLE_STRIP,0,d,f),r===`discard`&&e.disable(e.RASTERIZER_DISCARD),r===`pixel`&&e.viewport(0,0,g,_)},O=t=>{e.blendFuncSeparate(e.ONE,e.ONE_MINUS_SRC_ALPHA,e.ZERO,e.ONE),t&&e.depthFunc(e.LESS),e.depthMask(!0),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),bt(c),c||tt(o.flow),e.bindVertexArray(null)};e.bindFramebuffer(e.FRAMEBUFFER,i??null),E(r?.behind);let k=null;if(p&&re&&f>0){let t=re;e.bindFramebuffer(e.FRAMEBUFFER,p.draw),w(3),t.blendFuncSeparateiOES(0,e.ZERO,e.SRC_COLOR,e.ZERO,e.SRC_ALPHA),t.blendFuncSeparateiOES(1,e.ONE,e.ONE,e.ONE,e.ONE),t.blendFuncSeparateiOES(2,e.ONE,e.ONE,e.ONE,e.ONE),D(),e.bindFramebuffer(e.FRAMEBUFFER,null),k=p}k||(b?(w(1),e.blendFuncSeparate(e.ZERO,e.SRC_COLOR,e.ONE,e.ONE_MINUS_SRC_ALPHA),D(),w(2),e.blendFuncSeparate(e.ONE,e.ONE,e.ONE,e.ONE),D()):(w(0),e.blendFuncSeparate(e.ONE,e.ONE_MINUS_SRC_ALPHA,e.ONE,e.ONE_MINUS_SRC_ALPHA),i&&e.drawBuffers([e.COLOR_ATTACHMENT0,e.COLOR_ATTACHMENT1]),D(),i&&e.drawBuffers([e.COLOR_ATTACHMENT0]))),O(r?.behind),k&&(ye(k),be(k))},Mt=Jt(e),Nt=null,Pt,Ft=!1,It=null,Lt=()=>{if(Nt){for(let t of Nt.textures)e.deleteTexture(t);e.deleteFramebuffer(Nt.framebuffer),Nt=null,It=null}},Rt=t=>{if(Pt??=e.getParameter(e.MAX_TEXTURE_SIZE),t>Pt)return!1;let n=Mt.status();if(Nt&&n===!1)return Lt(),Ft=!0,!1;if(Mt.pending())return;if(Nt&&t<=Nt.rows)return n;Lt();let r=e.createFramebuffer();if(!r)return Ft=!0,!1;let i=[],a=[e.COLOR_ATTACHMENT0,e.COLOR_ATTACHMENT1,e.COLOR_ATTACHMENT2];e.bindFramebuffer(e.FRAMEBUFFER,r),e.activeTexture(X(e,Ur+3));for(let n of a){let r=e.createTexture();if(!r)break;i.push(r),e.bindTexture(e.TEXTURE_2D,r),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texStorage2D(e.TEXTURE_2D,1,e.RGBA32F,Z,t),e.framebufferTexture2D(e.FRAMEBUFFER,n,e.TEXTURE_2D,r,0)}e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0);let o=i.length===a.length;o&&e.drawBuffers(a);let s=o&&Mt.made(r);if(e.bindFramebuffer(e.FRAMEBUFFER,null),s===!1){for(let t of i)e.deleteTexture(t);return e.deleteFramebuffer(r),Ft=!0,!1}return Nt={framebuffer:r,textures:i,rows:t},s},Ht=e=>(e.path??`precompute`)===`precompute`&&e.probe?.precompute!==!1&&!e.exact&&at&&!Ft;return{draw:jt,drawLayer:(t,n)=>{let r=Ht(t),i=t.items.sew!==void 0&&t.items.arcOrigin!==void 0,a=r?z(i):null,o=r?R():null;if(a===void 0||o===void 0)return!1;let s=a&&o?o:L(i);if(!s)return!1;let c=Ot(t,!1,!1,!1,s);if(nt=null,!c)return!1;let l=Math.max(1,Math.floor(Nr(n.segments,1))),u=Math.ceil(c.total*l/Z),[d,f,p]=t.light,m=Number.isFinite(p)&&p>0,h=[m?d/p:0,m?f/p:0,+!!m],g=[Nr(n.shift?.[0],0),Nr(n.shift?.[1],0)],_=[.5*Math.max(0,c.shape.width)*t.threadWidth,Math.min(1,Math.max(0,Nr(t.fuzz.opacity,1)))],v=Math.hypot(d,f),y=[v>0?d/v:1,v>0?f/v:0],b=[n.viewport[0],n.viewport[1],n.scale,n.margin],x=n=>{e.uniform1i(n.uNodes??null,l),e.uniformMatrix4fv(n.uViewProj??null,!1,t.viewProj),e.uniform3f(n.uShadowShift??null,...h),e.uniform4f(n.uLayerMap??null,...b),e.uniform2f(n.uLayerShift??null,...g),e.uniform2f(n.uHairRadius??null,..._),e.uniform2f(n.uLightDir??null,...y)},S=!1;if(a&&o&&u>0){let n=Rt(u),r=Nt;if(n&&r){let n=[c.total,l,...h,...y,...b,...g,..._,...t.viewProj,c.flow.on?c.flow.window:-1];It?.frame===t&&mt(It.values,n,n.length)||(e.useProgram(a.program),Te(a.u,c.entries,c.shape,t,c.flow),x(a.u),e.uniform1i(a.u.uTotal??null,c.total),e.bindFramebuffer(e.FRAMEBUFFER,r.framebuffer),e.viewport(0,0,Z,u),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.SCISSOR_TEST),e.colorMask(!0,!0,!0,!0),e.drawArrays(e.TRIANGLES,0,3),e.bindFramebuffer(e.FRAMEBUFFER,null),It={frame:t,values:n}),tt(c.flow);for(let t=0;t<r.textures.length;t+=1)e.activeTexture(X(e,Ur+t)),e.bindTexture(e.TEXTURE_2D,r.textures[t]);e.activeTexture(e.TEXTURE0),S=!0}else s=n===void 0?void 0:L(i)}if(!s)return bt(!1),tt(c.flow),e.bindVertexArray(null),!1;let C=s.u;if(e.useProgram(s.program),S?e.uniform1i(C.uNodes??null,l):c.total>0&&(Te(C,c.entries,c.shape,t,c.flow),x(C)),e.uniform2f(C.uLayerSize??null,n.width,n.height),e.uniform2f(C.uBand??null,Nr(n.z0,0),Nr(n.logRho,0)),e.uniform1f(C.uTauInv??null,n.tauScale>0?1/n.tauScale:1),e.bindFramebuffer(e.FRAMEBUFFER,n.framebuffer),e.viewport(0,0,n.width,n.height),e.disable(e.DEPTH_TEST),e.disable(e.SCISSOR_TEST),e.colorMask(!0,!0,!0,!0),e.clearBufferfv(e.COLOR,0,[0,0,0,0]),e.enable(e.BLEND),e.blendEquation(e.FUNC_ADD),e.blendFunc(e.ONE,e.ONE),c.total>0){let r=t.probe?.shadowRaster;r===`discard`&&e.enable(e.RASTERIZER_DISCARD),r===`pixel`&&e.viewport(0,0,1,1),e.drawArraysInstanced(e.TRIANGLES,0,6*l,c.total),r===`discard`&&e.disable(e.RASTERIZER_DISCARD),r===`pixel`&&e.viewport(0,0,n.width,n.height)}return e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),e.blendFuncSeparate(e.ONE,e.ONE_MINUS_SRC_ALPHA,e.ZERO,e.ONE),e.disable(e.BLEND),bt(S),S||tt(c.flow),e.bindVertexArray(null),!0},sewProgramsReady:(e,t,n,r)=>{let i=B(e)?te(t,!1):null,a=r&&B(e)?te(t,!0):null,o=i!==null||a!==null?ee(!0):null,s=ne(t,!1,!0),c=r?ne(t,!0,!0):null,l=n?L(!0):null,u=n&&Ht(e);return[i,a,o,s,c,l,u?R():null,u?z(!0):null].every(e=>e!==void 0)},failed:()=>[...i.values()].some(e=>e.peek()===null),hairLayerMissing:()=>ae,pending:()=>f.some(e=>e.pending())||(Ct?.pending()??!1)||S.pending()||C.pending()||G.pending()||Mt.pending(),settle:()=>[...f.map(e=>e.settle()),Ct?.settle()??!0,S.settle(),C.settle(),G.settle(),Mt.settle()].every(Boolean),warm:(e,t)=>{let n=t??`standard`;(e??`precompute`)===`precompute`&&!p?F(n)!==null&&ee():P(n)},bodyPath:()=>it,layerFormat:()=>at?`rgba16f`:`rgba8`,prepareOrderSet:(t,n,r)=>{r&&(St={orders:t,source:r});let i=ot;if(i===null||i.count!==n||t.length===0)return!1;let a=xt,o=Et({orders:t,index:0},i.slots,n,!0);return xt!==a&&xt?.built===`gpu`&&e.flush(),o!==null&&o!==`pending`},warmOrderSet:()=>{wt()?.ready()},orderTables:()=>{let t=xt;if(t===null)return null;let n=t=>{let n=new Int32Array(Z*t.rows*4);if(!t.tex)return n;let r=e.createFramebuffer();return e.bindFramebuffer(e.FRAMEBUFFER,r),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,t.tex,0),e.readPixels(0,0,Z,t.rows,e.RGBA_INTEGER,e.INT,n),e.bindFramebuffer(e.FRAMEBUFFER,null),e.deleteFramebuffer(r),n};return{built:t.built,slots:Int32Array.from(t.slots),orders:t.orders.map(e=>Int32Array.from(Array.prototype.slice.call(e,0,t.n))),tables:t.tables.map(e=>({entries:Math.max(1,e.entries),total:e.total,texels:n(e)})),bucketShift:er}}}}var Zr=1,Qr=65536,$r=`
+vec4 hairShadowOpacity(vec4 tau) {
+  tau = mix(vec4(0.0), tau, greaterThan(tau, vec4(0.0)));
+  float sum = dot(tau, vec4(1.0));
+  if (sum == 0.0) return vec4(0.0);
+  if (isinf(sum)) {
+    bvec4 infinite = isinf(tau);
+    if (any(infinite)) {
+      tau = mix(vec4(0.0), vec4(1.0), infinite);
+    } else {
+      float peak = max(max(tau.x, tau.y), max(tau.z, tau.w));
+      tau = tau / peak;
+    }
+    return tau / dot(tau, vec4(1.0));
+  }
+  // S が小さいときは (1 − exp(−S)) / S のテイラー展開で桁落ちを避ける。
+  float scale = sum < 1e-3 ? 1.0 - sum * (0.5 - sum / 6.0) : (1.0 - exp(-sum)) / sum;
+  return tau * scale;
+}
+`;function ei(e,t){if(!(Number.isFinite(e)&&e>0&&Number.isFinite(t)&&t>e))return 0;let n=t/e;return(Number.isFinite(n)?Math.log(n):Math.log(t)-Math.log(e))/3}function ti(e){let t=$e*e.tanBeta*e.scale,n=e.downscale*e.sinElevation;if(!(t>0)||!(n>0))return 1/0;let r=n/t;return Number.isFinite(r)&&r>0?r:1/0}function ni(e){return e.zLimit+e.radius+3*e.length*(1+1.2*e.curl)}function ri(e){let{lo:t,hi:n}=e.bounds,[r,i,a]=[e.light[0],e.light[1],e.light[2]],o=Math.max(0,e.zTop,n[2]),s=Number.isFinite(a)&&a>0,c=s?r/a*o:0,l=s?i/a*o:0,u=e.sinElevation,d=e.tanBeta>0?u>0?$e*o*e.tanBeta/(u*u):1/0:0,f=Math.min(t[0],t[0]-c)-d,p=Math.max(n[0],n[0]-c)+d,m=Math.min(t[1],t[1]-l)-d,h=Math.max(n[1],n[1]-l)+d;if(![f,p,m,h,c,l].every(Number.isFinite))return null;let g=e.viewProj,[_,v]=e.viewport,y=[1/0,1/0,-1/0,-1/0];for(let e of[f,p])for(let t of[m,h]){let n=g[3]*e+g[7]*t+g[15];if(!(n>0))return null;let r=((g[0]*e+g[4]*t+g[12])/n+1)*.5*_,i=((g[1]*e+g[5]*t+g[13])/n+1)*.5*v;if(!Number.isFinite(r)||!Number.isFinite(i))return null;y[0]=Math.min(y[0],r),y[1]=Math.min(y[1],i),y[2]=Math.max(y[2],r),y[3]=Math.max(y[3],i)}return[y[0],y[1],y[2],y[3]]}function ii(e,t,n,r,i,a=[0,0]){let[o,s]=[a[0],a[1]],c=e[3]*o+e[7]*s+e[15],l=Number.isFinite(i)&&i>=1?i:1;if(!(c>0)||!(n>0)||!Number.isFinite(n))return[0,0];let u=e[0]*o+e[4]*s+e[12],d=e[1]*o+e[5]*s+e[13];return[(u/c+1)/2*t[0],(d/c+1)/2*t[1]].map(e=>{let t=e/n+r+l-1;if(!Number.isFinite(t))return 0;let i=t-l*Math.floor(t/l);return i>=0&&i<l?i-(l-1):0})}function ai(e){let t=e.sinElevation,n=t>0&&t<1?1/t:1,r=e.nearScale>0&&Number.isFinite(e.nearScale)&&e.scale>0?e.nearScale/e.scale:0,i=2*(Math.max(0,...e.halfWidths.filter(e=>Number.isFinite(e)))*n*r)/Math.max(1,e.taps),a=1,o=Math.min(e.maxTextureSize-Math.max(e.width,e.height),Math.min(e.width,e.height)/2)+2;for(;a<i&&4*a<=o&&a<1<<30;)a*=2;return a}var oi=`#version 300 es
+void main() {
+  vec2 p = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  gl_Position = vec4(p, 0.0, 1.0);
+}`,si=`#version 300 es
+precision highp float;
+uniform highp sampler2D uSource;
+uniform float uTauScale;
+out vec4 outColor;
+${$r}
+void main() {
+  vec4 tau = texelFetch(uSource, ivec2(gl_FragCoord.xy), 0) * uTauScale;
+  outColor = hairShadowOpacity(tau);
+}
+`,ci=256,li=256;function ui(e){let t=e.viewProj,[n,r]=e.viewport,i=Math.max(1,Math.floor(e.taps)),a=new Float32Array(i),o=(e,i)=>{let a=t[3]*e+t[7]*i+t[15];return[((t[0]*e+t[4]*i+t[12])/a*.5+.5)*n,((t[1]*e+t[5]*i+t[13])/a*.5+.5)*r,a]},s=Math.max(0,e.halfWorld),[c,l]=e.anchor,[u,d]=e.axis,f=u*(2*s/i),p=d*(2*s/i),m=c-u*s,h=l-d*s,g=o(c,l),_=o(c+.5*f,l+.5*p),v=o(c-.5*f,l-.5*p),y=Math.hypot(_[0]-v[0],_[1]-v[1]);for(let t=0;t<i;t+=1){let n=o(m+f*t,h+p*t),r=o(m+f*(t+1),h+p*(t+1)),i=o(m+f*(t+.5),h+p*(t+.5));if(!(g[2]>0&&n[2]>0&&r[2]>0&&i[2]>0)){a[t]=-1;continue}let s=Math.hypot(r[0]-n[0],r[1]-n[1]),c=g[2]/i[2],l=y>1e-6?s/y:1,u=l>1e-6?c*c*c/l:1,d=Math.log2(Math.max(Math.max(s/e.scale,1),Math.max(l,u)));a[t]=Number.isFinite(d)?d:-1}return a}var di=`#version 300 es
+precision highp float;
+#define LOD_MASK 255
+#define LOD_SHIFT ${Math.log2(ci)}
+uniform highp sampler2D uSource;
+uniform mat4 uViewProj;
+uniform mat4 uViewProjInv;
+uniform vec2 uViewport;
+// (device px / texel, margin texel, width texel, height texel)。
+uniform vec4 uGrid;
+// P266: 格子の寄せ(texel。hairShadowLayerShift)。texel の座標 = device px / s + margin − 寄せ。
+uniform vec2 uShift;
+uniform vec2 uAxis;
+uniform vec4 uHalfWorld;
+uniform int uTaps;
+// P267: mip の段を求める錨(布の面の世界の点)。
+uniform vec2 uAnchor;
+// P321(issue #621): 錨の点で求めた標本ごとの mip の段の表(R32F、幅 LOD_WIDTH の行に線形の番号 (uLodRow·4 + channel)·uTaps + i で詰める)。
+// 段は描き先の画素に依らない(錨・軸・半幅・標本の番号だけで決まる)ので、CPU で frame に 1 度求める(hairShadowTapLods)。
+// 負の値は錨がカメラの後ろ(描き先の点で求め直す)。
+uniform highp sampler2D uLods;
+uniform int uLodRow;
+// P321: 1 なら段を表から読む(0 は workExact: 画素ごとに錨の点で求める今までの路)。
+uniform int uLodTable;
+out vec4 outColor;
+
+vec3 worldAt(vec2 device) {
+  vec2 ndc = device / uViewport * 2.0 - 1.0;
+  vec4 a = uViewProjInv * vec4(ndc, -1.0, 1.0);
+  vec4 b = uViewProjInv * vec4(ndc, 1.0, 1.0);
+  a /= a.w;
+  b /= b.w;
+  float dz = b.z - a.z;
+  float t = abs(dz) > 1e-12 ? -a.z / dz : 0.0;
+  return mix(a.xyz, b.xyz, t);
+}
+
+// 布の面の世界の点 (x, y, 0) の写し(xy は device px、z は clip.w)。
+vec3 clipOf(vec2 p) {
+  vec4 c = uViewProj * vec4(p, 0.0, 1.0);
+  return vec3((c.xy / c.w * 0.5 + 0.5) * uViewport, c.w);
+}
+
+// 点 o を中心の箱の標本 i の mip の段(標本の区間の画面の長さ(texel)と、描き先の格子を読みの点へ写した格子の伸びの大きい方)。
+// 写せない(カメラの後ろ)ときは負(呼び手が別の点で求め直す)。
+float tapLod(vec2 o, vec2 stride, float halfWorld, int i) {
+  vec3 co = clipOf(o);
+  vec2 start = o - uAxis * halfWorld;
+  vec3 lo = clipOf(start + stride * float(i));
+  vec3 hi = clipOf(start + stride * float(i + 1));
+  vec3 c = clipOf(start + stride * (float(i) + 0.5));
+  if (!(co.z > 0.0 && lo.z > 0.0 && hi.z > 0.0 && c.z > 0.0)) return -1.0;
+  float seg = length(hi.xy - lo.xy);
+  float segO = length(clipOf(o + 0.5 * stride).xy - clipOf(o - 0.5 * stride).xy);
+  float r = co.z / c.z;
+  // 格子の伸び: 軸に沿う向きは区間の長さの比、横は面積の比 r³ をそれで割った値。
+  float along = segO > 1e-6 ? seg / segO : 1.0;
+  float across = along > 1e-6 ? r * r * r / along : 1.0;
+  return log2(max(max(seg / uGrid.x, 1.0), max(along, across)));
+}
+
+float channelBox(int channel, float halfWorld, vec2 p, vec3 cp) {
+  float n = float(max(uTaps, 1));
+  vec2 stride = uAxis * (2.0 * halfWorld / n);
+  vec2 start = p - uAxis * halfWorld;
+  float sum = 0.0;
+  for (int i = 0; i < uTaps; i++) {
+    vec3 c = clipOf(start + stride * (float(i) + 0.5));
+    if (!(c.z > 0.0)) continue;
+    float lod;
+    if (uLodTable == 1) {
+      int idx = (uLodRow * 4 + channel) * uTaps + i;
+      lod = texelFetch(uLods, ivec2(idx & LOD_MASK, idx >> LOD_SHIFT), 0).r;
+    } else {
+      lod = tapLod(uAnchor, stride, halfWorld, i);
+    }
+    if (lod < 0.0) lod = max(tapLod(p, stride, halfWorld, i), 0.0);
+    // P の texel の座標からの差で読む(半幅 0 なら P の texel をそのまま読む)。
+    vec2 uv = (gl_FragCoord.xy + (c.xy - cp.xy) / uGrid.x) / uGrid.zw;
+    // WebGL2 には zero border が無い。CLAMP_TO_EDGE の端値を箱の外へ反復すると、
+    // 低い光の長い l∥ pass で質量と裾が増えるので、texture の外は 0 として扱う。
+    float inside = step(0.0, uv.x) * step(uv.x, 1.0) * step(0.0, uv.y) * step(uv.y, 1.0);
+    float r = cp.z / c.z;
+    sum += inside * r * r * r * textureLod(uSource, uv, lod)[channel];
+  }
+  return sum / n;
+}
+
+void main() {
+  vec2 device = (gl_FragCoord.xy - vec2(uGrid.y) + uShift) * uGrid.x;
+  vec2 p = worldAt(device).xy;
+  vec3 cp = clipOf(p);
+  if (!(cp.z > 0.0)) {
+    outColor = vec4(0.0);
+    return;
+  }
+  vec4 halfWorld = max(vec4(0.0), uHalfWorld);
+  outColor = vec4(
+    channelBox(0, halfWorld.x, p, cp),
+    channelBox(1, halfWorld.y, p, cp),
+    channelBox(2, halfWorld.z, p, cp),
+    channelBox(3, halfWorld.w, p, cp)
+  );
+}
+`,fi=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function pi(e){let t=e.frame.fuzz,n=e.frame.threadWidth,r=e.frame.nearScale,i=fi(t.shadowDownscale,4),a=fi(e.zoom,1),o=Math.max(1,(i>=1?i:1)*(a>0?a:1)),[s,c]=e.viewport,l=Math.max(1,Math.ceil(s/o)),u=Math.max(1,Math.ceil(c/o)),d=Math.max(0,fi(t.length,0)),f=Math.max(0,fi(t.curl,0)),p=ni({zLimit:e.zLimit,radius:n/2,length:d*n,curl:f}),m=ti({downscale:o,tanBeta:e.tanBeta,sinElevation:e.sinElevation,scale:e.bandScale}),h=e.sinElevation,g=h>0&&e.tanBeta>0?$e*p*e.tanBeta*r/(h*h*o):h>0&&e.tanBeta===0?0:1/0,_=Math.max(1,Math.min(Math.floor((e.maxTextureSize-l)/2),Math.floor((e.maxTextureSize-u)/2),Math.ceil(Math.max(l,u)/2))),v=g>=0&&Number.isFinite(g)?Math.ceil(g)+1:1/0,y=Math.min(v,_),b=Math.min(e.maxTextureSize,l+2*y),x=Math.min(e.maxTextureSize,u+2*y),S=fi(t.shadowTolerance,1),C=Kt({amount:t.amount,length:fi(t.length,0),curl:fi(t.curl,0),lean:fi(t.lean,0),width:fi(t.width,0),tolerance:Math.max(fi(t.tolerance,0),S*o)},n,r),w=.5*Math.max(0,fi(t.width,0))*n,T=r>0&&Number.isFinite(r)?o*Gn/r:0,E=3*d*n*(1+1.2*f),D=Math.floor(E/(2*(w+T))),O=D>=1?Math.min(D,Qr):1;return{scale:o,margin:y,width:b,height:x,z0:m,zTop:p,toleranceSegments:C,nofoldSegments:O,segments:Math.min(C,O)}}function mi(e){let t=!!e.getExtension(`EXT_color_buffer_float`),n=Math.max(1,Number(e.getParameter(e.MAX_TEXTURE_SIZE))||4096),r=t?1:Zr,i=null,a=[],o,s,c=[`uViewProj`,`uViewProjInv`,`uViewport`,`uGrid`,`uShift`,`uAxis`,`uHalfWorld`,`uTaps`,`uAnchor`,`uLodRow`,`uLodTable`],l={},u=new Float32Array(16),d=ut.hairTable[0],f=ut.hairTable[1],p=null,m=0,h=new Float32Array,g=t=>{e.useProgram(t),e.uniform1i(e.getUniformLocation(t,`uSource`),d);let n=e.getUniformLocation(t,`uTauScale`);n!==null&&e.uniform1f(n,r);let i=e.getUniformLocation(t,`uLods`);return i&&e.uniform1i(i,f),t},_=(t,n)=>{let r=(t,r)=>{let i=it(e,t,r);return i?e.getShaderParameter(i,e.COMPILE_STATUS)?i:(Ee(e,i,n),Pe(e,i),null):null},i=r(e.VERTEX_SHADER,oi),a=i?r(e.FRAGMENT_SHADER,t):null,o=i&&a?e.createProgram():null;if(o&&i&&a){if(e.attachShader(o,i),e.attachShader(o,a),e.linkProgram(o),e.getProgramParameter(o,e.LINK_STATUS))return g(o);Je(e,o,n)}return i&&Pe(e,i),a&&Pe(e,a),o&&e.deleteProgram(o),null},v=(t,n)=>rt(e,{start:()=>Y(e,oi,t,t=>e.linkProgram(t),n),adopt:g,sync:()=>_(t,n)}),y=v(si,`hairShadowLayer/copy`),b=v(di,`hairShadowLayer/blur`),x=()=>{if(o===void 0){let e=y.poll();e!==void 0&&(o=e)}if(s===void 0){let t=b.poll();if(t!==void 0&&(s=t,t))for(let n of c)l[n]=e.getUniformLocation(t,n)}return o&&s?{copy:o,blur:s}:null},S=Jt(e),C=[Jt(e),Jt(e),Jt(e)],w=()=>S.pending()||C.some(e=>e.pending()),T=()=>y.pending()||b.pending()||w(),E=()=>{if(!T())return!0;(y.pending()||b.pending())&&x(),S.settle();for(let e of C)e.settle();return!T()},D=(n,r)=>{if(i&&i.width===n&&i.height===r){let t=S.status();return t===!0?i:(t===void 0||(e.deleteTexture(i.texture),e.deleteFramebuffer(i.framebuffer),i=null),null)}i&&=(e.deleteTexture(i.texture),e.deleteFramebuffer(i.framebuffer),null);let a=e.createTexture(),o=e.createFramebuffer();if(!a||!o)return null;e.activeTexture(X(e,ut.hairTable[0])),e.bindTexture(e.TEXTURE_2D,a),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),e.texStorage2D(e.TEXTURE_2D,1,t?e.RGBA16F:e.RGBA8,n,r),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),e.bindFramebuffer(e.FRAMEBUFFER,o),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,a,0);let s=S.made(o);return e.bindFramebuffer(e.FRAMEBUFFER,null),s===!1?(e.deleteTexture(a),e.deleteFramebuffer(o),null):(i={texture:a,framebuffer:o,width:n,height:r},s?i:null)},O=(n,r)=>{if(a.length===3&&a.every(e=>e.width===n&&e.height===r)){let e=C.map(e=>e.status());if(e.every(e=>e===!0))return a;if(e.some(e=>e===void 0))return null}for(let t of a)e.deleteTexture(t.texture),e.deleteFramebuffer(t.framebuffer);a=[];let i=Math.floor(Math.log2(Math.max(n,r)))+1;for(let o=0;o<3;o+=1){let s=e.createTexture(),c=e.createFramebuffer();if(!s||!c)return null;let l=o<2?i:1;e.activeTexture(X(e,d)),e.bindTexture(e.TEXTURE_2D,s),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,l>1?e.LINEAR_MIPMAP_LINEAR:e.LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),e.texStorage2D(e.TEXTURE_2D,l,t?e.RGBA16F:e.RGBA8,n,r),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),e.bindFramebuffer(e.FRAMEBUFFER,c),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,s,0);let u=C[o].made(c);if(e.bindFramebuffer(e.FRAMEBUFFER,null),u===!1)return e.deleteTexture(s),e.deleteFramebuffer(c),null;a.push({texture:s,framebuffer:c,width:n,height:r,levels:l})}return C.every(e=>e.status()===!0)?a:null},k=t=>{e.activeTexture(X(e,d)),e.bindTexture(e.TEXTURE_2D,t),e.activeTexture(e.TEXTURE0)},A=t=>{e.activeTexture(X(e,d)),e.bindTexture(e.TEXTURE_2D,t),e.generateMipmap(e.TEXTURE_2D),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0)};return{draw:(i,a)=>{let o=[e.drawingBufferWidth,e.drawingBufferHeight],s=pi({...a,viewport:o,maxTextureSize:n}),c=ei(s.z0,s.zTop),g=Math.exp(c),_=a.sinElevation,v=[],y=[],b=c>0?s.z0:0;for(let e=0;e<=3;e+=1){let[e,t]=Ve(b,a.tanBeta,_);v.push(Math.min(e,0x56bc75e2d63100000)),y.push(Math.min(t,0x56bc75e2d63100000)),b*=g}let S=fi(a.frame.fuzz.shadowTaps,8),C=Math.max(1,Math.floor(S)),w=a.bounds?.lo,T=a.bounds?.hi,E=w&&T?[.5*(w[0]+T[0]),.5*(w[1]+T[1])]:[0,0],j=E.every(Number.isFinite)?[E[0],E[1]]:[0,0],M=a.frame.viewProj,N=M[3]*j[0]+M[7]*j[1]+M[15],P=N>0?fi(a.frame.pixelScale,fi(a.frame.transform,1))/N:0,F=ai({halfWidths:v,sinElevation:_,nearScale:Number.isFinite(a.frame.nearScale)&&a.frame.nearScale>0?a.frame.nearScale:P,scale:s.scale,taps:C,width:s.width,height:s.height,maxTextureSize:n}),I=e=>Math.min(n,Math.ceil((e+F-1)/F)*F),L=D(I(s.width),I(s.height));if(!L)return null;let R=O(L.width,L.height),z=ii(a.frame.viewProj,o,s.scale,s.margin,F,j);if(!i.drawLayer(a.frame,{framebuffer:L.framebuffer,width:L.width,height:L.height,scale:s.scale,margin:s.margin,shift:z,viewport:o,segments:s.segments,z0:s.z0,logRho:c,tauScale:r}))return null;let ee=x();if(!ee||!R)return null;let[te,ne,B]=R;e.disable(e.DEPTH_TEST),e.disable(e.BLEND),e.colorMask(!0,!0,!0,!0);let V=a.bounds?ri({bounds:a.bounds,light:a.frame.light,zTop:s.zTop,tanBeta:a.tanBeta,sinElevation:a.sinElevation,viewProj:a.frame.viewProj,viewport:o}):null,H=(()=>{if(!V)return[0,0,L.width,L.height];let e=(e,t)=>Math.min(t,Math.max(0,e)),t=e(Math.floor(V[0]/s.scale+s.margin-z[0])-1,L.width),n=e(Math.floor(V[1]/s.scale+s.margin-z[1])-1,L.height),r=e(Math.ceil(V[2]/s.scale+s.margin-z[0])+1,L.width),i=e(Math.ceil(V[3]/s.scale+s.margin-z[1])+1,L.height);return[t,n,Math.max(1,r-t),Math.max(1,i-n)]})();e.disable(e.SCISSOR_TEST);for(let t of R)e.bindFramebuffer(e.FRAMEBUFFER,t.framebuffer),e.clearBufferfv(e.COLOR,0,[0,0,0,0]);e.enable(e.SCISSOR_TEST),e.scissor(H[0],H[1],H[2],H[3]),e.useProgram(ee.copy),k(L.texture),e.bindFramebuffer(e.FRAMEBUFFER,te.framebuffer),e.viewport(0,0,L.width,L.height),e.drawArrays(e.TRIANGLES,0,3),e.activeTexture(X(e,d)),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),A(te.texture),dt(a.frame.viewProj,u);let[U,re]=a.frame.light,ie=Math.hypot(U,re),ae=ie>0?[U/ie,re/ie]:[1,0],W=[-ae[1],ae[0]],oe=Math.max(1,Math.ceil(8*C/ci)),se=!a.exact&&oe<=Math.min(li,n);se&&(h.length<oe*ci&&(h=new Float32Array(oe*ci)),[W,ae].forEach((e,t)=>{let n=t===0?v:y;for(let r=0;r<4;r+=1)h.set(ui({viewProj:a.frame.viewProj,viewport:o,scale:s.scale,anchor:j,axis:e,halfWorld:n[r],taps:C}),(t*4+r)*C)})),e.activeTexture(X(e,f)),se?!p||oe>m?(p&&e.deleteTexture(p),p=e.createTexture(),m=oe,e.bindTexture(e.TEXTURE_2D,p),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texStorage2D(e.TEXTURE_2D,1,e.R32F,ci,m)):e.bindTexture(e.TEXTURE_2D,p):e.bindTexture(e.TEXTURE_2D,null),se&&e.texSubImage2D(e.TEXTURE_2D,0,0,0,ci,oe,e.RED,e.FLOAT,h,0),e.activeTexture(e.TEXTURE0);let G=(t,n,r,i,c)=>{e.useProgram(ee.blur),e.uniform1i(l.uLodRow??null,c),e.uniform1i(l.uLodTable??null,+!!se),k(t),e.uniformMatrix4fv(l.uViewProj??null,!1,a.frame.viewProj),e.uniformMatrix4fv(l.uViewProjInv??null,!1,u),e.uniform2f(l.uViewport??null,o[0],o[1]),e.uniform4f(l.uGrid??null,s.scale,s.margin,L.width,L.height),e.uniform2f(l.uShift??null,z[0],z[1]),e.uniform2f(l.uAxis??null,r[0],r[1]),e.uniform4f(l.uHalfWorld??null,i[0],i[1],i[2],i[3]),e.uniform1i(l.uTaps??null,C),e.uniform2f(l.uAnchor??null,j[0],j[1]),e.bindFramebuffer(e.FRAMEBUFFER,n.framebuffer),e.viewport(0,0,n.width,n.height),e.drawArrays(e.TRIANGLES,0,3),e.activeTexture(X(e,d)),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0)};if(G(te.texture,ne,W,v,0),A(ne.texture),!a.exact){let t=(e,t)=>Math.min(t,Math.max(0,e)),n=t(Math.floor(s.margin-z[0])-1,L.width),r=t(Math.floor(s.margin-z[1])-1,L.height),i=t(Math.ceil(o[0]/s.scale+s.margin-z[0])+1,L.width),a=t(Math.ceil(o[1]/s.scale+s.margin-z[1])+1,L.height),c=Math.max(H[0],n),l=Math.max(H[1],r),u=Math.min(H[0]+H[2],i),d=Math.min(H[1]+H[3],a);e.scissor(c,l,Math.max(1,u-c),Math.max(1,d-l))}G(ne.texture,B,ae,y,1),e.activeTexture(X(e,f)),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,o[0],o[1]),e.scissor(0,0,o[0],o[1]),e.disable(e.SCISSOR_TEST);let ce={framebuffer:L.framebuffer,width:L.width,height:L.height,scale:s.scale,margin:s.margin,shift:[z[0],z[1]],format:t?`rgba16f`:`rgba8`,tauScale:r,segments:s.segments,toleranceSegments:s.toleranceSegments,nofoldSegments:s.nofoldSegments,nearScale:a.frame.nearScale,z0:s.z0,zTop:s.zTop,viewProj:new Float32Array(a.frame.viewProj),viewport:o,blur:{framebuffer:B.framebuffer,width:B.width,height:B.height,scale:s.scale,margin:s.margin,shift:[z[0],z[1]],format:t?`rgba16f`:`rgba8`,tauScale:1},taps:C};return a.hook?.(ce),{texture:B.texture,width:B.width,height:B.height,scale:s.scale,margin:s.margin,shift:z,tauScale:1,box:V}},pending:T,settle:E}}function hi(e){return typeof e==`number`&&Number.isFinite(e)&&e>1?e:1}function gi(e,t,n){let r=hi(e),i=n?hi(t):1;return i>1?[{scale:r,cut:!0,shrink:i,weight:!1},{scale:i,cut:!1,shrink:0,weight:!0}]:r>1?[{scale:r,cut:!1,shrink:0,weight:!1}]:null}var _i=`
+float hairShadowF(vec4 q, float a, float fuzzShadow) {
+  vec4 t = vec4(1.0) - min(vec4(1.0), q);
+  float transmission = t.x * t.y * t.z * t.w;
+  return min(1.0, a * fuzzShadow * (1.0 - transmission));
+}
+`,vi=`#version 300 es
+void main() {
+  vec2 p = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  gl_Position = vec4(p, 0.0, 1.0);
+}`,yi=`#version 300 es
+precision highp float;
+
+uniform sampler2D uShadowLowA;
+uniform sampler2D uShadowLowB;
+uniform highp sampler2D uHairShadow;
+// 描き先の画素の座標 → target の座標((1 / (s·幅), 1 / (s·高さ)) を A・B の順に)。
+uniform vec4 uShadowLowScale;
+// (B を使う 0/1, alpha だけに出す 0/1)。
+uniform vec2 uShadowLowUse;
+// (毛を使う 0/1, fuzzShadow, q̃ の読み取り倍率, 余白 texel)。
+uniform vec4 uHairUse;
+// (1 / (s·width), 1 / (s·height), (margin − shift.x) / width, (margin − shift.y) / height)。
+uniform vec4 uHairMap;
+uniform vec3 uCloth;
+uniform vec4 uShadowColor;
+
+out vec4 outColor;
+
+${_i}
+void main() {
+  float f = 0.0;
+  if (uShadowLowUse.x > 0.5) f = texture(uShadowLowA, gl_FragCoord.xy * uShadowLowScale.xy).a;
+  if (uShadowLowUse.x > 1.5) f = max(f, texture(uShadowLowB, gl_FragCoord.xy * uShadowLowScale.zw).a);
+  if (uHairUse.x > 0.5) {
+    vec4 q = texture(uHairShadow, gl_FragCoord.xy * uHairMap.xy + uHairMap.zw) * uHairUse.z;
+    float hair = hairShadowF(q, uShadowColor.a, uHairUse.y);
+    f = max(f, hair);
+  }
+  if (!(f > 0.0)) discard;
+  outColor = uShadowLowUse.y > 0.5 ? vec4(0.0, 0.0, 0.0, f) : vec4(mix(uCloth, uShadowColor.rgb, f), 1.0);
+}`,bi=ut.hairTable[0],xi=ut.hairTable[1],Si=ut.hairPrecompute[0];function Ci(e,t){let n=[],r=[],i,a={};e.canvas?.addEventListener?.(`webglcontextrestored`,()=>{n=[],r=[],i=void 0,a={},c.reset()},{signal:t});let o=(t,n)=>{let r=it(e,t,n);return r?e.getShaderParameter(r,e.COMPILE_STATUS)?r:(Ee(e,r,`shadowSplit/compose`),Pe(e,r),null):null},s=t=>{for(let n of[`uShadowLowScale`,`uShadowLowUse`,`uHairUse`,`uHairMap`,`uCloth`,`uShadowColor`])a[n]=e.getUniformLocation(t,n);return e.useProgram(t),e.uniform1i(e.getUniformLocation(t,`uShadowLowA`),bi),e.uniform1i(e.getUniformLocation(t,`uShadowLowB`),xi),e.uniform1i(e.getUniformLocation(t,`uHairShadow`),Si),t},c=rt(e,{start:()=>Y(e,vi,yi,t=>e.linkProgram(t),`shadowSplit/compose`),adopt:s,sync:()=>{let t=o(e.VERTEX_SHADER,vi),n=t?o(e.FRAGMENT_SHADER,yi):null,r=t&&n?e.createProgram():null;if(r&&t&&n){if(e.attachShader(r,t),e.attachShader(r,n),e.linkProgram(r),e.getProgramParameter(r,e.LINK_STATUS))return s(r);Je(e,r,`shadowSplit/compose`)}return t&&Pe(e,t),n&&Pe(e,n),r&&e.deleteProgram(r),null}}),l=()=>{if(i!==void 0)return i;let e=c.poll();return e===void 0?null:(i=e,e)},u=(t,i,a)=>{let o=Math.max(1,Math.ceil(i/t)),s=Math.max(1,Math.ceil(a/t)),c=n.find(e=>e.scale===t);return c&&c.texture&&c.framebuffer&&c.width===o&&c.height===s?(c.complete||(c.complete=c.check.status()===!0),c.complete?c:null):(c||(n=n.filter(t=>{let n=r.includes(t);return n||(t.texture&&e.deleteTexture(t.texture),t.framebuffer&&e.deleteFramebuffer(t.framebuffer)),n}),c={scale:t,texture:null,framebuffer:null,width:0,height:0,complete:!1,check:Jt(e)},n.push(c)),c.texture&&e.deleteTexture(c.texture),c.texture=e.createTexture(),c.framebuffer??=e.createFramebuffer(),c.width=o,c.height=s,c.complete=!1,!c.texture||!c.framebuffer?null:(e.activeTexture(X(e,bi)),e.bindTexture(e.TEXTURE_2D,c.texture),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.LINEAR),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),e.texImage2D(e.TEXTURE_2D,0,e.RGBA8,o,s,0,e.RGBA,e.UNSIGNED_BYTE,null),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),e.bindFramebuffer(e.FRAMEBUFFER,c.framebuffer),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,c.texture,0),c.complete=c.check.made(c.framebuffer)===!0,e.bindFramebuffer(e.FRAMEBUFFER,null),c.complete?c:null))};return{pending:()=>c.pending()||n.some(e=>e.check.pending()),settle:()=>[c.settle(),...n.map(e=>e.check.settle())].every(Boolean),targets(t){if(r=[],!l())return null;let n=e.drawingBufferWidth,i=e.drawingBufferHeight,a=[];for(let e of t){let t=hi(e.scale);if(t<=1){a.push({...e,scale:1,framebuffer:null,width:n,height:i,kx:1,ky:1});continue}let o=u(t,n,i);if(!o)return r=[],null;r.includes(o)||r.push(o),a.push({...e,scale:t,framebuffer:o.framebuffer,width:o.width,height:o.height,kx:n/t/o.width,ky:i/t/o.height})}return a},clear(t){for(let n of r)e.bindFramebuffer(e.FRAMEBUFFER,n.framebuffer),e.viewport(0,0,n.width,n.height),e.colorMask(!0,!0,!0,!0),t||e.clearBufferfv(e.COLOR,0,[0,0,0,0]);e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight)},compose(t,n,i,o,s,c){let u=l();if(!u||r.length===0&&!s)return;let[d,f]=r;e.useProgram(u),d&&(e.activeTexture(X(e,bi)),e.bindTexture(e.TEXTURE_2D,d.texture)),f&&(e.activeTexture(X(e,xi)),e.bindTexture(e.TEXTURE_2D,f.texture)),s&&(e.activeTexture(X(e,Si)),e.bindTexture(e.TEXTURE_2D,s.texture)),e.activeTexture(e.TEXTURE0);let p=f??d;e.uniform4f(a.uShadowLowScale??null,d?1/(d.scale*d.width):0,d?1/(d.scale*d.height):0,p?1/(p.scale*p.width):0,p?1/(p.scale*p.height):0),e.uniform2f(a.uShadowLowUse??null,f?2:+!!d,+!!t),e.uniform4f(a.uHairUse??null,+!!s,s?.strength??0,s?.tauScale??1,s?.margin??0),e.uniform4f(a.uHairMap??null,s?1/(s.scale*s.width):0,s?1/(s.scale*s.height):0,s?(s.margin-(s.shift?.[0]??0))/s.width:0,s?(s.margin-(s.shift?.[1]??0))/s.height:0),e.uniform3f(a.uCloth??null,n[0],n[1],n[2]),e.uniform4f(a.uShadowColor??null,i[0],i[1],i[2],i[3]),e.enable(e.SCISSOR_TEST),c?e.scissor(c[0],c[1],c[2],c[3]):e.scissor(0,0,e.drawingBufferWidth,e.drawingBufferHeight),o||e.drawArrays(e.TRIANGLES,0,3),d&&(e.activeTexture(X(e,bi)),e.bindTexture(e.TEXTURE_2D,null)),f&&(e.activeTexture(X(e,xi)),e.bindTexture(e.TEXTURE_2D,null)),s&&(e.activeTexture(X(e,Si)),e.bindTexture(e.TEXTURE_2D,null)),e.activeTexture(e.TEXTURE0),e.scissor(0,0,e.drawingBufferWidth,e.drawingBufferHeight),e.disable(e.SCISSOR_TEST)}}}function wi(e,t,n){let r=0,i=0;for(let n=0;n<t;n+=1){let t=e[n+1]-e[n];t>=2&&(r+=t-1,i+=2)}let a=r*n*6,o=i*(n-2)*3,s=r*6,c=new Uint32Array(a+o+s),l=0;for(let r=0;r<t;r+=1){let t=e[r],i=e[r+1];for(let e=t;e+1<i;e+=1)for(let t=0;t<n;t+=1){let r=t+1===n?0:t+1,i=e*n+t,a=e*n+r,o=(e+1)*n+t,s=(e+1)*n+r;c[l++]=i,c[l++]=o,c[l++]=a,c[l++]=a,c[l++]=o,c[l++]=s}}for(let r=0;r<t;r+=1){let t=e[r],i=e[r+1];if(!(i-t<2))for(let e of[t,i-1])for(let t=1;t+1<n;t+=1)c[l++]=e*n,c[l++]=e*n+t,c[l++]=e*n+t+1}for(let n=0;n<t;n+=1){let t=e[n],r=e[n+1];for(let e=t;e+1<r;e+=1){let t=2*e;c[l++]=t,c[l++]=t+1,c[l++]=t+2,c[l++]=t+1,c[l++]=t+3,c[l++]=t+2}}return{index:c,tubeCount:a,capCount:o,shadowCount:s}}function Ti(e){if(!(e>.25))return 6;if(e===1/0)return 24;let t=Math.acos(1-.5/e);return t>0?Math.min(24,Math.max(6,Math.ceil(Math.PI/t))):24}var Ei=3,Di=1<<20,Oi=0,ki=1,Ai=2,ji=3,Mi=4,Ni=`#version 300 es
+void main() {
+  int k = gl_VertexID;
+  gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+}`;function Pi(e,t=!1){return`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+precision highp sampler2DArray;
+#define LAYERS_MAX 32
+#define LINE_TEXELS ${e}
+#define FLOATS_PER_POINT 12
+uniform sampler2DArray uTable;
+uniform sampler2DArray uPoints;
+uniform sampler2D uLineE;
+${t?`uniform sampler2DArray uLineTable;
+uniform sampler2D uSew;
+uniform int uSewLineBase;
+uniform int uSewStretchBase;
+uniform sampler2D uSewArc;
+uniform int uSewArcStep;
+uniform mat4 uViewProj;
+uniform vec4 uRadiusParams; // pixelScale, radius, widen, minRadius
+uniform float uTuck;
+uniform vec2 uViewport;
+`:``}uniform int uKind;
+uniform int uWidth;
+uniform int uCount;
+uniform int uPerLine;
+uniform int uLayers;
+uniform int uKnotBase;
+uniform float uE;
+uniform int uLiftK;
+uniform int uLiftBase;
+uniform float uGrid[16];
+uniform vec2 uShadowShift;
+out vec4 outValue;
+
+ivec2 at(int i) {
+  return ivec2(i - (i / uWidth) * uWidth, i / uWidth);
+}
+
+vec4 tableAt(int i, int k) {
+  return texelFetch(uTable, ivec3(at(i), k), 0);
+}
+
+${t?`vec4 pointAt(int i, int k) {
+  return texelFetch(uPoints, ivec3(at(i), k), 0);
+}
+
+`:``}// P283: 線 line の節 k の e(線の e の表の後ろの行)。
+float knotAt(int line, int k) {
+  return texelFetch(uLineE, at(uKnotBase + line * uLayers + k), 0).r;
+}
+
+${t?`float stretchAt(int line) {
+  if (uSewStretchBase >= 0) return texelFetch(uSew, at(uSewStretchBase + line), 0).r;
+  return texelFetch(uLineE, at(line), 0).r;
+}
+
+`:``}// P316: 点 p の段の持ち上げを e で線形に補間する(段の外は端の段)。
+float liftAt(int base, float e) {
+  float x = clamp(e, uGrid[0], uGrid[uLiftK - 1]);
+  int k0 = 0;
+  for (int k = 1; k < 16; k += 1) {
+    if (k < uLiftK - 1 && x >= uGrid[k]) k0 = k;
+  }
+  int k1 = min(uLiftK - 1, k0 + 1);
+  float span = uGrid[k1] - uGrid[k0];
+  float f = span > 0.0 ? clamp((x - uGrid[k0]) / span, 0.0, 1.0) : 0.0;
+  float a = texelFetch(uLineE, at(base + ${Ei} + k0), 0).r;
+  float b = texelFetch(uLineE, at(base + ${Ei} + k1), 0).r;
+  return a + (b - a) * f;
+}
+
+// P316: 点 p の持ち上げの補正 L_p(e_dep) − L_p(e_自分)(線ごとの e のコマだけ。他は 0)。
+float liftFix(int p, float eOwn) {
+  if (uLiftK < 2 || uPerLine != 1) return 0.0;
+  int base = uLiftBase + p * (uLiftK + ${Ei});
+  float depL = texelFetch(uLineE, at(base), 0).r;
+  if (depL < 0.0) return 0.0;
+  float depR = texelFetch(uLineE, at(base + 1), 0).r;
+  float w = texelFetch(uLineE, at(base + 2), 0).r;
+  float own = liftAt(base, eOwn);
+  float fixL = liftAt(base, ${t?`stretchAt(int(depL + 0.5))`:`texelFetch(uLineE, at(int(depL + 0.5)), 0).r`}) - own;
+  float fixR = depR < 0.0 ? fixL : liftAt(base, ${t?`stretchAt(int(depR + 0.5))`:`texelFetch(uLineE, at(int(depR + 0.5)), 0).r`}) - own;
+  return fixL + (fixR - fixL) * w;
+}
+
+// P316: 点 q の線の番号(段 0 の LINE_SLOT)。
+int lineOf(int q) {
+  float slot = texelFetch(uPoints, ivec3(at(q * 3 + 1), 0), 0)[3];
+  return int(floor(slot * 0.5));
+}
+
+// P316: 持ち上げの補正で曲がった接線。T(長さ 1)に (0, 0, dΔ/ds) を足して長さ 1 へ戻す(Δ = liftFix、s = 弧長。
+// 同じ線の両隣の点の差で取る。端は片側)。補正の無いコマ・点は T のまま。
+vec3 bentTangent(int p, int line, vec3 T, int k0, float f, float eOwn) {
+  if (uLiftK < 2 || uPerLine != 1) return T;
+  int q0 = p > 0 && lineOf(p - 1) == line ? p - 1 : p;
+  int q1 = (p + 1) * 3 < uCount && lineOf(p + 1) == line ? p + 1 : p;
+  if (q0 == q1) return T;
+  float s0 = mix(tableAt(q0 * 3, k0).w, tableAt(q0 * 3, k0 + 1).w, f);
+  float s1 = mix(tableAt(q1 * 3, k0).w, tableAt(q1 * 3, k0 + 1).w, f);
+  if (!(s1 - s0 > 1e-9)) return T;
+  vec3 bent = T + vec3(0.0, 0.0, (liftFix(q1, eOwn) - liftFix(q0, eOwn)) / (s1 - s0));
+  float l = length(bent);
+  return l > 0.0 ? bent / l : T;
+}
+
+// P316: 持ち上げの補正で変わる弧長の差(線の頭から点 p までの区間の 3 次元の長さの差の和)。毛は弧長の割合で置くので、
+// 補正した中心線の弧長を出す。補正の無いコマ・点は 0。
+float bentArc(int p, int line, float fixP, int k0, float f, float eOwn) {
+  if (uLiftK < 2 || uPerLine != 1) return 0.0;
+  float sum = 0.0;
+  int q = p;
+  float fixQ = fixP;
+  vec3 cq = mix(${t?`pointAt`:`tableAt`}(q * 3, k0).xyz, ${t?`pointAt`:`tableAt`}(q * 3, k0 + 1).xyz, f);
+  for (int i = 0; i < ${Di}; i += 1) {
+    if (q <= 0 || lineOf(q - 1) != line) break;
+    vec3 cp = mix(${t?`pointAt`:`tableAt`}((q - 1) * 3, k0).xyz, ${t?`pointAt`:`tableAt`}((q - 1) * 3, k0 + 1).xyz, f);
+    float fixPrev = liftFix(q - 1, eOwn);
+    vec3 d = cq - cp;
+    sum += length(vec3(d.xy, d.z + fixQ - fixPrev)) - length(d);
+    q -= 1;
+    cq = cp;
+    fixQ = fixPrev;
+  }
+  return sum;
+}
+
+${t?`// P477: 切りと線の表で同じ中心線・弧長を使う。持ち上げの補正も点の表と揃える。
+vec4 blendedPoint(int t, int k0, float f) {
+  vec4 a = pointAt(t, k0);
+  vec4 b = pointAt(t, k0 + 1);
+  return a + (b - a) * f;
+}
+
+vec4 centerArc(int p, int line, int k0, float f, float eOwn) {
+  vec4 v = blendedPoint(p * 3, k0, f);
+  float fixP = liftFix(p, eOwn);
+  float arc = v.w;
+  if (uSewArcStep > 0) {
+    float sum = texelFetch(uSewArc, at(p), 0).r;
+    arc = uSewStretchBase >= 0 ? sum : arc + sum;
+  }
+  return vec4(v.xy, v.z + fixP, arc);
+}
+
+struct SewCut {
+  int tip;
+  float arc;
+  float fraction;
+};
+
+SewCut findCut(int first, int last, float arc, int line, int k0, float f, float eOwn) {
+  if (!(arc > 0.0) || first >= last) return SewCut(first, 0.0, 0.0);
+  int lo = first;
+  int hi = last;
+  while (hi - lo > 1) {
+    int mid = lo + (hi - lo) / 2;
+    if (centerArc(mid, line, k0, f, eOwn).w < arc) lo = mid;
+    else hi = mid;
+  }
+  float a = centerArc(lo, line, k0, f, eOwn).w;
+  float b = centerArc(hi, line, k0, f, eOwn).w;
+  return SewCut(hi, arc, b > a ? clamp((arc - a) / (b - a), 0.0, 1.0) : 0.0);
+}
+
+vec3 unitVector(vec3 v, vec3 fallback) {
+  float l = length(v);
+  return l > 1e-12 ? v / l : fallback;
+}
+
+float tailMark(float z) {
+  float limit = 2.0;
+  return 1.0 + (z < -1e-6 ? min(limit, sqrt(max(0.0, 1.0 - z * z)) / -z) : limit);
+}
+
+${pn}
+
+// markEdges の S。潜りでは端の沈めが消えるので、軸の投影には下ろしだけを使う。fringe は R にだけ効く。
+vec2 cutScreen(vec4 center, vec3 tangent, float mark, float arc, bool tuckSpanEnabled) {
+  vec4 clip = uViewProj * vec4(center.xyz, 1.0);
+  float px = uRadiusParams.x / max(clip.w, 1e-6);
+  float r = px > 0.0 ? max(uRadiusParams.y * px + uRadiusParams.z, uRadiusParams.w) / px : uRadiusParams.y;
+  if (uTuck > 0.0 && arc > 0.0) {
+    float span = tuckSpan(r, uTuck, tuckSpanEnabled ? arc : 0.0);
+    center.z -= tuckDrop(min(center.w, arc - center.w), r, span);
+  } else {
+    center.xyz += (mark - sign(mark)) * r * tangent;
+  }
+  clip = uViewProj * vec4(center.xyz, 1.0);
+  return (clip.xy / max(clip.w, 1e-6) + 1.0) * (0.5 * uViewport);
+}
+
+// markEdges の針の面。補間・切りの後の端と隣の xy の差を、ここで一度だけ正規化する。
+vec4 needlePlane(vec2 end, vec2 neighbor) {
+  vec2 outward = end - neighbor;
+  float l = length(outward);
+  return uTuck > 0.0 && l > 0.0 ? vec4(end, outward / l) : vec4(0.0);
+}
+
+vec4 cutLineEnd(int slot, int first, SewCut cut, vec4 tip, vec3 tipTangent, int line, int k0, float f, float eOwn) {
+  if (cut.tip == first) return vec4(0.0);
+  bool head = slot == 0;
+  int neighbor = head ? first + 1 : cut.tip - 1;
+  vec4 end = head ? centerArc(first, line, k0, f, eOwn) : tip;
+  vec4 next = neighbor == cut.tip ? tip : centerArc(neighbor, line, k0, f, eOwn);
+  if (slot == 4) return needlePlane(end.xy, next.xy);
+  bool twoPoints = cut.tip == first + 1;
+  vec3 tangent = head && !twoPoints ? unitVector(next.xyz - end.xyz, tipTangent) : tipTangent;
+  float mark = head ? -tailMark(-tangent.z) : tailMark(tangent.z);
+  float nextMark = twoPoints ? (head ? tailMark(tangent.z) : -tailMark(-tangent.z)) : 0.0;
+  return vec4(cutScreen(end, tangent, mark, cut.arc, !twoPoints),
+              cutScreen(next, tangent, nextMark, cut.arc, !twoPoints));
+}
+
+vec4 cutShadow(int prev, SewCut cut, int k0, float f, float eOwn) {
+  vec4 a = tableAt(prev, k0);
+  vec4 b = tableAt(cut.tip, k0);
+  a += (tableAt(prev, k0 + 1) - a) * f;
+  b += (tableAt(cut.tip, k0 + 1) - b) * f;
+  a.xy += uShadowShift * liftFix(prev, eOwn);
+  b.xy += uShadowShift * liftFix(cut.tip, eOwn);
+  vec4 v = a + (b - a) * cut.fraction;
+  float l = length(v.zw);
+  return vec4(v.xy, l > 0.0 ? v.zw / l : vec2(1.0, 0.0));
+}
+
+vec4 cutTexel(int t, int p, int line, int first, SewCut cut, int k0, float f, float eOwn) {
+  int prev = max(first, cut.tip - 1);
+  if (uKind == ${ki}) return cutShadow(prev, cut, k0, f, eOwn);
+
+  vec3 start = centerArc(prev, line, k0, f, eOwn).xyz;
+  vec3 delta = centerArc(cut.tip, line, k0, f, eOwn).xyz - start;
+  vec4 tip = vec4(cut.tip == first ? start : start + delta * cut.fraction, cut.arc);
+  if (uKind == ${Oi} && t % 3 == 0) return tip;
+
+  vec3 fallback = unitVector(blendedPoint(prev * 3 + 1, k0, f).xyz, vec3(1.0, 0.0, 0.0));
+  vec3 tangent = unitVector(delta, fallback);
+  if (uKind == ${Ai}) return cutLineEnd(t - line * LINE_TEXELS, first, cut, tip, tangent, line, k0, f, eOwn);
+  if (t % 3 == 1) return vec4(tangent, pointAt(t, f < 0.5 ? k0 : k0 + 1).w);
+
+  vec3 uPrev = blendedPoint(prev * 3 + 2, k0, f).xyz;
+  vec3 axis = abs(tangent.x) < 0.8 ? vec3(1.0, 0.0, 0.0) : vec3(0.0, 1.0, 0.0);
+  vec3 uFallback = normalize(axis - dot(axis, tangent) * tangent);
+  vec3 uTip = unitVector(uPrev - dot(uPrev, tangent) * tangent, uFallback);
+  return vec4(uTip, p == cut.tip && cut.tip > first ? tailMark(tangent.z) : 0.0);
+}
+
+`:``}void main() {
+  int t = int(gl_FragCoord.y) * uWidth + int(gl_FragCoord.x);
+  if (t >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+${t?`  bool ply = uKind == ${Ai} && t >= uSewLineBase;
+`:``}  int line;
+  int p = 0;
+  if (uKind == ${Ai}) {
+    line = ${t?`ply ? t - uSewLineBase : `:``}t / LINE_TEXELS;
+  } else {
+    p = uKind == ${Oi} ? t / 3 : t;
+    // 点の線の番号: 段 0 の LINE_SLOT(= 2 × 線の番号 + きつく曲がる印)。
+    float slot = texelFetch(uPoints, ivec3(at(p * 3 + 1), 0), 0)[3];
+    line = int(floor(slot * 0.5));
+  }
+${t?`  if (uKind == ${Mi}) {
+    float sum = texelFetch(uSewArc, at(p), 0).r;
+    if (p >= uSewArcStep && lineOf(p - uSewArcStep) == line) {
+      sum += texelFetch(uSewArc, at(p - uSewArcStep), 0).r;
+    }
+    outValue = vec4(sum, 0.0, 0.0, 0.0);
+    return;
+  }
+`:``}  float e = uPerLine == 1 ? ${t?`stretchAt(line)`:`texelFetch(uLineE, at(line), 0).r`} : uE;
+  float eOwn = e;
+  e = clamp(e, knotAt(line, 0), knotAt(line, uLayers - 1));
+  int k0 = 0;
+  // 次の節が真に大きい節でだけ止まる(線の後ろの繰り返しの層は詰めていないので読まない)。
+  for (int k = 1; k < LAYERS_MAX; k += 1) {
+    if (k < uLayers - 1 && e >= knotAt(line, k) && knotAt(line, k + 1) > knotAt(line, k)) k0 = k;
+  }
+  // 重みは e で取る。ただし左の節が e = 0 の区間は √e で取る(形は e = 0 で √e のように立ち上がる。
+  // 節の足しの中点も同じ取り方。src/main.ts の stretchLayersOf)。
+  float a0 = knotAt(line, k0);
+  float a1 = knotAt(line, k0 + 1);
+  bool root = a0 <= 0.0;
+  float u = root ? sqrt(max(e, 0.0)) : e - a0;
+  float span = root ? sqrt(max(a1, 0.0)) : a1 - a0;
+  float f = span > 0.0 ? clamp(u / span, 0.0, 1.0) : 0.0;
+${t?`  if (uKind == ${ji}) {
+    float correction = 0.0;
+    if (p > 0 && lineOf(p - 1) == line) {
+      vec3 d = blendedPoint(p * 3, k0, f).xyz - blendedPoint((p - 1) * 3, k0, f).xyz;
+      float stepLength = length(vec3(d.xy, d.z + liftFix(p, eOwn) - liftFix(p - 1, eOwn)));
+      correction = uSewStretchBase >= 0 ? stepLength : stepLength - length(d);
+    }
+    outValue = vec4(correction, 0.0, 0.0, 0.0);
+    return;
+  }
+  {
+    vec3 sew = texelFetch(uSew, at(line), 0).xyz;
+    bool clipped = sew.z <= 0.0 || sew.z < sew.y;
+    int slot = t - line * LINE_TEXELS;
+    bool lineOutput = uKind == ${Ai};
+    // 頭の針の面(texel 3)は、切った線でも通常の補間結果を使う。
+    if (ply || (clipped && !(lineOutput && slot == 3))) {
+      int infoIndex = line * LINE_TEXELS + 2;
+      // 頭・尾の番号と潜りの印は層に共通。
+      vec4 info = texelFetch(uLineTable, ivec3(at(infoIndex), k0), 0);
+      int first = int(info.y);
+      int last = int(info.z);
+      float sewRef = (info.w > 0.0 ? 1.0 : -1.0) * float(uSewLineBase + line + 2);
+      float total = sew.z > 0.0 && last > first ? centerArc(last, line, k0, f, eOwn).w : 0.0;
+      if (ply) {
+        outValue = vec4(sew.x, total > 0.0 ? sew.y / total : 0.0, 0.0, 0.0);
+        return;
+      }
+      float arc = sew.z > 0.0 && sew.y > 0.0 ? max(0.0, (sew.z / sew.y) * total) : 0.0;
+      bool atOrAfterCut = last > first && (arc <= 0.0 || (p > first && centerArc(p, line, k0, f, eOwn).w >= arc));
+      if (lineOutput || atOrAfterCut) {
+        SewCut cut = findCut(first, last, arc, line, k0, f, eOwn);
+        outValue = lineOutput && slot == 2
+          ? vec4(cut.arc, info.y, float(cut.tip), sewRef)
+          : cutTexel(t, p, line, first, cut, k0, f, eOwn);
+        return;
+      }
+    }
+  }
+`:``}  vec4 a = tableAt(t, k0);
+  vec4 b = tableAt(t, k0 + 1);
+  vec4 v = a + (b - a) * f;
+  if (uKind == ${Oi}) {
+    int s = t - p * 3;
+    if (s == 1) {
+      // 接線(長さ 1 へ戻す)と LINE_SLOT(近い方の段)。
+      float l = length(v.xyz);
+      vec3 T = l > 0.0 ? v.xyz / l : a.xyz;
+      outValue = vec4(bentTangent(p, line, T, k0, f, eOwn), f < 0.5 ? a.w : b.w);
+    } else if (s == 2) {
+      // u(接線に直交させて長さ 1 へ戻す)と END_SLOT(端の印 ±(1 + 沈め)。補間)。
+      vec4 ta = tableAt(t - 1, k0);
+      vec4 tb = tableAt(t - 1, k0 + 1);
+      vec3 T = ta.xyz + (tb.xyz - ta.xyz) * f;
+      float lt = length(T);
+      T = lt > 0.0 ? T / lt : ta.xyz;
+      T = bentTangent(p, line, T, k0, f, eOwn);
+      vec3 U = v.xyz - dot(v.xyz, T) * T;
+      float lu = length(U);
+      outValue = vec4(lu > 1e-12 ? U / lu : a.xyz, v.w);
+    } else {
+      // 中心線の点(xyz, 弧長)。P316: 持ち上げの補正を z に足し、弧長も補正した中心線の長さにする。
+${t?``:`      float fixP = liftFix(p, eOwn);
+`}      outValue = ${t?`centerArc(p, line, k0, f, eOwn)`:`vec4(v.xy, v.z + fixP, v.w + bentArc(p, line, fixP, k0, f, eOwn))`};
+    }
+  } else if (uKind == ${ki}) {
+    float l = length(v.zw);
+    outValue = vec4(v.xy + uShadowShift * liftFix(p, eOwn), l > 0.0 ? v.zw / l : v.zw);
+  } else {
+    int s = t - line * LINE_TEXELS;
+    if (s >= 3) {
+      // 針の点の面 (端の点の xy, 外へ向く向き o の xy): o を長さ 1 へ戻す(0 の線は 0 のまま)。
+      float l = length(v.zw);
+      outValue = vec4(v.xy, l > 0.0 ? v.zw / l : v.zw);
+    } else {
+${t?`      if (s == 2) {
+        if (uSewArcStep > 0) v.x = centerArc(int(v.z), line, k0, f, eOwn).w;
+        v.w = (v.w > 0.0 ? 1.0 : -1.0) * float(uSewLineBase + line + 2);
+      }
+`:``}      outValue = v;
+    }
+  }
+}`}function Fi(e,t,n,r){let i=e.createProgram();if(!i)return null;let a=[];for(let[r,o]of[[e.VERTEX_SHADER,t],[e.FRAGMENT_SHADER,n]]){let t=it(e,r,o);if(!t)break;a.push(t),e.attachShader(i,t)}a.length===2&&e.linkProgram(i);let o=a.length===2&&e.getProgramParameter(i,e.LINK_STATUS)===!0;!o&&a.length===2&&Je(e,i,r,a);for(let t of a)Pe(e,t);return o?i:(e.deleteProgram(i),null)}function Ii(e,t,n,r=zi(e,n),i){if(!e.getExtension(`EXT_color_buffer_float`))return null;let a=Fi(e,Ni,Pi(n),`stretchPlay`);return a?Bi(e,a,t,n,r,i):null}function Li(e,t,n,r=zi(e,n),i){let a=e.getExtension(`EXT_color_buffer_float`)!==null;return rt(e,{start:()=>a?Y(e,Ni,Pi(n),t=>e.linkProgram(t),`stretchPlay`):null,adopt:a=>Bi(e,a,t,n,r,i),sync:()=>Ii(e,t,n,r,i)})}function Ri(e,t){let n=n=>e.getUniformLocation(t,n);return{table:n(`uTable`),points:n(`uPoints`),lineE:n(`uLineE`),kind:n(`uKind`),width:n(`uWidth`),count:n(`uCount`),perLine:n(`uPerLine`),layers:n(`uLayers`),knotBase:n(`uKnotBase`),e:n(`uE`),liftK:n(`uLiftK`),liftBase:n(`uLiftBase`),grid:n(`uGrid`),shadowShift:n(`uShadowShift`)}}function zi(e,t){let n=t=>{let n=n=>e.getUniformLocation(t,n);return{program:t,locations:Ri(e,t),lineTable:n(`uLineTable`),texture:n(`uSew`),lineBase:n(`uSewLineBase`),stretchBase:n(`uSewStretchBase`),arc:n(`uSewArc`),arcStep:n(`uSewArcStep`),viewProj:n(`uViewProj`),radiusParams:n(`uRadiusParams`),tuck:n(`uTuck`),viewport:n(`uViewport`)}};return rt(e,{start:()=>Y(e,Ni,Pi(t,!0),t=>e.linkProgram(t),`stretchPlay/sew`),adopt:n,sync:()=>{let r=Fi(e,Ni,Pi(t,!0),`stretchPlay/sew`);return r?n(r):null}})}function Bi(e,t,n,r,i,a){let o=e.createFramebuffer(),s=e.createVertexArray();if(!o||!s)return e.deleteProgram(t),null;let[c,l,u,d]=ut.hairPrecompute,f=[c,l,u,d].map(t=>X(e,t)),[p,m]=ut.edgePass,h=X(e,p),g=X(e,m),_=Ri(e,t),v,y=0,b=t=>{e.texParameteri(t,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(t,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texParameteri(t,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(t,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE)},x=new WeakSet;return{createSet:(t,r,i,a,o,s)=>{if(r<2||r>32)throw Error(`stretchPlay: 層の数 ${r}`);if(t.length!==r*o)throw Error(`stretchPlay: 節の数 ${t.length} ≠ 層 ${r} × 線 ${o}`);let c=()=>{let t=e.createTexture();if(!t)throw Error(`stretchPlay: texture を作れない`);return t},l=c(),u=c(),d=c(),p=c();e.activeTexture(f[0]);for(let[t,a]of[[l,i.points],[u,i.shadow],[d,i.lines]])e.bindTexture(e.TEXTURE_2D_ARRAY,t),b(e.TEXTURE_2D_ARRAY),e.texStorage3D(e.TEXTURE_2D_ARRAY,1,e.RGBA32F,n,a,r);e.bindTexture(e.TEXTURE_2D_ARRAY,null);let m=Math.max(1,Math.ceil(o/n)),h=Math.max(1,Math.ceil(t.length/n)),g=s&&s.grid.length>=2&&s.grid.length<=16&&s.depL.length===a&&s.depR.length===a&&s.weight.length===a&&s.lift.length===a*s.grid.length?s.grid.length:0,_=g>0?Math.ceil(a*(g+Ei)/n):0,v=new Float32Array(n*(m+h+_));v.set(t,m*n);let y=(m+h)*n;if(s&&g>0)for(let e=0;e<a;e+=1){let t=y+e*(g+Ei);v[t]=s.depL[e],v[t+1]=s.depR[e],v[t+2]=s.weight[e];for(let n=0;n<g;n+=1)v[t+Ei+n]=s.lift[e*g+n]}e.bindTexture(e.TEXTURE_2D,p),b(e.TEXTURE_2D),e.texImage2D(e.TEXTURE_2D,0,e.R32F,n,m+h+_,0,e.RED,e.FLOAT,v),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0);let x=new Float32Array(16);return s&&g>0&&x.set(s.grid),{layers:r,pointCount:a,lineCount:o,rows:i,pointTable:l,shadowTable:u,lineTable:d,lineE:p,eRows:m,liftBase:y,liftK:g,liftGrid:x,shadowShift:s&&g>0?s.shadowShift:[0,0]}},createEmptySet:(t,r,i,a)=>{if(t<2||t>32)throw Error(`stretchPlay: 層の数 ${t}`);let o=()=>{let t=e.createTexture();if(!t)throw Error(`stretchPlay: texture を作れない`);return t},s=o(),c=o(),l=o(),u=o();e.activeTexture(f[0]);for(let[i,a]of[[s,r.points],[c,r.shadow],[l,r.lines]])e.bindTexture(e.TEXTURE_2D_ARRAY,i),b(e.TEXTURE_2D_ARRAY),e.texStorage3D(e.TEXTURE_2D_ARRAY,1,e.RGBA32F,n,a,t);e.bindTexture(e.TEXTURE_2D_ARRAY,null);let d=Math.max(1,Math.ceil(a/n)),p=Math.max(1,Math.ceil(t*a/n));return e.bindTexture(e.TEXTURE_2D,u),b(e.TEXTURE_2D),e.texImage2D(e.TEXTURE_2D,0,e.R32F,n,d+p,0,e.RED,e.FLOAT,null),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(e.TEXTURE0),{layers:t,pointCount:i,lineCount:a,rows:r,pointTable:s,shadowTable:c,lineTable:l,lineE:u,eRows:d,liftBase:0,liftK:0,liftGrid:new Float32Array(16),shadowShift:[0,0]}},textures:e=>{let t=e;return{points:t.pointTable,shadow:t.shadowTable,lines:t.lineTable,lineE:t.lineE,eRows:t.eRows}},uploadRows:(t,r,i,a,o,s)=>{let c=t,l=r===`points`?c.pointTable:r===`shadow`?c.shadowTable:c.lineTable;e.activeTexture(f[0]),e.bindTexture(e.TEXTURE_2D_ARRAY,l),e.texSubImage3D(e.TEXTURE_2D_ARRAY,0,0,a,i,n,o,1,e.RGBA,e.FLOAT,s,a*n*4),e.bindTexture(e.TEXTURE_2D_ARRAY,null),e.activeTexture(e.TEXTURE0)},deleteSet:t=>{let n=t;for(let t of[n.pointTable,n.shadowTable,n.lineTable,n.lineE])e.deleteTexture(t)},checkSewTargets:t=>{if(typeof globalThis.requestAnimationFrame!=`function`)return()=>!1;let n=[];for(let r of t){let t=e.createFramebuffer();if(!t)break;n.push(t),e.bindFramebuffer(e.DRAW_FRAMEBUFFER,t),e.framebufferTexture2D(e.DRAW_FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,r,0)}if(e.bindFramebuffer(e.DRAW_FRAMEBUFFER,null),n.length!==t.length){for(let t of n)e.deleteFramebuffer(t);return()=>!1}let r;return globalThis.requestAnimationFrame(()=>{if(a?.aborted||e.isContextLost?.()){r=!1;return}let t=!0;for(let r of n)e.bindFramebuffer(e.DRAW_FRAMEBUFFER,r),e.checkFramebufferStatus(e.DRAW_FRAMEBUFFER)!==e.FRAMEBUFFER_COMPLETE&&(t=!1);e.bindFramebuffer(e.DRAW_FRAMEBUFFER,null);for(let t of n)e.deleteFramebuffer(t);r=t}),()=>r},interpolate:(a,S,C,w,T)=>{let E=T?i.poll():void 0;if(T&&!E)throw Error(`stretchPlay: 縫いの program が揃っていない`);let D=E?.locations??_,O=a,{pointTable:k,shadowTable:A,lineTable:j,lineE:M,pointCount:N,lineCount:P}=O,F=C!==void 0&&C.length===P,I=F||T?.stretchBase!==void 0;if(F){e.activeTexture(f[3]),e.bindTexture(e.TEXTURE_2D,M);let t=Math.floor(P/n),r=P-t*n;t>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,0,n,t,e.RED,e.FLOAT,C,0),r>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,t,r,1,e.RED,e.FLOAT,C,t*n)}if(e.activeTexture(f[0]),e.bindTexture(e.TEXTURE_2D_ARRAY,k),e.activeTexture(f[1]),e.bindTexture(e.TEXTURE_2D_ARRAY,A),e.activeTexture(f[2]),e.bindTexture(e.TEXTURE_2D_ARRAY,j),e.activeTexture(f[3]),e.bindTexture(e.TEXTURE_2D,M),T&&(e.activeTexture(h),e.bindTexture(e.TEXTURE_2D,T.texture),e.activeTexture(g),e.bindTexture(e.TEXTURE_2D,T.texture)),e.activeTexture(e.TEXTURE0),e.useProgram(E?.program??t),e.uniform1i(D.layers,O.layers),e.uniform1i(D.knotBase,O.eRows*n),e.uniform1i(D.width,n),e.uniform1i(D.points,c),e.uniform1i(D.lineE,d),T&&E){let t=T.edge;e.uniform1i(E.lineTable,u),e.uniform1i(E.texture,p),e.uniform1i(E.lineBase,P*r),e.uniform1i(E.stretchBase,T.stretchBase??-1),e.uniform1i(E.arc,m),e.uniform1i(E.arcStep,0),e.uniformMatrix4fv(E.viewProj,!1,t.viewProj),e.uniform4f(E.radiusParams,t.pixelScale,t.radius,t.widen,t.minRadius),e.uniform1f(E.tuck,t.tuck),e.uniform2f(E.viewport,t.viewportW,t.viewportH)}if(e.uniform1f(D.e,S),e.uniform1i(D.perLine,+!!I),e.uniform1i(D.liftK,O.liftK),e.uniform1i(D.liftBase,O.liftBase),e.uniform1fv(D.grid,O.liftGrid),e.uniform2f(D.shadowShift,O.shadowShift[0],O.shadowShift[1]),e.bindVertexArray(s),e.bindFramebuffer(e.FRAMEBUFFER,o),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.STENCIL_TEST),e.disable(e.CULL_FACE),e.disable(e.SCISSOR_TEST),e.disable(e.SAMPLE_ALPHA_TO_COVERAGE),e.colorMask(!0,!0,!0,!0),T&&E&&(T.stretchBase!==void 0||O.liftK>=2&&I)){if(e.activeTexture(g),!v){let t=e.createTexture(),n=e.createTexture();if(!t||!n)throw Error(`stretchPlay: 弧長の texture を作れない`);v=[t,n]}let t=w.shadowRows;if(t>y){for(let r of v)e.bindTexture(e.TEXTURE_2D,r),b(e.TEXTURE_2D),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,n,t,0,e.RGBA,e.FLOAT,null);y=t}let r=v[1],i=v[0],a=(t,n)=>{e.bindTexture(e.TEXTURE_2D,r),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,i,0),e.uniform1i(D.kind,t),e.uniform1i(E.arcStep,n),e.drawArrays(e.TRIANGLES,0,3),[r,i]=[i,r]};e.viewport(0,0,n,t),e.uniform1i(D.table,c),e.uniform1i(D.count,N),a(ji,0);for(let e=1;e<(T.maxLinePoints??N);e*=2)a(Mi,e);e.bindTexture(e.TEXTURE_2D,r),e.uniform1i(E.arcStep,1)}let L=[[Oi,c,w.points,w.pointRows,N*3],[ki,l,w.shadow,w.shadowRows,N],[Ai,u,w.lines,w.lineRows,P*(r+ +!!T)]];for(let[t,r,i,a,o]of L){if(e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,i,0),!T&&!x.has(i)){if(e.checkFramebufferStatus(e.FRAMEBUFFER)!==e.FRAMEBUFFER_COMPLETE)throw Error(`stretchPlay: framebuffer が COMPLETE でない`);x.add(i)}e.viewport(0,0,n,a),e.uniform1i(D.kind,t),e.uniform1i(D.table,r),e.uniform1i(D.count,o),e.drawArrays(e.TRIANGLES,0,3)}e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),e.bindVertexArray(null);for(let t=0;t<3;t+=1)e.activeTexture(f[t]),e.bindTexture(e.TEXTURE_2D_ARRAY,null);e.activeTexture(f[3]),e.bindTexture(e.TEXTURE_2D,null),T&&(e.activeTexture(h),e.bindTexture(e.TEXTURE_2D,null),e.activeTexture(g),e.bindTexture(e.TEXTURE_2D,null)),e.activeTexture(e.TEXTURE0)}}}var Vi=e=>{let t=String(e);return/[.eE]/.test(t)?t:`${t}.0`},Hi=[.09501250983763744,.2816035507792589,.45801677765722737,.6178762444026438,.755404408355003,.8656312023878318,.9445750230732326,.9894009349916499],Ui=[.1894506104550685,.18260341504492358,.16915651939500254,.14959598881657674,.12462897125553388,.09515851168249279,.06225352393864789,.027152459411754096],Wi=e=>`
+const float STRETCH_MAX_F = ${Vi(e)};
+const float TWIST_MAX_F = ${Vi(we)};
+const float GX[8] = float[8](${Hi.map(Vi).join(`, `)});
+const float GW[8] = float[8](${Ui.map(Vi).join(`, `)});
+uniform highp sampler2D uIn;
+uniform float uERef;
+uniform float uTwist;
+uniform float uAlpha;
+uniform float uBeta;
+uniform float uSmax;
+uniform float uLref;
+uniform float uUnit;
+uniform int uRatio;
+
+bool finiteF(float x) {
+  return !(isnan(x) || isinf(x));
+}
+
+struct Line {
+  vec2 a;
+  vec2 d;
+  float sigma;
+  bool rev;
+  float H;
+  float L0;
+};
+
+Line lineOf(int i) {
+  vec4 t0 = texelFetch(uIn, texAt(2 * i), 0);
+  vec4 t1 = texelFetch(uIn, texAt(2 * i + 1), 0);
+  return Line(t0.xy, t0.zw, t1.x, t1.y > 0.5, t1.z, t1.w);
+}
+
+// 16 点の Gauss-Legendre の節 k(sag.ts・wire.ts の並び: 対の −・+)の t と重み。
+float nodeT(int k) {
+  float x = GX[k >> 1];
+  return 0.5 * (1.0 + ((k & 1) == 0 ? -x : x));
+}
+float nodeW(int k) {
+  return GW[k >> 1] * 0.5;
+}
+
+// src/main.ts の lineStretchOf(つまみの e から線の実効の伸び)。
+float lineStretch(Line L, float userE) {
+  if (uRatio == 1 || userE == 0.0) return userE;
+  float v = (userE * uUnit) / L.L0;
+  return finiteF(v) && v > 0.0 ? v : 0.0;
+}
+float finiteStretch(float e) {
+  return finiteF(e) && e > 0.0 ? e : 0.0;
+}
+
+// 点 i の t(sag.ts・wire.ts の両端から数えた値)。
+float sampleT(int i) {
+  int den = NP - 1;
+  return i * 2 <= den ? float(i) / float(den) : 1.0 - float(den - i) / float(den);
+}
+
+`,Gi=Wi(2),Ki=(e,t)=>`${e}
+// sag.ts の立てた(Φ = 0)形の弧長と、その r の微分(平らな 16 点の則)。
+float uprightArc(vec2 d, float r, out float deriv) {
+  float len = 0.0;
+  float der = 0.0;
+  for (int k = 0; k < 16; k += 1) {
+    float t = nodeT(k);
+    float w = nodeW(k);
+    float sp = 6.0 * t * (1.0 - t);
+    float wp = 3.0 * (1.0 - 2.0 * t);
+    vec3 v = vec3(d * sp, r * wp);
+    float speed = length(v);
+    len += w * speed;
+    if (speed > 0.0) der += w * (r * wp * wp) / speed;
+  }
+  deriv = der;
+  return len;
+}
+
+// sag.ts の radiusOf(立てた形: Φ = 0、L0 は bezierL0(|H|) = 入力の L0)。wire.ts の rigidRadius と同じ値。
+float rigidRadius(Line L, float e) {
+  float r0 = (4.0 * abs(L.H)) / 3.0;
+  if (e == 0.0) return r0;
+  float D = length(L.d);
+  float target = L.L0 * (1.0 + e);
+  float r = max(r0, sqrt(max(0.0, target * target - D * D)));
+  for (int it = 0; it < 12; it += 1) {
+    float der;
+    float len = uprightArc(L.d, r, der);
+    float res = len - target;
+    if (abs(res) <= 2e-7 * target) break;
+    float next = r - res / der;
+    r = finiteF(next) && next >= r0 ? next : (r + r0) * 0.5;
+  }
+  return r;
+}
+
+struct Frame {
+  vec2 a;
+  vec2 d;
+  float D;
+  vec2 c;
+  vec2 n;
+};
+
+// wire.ts の frameOf(canonical の向き)。
+Frame frameOf(Line L) {
+  vec2 a = L.rev ? L.a + L.d : L.a;
+  vec2 d = L.rev ? -L.d : L.d;
+  float D = length(d);
+  vec2 c = D == 0.0 ? vec2(0.0) : d / D;
+  vec2 n = D == 0.0 ? vec2(0.0) : vec2(-d.y, d.x) / D;
+  return Frame(a, d, D, c, n);
+}
+
+float thetaOf(Line L, float e) {
+  if (e == 0.0 || uTwist == 0.0) return 0.0;
+  return min(1.0, e / uERef) * uTwist * L.sigma;
+}
+
+struct Deflection {
+  vec3 u;
+  vec3 g;
+  float c;
+};
+
+// wire.ts の deflectionTrigInto。
+Deflection deflectionOf(Frame F, float theta, float sn, float cs, float c, float ghx, float ghy, float cb, float sb, float side) {
+  vec3 u = vec3(sn * F.n.x, sn * F.n.y, cs);
+  vec3 m = vec3(cs * F.n.x, cs * F.n.y, -sn);
+  float gc = ghx * F.c.x + ghy * F.c.y;
+  float gm = ghx * m.x + ghy * m.y;
+  vec3 g = vec3(
+    cb * (gc * F.c.x + gm * m.x) + sb * side * m.x,
+    cb * (gc * F.c.y + gm * m.y) + sb * side * m.y,
+    cb * gm * m.z + sb * side * m.z
+  );
+  float l = length(g);
+  if (l > 1.0) g /= l;
+  if (theta != 0.0 && g.z < 0.0) {
+    g.z = 0.0;
+  } else if (theta != 0.0 && g.z > 0.0) {
+    float keep = 1.0 - abs(theta) / ${Vi(ee)};
+    if (keep > 0.0) {
+      float along = (1.0 - keep) * dot(g, m);
+      g -= along * m;
+    } else {
+      float normalComponent = g.x * F.n.x + g.y * F.n.y;
+      g.x -= normalComponent * F.n.x;
+      g.y -= normalComponent * F.n.y;
+      g.z = 0.0;
+    }
+  }
+  float cEff = theta == 0.0 ? c : min(c, (0.75 * cs) / abs(sn));
+  return Deflection(u, g, cEff);
+}
+
+// wire.ts の solveRadius(弦の速さと寄りの Newton。[lo, hi] で挟む)。
+float solveRadius(Frame F, float target, float rigid, Deflection v) {
+  float lo = 0.0;
+  float hi = rigid;
+  float r = rigid;
+  for (int it = 0; it < 24; it += 1) {
+    float len = 0.0;
+    float der = 0.0;
+    for (int k = 0; k < 16; k += 1) {
+      float t = nodeT(k);
+      float w = nodeW(k);
+      float sp = 6.0 * t * (1.0 - t);
+      float wp = 3.0 * (1.0 - 2.0 * t);
+      float hp = 32.0 * t * (1.0 - t) * (1.0 - 2.0 * t);
+      vec3 q = v.u * wp + v.c * v.g * hp;
+      vec3 s = vec3(F.d * sp, 0.0) + r * q;
+      float speed = length(s);
+      len += w * speed;
+      der += w * dot(s, q) / speed;
+    }
+    float res = len - target;
+    if (abs(res) <= 2e-7 * target) return r;
+    if (res > 0.0) hi = r; else lo = r;
+    float next = r - res / der;
+    r = finiteF(next) && next > lo && next < hi ? next : (lo + hi) * 0.5;
+  }
+  return r;
+}
+
+// 1 つの e の形の解。kind 0 = 立てた形を θ で傾ける(wire.ts の rigidShapeInto)、1 = 重力の寄り(fillGravity)。
+struct Shape {
+  int kind;
+  float r;
+  Deflection v;
+  float sn;
+  float cs;
+};
+
+Shape shapeOf(Line L, float userE) {
+  float e = finiteStretch(lineStretch(L, userE));
+  Frame F = frameOf(L);
+  float theta = thetaOf(L, e);
+  float sn = sin(theta);
+  float cs = cos(theta);
+  Deflection none = Deflection(vec3(0.0), vec3(0.0), 0.0);
+  if (e == 0.0 || uSmax == 0.0) return Shape(0, rigidRadius(L, e), none, sn, cs);
+  float target = L.L0 * (1.0 + e);
+  float c = min(1.0, e / uERef) * uSmax * min(1.0, target / uLref);
+  if (c == 0.0) return Shape(0, rigidRadius(L, e), none, sn, cs);
+  float side = clamp(L.sigma / ${Vi(B)}, -1.0, 1.0);
+  Deflection v = deflectionOf(F, theta, sn, cs, c, cos(uAlpha), sin(uAlpha), cos(uBeta), sin(uBeta), side);
+  float rigid = rigidRadius(L, e);
+  return Shape(1, solveRadius(F, target, rigid, v), v, sn, cs);
+}
+
+// 形 S の点 i(箱 box = (minX, minY, maxX, maxY)、maxZ で clampInto)。
+vec3 pointOf(Line L, Shape S, int i, vec4 box, float maxZ) {
+  vec3 p;
+  if (i == 0) {
+    p = vec3(L.a, 0.0);
+  } else if (i == NP - 1) {
+    p = vec3(L.a + L.d, 0.0);
+  } else if (S.kind == 1) {
+    Frame F = frameOf(L);
+    int src = L.rev ? NP - 1 - i : i;
+    float t = sampleT(src);
+    float t2 = t * t;
+    float s = 3.0 * t2 - 2.0 * t2 * t;
+    float w = 3.0 * t * (1.0 - t);
+    float h = 16.0 * t2 * (1.0 - t) * (1.0 - t);
+    p = vec3(F.a + F.d * s, 0.0) + S.r * (w * S.v.u + S.v.c * h * S.v.g);
+  } else {
+    float t = sampleT(i);
+    float t2 = t * t;
+    float s = 3.0 * t2 - 2.0 * t2 * t;
+    float w = 3.0 * t * (1.0 - t);
+    p = vec3(L.a + L.d * s, S.r * w);
+    if (S.sn != 0.0) {
+      Frame F = frameOf(L);
+      float z = p.z;
+      p.xy += z * S.sn * F.n;
+      p.z = z * S.cs;
+    }
+  }
+  return vec3(clamp(p.x, box.x, box.z), clamp(p.y, box.y, box.w), clamp(p.z, 0.0, maxZ));
+}
+
+// wire.ts の wireBoundOf(形を収める箱。視点は CENTER_VIEW: 影の寄り 0・幅 0)。maxZ を返す。
+float wireBound(Line L, out vec4 box) {
+  float eMax = uRatio == 1 ? STRETCH_MAX_F : max(STRETCH_MAX_F, lineStretch(L, STRETCH_MAX_F));
+  float e = finiteStretch(eMax > STRETCH_MAX_F ? eMax : STRETCH_MAX_F);
+  Frame F = frameOf(L);
+  float target = L.L0 * (1.0 + e);
+  float rigid = rigidRadius(L, e);
+  float thetaMax = min(1.0, e) * TWIST_MAX_F;
+  float cMax = min(1.0, e) * uSmax * min(1.0, target / uLref);
+  float thetaStep = thetaMax == 0.0 ? 0.0 : 2.0 * thetaMax / ${Vi(t)};
+  float betaStep = 1.5707963267948966 / ${Vi(6)};
+  float ghx = cos(uAlpha);
+  float ghy = sin(uAlpha);
+  // 段 ti(0 〜 T/2。後ろの段は鏡)の寄り d = radius·(w·u + c·h·g) の x・y の最小・最大。
+  const int HALF = 16;
+  vec4 range[HALF + 1];
+  for (int ti = 0; ti <= HALF; ti += 1) range[ti] = vec4(3.0e38, 3.0e38, -3.0e38, -3.0e38);
+  int perTheta = cMax == 0.0 ? 1 : 2 + 2 * 6;
+  for (int ai = 0; ai <= ${t}; ai += 1) {
+    float theta = thetaMax == 0.0 ? 0.0 : -thetaMax + float(ai) * thetaStep;
+    float sn = sin(theta);
+    float cs = cos(theta);
+    for (int si = 0; si < 14; si += 1) {
+      if (si >= perTheta) break;
+      Deflection v;
+      float radius;
+      if (si == 0) {
+        v = deflectionOf(F, theta, sn, cs, 0.0, ghx, ghy, 1.0, 0.0, 1.0);
+        radius = rigid;
+      } else {
+        int bi = si == 1 ? 0 : (si - 2) / 2 + 1;
+        float side = si == 1 ? 1.0 : ((si - 2) & 1) == 0 ? -1.0 : 1.0;
+        float cb = bi == 0 ? 1.0 : cos(float(bi) * betaStep);
+        float sb = bi == 0 ? 0.0 : sin(float(bi) * betaStep);
+        v = deflectionOf(F, theta, sn, cs, cMax, ghx, ghy, cb, sb, side);
+        // wire.ts の upperRadius(剛い半径からの Newton の 1 歩)。
+        float len = 0.0;
+        float der = 0.0;
+        for (int k = 0; k < 16; k += 1) {
+          float t = nodeT(k);
+          float w = nodeW(k);
+          float sp = 6.0 * t * (1.0 - t);
+          float wp = 3.0 * (1.0 - 2.0 * t);
+          float hp = 32.0 * t * (1.0 - t) * (1.0 - 2.0 * t);
+          vec3 q = v.u * wp + v.c * v.g * hp;
+          vec2 vv = F.d * sp;
+          float aa = dot(vv, vv);
+          float bb = dot(vv, q.xy);
+          float cc = dot(q, q);
+          float speed = sqrt(aa + 2.0 * rigid * bb + rigid * rigid * cc);
+          len += w * speed;
+          der += w * (bb + rigid * cc) / speed;
+        }
+        float next = rigid - (len - target) / der;
+        radius = !finiteF(next) || next < 0.0 || next >= rigid ? rigid : min(rigid, next + 1e-10 * max(1.0, rigid));
+      }
+      for (int ti = 0; ti <= HALF; ti += 1) {
+        float t = float(ti) / ${Vi(32)};
+        float w = 3.0 * t * (1.0 - t);
+        float h = 16.0 * t * t * (1.0 - t) * (1.0 - t);
+        float ch = v.c * h;
+        vec2 dd = radius * (w * v.u.xy + ch * v.g.xy);
+        range[ti] = vec4(min(range[ti].xy, dd), max(range[ti].zw, dd));
+      }
+    }
+  }
+  vec4 own = vec4(3.0e38, 3.0e38, -3.0e38, -3.0e38);
+  vec4 outer = vec4(3.0e38, 3.0e38, -3.0e38, -3.0e38);
+  float sinMax = sin(thetaMax);
+  for (int ti = 0; ti <= 32; ti += 1) {
+    float t = float(ti) / ${Vi(32)};
+    float t2 = t * t;
+    float s = 3.0 * t2 - 2.0 * t2 * t;
+    float w = 3.0 * t * (1.0 - t);
+    float h = 16.0 * t2 * (1.0 - t) * (1.0 - t);
+    vec2 b = F.a + F.d * s;
+    float outerRadius = rigid * (w + cMax * h);
+    outer = vec4(min(outer.xy, b - outerRadius), max(outer.zw, b + outerRadius));
+    vec4 rg = range[ti <= HALF ? ti : 32 - ti];
+    vec4 box = vec4(min(b, b + rg.xy), max(b, b + rg.zw));
+    vec2 rw = rigid * w * sinMax * abs(F.n);
+    box = vec4(min(box.xy, b - rw), max(box.zw, b + rw));
+    own = vec4(min(own.xy, box.xy), max(own.zw, box.zw));
+  }
+  float pad = cMax == 0.0 ? 0.0 : ${Vi(_e)} * max(1.0, target);
+  own = vec4(max(outer.xy, own.xy - pad), min(outer.zw, own.zw + pad));
+  vec2 bEnd = L.a + L.d;
+  own = vec4(min(own.xy, min(L.a, bEnd)), max(own.zw, max(L.a, bEnd)));
+  box = own;
+  return rigid * 0.75 + 1e-12 * max(1.0, target);
+}
+
+// P309: 模型の口(./stretchGpu.ts の pass が呼ぶ。4 つの模型で同じ名と引数)。
+float modelBound(Line L, out vec4 box) {
+  return wireBound(L, box);
+}
+void packShape(Shape S, float e, out vec4 s0, out vec4 s1, out vec4 s2) {
+  s0 = vec4(float(S.kind), S.r, S.v.c, S.sn);
+  s1 = vec4(S.v.u, S.cs);
+  s2 = vec4(S.v.g, e);
+}
+Shape unpackShape(vec4 a, vec4 b, vec4 c) {
+  return Shape(int(a.x + 0.5), a.y, Deflection(b.xyz, c.xyz, a.z), a.w, b.w);
+}
+`,qi=Ki(Gi,30),Ji=Ki(Wi(3),60),Yi=`
+const float PHI_LIMIT_F = ${Vi(ye)};
+uniform float uPhiMax;
+uniform float uP;
+
+// 符号を保つ asinh(負の大きな引数で log の打ち消しを起こさない)。
+float asinhF(float x) {
+  float a = abs(x);
+  float r = a > 1.0e18 ? log(a) + 0.6931471805599453 : log(a + sqrt(a * a + 1.0));
+  return x < 0.0 ? -r : r;
+}
+// 小さな引数で相対の精度を保つ sinh。
+float sinhF(float x) {
+  if (abs(x) < 0.125) {
+    float x2 = x * x;
+    return x * (1.0 + x2 * (1.0 / 6.0 + x2 * (1.0 / 120.0 + x2 / 5040.0)));
+  }
+  float ex = exp(x);
+  return (ex - 1.0 / ex) * 0.5;
+}
+// shape.ts の profile。
+float profileOf(float u, float p) {
+  float c = clamp(u, 0.0, 1.0);
+  return pow(4.0 * c * (1.0 - c), p);
+}
+// 箱で切らない模型の箱。
+float looseBound(Line L, out vec4 box) {
+  box = vec4(-3.0e38, -3.0e38, 3.0e38, 3.0e38);
+  return 3.0e38;
+}
+`,Xi=`
+struct Shape {
+  float r;
+  float sn;
+  float cs;
+};
+
+float sagPhi(float e, float tau) {
+  float basePhi = e == 0.0 ? 0.0 : min(PHI_LIMIT_F, uPhiMax) * min(1.0, e / uERef);
+  return tau == 0.0 ? min(PHI_LIMIT_F, basePhi) : min(PHI_LIMIT_F, max(0.0, basePhi + tau));
+}
+
+// sag.ts の mapNodes(sinh の写し)。on = false なら平らな則。
+struct NodeMap {
+  bool on;
+  float t0;
+  float width;
+  float alpha;
+  float beta;
+};
+
+NodeMap mapNodes(vec2 d, float r, float sinPhi, float cosPhi) {
+  NodeMap off = NodeMap(false, 0.0, 0.0, 0.0, 0.0);
+  float rs = r * sinPhi;
+  if (!(rs > 0.0)) return off;
+  float t0 = 0.5 + d.y / (2.0 * (rs + length(vec2(rs, d.y))));
+  float m = length(vec2(d.x * 6.0 * t0 * (1.0 - t0), r * cosPhi * 3.0 * (1.0 - 2.0 * t0)));
+  float c = abs(6.0 * d.y * (1.0 - 2.0 * t0) - 6.0 * rs);
+  float width = max(1e-3, m / (c * sinPhi));
+  if (!(width < 1e8)) return off;
+  float alpha = asinhF(-t0 / width);
+  float beta = asinhF((1.0 - t0) / width) - alpha;
+  return NodeMap(true, t0, width, alpha, beta);
+}
+
+// sag.ts の arcAndDerivative(16 点。写しがあれば写した節)。
+float sagArc(vec2 d, float r, float sinPhi, float cosPhi, NodeMap mp, out float deriv) {
+  float len = 0.0;
+  float der = 0.0;
+  for (int k = 0; k < 16; k += 1) {
+    float t;
+    float w;
+    if (mp.on) {
+      float x = GX[k >> 1];
+      float arg = mp.alpha + mp.beta * 0.5 * (1.0 + ((k & 1) == 0 ? -x : x));
+      float ea = exp(arg);
+      t = mp.t0 + mp.width * sinhF(arg);
+      w = GW[k >> 1] * 0.5 * mp.width * mp.beta * (ea + 1.0 / ea) * 0.5;
+    } else {
+      t = nodeT(k);
+      w = nodeW(k);
+    }
+    float sp = 6.0 * t * (1.0 - t);
+    float wp = 3.0 * (1.0 - 2.0 * t);
+    vec3 v = vec3(d.x * sp, d.y * sp + r * sinPhi * wp, r * cosPhi * wp);
+    float speed = length(v);
+    len += w * speed;
+    if (speed > 0.0) der += w * ((d.y * sp * sinPhi * wp + r * wp * wp) / speed);
+  }
+  deriv = der;
+  return len;
+}
+
+// sag.ts の radiusOf(L0 は bezierL0(stitch, H) = 入力の L0)。
+float sagRadius(Line L, float e, float sinPhi, float cosPhi) {
+  float r0 = (4.0 * L.H) / 3.0;
+  if (e == 0.0 && !(sinPhi > 0.0)) return r0;
+  float D = length(L.d);
+  float target = L.L0 * (1.0 + e);
+  float r = max(r0, sqrt(max(0.0, target * target - D * D)));
+  NodeMap mp = mapNodes(L.d, r, sinPhi, cosPhi);
+  bool remapped = false;
+  for (int it = 0; it < 12; it += 1) {
+    float der;
+    float len = sagArc(L.d, r, sinPhi, cosPhi, mp, der);
+    float res = len - target;
+    if (!remapped && abs(res) <= 1e-4 * target) {
+      remapped = true;
+      mp = mapNodes(L.d, r, sinPhi, cosPhi);
+    } else if (abs(res) <= 2e-7 * target) {
+      break;
+    }
+    float next = r - res / der;
+    r = finiteF(next) && next >= r0 ? next : (r + r0) * 0.5;
+  }
+  return r;
+}
+
+Shape shapeOf(Line L, float userE) {
+  float e = finiteStretch(lineStretch(L, userE));
+  float phi = sagPhi(e, L.sigma);
+  float sn = sin(phi);
+  float cs = cos(phi);
+  return Shape(sagRadius(L, e, sn, cs), sn, cs);
+}
+
+vec3 pointOf(Line L, Shape S, int i, vec4 box, float maxZ) {
+  if (i == 0) return vec3(L.a, 0.0);
+  if (i == NP - 1) return vec3(L.a + L.d, 0.0);
+  float t = sampleT(i);
+  float t2 = t * t;
+  float s = 3.0 * t2 - 2.0 * t2 * t;
+  float w = 3.0 * t * (1.0 - t);
+  return vec3(L.a.x + L.d.x * s, L.a.y + L.d.y * s + S.r * S.sn * w, S.r * S.cs * w);
+}
+
+float modelBound(Line L, out vec4 box) {
+  return looseBound(L, box);
+}
+void packShape(Shape S, float e, out vec4 s0, out vec4 s1, out vec4 s2) {
+  s0 = vec4(S.r, S.sn, S.cs, 0.0);
+  s1 = vec4(0.0);
+  s2 = vec4(0.0, 0.0, 0.0, e);
+}
+Shape unpackShape(vec4 a, vec4 b, vec4 c) {
+  return Shape(a.x, a.y, a.z);
+}
+`,Zi=`
+// kind 0 = 弦の上の e = 0 の形、1 = 縦(|dx| = 0)、2 = 懸垂線。tw = ねじれの角(0 ならねじらない)。
+struct Shape {
+  int kind;
+  float S;
+  float q;
+  float tw;
+};
+
+// catenary.ts の arcAndDerivative(xy の長さ S の 3D の長さと、その S の微分)。
+vec2 catArc(float S, float H, float p) {
+  float hl = 0.0;
+  float hd = 0.0;
+  float inverseP = 1.0 / p;
+  for (int k = 0; k < 16; k += 1) {
+    float x = GX[k >> 1];
+    float weight = GW[k >> 1] * 0.5;
+    float r = 0.5 * (1.0 + ((k & 1) == 0 ? -x : x));
+    float rPower = pow(r, inverseP);
+    float t = 0.5 * rPower;
+    float dt = 0.5 * inverseP * rPower / r;
+    float w = 4.0 * t * (1.0 - t);
+    float dz = H * p * pow(w, p - 1.0) * 4.0 * (1.0 - 2.0 * t) * dt;
+    float ds = S * dt;
+    float speed = length(vec2(ds, dz));
+    hl += weight * speed;
+    hd += weight * ((S * dt * dt) / speed);
+  }
+  return 2.0 * vec2(hl, hd);
+}
+
+// catenary.ts の xyLength。
+float catLength(float D, float H, float e) {
+  if (e == 0.0) return D;
+  vec2 b = catArc(D, H, uP);
+  float base = b.x;
+  float target = base * (1.0 + e);
+  float S = max(D + (e * base) / b.y, target - 2.0 * H);
+  for (int it = 0; it < 12; it += 1) {
+    vec2 ld = catArc(S, H, uP);
+    float res = ld.x - target;
+    if (abs(res) <= 2e-7 * target) break;
+    float next = S - res / ld.y;
+    S = finiteF(next) && next >= D ? next : (S + D) * 0.5;
+  }
+  return S;
+}
+
+// sinh(q)/q − 1 と、その q の微分(小さな q は級数。float32 で 1 との打ち消しを起こさない)。
+vec2 sinhcExcess(float q) {
+  if (q < 1.0) {
+    float q2 = q * q;
+    float v = q2 * (1.0 / 6.0 + q2 * (1.0 / 120.0 + q2 * (1.0 / 5040.0 + q2 * (1.0 / 362880.0 + q2 / 39916800.0))));
+    float d = q * (1.0 / 3.0 + q2 * (1.0 / 30.0 + q2 * (1.0 / 840.0 + q2 * (1.0 / 45360.0 + q2 / 3991680.0))));
+    return vec2(v, d);
+  }
+  float eq = exp(q);
+  float sh = (eq - 1.0 / eq) * 0.5;
+  float ch = (eq + 1.0 / eq) * 0.5;
+  return vec2(sh / q - 1.0, (q * ch - sh) / (q * q));
+}
+
+// catenary.ts の catenaryQ(sinh(q)/q = ratio)。ratio − 1 = excess を渡す(打ち消しの無い式で求めた値)。
+float catenaryQ(float excess) {
+  float ratio = 1.0 + excess;
+  if (excess <= 1e-15) return sqrt(max(0.0, 6.0 * excess));
+  float q;
+  if (ratio < 1.5) {
+    q = sqrt(6.0 * excess) * (1.0 - (3.0 * excess) / 20.0);
+  } else {
+    float log2r = log(2.0 * ratio);
+    q = log2r + log(log2r);
+  }
+  for (int it = 0; it < 12; it += 1) {
+    vec2 vd = sinhcExcess(q);
+    float res = vd.x - excess;
+    if (abs(res) <= 2e-7 * ratio) break;
+    float next = q - res / vd.y;
+    q = finiteF(next) && next > 0.0 ? next : q * 0.5;
+  }
+  return q;
+}
+
+// ねじる前の点 i の、頭 a からの寄り(xy)と z。
+vec3 catLocal(Line L, Shape S, int i) {
+  float H = L.H;
+  float p = uP;
+  vec2 d = L.d;
+  if (i == 0) return vec3(0.0);
+  if (i == NP - 1) return vec3(d, 0.0);
+  float smp = sampleT(i);
+  if (S.kind == 0) return vec3(d * smp, H * profileOf(smp, p));
+  if (S.kind == 1) {
+    float turn = (S.S + d.y) / (2.0 * S.S);
+    float y = smp <= turn ? S.S * smp : (S.S + d.y) * 0.5 - S.S * (smp - turn);
+    return vec3(0.0, y, H * profileOf(smp, p));
+  }
+  float absDx = abs(d.x);
+  float D = length(d);
+  float q = S.q;
+  float A = sqrt(max(0.0, (S.S - abs(d.y)) * (S.S + abs(d.y))));
+  float w0 = asinhF(d.y / A) + q;
+  float sinhSpan = (2.0 * q * S.S) / absDx;
+  float hf;
+  float t;
+  float drop;
+  if (q > 6.0 || abs(d.y) > 0.49 * D) {
+    t = smp;
+    float sinh0 = sinhF(w0);
+    float sinhW = sinh0 - sinhSpan * t;
+    float w = asinhF(sinhW);
+    hf = (w0 - w) / (2.0 * q);
+    // cosh0 − coshW = 2·sinh((w0 + w)/2)·sinh((w0 − w)/2)(打ち消しの無い形)。
+    drop = 2.0 * sinhF((w0 + w) * 0.5) * sinhF((w0 - w) * 0.5);
+  } else {
+    hf = smp;
+    float h = q * hf;
+    // w = w0 − 2q·hf: cosh0 − coshW = 2·sinh(w0 − h)·sinh(h)、sinh0 − sinhW = 2·cosh(w0 − h)·sinh(h)。
+    float sh = sinhF(h);
+    float m = w0 - h;
+    float em = exp(m);
+    drop = 2.0 * sinhF(m) * sh;
+    t = (2.0 * (em + 1.0 / em) * 0.5 * sh) / sinhSpan;
+  }
+  float c = absDx / (2.0 * q);
+  return vec3(d.x * hf, c * drop, H * profileOf(t, p));
+}
+
+// 弦まわりのねじれの向き(catenary.ts の twistAroundChord の c・n)。
+void chordFrame(vec2 d, out vec2 c, out vec2 n) {
+  float D = length(d);
+  c = d / D;
+  n = vec2(-c.y, c.x);
+  if (n.y < 0.0) n = -n;
+}
+
+Shape shapeOf(Line L, float userE) {
+  float e = finiteStretch(lineStretch(L, userE));
+  vec2 d = L.d;
+  float D = length(d);
+  float S = catLength(D, L.H, e);
+  float absDx = abs(d.x);
+  int kind;
+  float q = 0.0;
+  if (e == 0.0) {
+    kind = 0;
+  } else if (absDx == 0.0) {
+    kind = 1;
+  } else {
+    // A/|dx| − 1 = (S² − D²)/((A + |dx|)·|dx|)(S² − dy² − dx² を、打ち消しの無い形で)。
+    float A = sqrt(max(0.0, (S - abs(d.y)) * (S + abs(d.y))));
+    float excess = ((S - D) * (S + D)) / ((A + absDx) * absDx);
+    q = catenaryQ(excess);
+    kind = q > 0.0 ? 2 : 0;
+  }
+  Shape sh = Shape(kind, S, q, 0.0);
+  float tau = L.sigma;
+  if (tau == 0.0 || tau >= 0.0 || !(D > 0.0)) return sh;
+  vec2 c;
+  vec2 n;
+  chordFrame(d, c, n);
+  float maximum = 1.5707963267948966;
+  for (int i = 1; i < NP - 1; i += 1) {
+    vec3 l = catLocal(L, sh, i);
+    float qq = dot(l.xy, n);
+    if (qq > 0.0) maximum = min(maximum, atan(l.z, qq));
+  }
+  float angle = min(-tau, maximum);
+  if (angle > 0.0) sh.tw = angle;
+  return sh;
+}
+
+vec3 pointOf(Line L, Shape S, int i, vec4 box, float maxZ) {
+  if (i == 0) return vec3(L.a, 0.0);
+  if (i == NP - 1) return vec3(L.a + L.d, 0.0);
+  vec3 l = catLocal(L, S, i);
+  if (S.tw > 0.0) {
+    vec2 c;
+    vec2 n;
+    chordFrame(L.d, c, n);
+    float sn = sin(S.tw);
+    float cs = cos(S.tw);
+    float along = dot(l.xy, c);
+    float qq = dot(l.xy, n);
+    float sideways = qq * cs + l.z * sn;
+    float z = l.z * cs - qq * sn;
+    return vec3(L.a + along * c + sideways * n, max(0.0, z));
+  }
+  return vec3(L.a + l.xy, l.z);
+}
+
+float modelBound(Line L, out vec4 box) {
+  return looseBound(L, box);
+}
+void packShape(Shape S, float e, out vec4 s0, out vec4 s1, out vec4 s2) {
+  s0 = vec4(float(S.kind), S.S, S.q, S.tw);
+  s1 = vec4(0.0);
+  s2 = vec4(0.0, 0.0, 0.0, e);
+}
+Shape unpackShape(vec4 a, vec4 b, vec4 c) {
+  return Shape(int(a.x + 0.5), a.y, a.z, a.w);
+}
+`,Qi=64,$i=`
+#define AN ${f.length}
+#define AT 256
+const float AX[AN] = float[AN](${Array.from(f).map(Vi).join(`, `)});
+const float AW[AN] = float[AN](${Array.from(O).map(Vi).join(`, `)});
+uniform vec4 uArchTable[${Qi}];
+
+struct Shape {
+  float height;
+  vec2 n;
+  float sn;
+  float cs;
+};
+
+// arch.ts の lengthAndDerivative(r = H/D の無次元の長さ F(r) と dF/dr)。
+vec2 archLength(float r, float p) {
+  float len = 1.0;
+  float der = 0.0;
+  float inverseP = 1.0 / p;
+  for (int i = 0; i < AN; i += 1) {
+    float v = AX[i];
+    float vp = pow(v, inverseP);
+    float u = 0.5 * vp;
+    float q = 4.0 * u * (1.0 - u);
+    float fp = 4.0 * p * (1.0 - 2.0 * u) * pow(q, p - 1.0);
+    float du = 0.5 * inverseP * pow(v, inverseP - 1.0);
+    float x = r * fp;
+    float speed = sqrt(1.0 + x * x);
+    float weight = 2.0 * AW[i] * du;
+    // speed − 1 = x²/(speed + 1)(1 との打ち消しを起こさない)。
+    len += weight * ((x * x) / (speed + 1.0));
+    der += weight * ((r * fp * fp) / speed);
+  }
+  return vec2(len, der);
+}
+
+float tableLength(int i) {
+  return uArchTable[i >> 2][i & 3];
+}
+float tableR(int i) {
+  float t = float(i) / float(AT - 1);
+  return ${Vi(4)} * t * t;
+}
+
+// arch.ts の interpolatedRadius。
+float interpolatedRadius(float target) {
+  int last = AT - 1;
+  if (target >= tableLength(last)) return max(tableR(last), target * 0.5);
+  int lo = 0;
+  int hi = last;
+  for (int it = 0; it < 16; it += 1) {
+    if (hi - lo <= 1) break;
+    int mid = (lo + hi) >> 1;
+    if (tableLength(mid) < target) lo = mid; else hi = mid;
+  }
+  float fraction = (target - tableLength(lo)) / (tableLength(hi) - tableLength(lo));
+  return tableR(lo) + (tableR(hi) - tableR(lo)) * fraction;
+}
+
+// arch.ts の raisedHeight(L0 は渡さない: Newton は 1 歩)。
+float raisedHeight(Line L, float e, float p) {
+  float D = length(L.d);
+  if (!(D > 0.0)) return L.H;
+  float r0 = L.H / D;
+  float base = archLength(r0, p).x;
+  float target = base * (1.0 + e);
+  float r = interpolatedRadius(target);
+  vec2 ld = archLength(r, p);
+  float next = r - (ld.x - target) / ld.y;
+  if (finiteF(next) && !(next < r0)) r = next;
+  return r * D;
+}
+
+float archPhi(float e, float tau, float ny) {
+  float stretchFraction = uERef > 0.0 ? min(1.0, e / uERef) : 1.0;
+  float verticalFraction = min(1.0, abs(ny) / ${Vi(D)});
+  float basePhi = min(PHI_LIMIT_F, uPhiMax) * stretchFraction * verticalFraction;
+  return tau == 0.0 ? min(PHI_LIMIT_F, basePhi) : min(PHI_LIMIT_F, max(0.0, basePhi + tau));
+}
+
+Shape shapeOf(Line L, float userE) {
+  float e = finiteStretch(lineStretch(L, userE));
+  float tau = L.sigma;
+  float p = uP;
+  float height = e == 0.0 && tau == 0.0 ? L.H : raisedHeight(L, e, p);
+  float D = length(L.d);
+  vec2 n = vec2(0.0);
+  float sn = 0.0;
+  float cs = 1.0;
+  if ((e > 0.0 || tau != 0.0) && D > 0.0) {
+    n = vec2(-L.d.y / D, L.d.x / D);
+    if (n.y < 0.0) n = -n;
+    float phi = archPhi(e, tau, n.y);
+    sn = sin(phi);
+    cs = cos(phi);
+  }
+  return Shape(height, n, sn, cs);
+}
+
+vec3 pointOf(Line L, Shape S, int i, vec4 box, float maxZ) {
+  if (i == 0) return vec3(L.a, 0.0);
+  if (i == NP - 1) return vec3(L.a + L.d, 0.0);
+  float u = float(i) / float(NP - 1);
+  float h = S.height * profileOf(u, uP);
+  float sideways = h * S.sn;
+  return vec3(L.a + L.d * u + S.n * sideways, h * S.cs);
+}
+
+float modelBound(Line L, out vec4 box) {
+  return looseBound(L, box);
+}
+void packShape(Shape S, float e, out vec4 s0, out vec4 s1, out vec4 s2) {
+  s0 = vec4(S.height, S.n, S.sn);
+  s1 = vec4(S.cs, 0.0, 0.0, 0.0);
+  s2 = vec4(0.0, 0.0, 0.0, e);
+}
+Shape unpackShape(vec4 a, vec4 b, vec4 c) {
+  return Shape(a.x, a.yz, a.w, b.x);
+}
+`,ea=Qi;function ta(e){return e===`wire`?qi:`${Gi}${Yi}${e===`bezier`?Xi:e===`catenary`?Zi:$i}`}var na=.1,ra=`#version 300 es
+void main() {
+  int k = gl_VertexID;
+  gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+}`;function ia(e,t){return`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+precision highp sampler2DArray;
+ivec2 texAt(int i) {
+  return ivec2(i & ${e}, i >> ${t});
+}
+uniform int uCount;
+// P334(issue #648): 糸 1 本の点の数(頁の threadPoints。2 以上)。形の源と点ごと・線ごとの pass が読む。
+uniform int uNP;
+#define NP uNP
+int texelIndex() {
+  return (int(gl_FragCoord.y) << ${t}) + int(gl_FragCoord.x);
+}
+`}var aa=(e,t)=>`${e}
+${t}
+layout(location = 0) out vec4 outBox;
+layout(location = 1) out vec4 outZ;
+void main() {
+  int line = texelIndex();
+  if (line >= uCount) {
+    outBox = vec4(0.0);
+    outZ = vec4(0.0);
+    return;
+  }
+  vec4 box;
+  float maxZ = modelBound(lineOf(line), box);
+  outBox = box;
+  outZ = vec4(maxZ, 0.0, 0.0, 0.0);
+}`,oa=`
+uniform highp sampler2D uBoxes;
+uniform highp sampler2D uBoxZ;
+vec4 boxOf(int line) {
+  return texelFetch(uBoxes, texAt(line), 0);
+}
+float maxZOf(int line) {
+  return texelFetch(uBoxZ, texAt(line), 0).x;
+}
+`,sa=`
+#define KMAX 32
+float knotMid(float a, float b) {
+  return a <= 0.0 ? b / 4.0 : (a + b) / 2.0;
+}
+`,ca=e=>`${e}
+${sa}
+uniform float uGrid[16];
+uniform int uK;
+uniform int uSplit;
+out vec4 outValue;
+void main() {
+  int j = texelIndex();
+  if (j >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int k = j - (j / KMAX) * KMAX;
+  float e = k < uK ? uGrid[k] : uGrid[uK - 1];
+  outValue = vec4(e, k < uK - 1 ? 1.0 : 0.0, float(uK), uSplit == 0 ? 1.0 : 0.0);
+}`,la=(e,t)=>`${e}
+${t}
+${oa}
+${sa}
+uniform highp sampler2D uKv;
+out vec4 outValue;
+
+// src/main.ts の stretchLayersSteps の midError(補間の中点と形の源の中点の、中心線の点の xyz の差の最大)。
+float midError(Line L, vec4 box, float maxZ, float ea, float eb, float em) {
+  Shape A = shapeOf(L, ea);
+  Shape B = shapeOf(L, eb);
+  Shape M = shapeOf(L, em);
+  float worst = 0.0;
+  for (int i = 0; i < NP; i += 1) {
+    vec3 d = abs((pointOf(L, A, i, box, maxZ) + pointOf(L, B, i, box, maxZ)) * 0.5 - pointOf(L, M, i, box, maxZ));
+    for (int c = 0; c < 3; c += 1) {
+      float x = d[c];
+      if (!(x <= worst)) worst = finiteF(x) ? x : 3.0e38;
+    }
+  }
+  return worst;
+}
+
+void main() {
+  int j = texelIndex();
+  if (j >= uCount) {
+    outValue = vec4(-1.0);
+    return;
+  }
+  int line = j / KMAX;
+  int i = j - line * KMAX;
+  vec4 s = texelFetch(uKv, texAt(j), 0);
+  int cnt = int(s.z + 0.5);
+  if (s.w > 0.5 || i >= cnt - 1 || s.y < 0.5) {
+    outValue = vec4(-1.0);
+    return;
+  }
+  float a = s.x;
+  float b = texelFetch(uKv, texAt(j + 1), 0).x;
+  outValue = vec4(midError(lineOf(line), boxOf(line), maxZOf(line), a, b, knotMid(a, b)), 0.0, 0.0, 0.0);
+}`,ua=e=>`${e}
+${sa}
+uniform highp sampler2D uKv;
+uniform highp sampler2D uErr;
+out vec4 outValue;
+void main() {
+  int j = texelIndex();
+  if (j >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int line = j / KMAX;
+  int k = j - line * KMAX;
+  int base = line * KMAX;
+  vec4 mine = texelFetch(uKv, texAt(j), 0);
+  if (mine.w > 0.5) {
+    outValue = mine;
+    return;
+  }
+  int cnt = int(mine.z + 0.5);
+  float ke[KMAX];
+  float er[KMAX];
+  int candidates = 0;
+  for (int i = 0; i < KMAX; i += 1) {
+    ke[i] = texelFetch(uKv, texAt(base + i), 0).x;
+    er[i] = i < KMAX - 1 ? texelFetch(uErr, texAt(base + i), 0).x : -1.0;
+    if (er[i] > ${na.toFixed(1)}) candidates += 1;
+  }
+  if (candidates == 0) {
+    outValue = vec4(mine.xyz, 1.0);
+    return;
+  }
+  int m = min(candidates, KMAX - cnt);
+  float value = ke[cnt - 1];
+  bool pend = false;
+  int before = 0;
+  for (int t = 0; t < KMAX; t += 1) {
+    if (t >= cnt) break;
+    bool chosen = false;
+    if (er[t] > ${na.toFixed(1)} && m == candidates) {
+      chosen = true;
+    } else if (er[t] > ${na.toFixed(1)}) {
+      int rank = 0;
+      for (int i = 0; i < KMAX; i += 1) {
+        if (er[i] > ${na.toFixed(1)} && (er[i] > er[t] || (er[i] == er[t] && i < t))) rank += 1;
+      }
+      chosen = rank < m;
+    }
+    int at = t + before;
+    if (at == k) {
+      value = ke[t];
+      pend = chosen;
+    }
+    if (chosen) {
+      if (at + 1 == k) {
+        value = knotMid(ke[t], ke[t + 1]);
+        pend = true;
+      }
+      before += 1;
+    }
+  }
+  outValue = vec4(value, pend ? 1.0 : 0.0, float(cnt + m), 0.0);
+}`,da=e=>`${e}
+${sa}
+uniform highp sampler2D uKv;
+layout(location = 0) out vec4 o0;
+layout(location = 1) out vec4 o1;
+layout(location = 2) out vec4 o2;
+layout(location = 3) out vec4 o3;
+layout(location = 4) out vec4 o4;
+layout(location = 5) out vec4 o5;
+layout(location = 6) out vec4 o6;
+layout(location = 7) out vec4 o7;
+float knotAt(int base, int cnt, int k) {
+  return texelFetch(uKv, texAt(base + min(k, cnt - 1)), 0).x;
+}
+vec4 four(int base, int cnt, int k) {
+  return vec4(knotAt(base, cnt, k), knotAt(base, cnt, k + 1), knotAt(base, cnt, k + 2), knotAt(base, cnt, k + 3));
+}
+void main() {
+  int line = texelIndex();
+  if (line >= uCount) {
+    o0 = vec4(0.0); o1 = vec4(0.0); o2 = vec4(0.0); o3 = vec4(0.0);
+    o4 = vec4(0.0); o5 = vec4(0.0); o6 = vec4(0.0); o7 = vec4(0.0);
+    return;
+  }
+  int base = line * KMAX;
+  int cnt = int(texelFetch(uKv, texAt(base), 0).z + 0.5);
+  o0 = four(base, cnt, 0);
+  o1 = four(base, cnt, 4);
+  o2 = four(base, cnt, 8);
+  o3 = four(base, cnt, 12);
+  o4 = four(base, cnt, 16);
+  o5 = four(base, cnt, 20);
+  o6 = four(base, cnt, 24);
+  o7 = four(base, cnt, 28);
+}`,fa=(e,t)=>`${e}
+${t}
+uniform float uE;
+uniform int uKnot;
+uniform highp sampler2D uKnots;
+layout(location = 0) out vec4 s0;
+layout(location = 1) out vec4 s1;
+layout(location = 2) out vec4 s2;
+void main() {
+  int line = texelIndex();
+  if (line >= uCount) {
+    s0 = vec4(0.0); s1 = vec4(0.0); s2 = vec4(0.0);
+    return;
+  }
+  float e = uE;
+  if (uKnot >= 0) {
+    vec4 k4 = texelFetch(uKnots, texAt(line), 0);
+    e = k4[uKnot & 3];
+  }
+  packShape(shapeOf(lineOf(line), e), e, s0, s1, s2);
+}`,pa=(e,t)=>`${e}
+${t}
+${oa}
+uniform highp sampler2D uSol0;
+uniform highp sampler2D uSol1;
+uniform highp sampler2D uSol2;
+out vec4 outValue;
+void main() {
+  int p = texelIndex();
+  if (p >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int line = p / NP;
+  int i = p - line * NP;
+  vec4 a = texelFetch(uSol0, texAt(line), 0);
+  vec4 b = texelFetch(uSol1, texAt(line), 0);
+  vec4 c = texelFetch(uSol2, texAt(line), 0);
+  Shape S = unpackShape(a, b, c);
+  outValue = vec4(pointOf(lineOf(line), S, i, boxOf(line), maxZOf(line)), 0.0);
+}`,ma=(e,t)=>`${e}
+${t}
+${oa}
+uniform highp sampler2D uProbe;
+out vec4 outValue;
+void main() {
+  int p = texelIndex();
+  if (p >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int row = p / NP;
+  int i = p - row * NP;
+  vec4 q = texelFetch(uProbe, texAt(row), 0);
+  int line = int(q.x + 0.5);
+  Line L = lineOf(line);
+  outValue = vec4(pointOf(L, shapeOf(L, q.y), i, boxOf(line), maxZOf(line)), 0.0);
+}`,ha=e=>`${e}
+uniform highp sampler2D uCenter;
+out vec4 outValue;
+vec3 centerAt(int p) {
+  return texelFetch(uCenter, texAt(p), 0).xyz;
+}
+// 区間 j(点 j → j + 1)の向き(長さ 0 の区間は前の長さのある区間、無ければ後ろの最初、全部 0 なら x)。
+vec3 rawDir(int first, int j, out bool ok) {
+  vec3 d = centerAt(first + j + 1) - centerAt(first + j);
+  float l = length(d);
+  ok = l > 1e-12;
+  return ok ? d / l : vec3(0.0);
+}
+vec3 dirOf(int first, int j) {
+  bool ok;
+  vec3 d = rawDir(first, j, ok);
+  if (ok) return d;
+  for (int k = NP - 2; k >= 0; k -= 1) {
+    if (k < j) {
+      vec3 e = rawDir(first, k, ok);
+      if (ok) return e;
+    }
+  }
+  for (int k = 0; k < NP - 1; k += 1) {
+    vec3 e = rawDir(first, k, ok);
+    if (ok) return e;
+  }
+  return vec3(1.0, 0.0, 0.0);
+}
+vec3 tangentOf(int first, int i) {
+  if (i == 0) return dirOf(first, 0);
+  if (i == NP - 1) return dirOf(first, NP - 2);
+  vec3 a = dirOf(first, i - 1);
+  vec3 b = dirOf(first, i);
+  vec3 t = a + b;
+  float l = length(t);
+  return l > 1e-9 ? t / l : b;
+}
+vec3 headU(vec3 t) {
+  vec3 a = abs(t);
+  int k = 0;
+  if (a.y < a.x) k = 1;
+  if (a.z < (k == 0 ? a.x : a.y)) k = 2;
+  float d = k == 0 ? t.x : k == 1 ? t.y : t.z;
+  vec3 v = vec3(k == 0 ? 1.0 : 0.0, k == 1 ? 1.0 : 0.0, k == 2 ? 1.0 : 0.0) - d * t;
+  return v / length(v);
+}
+float sinkOf(float oz) {
+  if (!(oz < 0.0)) return ${2 .toFixed(1)};
+  return min(${2 .toFixed(1)}, sqrt(max(0.0, 1.0 - oz * oz)) / -oz);
+}
+void main() {
+  int t = texelIndex();
+  if (t >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int p = t / 3;
+  int s = t - p * 3;
+  int line = p / NP;
+  int i = p - line * NP;
+  int first = line * NP;
+  if (s == 0) {
+    float arc = 0.0;
+    for (int j = 0; j < NP - 1; j += 1) {
+      if (j < i) arc += length(centerAt(first + j + 1) - centerAt(first + j));
+    }
+    outValue = vec4(centerAt(p), arc);
+  } else if (s == 1) {
+    outValue = vec4(tangentOf(first, i), float(2 * line));
+  } else {
+    vec3 u = headU(tangentOf(first, 0));
+    for (int j = 1; j < NP; j += 1) {
+      if (j > i) break;
+      vec3 tj = tangentOf(first, j);
+      vec3 x = u - dot(u, tj) * tj;
+      float l = length(x);
+      u = l > 1e-6 ? x / l : headU(tj);
+    }
+    vec3 ti = tangentOf(first, i);
+    float mark = 0.0;
+    if (i == 0) mark = -(1.0 + sinkOf(-ti.z));
+    else if (i == NP - 1) mark = 1.0 + sinkOf(ti.z);
+    outValue = vec4(u, mark);
+  }
+}`,ga=(e,t)=>`${e}
+uniform highp sampler2D uPacked;
+uniform float uTuck;
+out vec4 outValue;
+vec4 packedAt(int t) {
+  return texelFetch(uPacked, texAt(t), 0);
+}
+void main() {
+  int t = texelIndex();
+  if (t >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int line = t / ${t};
+  int k = t - line * ${t};
+  int first = line * NP;
+  int last = first + NP - 1;
+  if (k < 2) {
+    outValue = vec4(0.0);
+  } else if (k == 2) {
+    outValue = vec4(packedAt(last * 3).w, float(first), float(last), uTuck > 0.0 ? 1.0 : 0.0);
+  } else {
+    int e = k == 3 ? first : last;
+    int nb = k == 3 ? first + 1 : last - 1;
+    vec2 ex = packedAt(e * 3).xy;
+    vec2 o = ex - packedAt(nb * 3).xy;
+    float l = length(o);
+    outValue = uTuck > 0.0 && l > 0.0 ? vec4(ex, o / l) : vec4(0.0);
+  }
+}`,_a=e=>`${e}
+uniform highp sampler2D uCenter;
+uniform vec2 uLightDir;
+uniform float uTanElevation;
+out vec4 outValue;
+vec2 shadowAt(int p) {
+  vec3 c = texelFetch(uCenter, texAt(p), 0).xyz;
+  return c.z == 0.0 ? c.xy : c.xy - uLightDir * (c.z / uTanElevation);
+}
+void main() {
+  int p = texelIndex();
+  if (p >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int line = p / NP;
+  int first = line * NP;
+  int end = first + NP;
+  int p0 = p > first ? p - 1 : p;
+  int p1 = p + 1 < end ? p + 1 : p;
+  vec2 d = shadowAt(p1) - shadowAt(p0);
+  float l = length(d);
+  outValue = vec4(shadowAt(p), l > 0.0 ? vec2(-d.y, d.x) / l : vec2(0.0));
+}`,va=(e,t)=>`${e}
+uniform highp sampler2D uCenter;
+uniform int uRow0;
+uniform int uPoints;
+out vec4 outValue;
+float zAt(int p) {
+  return p < uPoints ? texelFetch(uCenter, texAt(p), 0).z : 0.0;
+}
+void main() {
+  int j = ((int(gl_FragCoord.y) - uRow0) << ${t}) + int(gl_FragCoord.x);
+  if (j < 0 || j >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  outValue = vec4(zAt(4 * j), zAt(4 * j + 1), zAt(4 * j + 2), zAt(4 * j + 3));
+}`,ya=(e,t)=>`${e}
+uniform highp sampler2D uCenter;
+uniform int uRow0;
+out vec4 outValue;
+void main() {
+  int line = ((int(gl_FragCoord.y) - uRow0) << ${t}) + int(gl_FragCoord.x);
+  if (line < 0 || line >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  float top = 0.0;
+  for (int i = 0; i < NP; i += 1) {
+    float z = texelFetch(uCenter, texAt(line * NP + i), 0).z;
+    if (z > top) top = z;
+  }
+  outValue = vec4(top, 0.0, 0.0, 0.0);
+}`,ba=e=>`${e}
+uniform highp sampler2D uSrc;
+uniform int uSrcCount;
+uniform int uMax;
+uniform int uOutBase;
+out vec4 outValue;
+void main() {
+  int j = texelIndex() - uOutBase;
+  if (j < 0 || j >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  vec3 acc = uMax == 1 ? vec3(-3.0e38) : vec3(3.0e38);
+  for (int k = 0; k < 16; k += 1) {
+    int i = j * 16 + k;
+    if (i >= uSrcCount) break;
+    vec4 v = texelFetch(uSrc, texAt(i), 0);
+    for (int c = 0; c < 3; c += 1) {
+      float x = v[c];
+      if (isnan(x) || isinf(x)) continue;
+      acc[c] = uMax == 1 ? max(acc[c], x) : min(acc[c], x);
+    }
+  }
+  outValue = vec4(acc, 0.0);
+}`,xa=e=>`${e}
+uniform highp sampler2D uCenter;
+uniform vec3 uViewRow;
+out vec4 outValue;
+void main() {
+  int line = texelIndex();
+  if (line >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  float sum = 0.0;
+  for (int i = 0; i < NP; i += 1) sum += dot(uViewRow, texelFetch(uCenter, texAt(line * NP + i), 0).xyz);
+  outValue = vec4(sum / float(NP), 0.0, 0.0, 0.0);
+}`,Sa=e=>`${e}
+uniform highp sampler2D uPerm;
+uniform highp sampler2D uKeys;
+uniform highp sampler2D uIn;
+uniform int uLines;
+uniform int uInit;
+uniform int uStage;
+uniform int uStep;
+out vec4 outValue;
+float keyOf(int line, int k) {
+  if (k == 0) return texelFetch(uKeys, texAt(line), 0).x;
+  vec4 t0 = texelFetch(uIn, texAt(2 * line), 0);
+  // 頭の点 (a, 0)・尾の点 (a + d, 0)・点の数(どの線も同じ)。
+  if (k == 1) return t0.x;
+  if (k == 2) return t0.y;
+  if (k == 3) return 0.0;
+  if (k == 4) return t0.x + t0.z;
+  if (k == 5) return t0.y + t0.w;
+  return 0.0;
+}
+bool lessThanLine(int a, int b) {
+  if (a >= uLines || b >= uLines) {
+    if (a >= uLines && b >= uLines) return a < b;
+    return a < uLines;
+  }
+  for (int k = 0; k < 7; k += 1) {
+    float d = keyOf(a, k) - keyOf(b, k);
+    if (d != 0.0) return d < 0.0;
+  }
+  // 鍵がどれも同じなら線の番号の順(CPU の安定な sort と同じ)。
+  return a < b;
+}
+void main() {
+  int i = texelIndex();
+  if (i >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  if (uInit == 1) {
+    outValue = vec4(float(i), 0.0, 0.0, 0.0);
+    return;
+  }
+  int l = i ^ uStep;
+  int self = int(texelFetch(uPerm, texAt(i), 0).x + 0.5);
+  int other = int(texelFetch(uPerm, texAt(l), 0).x + 0.5);
+  int low = i < l ? self : other;
+  int high = i < l ? other : self;
+  bool ascending = (i & uStage) == 0;
+  bool swap = ascending ? lessThanLine(high, low) : lessThanLine(low, high);
+  int mine = swap ? (i < l ? high : low) : (i < l ? low : high);
+  outValue = vec4(float(mine), 0.0, 0.0, 0.0);
+}`,Ca=(e,t)=>`${e}
+uniform highp sampler2D uPerm;
+uniform int uRow0;
+out vec4 outValue;
+void main() {
+  int i = ((int(gl_FragCoord.y) - uRow0) << ${t}) + int(gl_FragCoord.x);
+  outValue = i >= 0 && i < uCount ? texelFetch(uPerm, texAt(i), 0) : vec4(0.0);
+}`,wa=(e,t)=>`${e}
+uniform highp sampler2D uKnot0;
+uniform highp sampler2D uKnot1;
+uniform highp sampler2D uKnot2;
+uniform highp sampler2D uKnot3;
+uniform highp sampler2D uKnot4;
+uniform highp sampler2D uKnot5;
+uniform highp sampler2D uKnot6;
+uniform highp sampler2D uKnot7;
+uniform int uRow0;
+uniform int uLayers;
+out vec4 outValue;
+vec4 knotTexel(int g, int line) {
+  ivec2 c = texAt(line);
+  if (g == 0) return texelFetch(uKnot0, c, 0);
+  if (g == 1) return texelFetch(uKnot1, c, 0);
+  if (g == 2) return texelFetch(uKnot2, c, 0);
+  if (g == 3) return texelFetch(uKnot3, c, 0);
+  if (g == 4) return texelFetch(uKnot4, c, 0);
+  if (g == 5) return texelFetch(uKnot5, c, 0);
+  if (g == 6) return texelFetch(uKnot6, c, 0);
+  return texelFetch(uKnot7, c, 0);
+}
+void main() {
+  int j = ((int(gl_FragCoord.y) - uRow0) << ${t}) + int(gl_FragCoord.x);
+  if (j < 0 || j >= uCount) {
+    outValue = vec4(0.0);
+    return;
+  }
+  int line = j / uLayers;
+  int k = j - line * uLayers;
+  outValue = vec4(knotTexel(k >> 2, line)[k & 3], 0.0, 0.0, 0.0);
+}`,Ta=e=>`${e}
+uniform highp sampler2D uSrc;
+out vec4 outValue;
+void main() {
+  int i = texelIndex();
+  outValue = i < uCount ? texelFetch(uSrc, texAt(i), 0) : vec4(0.0);
+}`,Ea=[`bound`,`knotErr`,`solve`,`shape`,`probe`];function Da(e,t){let n=e.createProgram();if(!n)return null;let r=[];for(let[i,a]of[[e.VERTEX_SHADER,ra],[e.FRAGMENT_SHADER,t]]){let t=it(e,i,a);if(!t)break;r.push(t),e.attachShader(n,t)}if(r.length!==2){for(let t of r)Pe(e,t);return e.deleteProgram(n),null}return e.linkProgram(n),{program:n,shaders:r}}function Oa(e,t,n){let{program:r,shaders:i}=t,a=e.getProgramParameter(r,e.LINK_STATUS)===!0;if(!a){Je(e,r,`stretchGpu/${n}`,i);let t=e.getShaderInfoLog(i[1])??e.getProgramInfoLog(r);console.error(`stretchGpu: shader の compile に失敗`,t)}for(let t of i)Pe(e,t);if(!a)return e.deleteProgram(r),null;let o=new Map;return{program:r,loc:t=>(o.has(t)||o.set(t,e.getUniformLocation(r,t)),o.get(t)??null)}}function ka(e,t,n){if(!e.getExtension(`EXT_color_buffer_float`)||e.getParameter(e.MAX_DRAW_BUFFERS)<8||e.getParameter(e.MAX_COLOR_ATTACHMENTS)<8)return null;let r=Math.log2(t);if(!Number.isInteger(r))return null;let i=ia(t-1,r),a=e=>{let t=ta(e);return{bound:aa(i,e===`wire`?Ji:t),knotErr:la(i,t),solve:fa(i,t),shape:pa(i,t),probe:ma(i,t)}},o={knotInit:ca(i),knotSplit:ua(i),knotFinal:da(i),pack:ha(i),baseLines:ga(i,n),shadow:_a(i),zpack:va(i,r),tops:ya(i,r),reduce:ba(i),keys:xa(i),sort:Sa(i),copy:Ca(i,r),knotWrite:wa(i,r),copyInput:Ta(i)},s=e.getExtension(`KHR_parallel_shader_compile`)!==null||Me(e),c=new Map,l=!1,u=()=>{if(!l){l=!0;for(let t of Object.keys(o))c.set(t,Da(e,o[t]))}},d=new Map,f=new Set,p=t=>{if(u(),f.has(t))return;f.add(t);let n=a(t);for(let r of Ea)c.set(`${r}:${t}`,Da(e,n[r]))},m=t=>{let n=c.get(t);c.delete(t),d.set(t,n?Oa(e,n,t):null)},h=(e,t)=>!e.includes(`:`)||e.endsWith(`:${t}`),g=t=>{p(t);let n=!1;for(let[r,i]of[...c])h(r,t)&&(i&&s&&!Ae(e,i.program)?n=!0:m(r));return!n},_=`wire`,v=(e,t=_)=>{u();let n=Ea.includes(e)?`${e}:${t}`:e;n!==e&&p(t),c.has(n)&&m(n);let r=d.get(n);if(!r)throw Error(`stretchGpu: program ${n} を作れない`);return r},y=e.createFramebuffer(),b=e.createVertexArray();if(!y||!b)return null;let x=[...ut.edgeStats,...ut.hairPrecompute],S=x.map(t=>X(e,t)),C=(e,n=t)=>Math.max(1,Math.ceil(e/n)),w=()=>{let t=e.createTexture();if(!t)throw Error(`stretchGpu: texture を作れない`);return e.bindTexture(e.TEXTURE_2D,t),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),e.bindTexture(e.TEXTURE_2D,null),t},T=(n,r)=>{if(n&&n.rows>=r)return n;let i=n?.texture??w();return e.bindTexture(e.TEXTURE_2D,i),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,t,r,0,e.RGBA,e.FLOAT,null),e.bindTexture(e.TEXTURE_2D,null),{texture:i,rows:r}},E,D,O=0,k={},A=0,j,M=null,N,P=(t,n)=>{n.forEach(([n,r],i)=>{e.activeTexture(S[i]),e.bindTexture(e.TEXTURE_2D,r),e.uniform1i(t.loc(n),x[i])}),e.activeTexture(e.TEXTURE0)},F=t=>{for(let n=0;n<t;n+=1)e.activeTexture(S[n]),e.bindTexture(e.TEXTURE_2D,null);e.activeTexture(e.TEXTURE0)},I=new WeakMap,L=(t,n)=>{if(e.uniform1f(t.loc(`uPhiMax`),n.phiMax),e.uniform1f(t.loc(`uP`),n.p),n.model===`arch`&&n.archTable&&I.get(t)!==n.archTable){if(n.archTable.length!==ea*4)throw Error(`stretchGpu: アーチの長さの表の大きさが違う`);e.uniform4fv(t.loc(`uArchTable`),n.archTable),I.set(t,n.archTable)}e.uniform1f(t.loc(`uERef`),n.eRef),e.uniform1f(t.loc(`uTwist`),n.twist),e.uniform1f(t.loc(`uAlpha`),n.alpha),e.uniform1f(t.loc(`uBeta`),n.beta),e.uniform1f(t.loc(`uSmax`),n.smax),e.uniform1f(t.loc(`uLref`),n.lref),e.uniform1f(t.loc(`uUnit`),n.unit),e.uniform1i(t.loc(`uRatio`),+!!n.ratio)},R=(n,r,i=0,a,o=t)=>{e.bindFramebuffer(e.FRAMEBUFFER,y),n.forEach((t,n)=>{`layer`in t?e.framebufferTextureLayer(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0+n,t.texture,0,t.layer):e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0+n,e.TEXTURE_2D,t,0)}),e.drawBuffers(n.map((t,n)=>e.COLOR_ATTACHMENT0+n)),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.STENCIL_TEST),e.disable(e.CULL_FACE),e.disable(e.SAMPLE_ALPHA_TO_COVERAGE),e.colorMask(!0,!0,!0,!0);let s=C(r,o);if(e.viewport(0,i,o,s),a){let t=Math.floor(a[0]/o),n=Math.ceil(a[1]/o);e.enable(e.SCISSOR_TEST),e.scissor(0,i+t,o,Math.max(1,n-t))}else e.disable(e.SCISSOR_TEST);e.bindVertexArray(b),e.drawArrays(e.TRIANGLES,0,3),e.bindVertexArray(null),e.disable(e.SCISSOR_TEST),n.forEach((t,n)=>{`layer`in t?e.framebufferTextureLayer(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0+n,null,0,0):e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0+n,e.TEXTURE_2D,null,0)}),e.drawBuffers([e.COLOR_ATTACHMENT0]),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight)},z={bound:[`box`,`boxZ`],knotFinal:[`k0`,`k1`,`k2`,`k3`,`k4`,`k5`,`k6`,`k7`],solve:[`sol0`,`sol1`,`sol2`]},ee={bound:[`uIn`],knotFinal:[`uKv`],solve:[`uIn`,`uKnots`]},te=new WeakSet,ne=t=>{let n=E?.texture;if(!n)throw Error(`stretchGpu: 線ごとの入力が無い`);let r=[];for(let i of Object.keys(z)){let a=v(i,t);te.has(a)||r.push(()=>{let t=[],r=ee[i];try{for(let n of z[i]){let n=w();t.push(n),e.bindTexture(e.TEXTURE_2D,n),e.texImage2D(e.TEXTURE_2D,0,e.RGBA32F,1,1,0,e.RGBA,e.FLOAT,null)}e.bindTexture(e.TEXTURE_2D,null),e.useProgram(a.program),e.uniform1i(a.loc(`uCount`),0),P(a,r.map(e=>[e,n])),R(t,1,0,void 0,1),e.flush(),te.add(a)}finally{F(r.length),e.useProgram(null);for(let n of t)e.deleteTexture(n)}})}return r},B=e=>{let t=k[e];if(!t)throw Error(`stretchGpu: ${e} が無い`);return t.texture},V=(n,r,i)=>{let a=new Float32Array(t*i*4);return e.bindFramebuffer(e.FRAMEBUFFER,y),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,n,0),e.readBuffer(e.COLOR_ATTACHMENT0),e.readPixels(0,r,t,i,e.RGBA,e.FLOAT,a),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),a},H=new Map,U=new Map,re=()=>{for(let{buffer:t}of H.values())e.deleteBuffer(t);H.clear(),U.clear()},ie=(n,r,i,a)=>{let o=H.get(n);o&&e.deleteBuffer(o.buffer),H.delete(n),U.delete(n);let s=e.createBuffer();if(!s)throw Error(`stretchGpu: buffer を作れない`);let c=t*a*4;e.bindBuffer(e.PIXEL_PACK_BUFFER,s),e.bufferData(e.PIXEL_PACK_BUFFER,c*4,e.STREAM_READ),e.bindFramebuffer(e.FRAMEBUFFER,y),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,r,0),e.readBuffer(e.COLOR_ATTACHMENT0),e.readPixels(0,i,t,a,e.RGBA,e.FLOAT,0),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.bindBuffer(e.PIXEL_PACK_BUFFER,null),H.set(n,{buffer:s,floats:c})},ae=t=>{let n=U.get(t);if(n)return U.delete(t),n;let r=H.get(t);if(!r)throw Error(`stretchGpu: ${t} の写しを投げていない`);if(M)throw Error(`stretchGpu: ${t} の写しの終わりを見ていない`);let i=new Float32Array(r.floats);return e.bindBuffer(e.PIXEL_PACK_BUFFER,r.buffer),e.getBufferSubData(e.PIXEL_PACK_BUFFER,0,i),e.bindBuffer(e.PIXEL_PACK_BUFFER,null),e.deleteBuffer(r.buffer),H.delete(t),i},W=()=>{let e=H.keys().next();return!e.done&&(U.set(e.value,ae(e.value)),!0)},oe=(n,r,i)=>{let a=C(i*2);E=T(E,a),e.bindTexture(e.TEXTURE_2D,E.texture);let o=Math.floor(i*2/t),s=i*2-o*t;o>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,0,t,o,e.RGBA,e.FLOAT,r,0),s>0&&e.texSubImage2D(e.TEXTURE_2D,0,0,o,s,1,e.RGBA,e.FLOAT,r,o*t*4),e.bindTexture(e.TEXTURE_2D,null),D=n,O=i},se=()=>C(A),G=0,ce=e=>{if(!Number.isInteger(e.points)||e.points<2)throw Error(`stretchGpu: 糸 1 本の点の数 ${e.points} は 2 以上の整数でない`);return e.points},le=()=>A*G,ue=(t,r)=>{if(!E||O!==t)throw Error(`stretchGpu: 線ごとの入力が無い`);A=t,j=r,G=ce(r),_=r.model;let i=se();k.in=T(k.in,C(t*2));for(let e of[`box`,`boxZ`,`sol0`,`sol1`,`sol2`,`keys`,`k0`,`k1`,`k2`,`k3`,`k4`,`k5`,`k6`,`k7`])k[e]=T(k[e],i);for(let e of[`kvA`,`kvB`,`kerr`])k[e]=T(k[e],C(t*32));k.center=T(k.center,C(le())),k.packed=T(k.packed,C(le()*3)),k.lines=T(k.lines,C(t*n));let a=v(`copyInput`);K(a),e.uniform1i(a.loc(`uCount`),t*2),P(a,[[`uSrc`,E.texture]]),R([B(`in`)],t*2),F(1)},K=t=>{e.useProgram(t.program),e.uniform1i(t.loc(`uNP`),G)},de=e=>{let t=v(e);return K(t),j&&L(t,j),t},fe=(t,n)=>{let r=de(`bound`);e.uniform1i(r.loc(`uCount`),A),P(r,[[`uIn`,B(`in`)]]),R(z.bound.map(B),A,0,[t,n]),F(1)},pe=(t,n,r,i)=>{let a=A*32,o=[n*32,r*32],s=v(`knotInit`);K(s),e.uniform1i(s.loc(`uCount`),a),e.uniform1i(s.loc(`uSplit`),+!!i);let c=new Float32Array(16);c.set(Array.from(t).slice(0,16)),e.uniform1fv(s.loc(`uGrid`),c),e.uniform1i(s.loc(`uK`),Math.min(16,t.length));let l=`kvA`,u=`kvB`;if(R([B(l)],a,0,o),i)for(let t=0;t<32;t+=1){let t=de(`knotErr`);e.uniform1i(t.loc(`uCount`),a),P(t,[[`uIn`,B(`in`)],[`uBoxes`,B(`box`)],[`uBoxZ`,B(`boxZ`)],[`uKv`,B(l)]]),R([B(`kerr`)],a,0,o),F(4);let n=v(`knotSplit`);K(n),e.uniform1i(n.loc(`uCount`),a),P(n,[[`uKv`,B(l)],[`uErr`,B(`kerr`)]]),R([B(u)],a,0,o),F(2),[l,u]=[u,l]}let d=v(`knotFinal`);K(d),e.uniform1i(d.loc(`uCount`),A),P(d,[[`uKv`,B(l)]]),R(z.knotFinal.map(B),A,0,[n,r]),F(1)},me=(t,n)=>{let r=de(`solve`);e.uniform1i(r.loc(`uCount`),A),e.uniform1f(r.loc(`uE`),t),e.uniform1i(r.loc(`uKnot`),n),P(r,[[`uIn`,B(`in`)],[`uKnots`,B(`k${Math.max(0,n)>>2}`)]]),R(z.solve.map(B),A),F(2)},he=()=>{let t=de(`shape`);e.uniform1i(t.loc(`uCount`),le()),P(t,[[`uIn`,B(`in`)],[`uBoxes`,B(`box`)],[`uBoxZ`,B(`boxZ`)],[`uSol0`,B(`sol0`)],[`uSol1`,B(`sol1`)],[`uSol2`,B(`sol2`)]]),R([B(`center`)],le()),F(6)},ge=n=>{let r=v(`reduce`);k.boxes=T(k.boxes,1);for(let i of[0,1]){let a=B(`center`),o=le(),s=0;for(;;){let c=Math.ceil(o/16);if(K(r),e.uniform1i(r.loc(`uSrcCount`),o),e.uniform1i(r.loc(`uMax`),i),P(r,[[`uSrc`,a]]),c>1){let t=`red${i}${s}`;k[t]=T(k[t],C(c)),e.uniform1i(r.loc(`uCount`),c),e.uniform1i(r.loc(`uOutBase`),0),R([B(t)],c),F(1),a=B(t),o=c,s=1-s;continue}let l=2*n+i;e.uniform1i(r.loc(`uCount`),1),e.uniform1i(r.loc(`uOutBase`),l),e.bindFramebuffer(e.FRAMEBUFFER,y),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,B(`boxes`),0),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.STENCIL_TEST),e.disable(e.CULL_FACE),e.colorMask(!0,!0,!0,!0),e.viewport(0,0,t,1),e.enable(e.SCISSOR_TEST),e.scissor(l,0,1,1),e.bindVertexArray(b),e.drawArrays(e.TRIANGLES,0,3),e.bindVertexArray(null),e.disable(e.SCISSOR_TEST),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),F(1);break}}},q=()=>{let e=1;for(;e<A;)e*=2;return e},_e=()=>C(A),ve=(n,r,i)=>{let a=v(`keys`);K(a),e.uniform1i(a.loc(`uCount`),A),e.uniform3f(a.loc(`uViewRow`),i[2],i[6],i[10]),P(a,[[`uCenter`,B(`center`)]]),R([B(`keys`)],A),F(1);let o=q();k.permA=T(k.permA,C(o)),k.permB=T(k.permB,C(o));let s=v(`sort`);K(s),e.uniform1i(s.loc(`uCount`),o),e.uniform1i(s.loc(`uLines`),A),e.uniform1i(s.loc(`uInit`),1),R([B(`permA`)],o),e.uniform1i(s.loc(`uInit`),0);let c=`permA`,l=`permB`;for(let t=2;t<=o;t*=2)for(let n=t/2;n>=1;n/=2)K(s),e.uniform1i(s.loc(`uStage`),t),e.uniform1i(s.loc(`uStep`),n),P(s,[[`uPerm`,B(c)],[`uKeys`,B(`keys`)],[`uIn`,B(`in`)]]),R([B(l)],o),F(3),[c,l]=[l,c];let u=_e();k.orders=T(k.orders,u*r);let d=v(`copy`);K(d),e.uniform1i(d.loc(`uCount`),A),e.uniform1i(d.loc(`uRow0`),n*u),P(d,[[`uPerm`,B(c)]]),e.bindFramebuffer(e.FRAMEBUFFER,y),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,B(`orders`),0),e.disable(e.BLEND),e.disable(e.DEPTH_TEST),e.disable(e.STENCIL_TEST),e.disable(e.SCISSOR_TEST),e.viewport(0,n*u,t,u),e.bindVertexArray(b),e.drawArrays(e.TRIANGLES,0,3),e.bindVertexArray(null),e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,null,0),e.bindFramebuffer(e.FRAMEBUFFER,null),e.viewport(0,0,e.drawingBufferWidth,e.drawingBufferHeight),F(1)},ye=()=>C(Math.ceil(le()/4));return{setInputs:oe,inputsOwner:()=>D,programsReady:g,warm:p,mrtPrimes:ne,begin:ue,bound:fe,knots:pe,solve:me,shape:he,reduceBox:ge,sort:ve,pack:(t,r,i,a,o)=>{let s=v(`pack`);K(s),e.uniform1i(s.loc(`uCount`),le()*3),P(s,[[`uCenter`,B(`center`)]]),R([B(`packed`)],le()*3),F(1);let c=v(`baseLines`);K(c),e.uniform1i(c.loc(`uCount`),A*n),e.uniform1f(c.loc(`uTuck`),t),P(c,[[`uPacked`,B(`packed`)]]),R([B(`lines`)],A*n),F(1);let l=v(`shadow`);K(l),e.uniform1i(l.loc(`uCount`),le()),e.uniform2f(l.loc(`uLightDir`),r.x,r.y),e.uniform1f(l.loc(`uTanElevation`),r.tanElevation),P(l,[[`uCenter`,B(`center`)]]),R([{texture:i.texture,layer:i.layer}],le()),F(1);let u=ye(),d=se();k.z=T(k.z,u*o),k.tops=T(k.tops,d*o);let f=v(`zpack`);K(f),e.uniform1i(f.loc(`uCount`),Math.ceil(le()/4)),e.uniform1i(f.loc(`uPoints`),le()),e.uniform1i(f.loc(`uRow0`),a*u),P(f,[[`uCenter`,B(`center`)]]),R([B(`z`)],Math.ceil(le()/4),a*u),F(1);let p=v(`tops`);K(p),e.uniform1i(p.loc(`uCount`),A),e.uniform1i(p.loc(`uRow0`),a*d),P(p,[[`uCenter`,B(`center`)]]),R([B(`tops`)],A,a*d),F(1)},basePoints:()=>B(`packed`),baseLines:()=>B(`lines`),writeKnots:(t,n,r)=>{let i=v(`knotWrite`);K(i);let a=A*r;e.uniform1i(i.loc(`uCount`),a),e.uniform1i(i.loc(`uRow0`),n),e.uniform1i(i.loc(`uLayers`),r),P(i,[`k0`,`k1`,`k2`,`k3`,`k4`,`k5`,`k6`,`k7`].map((e,t)=>[`uKnot${t}`,B(e)])),R([t],a,n),F(8)},fence:()=>{M&&e.deleteSync(M),M=e.fenceSync(e.SYNC_GPU_COMMANDS_COMPLETE,0),e.flush()},fenceDone:()=>{if(!M)return!0;let t=e.getSyncParameter(M,e.SYNC_STATUS)===e.SIGNALED;return t&&(e.deleteSync(M),M=null),t},pullNext:W,stageBoxes:()=>ie(`boxes`,B(`boxes`),0,1),stageKnots:()=>{let e=se();for(let t=0;t<8;t+=1)ie(`k${t}`,B(`k${t}`),0,e)},stageOrders:e=>ie(`orders`,B(`orders`),0,_e()*e),stageZ:e=>{ie(`z`,B(`z`),0,ye()*e),ie(`tops`,B(`tops`),0,se()*e)},readBoxes:e=>{let t=ae(`boxes`),n=new Float32Array(6*e);for(let r=0;r<e;r+=1)for(let e=0;e<3;e+=1)n[6*r+e]=t[2*r*4+e],n[6*r+3+e]=t[(2*r+1)*4+e];return n},readKnots:()=>{let e=new Float32Array(A*32);for(let t=0;t<8;t+=1){let n=ae(`k${t}`);for(let r=0;r<A;r+=1)for(let i=0;i<4;i+=1)e[r*32+4*t+i]=n[r*4+i]}return e},readOrders:e=>{let n=_e(),r=ae(`orders`),i=[];for(let a=0;a<e;a+=1){let e=new Int32Array(A),o=a*n*t;for(let t=0;t<A;t+=1)e[t]=Math.round(r[(o+t)*4]);i.push(e)}return i},readZ:e=>{let n=ye(),r=se(),i=le(),a=ae(`z`),o=new Float32Array(i*e);for(let r=0;r<e;r+=1)o.set(a.subarray(r*n*t*4,r*n*t*4+i),r*i);let s=ae(`tops`),c=new Float32Array(A*e);for(let n=0;n<e;n+=1){let e=n*r*t;for(let t=0;t<A;t+=1)c[n*A+t]=s[(e+t)*4]}return{z:o,tops:c}},takeOrders:()=>{let e=B(`orders`);return k.orders=void 0,e},orderRows:_e,probe:(n,r,i,a)=>{if(!E||O!==a)throw Error(`stretchGpu: 線ごとの入力が無い`);let o={count:A,wire:j,points:G,model:_,in:k.in,box:k.box,boxZ:k.boxZ};A=a,j=i,G=ce(i),_=i.model,k.in=T(k.probeIn,C(a*2)),k.box=T(k.probeBox,se()),k.boxZ=T(k.probeBoxZ,se());try{let i=v(`copyInput`);K(i),e.uniform1i(i.loc(`uCount`),a*2),P(i,[[`uSrc`,E.texture]]),R([B(`in`)],a*2),F(1),fe(0,a);let o=n.length;N=T(N,C(o));let s=new Float32Array(t*C(o)*4);n.forEach((e,t)=>{s[t*4]=e,s[t*4+1]=r[t]}),e.bindTexture(e.TEXTURE_2D,N.texture),e.texSubImage2D(e.TEXTURE_2D,0,0,0,t,C(o),e.RGBA,e.FLOAT,s),e.bindTexture(e.TEXTURE_2D,null);let c=o*G;k.probeOut=T(k.probeOut,C(c));let l=de(`probe`);e.uniform1i(l.loc(`uCount`),c),P(l,[[`uIn`,B(`in`)],[`uBoxes`,B(`box`)],[`uBoxZ`,B(`boxZ`)],[`uProbe`,N.texture]]),R([B(`probeOut`)],c),F(4);let u=V(B(`probeOut`),0,C(c)),d=new Float32Array(c*3);for(let e=0;e<c;e+=1)for(let t=0;t<3;t+=1)d[e*3+t]=u[e*4+t];return d}finally{k.probeIn=k.in,k.probeBox=k.box,k.probeBoxZ=k.boxZ,k.in=o.in,k.box=o.box,k.boxZ=o.boxZ,A=o.count,j=o.wire,G=o.points,_=o.model}},end:()=>{for(let t of Object.keys(k)){if(t===`orders`)continue;let n=k[t];n&&e.deleteTexture(n.texture),k[t]=void 0}M&&=(e.deleteSync(M),null),re()}}}var Aa=1.5,ja=.1,Ma=Math.SQRT1_2;function Na(e){return typeof e==`number`&&Number.isFinite(e)&&e>0?e:0}var Pa=5,Fa=4294967295,Ia=1024,{mask:La,shift:Ra}=qe(Ia),za=4,Ba=1.5,Va=e=>Number.isInteger(e)?`${e}.0`:String(e),Ha=1.0001,Ua=`
+vec4 sewLineOf(int line) {
+  int info = ${Pa} * line + 2;
+  return texelFetch(uLines, ivec2(info & ${La}, info >> ${Ra}), 0);
+}
+// 線の表の 3 texel 目の w は潜りの印。縫うコマではその符号を保ち、絶対値に素材座標の番地 + 2 を置く。
+vec3 sewArcOf(int line) {
+  float ref = abs(sewLineOf(line).w);
+  if (ref < 2.0) return vec3(0.0, 1.0, 0.0);
+  int at = int(ref) - 2;
+  return vec3(texelFetch(uLines, ivec2(at & ${La}, at >> ${Ra}), 0).xy, 1.0);
+}
+`,Wa=`
+bool needleGateOfLine(int line, int k, vec3 c, float reach, out vec4 plane) {
+  plane = vec4(0.0);
+  if (!(reach > 0.0)) return false;
+  int lt = ${Pa} * line + 2;
+  vec4 info = texelFetch(uLines, ivec2(lt & ${La}, lt >> ${Ra}), 0);
+  if (!(info.w > 0.5) || !(info.x > 0.0)) return false;
+  int pt = lt + 1 + k;
+  plane = texelFetch(uLines, ivec2(pt & ${La}, pt >> ${Ra}), 0);
+  if (!(dot(plane.zw, plane.zw) > 0.5)) return false;
+  vec2 rel = c.xy - plane.xy;
+  float h = -dot(rel, plane.zw);
+  return h < reach && h > -2.0 * reach && abs(rel.x * plane.w - rel.y * plane.z) < 2.0 * reach;
+}
+
+// 点の実効の半径 r からの門の届き(管・帯・ガラスで同じ)。
+float needleReach(float r) {
+  return r * ${Va(Ha)};
+}
+
+// 世界の点が面の外(端の外の向き)へ出た量(> 0 なら針の点の外)。
+float beyondFace(vec4 plane, vec3 world) {
+  return dot(world.xy - plane.xy, plane.zw);
+}
+`,Ga=0,Ka=1,qa=2,Ja=3,Ya=4,Xa=5,Za=7,Qa=`
+vec4 fetchPoint(int texel) {
+  return texelFetch(uPoints, ivec2(texel & ${La}, texel >> ${Ra}), 0);
+}
+
+vec4 clipOf(vec3 world) {
+  return uViewProj * vec4(world, 1.0);
+}
+
+// 1 世界単位あたりの device px(その点で)。
+float pixelsAt(vec3 at) {
+  // clip の w だけを求める(行列の 4 行目)。
+  float w = uViewProj[0][3] * at.x + uViewProj[1][3] * at.y + uViewProj[2][3] * at.z + uViewProj[3][3];
+  return uPixelScale / max(w, 1e-6);
+}
+
+// 実効の半径(世界の単位): 画面の半径(device px)= max(r·px + 上乗せ, 下限)。
+float effectiveRadius(vec3 at) {
+  float px = pixelsAt(at);
+  if (!(px > 0.0)) return uRadius;
+  return max(uRadius * px + uWiden, uMinRadius) / px;
+}
+
+// P212: 点 q の線の番号(LINE_SLOT = 2 × 線の番号 + きつく曲がる印)。
+int tuckLineOf(int q) {
+  return int(fetchPoint(q * 3 + 1).w + 0.5) >> 1;
+}
+
+// P212(issue #413): 点 q の近い方の端からの中心線の弧長 d と、その端の向き(頭の側 +1・尾の側 −1)と、下ろしに使う線の弧長の全長 L。
+// 点が 3 つ未満の線は L = 0(下ろさない): 点が 2 つの線は両端の点しか無く、点ごとに下ろすと糸が丸ごと r 沈む(真ん中の点が無い)。
+// その線の端は、下ろさずに針の点の面への寄せ(tuckClampEnd)だけで針の点に揃える。CPU の markEdges・帯の tuckBandInto も同じ則。
+vec3 tuckDistance(int q) {
+  float arc = fetchPoint(q * 3).w;
+  int lt = ${Pa} * tuckLineOf(q) + 2;
+  vec4 lineEnds = texelFetch(uLines, ivec2(lt & ${La}, lt >> ${Ra}), 0);
+  float total = lineEnds.z - lineEnds.y >= 1.5 ? lineEnds.x : 0.0;
+  float back = total - arc;
+  return arc <= back ? vec3(arc, 1.0, total) : vec3(back, -1.0, total);
+}
+
+// P212・P239: 潜りの区間の長さ tuckSpan と量 tuckDrop(1 か所の GLSL。毛の値の GLSL と共有)。
+${pn}
+// P212: 潜りの区間の接線の傾きの sin(|drop′| = r·p(1 − s)^(p−1)·6t(1 − t) / span)。frames.ts の tuckSine と同じ式。
+float tuckSine(float d, float r, float len) {
+  if (!(len > 0.0) || !(r > 0.0) || !(d < len)) return 0.0;
+  float t = max(d, 0.0) / len;
+  float slope = r * ${Va(4)} * pow(1.0 - t * t * (3.0 - 2.0 * t), ${Va(3)}) * 6.0 * t * (1.0 - t) / len;
+  return slope / sqrt(1.0 + slope * slope);
+}
+
+// P212: 点 q の中心線を潜りの量だけ真下へ下ろし、接線を潜りの傾きだけ傾け(u は新しい接線に直交へ写す)。P265: 下ろす線の端の
+// 印は沈めない(下の注記)。r は下ろす前の点の実効の半径(環と同じ r)。切(uTuck ≤ 0)・区間の外の点は何も変えない。
+void tuckFrame(int q, float r, inout vec3 at, inout vec3 tq, inout vec3 uq, inout float mq) {
+  if (!(uTuck > 0.0)) return;
+  vec3 dq = tuckDistance(q);
+  float span = tuckSpan(r, uTuck, dq.z);
+  float drop = tuckDrop(dq.x, r, span);
+  if (!(drop > 0.0)) {
+    // 下ろさない線(点が 3 つ未満)の端は、沈めで針の点の外へ延ばさない(環は針の点の面へ寄せるので、延ばした分は面に潰れ、
+    // 縁の帯・端の画面の位置だけが外に残る)。長さ 0 の線は今のまま。
+    if (mq != 0.0) {
+      int lt = ${Pa} * tuckLineOf(q) + 2;
+      if (texelFetch(uLines, ivec2(lt & ${La}, lt >> ${Ra}), 0).x > 0.0) mq = mq < 0.0 ? -1.0 : 1.0;
+    }
+    return;
+  }
+  at.z -= drop;
+  // 傾き θ(frames.ts の tuckSine・tuckTangent): 接線 = cosθ·T + 側·sinθ·ẑ。頭の側は内へ向かって上り、尾の側は下る。
+  // 傾きは 6t(1 − t) に比例し、端と区間の境の両方で 0(最も急なのは区間の中ほど)。
+  float sine = tuckSine(dq.x, r, span);
+  vec3 bent = sqrt(max(0.0, 1.0 - sine * sine)) * tq + vec3(0.0, 0.0, dq.y * sine);
+  float bentLength = length(bent);
+  if (bentLength > 1e-12) tq = bent / bentLength;
+  vec3 across = uq - dot(uq, tq) * tq;
+  float acrossLength = length(across);
+  if (acrossLength > 1e-6) uq = across / acrossLength;
+  // P265(issue #509): 下ろす線の端は沈めで延ばさない。端(d = 0)では潜りの傾きが 0 で接線が水平なので、沈めは端の環を下げず、
+  // 針の点の外へ水平に最大 2r 延ばすだけだった(環を面へ畳んでいた間は面に潰れて見えなかったが、畳まない環では布の上に糸の端の
+  // 外へ伸びる細い線(ひげ)になった)。端の環は下ろし(r)で布へ入る。
+  if (mq != 0.0) mq = mq < 0.0 ? -1.0 : 1.0;
+}
+
+// P104: 点 q の軸の点(端は外へ向く接線の向きに沈めた点。main の center と同じ式)。
+// P212: 潜りの後の点・接線・印で沈める(r は下ろす前の点の実効の半径)。
+vec3 axisAt(int q) {
+  vec3 at = fetchPoint(q * 3).xyz;
+  vec3 tq = fetchPoint(q * 3 + 1).xyz;
+  vec4 uq4 = fetchPoint(q * 3 + 2);
+  vec3 uq = uq4.xyz;
+  float mq = uq4.w;
+  float rq = effectiveRadius(at);
+  tuckFrame(q, rq, at, tq, uq, mq);
+  if (mq != 0.0) at += (mq < 0.0 ? -1.0 : 1.0) * (abs(mq) - 1.0) * rq * tq;
+  return at;
+}
+
+// P104: 世界の点の、画面の画素の座標(gl_FragCoord.xy と同じ)。
+vec2 screenOf(vec3 world) {
+  vec4 clip = clipOf(world);
+  return (clip.xy / max(clip.w, 1e-6) * 0.5 + 0.5) * uViewport;
+}
+`,$a=(e=!1)=>`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+
+uniform sampler2D uPoints;
+uniform sampler2D uShadowPoints;
+uniform int uTexWidth;
+uniform int uSides;
+uniform int uMode;
+// P104: proj × view を 1 つにした行列(頂点ごとの掛け算を減らす)。
+uniform mat4 uViewProj;
+// 1 世界単位あたりの device px × clip.w(正射影は w = 1、遠近は zoom·D·dpr / w)。
+uniform float uPixelScale;
+uniform float uRadius;
+uniform float uWiden;
+uniform float uMinRadius;
+uniform vec3 uPlane;
+uniform vec4 uEye;
+// P87: 縁の帯・影の帯を、半径の外へ広げる幅(device px)。FS が被覆を面積で求める(見た目の太さは変えない)。
+uniform float uFringe;
+// P104: 描く面の大きさ(device px)。管の軸の点を画面の画素の座標(gl_FragCoord と同じ、左下が原点)へ写す。
+uniform vec2 uViewport;
+// P125: 半影 (tanβ, sinε, 光の水平の向き)。β 0 で tanβ = 0(半影なし = 今の影)。
+uniform vec4 uPenumbra;
+// P212(issue #413): 線の表(線ごとに 3 texel。3 つ目 = (線の中心線の 3 次元の弧長の全長, 頭の点の番号, 尾の点の番号, 0))と、糸の端の潜りの比(r に対する。0 = 切)。
+uniform sampler2D uLines;
+uniform float uTuck;
+// P235(issue #458): 影の帯を描く target (倍率 s, clip の寄せ kx, ky, 0) と片 (芯に切る 0/1, 細めの基 d, 重み g 0/1, 0)。
+// 既定の 0 は全解像度・切らない(今の版と同じ)。src/render/mesh/hair.ts の毛の影の片と同じ規則。
+uniform vec4 uShadowSplit;
+uniform vec4 uShadowPiece;
+// P289(issue #565): 再生の表(GPU で作った表)のコマの縁の帯・影は、index の strip を使わず三角形の列(drawArrays)で描く。
+// uRemapP(線の点の数)> 0 のとき、頂点の番号を strip の三角形 (v_t, v_t+1, v_t+2) の並びと読み、線の位置 j の線を
+// 並びの表(uOrderTex の行 uOrderRow0 から。texel j の r = 線の番号)で引く(strip と同じ三角形を同じ順に描く)。0 は今の strip。
+uniform sampler2D uOrderTex;
+uniform int uOrderRow0;
+uniform int uRemapP;
+${e?`uniform bool uSewTable;
+`:``}
+out vec3 vNormal;
+out vec3 vTangent;
+out vec3 vWorld;
+// P223(issue #434): 世界の高さ z を、三角形が覆う標本の内の点(centroid)で補間した値。画素の中心で補間する vWorld は、三角形が
+// 画素の一部しか覆わないとき三角形の外へ外挿され、布の面より上の管の画素でも負になる(alpha-to-coverage は画素の全標本に効く)。
+centroid out float vHeight;
+out float vArc;
+${e?`flat out float vArcScale;
+`:``}\
+// P87: 画素の中心の、管の軸からの画面の上の符号付きの距離(device px)と、管の画面の半径(device px)。
+out float vAcrossPx;
+out float vRadiusPx;
+// P125: 影の帯の、光源の像の箱の半幅 w(device px。0 で今の硬い影)。
+out float vBlurPx;
+// P104: 縁の帯の、管の半径(世界の単位)と、帯の区間の軸の両端(世界。前の点・その点。三角形の最後の頂点の値を使う)。
+out float vRadiusWorld;
+flat out vec3 vSegment0;
+flat out vec3 vSegment1;
+// P104: 帯の区間の両端の環の面の向き(点の接線)。区間の管は、この 2 つの面の間にある(管の三角形と同じ切り分け)。
+flat out vec3 vSegmentTangent0;
+flat out vec3 vSegmentTangent1;
+// P104: 管・蓋の三角形の区間の 2 点の画面の画素の座標と、きつく曲がる印。三角形の最後の頂点(provoking)の値を使う。
+flat out vec2 vAxis1;
+flat out vec2 vAxis2;
+// P106: 2 × 線の番号 + きつく曲がる印(点の texel 1 の w)。線の頭・尾の画面の位置は、FS が内の外の画素でだけ線の表から読む
+// (頂点ごとに flat で出すと、細かい三角形の多い管で 1 frame の GPU の時間が増え、再生の頭でコマが落ちた)。
+flat out int vLineCode;
+flat out float vReach;
+// P220(issue #429): 縁の帯の区間の、交点を線の内に限る面の印(1 頭の環の面・2 尾の環の面・4 頭の針の点の面・8 尾の針の点の面)と、
+// 針の点の面(xy = 端の点、zw = 端の外へ向く単位の向き)。三角形の最後の頂点の値を使う。
+flat out int vEndBits;
+flat out vec4 vEndFace0;
+flat out vec4 vEndFace1;
+// P220: 縁の帯の区間の、軸の上の位置 τ(世界)の画面の勾配(世界 / device px)を区間の始点・終点で測った値と、端の面の距離 s_k の
+// τ あたりの変化 c_k(∇s_k = c_k·∇τ。印の無い面は 0)。頭の側の面(印 1・4)は始点、尾の側の面(印 2・8)は終点の勾配を使う。
+flat out vec2 vAxisGrad0;
+flat out vec2 vAxisGrad1;
+flat out vec4 vEndScale;
+// P220: 管の区間 (p, p + 1) の両端の中心のどちらかが針の点の面の門の内か(1 / 0。潜りの区間。三角形の最後の頂点 = 区間の前の環の値)。
+flat out int vTuckGate;
+
+${Qa}
+// P289: strip の頂点の番号(点 = v / 2、側 = v % 2)。uRemapP > 0 なら頂点の番号 id は三角形の列の番号。
+int stripVertex(int id) {
+  if (uRemapP <= 0) return id;
+  int tri = id / 3;
+  int c = id - tri * 3;
+  int per = 2 * uRemapP - 2;
+  int j = tri / per;
+  int local = tri - j * per + c;
+  int line = int(texelFetch(uOrderTex, ivec2(j & ${La}, (j >> ${Ra}) + uOrderRow0), 0).r + 0.5);
+  return 2 * (line * uRemapP + (local >> 1)) + (local & 1);
+}
+
+// P125・P234: 影の帯の式(光源の像の半幅・半影の箱の半幅・帯の半幅と曲がりの内側の抑え)。src/render/shadowBand.ts の
+// SHADOW_BAND_GLSL をそのまま埋める(毛の影の VS と 1 か所の式)。
+${tt}
+
+// P212: 点 q の潜りの量(r は下ろす前の点の実効の半径、区間は tuckSpan)。切では 0。
+float tuckDropAt(int q) {
+  if (!(uTuck > 0.0)) return 0.0;
+  float rq = effectiveRadius(fetchPoint(q * 3).xyz);
+  vec3 dq = tuckDistance(q);
+  return tuckDrop(dq.x, rq, tuckSpan(rq, uTuck, dq.z));
+}
+
+// P212: 高さ z の点を drop 下ろしたときの影の点の動き(布の上に残る高さ max(z − drop, 0) の影へ。光の水平の向き·下げた高さ / tanε)。
+vec2 tuckShadowShift(float z, float drop) {
+  if (!(drop > 0.0) || !(uPenumbra.y > 0.0)) return vec2(0.0);
+  float down = max(0.0, z - max(z - drop, 0.0));
+  float cosE = sqrt(max(0.0, 1.0 - uPenumbra.y * uPenumbra.y));
+  return uPenumbra.zw * (down * cosE / uPenumbra.y);
+}
+
+// P212(user 裁定 2026-11-30「外形に揃える」): 糸の見える端を針の点で終える。点 q の環・縁の帯の横の点 world を、端の針の点の面
+// (端の点 e を通り、端の外へ向く向き o に直交する。線の表の 4・5 つ目の texel)の内へ寄せる。接線が立つ所(弧の糸の端)の環は
+// 外周が端の外へ倒れるので、その分を面へ畳む。寄せるのは、環の中心 c が面から reach(r)の内にあり、端から横へ
+// 2·reach の内にある点だけ(環の頂点は中心から r より遠くへ出ないので、遠い点は面を越えない。線の xy が
+// 鉤のように曲がって端から離れた胴が面の外を通っても畳まない)。呼ぶ側は、畳んだ後の位置から縁の被覆の物差し(vAcrossPx)を
+// 取り直す(畳む前の値のままだと、畳んだ端の面の上で被覆が狂い、管の内に布が透けた)。切・長さ 0 の線では何もしない。
+// P220(issue #429): 針の点の面の門。点 q の線の k 番目(0 頭・1 尾)の針の点の面 plane(xy = 端の点、zw = 端の外へ向く単位の向き)
+// で、中心 c を畳むか(c が面から reach の内、端から横へ 2·reach の内)。tuckClampEnd(管の環・縁の帯の横の点の畳み)と、
+// 縁の帯の FS の交点の切り(帯の VS が門を決めて面を渡す)が同じ門・同じ面を使う。切・長さ 0 の線・面の無い端では false。
+// P229(issue #446): 門と面の式は NEEDLE_GATE_GLSL の needleGateOfLine(ガラスの FS と共有)。
+${e?Ua:``}${Wa}
+bool needleGate(int q, int k, vec3 c, float reach, out vec4 plane) {
+  plane = vec4(0.0);
+  if (!(uTuck > 0.0)) return false;
+  return needleGateOfLine(tuckLineOf(q), k, c, reach, plane);
+}
+
+// P265(issue #509): 半径 r・面の向き t の環の、針の点の面 plane の外への出(環の点の o への成分の最大 r·√(1 − (t·o)²)。o = plane.zw)。
+// 管の環は面へ畳まない(頂点ごとに畳むと、端で接線が立つ脚では水平に近い環の外の半分が面の上へ引き延ばされ、布の上に板が立った。
+// 環を面の内へ平行に戻すと、縦の脚に段とくびれが出た。user の裁定 2026-12-02: 脚の外壁が針の点から最大 r 外へ出るのを許す)。
+// 縁の帯の横の点の畳みと帯の FS の面での切りは、面をこの出だけ外へずらして管に揃える。
+float tuckRingSpread(float r, vec3 t, vec4 plane) {
+  float to = dot(t.xy, plane.zw);
+  return r * sqrt(max(0.0, 1.0 - to * to));
+}
+
+// P265: 針の点の面 plane を、外へ spread だけずらした面(帯の FS の切りに渡す)。
+vec4 tuckShiftedFace(vec4 plane, float spread) {
+  return vec4(plane.xy + spread * plane.zw, plane.zw);
+}
+
+// P212: 門の内の点 world が面の外へ出たら、面へ戻した分だけ下げて面へ畳む(縁の帯の横の点。面の外へ倒れた外周は針の点の穴へ
+// 潜った部分。高さを保って面へ畳むと、面の上に布より高い薄い壁が残り、潜って布の下にある胴と離れた孤立した画素になった。戻した
+// 距離で下げると連続に布へ下りる)。P265: 面は、管の環(半径 rq・面の向き tq)の面の外への出(tuckRingSpread)だけ外へずらす(管の環は畳まないので、
+// 縁の帯を管の外形に揃える)。
+vec3 tuckClampEnd(int q, vec3 c, float reach, vec3 world, float rq, vec3 tq) {
+  for (int k = 0; k < 2; k++) {
+    vec4 plane;
+    if (!needleGate(q, k, c, reach, plane)) continue;
+    float beyond = beyondFace(plane, world);
+    if (!(beyond > 0.0)) continue;
+    world.xy -= beyond * plane.zw;
+    world.z -= beyond;
+  }
+  return world;
+}
+
+// P212: 点 q の環の面の向き(縁の帯の区間の前の環。main と同じく、環の向きは潜りで傾けない)。
+vec3 tangentAt(int q) {
+  return fetchPoint(q * 3 + 1).xyz;
+}
+
+void main() {
+  vNormal = vec3(0.0, 0.0, 1.0);
+  vTangent = vec3(1.0, 0.0, 0.0);
+  vWorld = vec3(0.0);
+  vHeight = 0.0;
+  vArc = 0.0;
+${e?`  vArcScale = 1.0;
+`:``}\
+  vAcrossPx = 0.0;
+  vRadiusPx = 1e6;
+  vBlurPx = 0.0;
+  vRadiusWorld = 0.0;
+  vSegment0 = vec3(0.0);
+  vSegment1 = vec3(0.0);
+  vSegmentTangent0 = vec3(0.0);
+  vSegmentTangent1 = vec3(0.0);
+  vAxis1 = vec2(0.0);
+  vAxis2 = vec2(0.0);
+  vLineCode = 0;
+  vReach = 0.0;
+  vEndBits = 0;
+  vEndFace0 = vec4(0.0);
+  vEndFace1 = vec4(0.0);
+  vAxisGrad0 = vec2(0.0);
+  vAxisGrad1 = vec2(0.0);
+  vEndScale = vec4(0.0);
+  vTuckGate = 0;
+  if (uMode == ${Ka}) {
+    int k = gl_VertexID;
+    vec2 corner = vec2((k == 0 || k == 2) ? -1.0 : 1.0, k < 2 ? -1.0 : 1.0);
+    gl_Position = clipOf(vec3(uPlane.xy + corner * uPlane.z, 0.0));
+    return;
+  }
+  if (uMode == ${qa} || uMode == ${Za}) {
+    int sv = stripVertex(gl_VertexID);
+    int p = sv >> 1;
+${e?`    if (uSewTable) {
+      vec4 sewLine = sewLineOf(tuckLineOf(p));
+      if (!(sewLine.x > 0.0)) {
+        gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+        return;
+      }
+      p = min(p, int(sewLine.z));
+    }
+`:``}    float side = (sv & 1) == 0 ? 1.0 : -1.0;
+    vec4 s = texelFetch(uShadowPoints, ivec2(p & ${La}, p >> ${Ra}), 0);
+    float r = effectiveRadius(vec3(s.xy, 0.0));
+    float shadowZ = fetchPoint(p * 3).z;
+    // P125・P130: 帯の前後の点(線の端では自分。CPU の packShadow の法線と、集光の縁の均しと同じ選び)。
+    float shadowMark = fetchPoint(p * 3 + 2).w;
+    int shadowPrev = shadowMark < 0.0 ? p : p - 1;
+    int shadowNext = shadowMark > 0.0 ? p : p + 1;
+    vec2 shadowA = texelFetch(uShadowPoints, ivec2(shadowPrev & ${La}, shadowPrev >> ${Ra}), 0).xy;
+    vec2 shadowC = texelFetch(uShadowPoints, ivec2(shadowNext & ${La}, shadowNext >> ${Ra}), 0).xy;
+    // P212(issue #413): 潜りで下ろした点の影。布の上に残る高さ max(z − drop, 0) の影へ寄せ(影の点 = xy − 光の向き·高さ / tanε)、
+    // 中心が布の下(z − drop < 0)の所は、布の上に出ている管の断面の半幅 √(r² − (z − drop)²) の割合へ帯を細める(端で 0)。
+    // 前後の点の影も寄せ、帯の法線を寄せた点で取り直す(下ろした中心線の影の折れ線の向き)。どの点も下ろさないときは何も変えない。
+    if (uTuck > 0.0) {
+      // 点が 1 つの線(印 0)の前後は別の線の点なので、同じ線の点だけを見る。
+      int shadowLine = tuckLineOf(p);
+      float drop = tuckDropAt(p);
+      float dropA = shadowPrev >= 0 && tuckLineOf(shadowPrev) == shadowLine ? tuckDropAt(shadowPrev) : 0.0;
+      float dropC = tuckLineOf(shadowNext) == shadowLine ? tuckDropAt(shadowNext) : 0.0;
+      if (drop > 0.0 || dropA > 0.0 || dropC > 0.0) {
+        shadowA += tuckShadowShift(fetchPoint(shadowPrev * 3).z, dropA);
+        shadowC += tuckShadowShift(fetchPoint(shadowNext * 3).z, dropC);
+        s.xy += tuckShadowShift(shadowZ, drop);
+        vec2 shadowE = shadowC - shadowA;
+        float shadowL = length(shadowE);
+        s.zw = shadowL > 0.0 ? vec2(-shadowE.y, shadowE.x) / shadowL : vec2(0.0);
+        float lowered = shadowZ - drop;
+        if (drop > 0.0 && lowered < 0.0) {
+          float q = lowered / effectiveRadius(fetchPoint(p * 3).xyz);
+          r *= max(sqrt(max(0.0, 1.0 - q * q)), 1e-4);
+        }
+        if (drop > 0.0) shadowZ = max(lowered, 0.0);
+      }
+    }
+    // P87: 影の帯も被覆の帯の分だけ広げ、帯の軸からの距離(device px)を渡す(平たい帯なので線形の補間で正しい)。
+    float px = pixelsAt(vec3(s.xy, 0.0));
+    float fringe = px > 0.0 ? uFringe / px : 0.0;
+    // P125: 半影。光源の像の箱の半幅 w = (√3/2)·b(b は管の点の高さ z と帯の法線から)。帯の半幅を r + w + fringe へ広げる。
+    float blurPx = shadowBlurPx(shadowZ, s.zw, uPenumbra, px);
+    float blur = px > 0.0 ? blurPx / px : 0.0;
+    // P125: 曲がりの内側では、半幅を影の折れ線の曲率半径(点 p − 1・p・p + 1 の外接円)で抑える。線の端の点は抑えない。
+    // 端でない点では shadowA・shadowC は点 p − 1・p + 1 の影(P212: 潜りの後)。
+    float halfWidth = shadowHalfWidth(r, blur, fringe, side, shadowMark == 0.0, shadowA, s.xy, shadowC);
+    // P235: 芯は半幅を r + fringe に切り、半影の箱の半幅が d を越える点で細め 2d 以上で 0 にする(半影の片が g = 1 で受け持つ)。
+    if (uShadowPiece.x > 0.5) halfWidth = min(halfWidth, r + fringe);
+    if (uShadowPiece.y > 0.0) halfWidth *= clamp((2.0 * uShadowPiece.y - blurPx) / uShadowPiece.y, 0.0, 1.0);
+    gl_Position = clipOf(vec3(s.xy + side * halfWidth * s.zw, 0.0));
+    // P235: 倍率 s の target は、描き先の画面を target の [0, 幅/s] へ写し、画素の単位を s で割る(被覆を幅 s の箱で畳む)。
+    float shadowUnit = 1.0;
+    if (uShadowSplit.x > 1.0) {
+      gl_Position.xy = (gl_Position.xy + gl_Position.w) * uShadowSplit.yz - gl_Position.w;
+      shadowUnit = 1.0 / uShadowSplit.x;
+    }
+    vAcrossPx = side * halfWidth * px * shadowUnit;
+    vRadiusPx = (px > 0.0 ? r * px : 1e6) * shadowUnit;
+    blurPx *= shadowUnit;
+    vBlurPx = blurPx;
+    return;
+  }
+  if (uMode == ${Xa}) {
+    // P87: 画面いっぱいの三角形(影の被覆の最大で、影の色を 1 度だけ混ぜる)。
+    int k = gl_VertexID;
+    gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+    return;
+  }
+  bool ribbon = uMode == ${Ya};
+  // 管・蓋は (点, 角) = (id / N, id % N)。P87 の縁の帯は (点, 側) = (id / 2, id % 2)(影と同じ index)。
+  int sv = ribbon ? stripVertex(gl_VertexID) : gl_VertexID;
+  int p = ribbon ? sv >> 1 : gl_VertexID / uSides;
+  int j = ribbon ? sv & 1 : gl_VertexID - p * uSides;
+${e?`  if (uSewTable) {
+    vec4 sewLine = sewLineOf(tuckLineOf(p));
+    if (!(sewLine.x > 0.0)) {
+      gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+      return;
+    }
+    // 固定の index の尾を切った点へ寄せる。先端の後ろの三角形は退化する。
+    p = min(p, int(sewLine.z));
+  }
+`:``}  vec4 c = fetchPoint(p * 3);
+  vec3 t = fetchPoint(p * 3 + 1).xyz;
+  vec4 uu = fetchPoint(p * 3 + 2);
+  vec3 u = uu.xyz;
+  float mark = uu.w;
+  vec3 center = c.xyz;
+  float r = effectiveRadius(center);
+  // P212(issue #413): 糸の端の潜り(中心線を下ろし、端の沈めを潜りの傾きの接線で取り直す)。切・区間の外では何も変えない。
+  // 環の向き(t・u)は潜りで傾けない(中心だけを下ろし、環は元の向きのまま立てる)。潜りの急な下りで環を傾けると、外周が針の点の
+  // 外へ倒れ、面へ寄せると布より高い薄い壁が胴と離れて孤立した画素になった(解像度)。集光・影の接線は潜りの傾きのまま(tuckFrame)。
+  vec3 tRing = t;
+  vec3 uRing = u;
+  tuckFrame(p, r, center, t, u, mark);
+  float outward = mark < 0.0 ? -1.0 : 1.0;
+  float arc = c.w;
+  if (mark != 0.0) {
+    // 端の沈め: 外へ向く接線の向きに k·r_eff(k = |印| − 1 ≤ 2)。
+    float sink = (abs(mark) - 1.0) * r;
+    center += outward * sink * t;
+    // P95: 弧長も沈めた分だけ延ばす(端の区間の中で弧長が縮まず、撚りの縞が始点からの弧長に貼り付く)。
+    arc += outward * sink;
+  }
+  t = tRing;
+  u = uRing;
+  float px = pixelsAt(center);
+  vRadiusPx = px > 0.0 ? r * px : 1e6;
+  vTangent = t;
+${e?`  vec3 sewArc = sewArcOf(tuckLineOf(p));
+  vArc = sewArc.z > 0.5 ? sewArc.x + sewArc.y * c.w : arc;
+  vArcScale = sewArc.y;`:`  vArc = arc;`}
+  if (ribbon) {
+    // P87: 縁の帯。軸から画面の横(cross(V, T))へ ±(r + 帯の幅)、目の向きへ r + 帯の幅 だけ寄せる(管の手前の面より手前)。
+    vec3 toEye = uEye.w > 0.5 ? uEye.xyz - center : uEye.xyz;
+    float eyeLength = length(toEye);
+    vec3 eyeDir = eyeLength > 1e-9 ? toEye / eyeLength : vec3(0.0, 0.0, 1.0);
+    vec3 across = cross(eyeDir, t);
+    float acrossLength = length(across);
+    across = acrossLength > 1e-9 ? across / acrossLength : u;
+    float side = j == 0 ? 1.0 : -1.0;
+    float fringe = px > 0.0 ? uFringe / px : 0.0;
+    // P212: 横の点だけを針の点の面へ寄せ(tuckClampEnd)、目の向きの寄せ(画面の位置を変えない、深さのための寄せ)はその後に足す。
+    // 縁の被覆の物差しは、寄せた後の横の点の、画面の横への距離から取る。
+    vec3 sideBase = center + side * (r + fringe) * across;
+    // 届きは環と同じ r(中心が面から r より遠い点は畳まない。解像度では帯の幅が世界の単位で大きく、r + 帯の幅 を届きにすると
+    // 端から遠い弧の帯まで畳んで孤立した画素を作った。帯の幅の分のはみ出しは AA の裾)。
+    vec3 sidePoint = tuckClampEnd(p, center, needleReach(r), sideBase, r, t);
+    vec3 world = sidePoint + (r + fringe) * eyeDir;
+    vAcrossPx = (side * (r + fringe) + dot(sidePoint - sideBase, across)) * px;
+    if (mark != 0.0 && px > 0.0) {
+      // P220(issue #429): 線の端の点の帯の 2 頂点を、軸の外向きに画面で ${Va(Aa)} px 延ばす(断片が生まれるのは画素の中心が
+      // strip の内の画素だけなので、端の面が画素の中を通る画素にも断片を作る。延ばした分は FS の端の面の被覆が 0 にする)。
+      // 交点の判定・端の面(vSegment・vEndFace)は延ばす前のまま。延ばす向きは軸の画面の写しの長さで割り、画面で一定の幅にする。
+      vec2 alongScreen = screenOf(world + t / px) - screenOf(world);
+      float alongPx = length(alongScreen);
+      world += outward * (${Va(Aa)} / max(alongPx, ${Va(ja)})) * (t / px);
+    }
+    gl_Position = clipOf(world);
+    vNormal = across;
+    vWorld = world;
+    vHeight = world.z;
+    vRadiusWorld = r;
+    // 帯の三角形(線ごとの strip)の最後の頂点は、どちらも区間の後の点。区間 (p − 1, p) の軸の両端と環の面の向きを渡す。
+    vSegment0 = mark < 0.0 ? center : axisAt(p - 1);
+    vSegment1 = center;
+    vSegmentTangent0 = mark < 0.0 ? t : tangentAt(p - 1);
+    vSegmentTangent1 = t;
+    // P220(issue #429): 交点を線の内に限る面の印(FS の切り)。1: 区間の前の点が線の頭(前の環の面で切る、継ぎ目の許し 0)。
+    // 2: 区間の後の点が線の尾(後の環の面で切る)。4・8: 頭・尾の針の点の面(潜りの線。tuckClampEnd と同じ門 needleGate を、
+    // 区間の両端の中心で見る。どちらかの端の横の点が畳まれる区間は、その面で切る)。頭の点(印 < 0)は区間を作らない。
+    int endBits = 0;
+    if (mark >= 0.0) {
+      if (fetchPoint((p - 1) * 3 + 2).w < 0.0) endBits |= 1;
+      if (mark > 0.0) endBits |= 2;
+      vec4 plane;
+      if (needleGate(p, 0, center, needleReach(r), plane) || needleGate(p - 1, 0, vSegment0, needleReach(r), plane)) {
+        endBits |= 4;
+        // P265: 区間の両端の環の面の外への出の大きい方だけ外へずらした面で切る(管の環は畳まない)。出は環の面の向き =
+        // 潜りで傾けない接線(tRing・tangentAt(p − 1))で取る。
+        vEndFace0 = tuckShiftedFace(plane, max(tuckRingSpread(r, tRing, plane), tuckRingSpread(r, tangentAt(p - 1), plane)));
+      }
+      if (needleGate(p, 1, center, needleReach(r), plane) || needleGate(p - 1, 1, vSegment0, needleReach(r), plane)) {
+        endBits |= 8;
+        vEndFace1 = tuckShiftedFace(plane, max(tuckRingSpread(r, tRing, plane), tuckRingSpread(r, tangentAt(p - 1), plane)));
+      }
+    }
+    vEndBits = endBits;
+    if (endBits != 0) {
+      // 軸の上の位置 τ の画面の勾配: 軸の画面の写し a(τ あたりの px)から ∇τ = a / |a|²(正射影で正確、透視では区間ごとの近似)。
+      vec3 axisSpan = vSegment1 - vSegment0;
+      float axisSpanLength = length(axisSpan);
+      vec3 axisUnit = axisSpanLength > 1e-9 ? axisSpan / axisSpanLength : t;
+      // 透視では写しの縮みが軸に沿って変わるので、面の在る端で測る(頭の側の面は始点、尾の側の面は終点)。点の順を逆にすると
+      // 始点と終点・頭と尾が揃って入れ替わり、軸の向き(と a・c_k の符号)も逆になるので、c_k·∇τ は順によらない。
+      // 差分の刻みも、測る点の 1 device px(その点の px)にする(三角形の最後の頂点の px を使うと順で値が変わる)。
+      float px0 = pixelsAt(vSegment0);
+      float px1 = pixelsAt(vSegment1);
+      float step0 = px0 > 0.0 ? 1.0 / px0 : 1.0;
+      float step1 = px1 > 0.0 ? 1.0 / px1 : 1.0;
+      vec2 a0 = (screenOf(vSegment0 + step0 * axisUnit) - screenOf(vSegment0)) / step0;
+      vec2 a1 = (screenOf(vSegment1 - step1 * axisUnit) - screenOf(vSegment1)) / -step1;
+      float aa0 = dot(a0, a0);
+      float aa1 = dot(a1, a1);
+      vAxisGrad0 = aa0 > 1e-12 ? a0 / aa0 : vec2(0.0);
+      vAxisGrad1 = aa1 > 1e-12 ? a1 / aa1 : vec2(0.0);
+      vEndScale = vec4(
+        (endBits & 1) != 0 ? -dot(axisUnit, vSegmentTangent0) : 0.0,
+        (endBits & 2) != 0 ? dot(axisUnit, vSegmentTangent1) : 0.0,
+        (endBits & 4) != 0 ? dot(axisUnit.xy, vEndFace0.zw) : 0.0,
+        (endBits & 8) != 0 ? dot(axisUnit.xy, vEndFace1.zw) : 0.0);
+    }
+    return;
+  }
+  // P104: 縁の帯が覆い切らない所の印(FS は、そこでは内の外も捨てずに不透明に描く)。管の三角形の最後の頂点は、
+  // 区間 (p, p + 1) の前の環 p にある(描き手が index を回して揃える)ので、区間の 2 枚の三角形は同じ値で判定する。
+  // きつく曲がる印と線の頭・尾の画面の位置は、描き手が点ごと・線ごとに 1 度だけ求めて渡す(頂点ごとに求めると重い):
+  //   点の texel 1 の w = 2 × 線の番号 + きつく曲がる印、線の表の 2 texel = (頭, 頭の隣)・(尾, 尾の隣) の画面の位置。
+  vLineCode = int(fetchPoint(p * 3 + 1).w + 0.5);
+  vAxis1 = screenOf(center);
+  vec3 nextAxis = mark > 0.0 ? center : axisAt(p + 1);
+  vAxis2 = screenOf(nextAxis);
+  vReach = vRadiusPx + uFringe;
+  vec3 b = cross(t, u);
+  float phi = 6.28318530718 * float(j) / float(uSides);
+  vec3 n = cos(phi) * u + sin(phi) * b;
+  // P265(issue #509): 環の点は針の点の面へ畳まない(tuckRingSpread の注記)。門(gated)は潜りの区間の印 vTuckGate にだけ使う。
+  vec3 ringPoint = center + r * n;
+  vec4 unusedFace;
+  bool gated = needleGate(p, 0, center, needleReach(r), unusedFace) || needleGate(p, 1, center, needleReach(r), unusedFace);
+  vec3 world = ringPoint;
+  // 区間の後の環の中心でも門を見る(縁の帯の vEndBits の 4・8 と同じく、区間の両端のどちらかが門の内なら潜りの区間)。
+  vec4 unusedPlane;
+  vTuckGate = gated || (mark <= 0.0 && (needleGate(p + 1, 0, nextAxis, needleReach(r), unusedPlane) || needleGate(p + 1, 1, nextAxis, needleReach(r), unusedPlane))) ? 1 : 0;
+  // P87: 画素の中心の、軸からの画面の上の距離 = 環の点の、画面の横(cross(V, T))への成分。
+  vec3 toEye = uEye.w > 0.5 ? uEye.xyz - world : uEye.xyz;
+  vec3 across = cross(toEye, t);
+  float acrossLength = length(across);
+  vAcrossPx = acrossLength > 1e-9 ? dot(r * n + (world - ringPoint), across / acrossLength) * px : 0.0;
+  gl_Position = clipOf(world);
+  vNormal = uMode == ${Ja} ? outward * t : n;
+  vWorld = world;
+  vHeight = world.z;
+}`,eo=`  float plyWave = 0.5 + 0.5 * sin(6.28318530718 * (vArc / max(uPly.y, 1e-6) + uPly.w * acrossN));
+  float ply = 1.0 - uPly.x * uPly.z * plyWave;
+  outColor = vec4(shadeThread(N, T, V, ply) * alpha, alpha);`,to={wave:0,notch:1,scallop:2},no=`// P110: 溝の凹凸: (溝の深さ plyGain, 溝の形 0 なだらか・1 切れ込み・2 丸い膨らみ, 切れ込みの幅, 未使用)。
+uniform vec4 uPlyNormal;
+// P208: 継ぎ目からの位置 t ≤ x(1 周 = 1)のうち、周の中の区間 [start, start + width) に入る長さ(x について単調・連続)。
+// 区間 [a, b] に入る長さは plyRun(b, …) − plyRun(a, …)。
+float plyRun(float x, float start, float width) {
+  return floor(x) * width + clamp(fract(x) - start, 0.0, width);
+}
+`,ro=`0.001`,io=`  float plyStep = 6.28318530718 * (fwidth(vArc) / max(uPly.y, 1e-6) + abs(uPly.w) * fwidth(vAcrossPx) / max(vRadiusPx, 1e-6));
+`,ao=`2.0`,oo=e=>`  float plyPhase = 6.28318530718 * (vArc / max(uPly.y, 1e-6) + uPly.w * acrossN);
+  vec3 sideUnit = sideLength > 1e-6 ? side / sideLength : vec3(0.0);
+  vec3 aroundDir = sideUnit - dot(sideUnit, N) * N;
+  float aroundLength = length(aroundDir);
+  aroundDir = aroundLength > 1e-6 ? aroundDir / aroundLength : vec3(0.0);
+  float cosAround = sqrt(max(0.0, 1.0 - acrossN * acrossN));
+  vec3 phaseGrad = ${e?`vArcScale * (T / max(uPly.y, 1e-6))`:`T / max(uPly.y, 1e-6)`} + aroundDir * (uPly.w * cosAround / max(vRadiusWorld, 1e-6));
+  float phaseGradLength = length(phaseGrad);
+  vec3 grooveDir = phaseGradLength > 1e-9 ? phaseGrad / phaseGradLength : vec3(0.0);
+  float plyAmp = uPly.x * uPly.z * uPlyNormal.x;
+  if (uPlyNormal.y > 0.5 && uPlyNormal.y < 1.5) {
+    // P208: 切れ込みの傾きは 3 値の階段(+s・−s・0)。画素が覆う位相の幅 [u0 − h, u0 + h] に占める各値の割合で陰影を重み平均する
+    // (点で拾うと、引いて幅が切れ込みを越えたとき画素ごとに溝に当たるか外れるかで跳ぶ)。割合が 0 の値の陰影は求めない。
+    float plyHalf = max(0.5 * uPlyNormal.z, 1e-6);
+    float plyRise = 1.0 / (plyHalf * 6.28318530718);
+    float plyWidth = min(plyHalf, 0.5);
+    float plyHalfU = 0.5 * max(plyStep, ${ro}) / 6.28318530718;
+    float plyU0 = fract(plyPhase / 6.28318530718 - 0.25);
+    float plyA = plyU0 - plyHalfU;
+    float plyB = plyU0 + plyHalfU;
+    float plyUp = clamp((plyRun(plyB, 0.0, plyWidth) - plyRun(plyA, 0.0, plyWidth)) / (2.0 * plyHalfU), 0.0, 1.0);
+    float plyDown = clamp((plyRun(plyB, 1.0 - plyWidth, plyWidth) - plyRun(plyA, 1.0 - plyWidth, plyWidth)) / (2.0 * plyHalfU), 0.0, 1.0 - plyUp);
+    float plyFlat = 1.0 - plyUp - plyDown;
+    float plyTilt = clamp(plyAmp * plyRise, -${ao}, ${ao});
+    vec3 plyShade = vec3(0.0);
+    if (plyUp > 0.0) plyShade += plyUp * shadeThread(normalize(N - plyTilt * grooveDir), T, V, 1.0);
+    if (plyDown > 0.0) plyShade += plyDown * shadeThread(normalize(N + plyTilt * grooveDir), T, V, 1.0);
+    if (plyFlat > 0.0) plyShade += plyFlat * shadeThread(N, T, V, 1.0);
+    outColor = vec4(plyShade * alpha, alpha);
+    return;
+  }
+  float plySlopeH;
+  if (uPlyNormal.y < 0.5) {
+    plySlopeH = -0.5 * cos(plyPhase);
+  } else {
+    float plyX = 2.0 * fract(plyPhase / 6.28318530718 - 0.25) - 1.0;
+    plySlopeH = -plyX / (3.14159265359 * sqrt(max(1.0 - plyX * plyX, 1e-6)));
+  }
+  float plyTilt = clamp(plyAmp * plySlopeH, -${ao}, ${ao});
+  N = normalize(N - plyTilt * grooveDir);
+  outColor = vec4(shadeThread(N, T, V, 1.0) * alpha, alpha);`,so=`uniform int uGlowEmit;
+`,co=`  if (uGlowEmit == 1) alpha = vHeight >= 0.0 ? 1.0 : 0.0;
+`,lo=(e,t=!1,n=!1,r=!1,i=!1)=>`#version 300 es
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+${t?`#define RIBBON_DEPTH 1`:``}
+uniform int uMode;
+${r?so:``}uniform vec3 uLight;
+uniform vec3 uColor;
+uniform vec4 uShading;
+uniform vec4 uShadowColor;
+// P235: 影の片 (芯に切る, 細めの基, 重み g を掛ける 0/1, 0)。半影の片は被覆に g = min(1, 半影の箱の半幅 / d) を掛ける
+// (倍率 d の target に描くので vBlurPx は d で割った値)。
+uniform vec4 uShadowPiece;
+// P87: 影を混ぜた後の alpha(布の色の alpha)。
+uniform float uFillAlpha;
+// P104: 布の色(影の帯は、この上での自分の混ぜを出す)。
+uniform vec3 uCloth;
+// 撚り: (濃さ, 間隔 × 太さ, 波の強さ, 傾き)。
+uniform vec4 uPly;
+${n?no:``}uniform vec4 uEye;
+uniform int uSides;
+// P104・P106: 線ごとの 2 texel((頭, 頭の隣)・(尾, 尾の隣) の画面の位置。xy = 端、zw = 隣)。P212: 線ごとに 3 texel(3 つ目は VS の潜りの弧長)。
+uniform sampler2D uLines;
+uniform int uTexWidth;
+
+in vec3 vNormal;
+in vec3 vTangent;
+in vec3 vWorld;
+centroid in float vHeight;
+in float vArc;
+${i?`flat in float vArcScale;
+`:``}\
+in float vAcrossPx;
+in float vRadiusPx;
+in float vBlurPx;
+in float vRadiusWorld;
+flat in vec3 vSegment0;
+flat in vec3 vSegment1;
+flat in vec3 vSegmentTangent0;
+flat in vec3 vSegmentTangent1;
+flat in vec2 vAxis1;
+flat in vec2 vAxis2;
+flat in int vLineCode;
+flat in float vReach;
+flat in int vEndBits;
+flat in vec4 vEndFace0;
+flat in vec4 vEndFace1;
+flat in vec2 vAxisGrad0;
+flat in vec2 vAxisGrad1;
+flat in vec4 vEndScale;
+flat in int vTuckGate;
+out vec4 outColor;
+#ifdef RIBBON_DEPTH
+uniform mat4 uViewProj;
+// P104: 帯の組。0: 被覆 1 の帯(深さも書く)。3: 被覆 1 未満の帯(色だけ)。
+uniform int uRibbonPass;
+#endif
+
+${e}
+// P87: ∫₀ˢ √(1 − x²) dx(断面の円の、目の側の成分の積分)。
+float circleArea(float x) {
+  return 0.5 * (x * sqrt(max(0.0, 1.0 - x * x)) + asin(clamp(x, -1.0, 1.0)));
+}
+
+// P104: 点 q が、端 end.xy から隣 end.zw への向きの逆へ、端より外にあり、端から reach の内にあるか(端の外は縁の帯が覆わない)。
+bool beyondEnd(vec2 q, vec4 end, float reach) {
+  vec2 inward = end.zw - end.xy;
+  return dot(inward, inward) > 1e-12 && dot(q - end.xy, inward) < 0.0 && length(q - end.xy) <= reach;
+}
+
+// P220: 点 q の、画面の直線 a → b からの距離(a = b なら a からの距離)。
+float lineDistance(vec2 q, vec2 a, vec2 b) {
+  vec2 ab = b - a;
+  float l = length(ab);
+  if (l < 1e-6) return length(q - a);
+  return abs(ab.x * (q.y - a.y) - ab.y * (q.x - a.x)) / l;
+}
+
+// P125: 足跡の関数(pixelBelow・原始関数・対ごとの差・半影の被覆)。src/render/footprint.ts の FOOTPRINT_GLSL をそのまま埋める。
+${Ze}
+// P87: 縁の被覆 = 画素(1×1 の箱)のうち、幅 2·半径 の帯に入る面積。
+// 帯の向き(画面の上の、軸に垂直な向き)は vAcrossPx の画面の勾配から取る。
+float edgeCoverage() {
+  vec2 grad = vec2(dFdx(vAcrossPx), dFdy(vAcrossPx));
+  float gradLength = length(grad);
+  vec2 axis = gradLength > 1e-6 ? abs(grad / gradLength) : vec2(1.0, 0.0);
+  float wide = max(axis.x, axis.y);
+  float thin = min(axis.x, axis.y);
+  return pixelBelow(vRadiusPx - vAcrossPx, wide, thin) - pixelBelow(-vRadiusPx - vAcrossPx, wide, thin);
+}
+
+// P220(issue #429): 画素の中の半平面。f(x) = distance + dot(direction, x) ≤ 0 の側(x は画素の中心からの device px、
+// distance は画素の中心での符号付きの距離 px、direction は単位の向き)。帯の両縁・線の端の面の画面の写しを同じ形で作る。
+vec3 halfPlaneFrom(float distance, vec2 direction) {
+  return vec3(direction, distance);
+}
+
+// P220: 直線 L(f(x) = L.z + dot(L.xy, x) = 0、L.xy は単位)の上の区間 [t.x, t.y](x = p0 + t·d)を、半平面 q(f ≤ 0)の内へ切る。
+void clipSpan(vec3 L, vec3 q, inout vec2 t) {
+  vec2 p0 = -L.z * L.xy;
+  vec2 d = vec2(-L.y, L.x);
+  float a = q.z + dot(q.xy, p0);
+  float b = dot(q.xy, d);
+  if (abs(b) < 1e-7) {
+    if (a > 1e-7) t = vec2(1.0, -1.0);
+  } else if (b > 0.0) {
+    t.y = min(t.y, -a / b);
+  } else {
+    t.x = max(t.x, -a / b);
+  }
+}
+
+// P220: 凸多角形(画素の箱 ∩ 半平面 h0〜h5)の境界のうち直線 L の上の辺の、グリーンの定理の寄与 cross(始, 終) / 2。
+// 辺の向き d = (−L.y, L.x) は内(−L.xy の側)を左に見る向き(反時計回り)。
+float edgeTerm(vec3 L, vec3 h0, vec3 h1, vec3 h2, vec3 h3, vec3 h4, vec3 h5) {
+  vec2 t = vec2(-1e3, 1e3);
+  clipSpan(L, vec3(1.0, 0.0, -0.5), t);
+  clipSpan(L, vec3(-1.0, 0.0, -0.5), t);
+  clipSpan(L, vec3(0.0, 1.0, -0.5), t);
+  clipSpan(L, vec3(0.0, -1.0, -0.5), t);
+  clipSpan(L, h0, t);
+  clipSpan(L, h1, t);
+  clipSpan(L, h2, t);
+  clipSpan(L, h3, t);
+  clipSpan(L, h4, t);
+  clipSpan(L, h5, t);
+  if (!(t.y > t.x)) return 0.0;
+  vec2 p0 = -L.z * L.xy;
+  vec2 d = vec2(-L.y, L.x);
+  vec2 a = p0 + t.x * d;
+  vec2 b = p0 + t.y * d;
+  return 0.5 * (a.x * b.y - a.y * b.x);
+}
+
+// P220: 画素の箱(1×1、中心が原点)∩ 半平面 h0〜h5 の凸多角形の面積(箱 ∩ 帯 ∩ 端の面の内)。使わない半平面は edgeOpen()。
+// 境界の各直線(箱の 4 辺と各半平面)の上で、他のすべての内に入る区間を min/max で切り、グリーンの定理で足す。
+// 添字で読む配列を使わない(多角形を配列で切る形は、d3d11 で既定の頁の 1 コマの GPU を約 3 ms 重くした。走らない断片を含めて)。
+float edgeArea(vec3 h0, vec3 h1, vec3 h2, vec3 h3, vec3 h4, vec3 h5) {
+  float area = edgeTerm(vec3(1.0, 0.0, -0.5), h0, h1, h2, h3, h4, h5)
+    + edgeTerm(vec3(-1.0, 0.0, -0.5), h0, h1, h2, h3, h4, h5)
+    + edgeTerm(vec3(0.0, 1.0, -0.5), h0, h1, h2, h3, h4, h5)
+    + edgeTerm(vec3(0.0, -1.0, -0.5), h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h0, h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h1, h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h2, h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h3, h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h4, h0, h1, h2, h3, h4, h5)
+    + edgeTerm(h5, h0, h1, h2, h3, h4, h5);
+  return clamp(area, 0.0, 1.0);
+}
+
+// P220: 画素の箱を切らない半平面(f = x − 1000 ≤ 0。その直線は箱の外で、面積に寄与しない)。
+vec3 edgeOpen() {
+  return vec3(1.0, 0.0, -1000.0);
+}
+
+${We}
+
+void main() {
+#ifdef RIBBON_DEPTH
+  gl_FragDepth = gl_FragCoord.z;
+#endif
+${n?io:``}  if (uMode == ${Ka}) {
+    outColor = vec4(0.0);
+    return;
+  }
+  // P106: 被覆(edgeCoverage)は、使う所(影の帯・縁の帯)でだけ求める(管・蓋は使わない)。uMode は uniform なので、
+  // 分岐の中の dFdx も画素の組でそろう。
+  if (uMode == ${qa}) {
+    float coverage = shadowCoverage();
+    if (uShadowPiece.z > 0.5) coverage *= min(1.0, vBlurPx);
+    // 影の暗さ × 被覆を alpha だけに出す(MAX で、画素ごとに被覆の最大を残す)。
+    // P104: discard しない(被覆 0 は MAX で効かない。管・蓋と同じ program の深さの検査を後回しにしない)。
+    outColor = vec4(0.0, 0.0, 0.0, uShadowColor.a * max(coverage, 0.0));
+    return;
+  }
+  if (uMode == ${Za}) {
+    float coverage = shadowCoverage();
+    // 布の色の上で、影の色を「濃さ × 被覆」の割合で混ぜた色。被覆が大きいほど影の色へ単調に寄るので、重なる帯を MIN(影が布より
+    // 暗いとき)か MAX(明るいとき)で合わせると、画素ごとに被覆の最大の 1 度だけの混ぜになる(重なっても 2 度は暗くならない)。
+    outColor = vec4(mix(uCloth, uShadowColor.rgb, uShadowColor.a * max(coverage, 0.0)), 1.0);
+    return;
+  }
+  if (uMode == ${Xa}) {
+    outColor = vec4(uShadowColor.rgb, uFillAlpha);
+    return;
+  }
+  bool ribbon = uMode == ${Ya};
+  // 管の内: 環(内接の N 角形)が画素を丸ごと覆う所(軸からの距離 ≤ 半径·cos(π/N) − 画素の半対角線)。
+  // 管・蓋は内だけを不透明に描いて深さを書く。縁の帯は内の外を被覆で混ぜる(P104: 帯の深さは帯の program が書く)。
+  // P104: 管は、縁の帯が覆い切らない所(きつく曲がる所・線の端の外)では、内の外も捨てずに不透明に描く(穴を空けない。
+  // そこでは縁は MSAA の被覆になる)。P228(issue #441): 軸に沿って縮んで写る区間の環の張り出しは強制しない(縁の帯が、継ぎ目の
+  // 環の円板を通る視線の交点で覆う。帯の FS の交点の則)。管の強制の多角形は輪郭の外まで不透明に塗り、布を隠し過ぎた。
+  float inner = vRadiusPx * cos(3.14159265359 / float(max(uSides, 3))) - 0.7072;
+  // 帯は内の縁から 1 px 内側まで重ねる(管と帯で d の見積もりがわずかに違っても、間に穴を空けない)。
+#ifdef RIBBON_DEPTH
+  // 帯の program は帯だけを描く(管の印は読まない)。
+  // P220: 捨ての判定はここで決め、捨てるのは端の面の勾配(dFdx)を取った後にする(discard の後の勾配は未定義)。
+  float coverage = edgeCoverage();
+  bool dropped = abs(vAcrossPx) <= inner - 1.0 || coverage <= 0.0;
+  float alpha = coverage;
+#else
+  // P104: 管・蓋は discard しない(深さの検査を後回しにしない)。内の外は alpha 0 で出し、描き手が alpha-to-coverage で
+  // 標本を書かせない(色も深さも書かない。discard と同じ形)。帯が覆い切らない所は内の外も不透明。
+  // P106: 内の画素は線の表を読まない。内の外の画素だけが読む(判定は P104 と同じ)。
+  bool core = abs(vAcrossPx) <= inner;
+  if (!core && !ribbon) {
+    int line = vLineCode >> 1;
+    vec4 head = texelFetch(uLines, ivec2((${Pa} * line) & ${La}, (${Pa} * line) >> ${Ra}), 0);
+    vec4 tail = texelFetch(uLines, ivec2((${Pa} * line + 1) & ${La}, (${Pa} * line + 1) >> ${Ra}), 0);
+    core = (vLineCode & 1) == 1 || beyondEnd(gl_FragCoord.xy, head, vReach) || beyondEnd(gl_FragCoord.xy, tail, vReach);
+  }
+  // P220: 潜りの区間の管は、内を区間の軸の画面の直線(vAxis1 → vAxis2)からの距離でも判じる。環の中心が下がる所では画面の軸が
+  // 環の接線の写しから横へ傾き、環ごとの横の距離を線形に補った vAcrossPx が軸からの距離より大きく出る(L 20・45° の側の縁で
+  // inner + 0.1 に対し軸からは inner − 1.9)。縁の帯は自分の vAcrossPx で「管が覆う(inner − 1 の内)」と見て捨て、管は内の外と
+  // 見て描かず、側の縁に布が透けた。管の三角形の断片は管の多角形の内にあるので、どちらかの物差しで内なら不透明に描く。
+  if (!core && !ribbon && vTuckGate == 1) core = lineDistance(gl_FragCoord.xy, vAxis1, vAxis2) <= inner;
+  // P223(issue #434): 布の面(世界の z = 0)より下は描かない。discard せず alpha 0 で出し、alpha-to-coverage で標本を落とす
+  // (内の外と同じ形。深さの検査を後回しにしない)。真横では布の quad が厚み 0 になり、布の深さでは隠れない。
+  // 高さは centroid の vHeight で見る(画素の中心の外挿で、覆う標本まで落とさない)。
+  float alpha = core && vHeight >= 0.0 ? 1.0 : 0.0;
+${r?co:``}#endif
+#ifdef RIBBON_DEPTH
+  if (ribbon) {
+    // P104: 縁の帯の深さ = 画素の視線と、帯の区間の軸のまわりの半径の円柱との、目に近い方の交点の深さ。
+    // 視線が円柱に当たらない画素(半径の外の帯の幅)は、軸に最も近づく点から、外れた分だけ奥へ下げる
+    // (被覆の大きい帯ほど手前。2 本の帯の前後が items の順によらず決まる)。
+    vec3 rayToEye = uEye.w > 0.5 ? uEye.xyz - vWorld : uEye.xyz;
+    float rayLength = length(rayToEye);
+    vec3 ray = rayLength > 1e-6 ? rayToEye / rayLength : vec3(0.0, 0.0, 1.0);
+    vec3 axis = vSegment1 - vSegment0;
+    float axisLength = length(axis);
+    vec3 tangentAxis = axisLength > 1e-6 ? axis / axisLength : (length(vTangent) > 1e-6 ? normalize(vTangent) : vec3(1.0, 0.0, 0.0));
+    vec3 offset = vWorld - vSegment0;
+    vec3 offsetAcross = offset - dot(offset, tangentAxis) * tangentAxis;
+    vec3 rayAcross = ray - dot(ray, tangentAxis) * tangentAxis;
+    float qa = dot(rayAcross, rayAcross);
+    float qb = dot(offsetAcross, rayAcross);
+    float qc = dot(offsetAcross, offsetAcross) - vRadiusWorld * vRadiusWorld;
+    float along = 0.0;
+    bool hit = true;
+    if (qa > 1e-8) {
+      float disc = qb * qb - qa * qc;
+      hit = disc >= 0.0;
+      along = hit
+        ? (-qb + sqrt(disc)) / qa
+        : -qb / qa - (sqrt(max(0.0, qc + vRadiusWorld * vRadiusWorld - qb * qb / qa)) - vRadiusWorld) / sqrt(qa);
+    }
+    // 当たりは、画素の中心が軸から半径の内にあること(被覆と同じ物差し。無限の円柱だけで決めると、区間の外で円柱に当たる
+    // 薄い被覆の帯が手前に入り、奥の面を締め出す)。
+    hit = hit && abs(vAcrossPx) <= vRadiusPx;
+    vec3 surface = vWorld + along * ray;
+    bool below = false;
+    if (!hit && qa > 1e-8) {
+      // 当たらない帯: 軸に最も近づく点が布の面より下なら描かない(布の下へ沈めた端など)。上なら、奥へ下げた点が布の面より
+      // 下へ出ないように、視線に沿って布の面の少し上へ戻す(布に寝た線の縁が、布の深さに隠れない)。
+      vec3 closest = vWorld - (qb / qa) * ray;
+      below = closest.z < 0.0;
+      float floorZ = 1e-3 * vRadiusWorld;
+      if (surface.z < floorZ && ray.z > 1e-6) surface += ((floorZ - surface.z) / ray.z) * ray;
+    }
+    // P220(issue #429): 交点を線の内に限る。線の端の面(頭・尾の環の面、潜りの線では針の点の面)の外への符号付きの距離 s(世界)。
+    // 面の無い所は切らない。端の切りは、線の端の面を持つ区間(vEndBits ≠ 0)の帯だけで行う。他の区間の帯は今の main と同じ。
+    // 端の面の画面の勾配は、帯の VS が区間ごとに flat で渡す(vEndScale·vAxisGrad0/1。dFdx を取らないので、断片ごとに分岐して
+    // 面から遠い断片の一式を飛ばせる。全断片で一式と dFdx を走らせると、既定の頁の 1 コマの GPU が約 16% 増えた)。
+    int endBitsF = vEndBits;
+    vec2 acrossGrad = vec2(dFdx(vAcrossPx), dFdy(vAcrossPx));
+    if (dropped || below) discard;
+    if (vEndBits != 0) {
+      // 面の距離の勾配の大きさ |∇s_k| = |c_k|·|∇τ|(τ は軸の上の位置。どの面の勾配も ∇τ の向き。頭の側は始点・尾の側は終点の ∇τ)。
+      float axisGradLength0 = length(vAxisGrad0);
+      float axisGradLength1 = length(vAxisGrad1);
+      vec4 endLength = abs(vEndScale) * vec4(axisGradLength0, axisGradLength1, axisGradLength0, axisGradLength1);
+      // 早い見切り: 視線に最も近い軸の点 axisNear で測った面の距離(画面の px)が、どの面からも半径 + 1 px より内なら、
+      // 交点の距離も面の内(交点と axisNear の軸に沿う差は画面で高々半径)なので、端の一式を飛ばす。
+      float rayAxis = dot(ray, tangentAxis);
+      vec3 axisNear = surface;
+      if (1.0 - rayAxis * rayAxis > 1e-6) {
+        vec3 w0 = vWorld - vSegment0;
+        axisNear = vSegment0 + ((dot(tangentAxis, w0) - rayAxis * dot(ray, w0)) / (1.0 - rayAxis * rayAxis)) * tangentAxis;
+      }
+      vec4 nearPx = vec4(
+        (endBitsF & 1) != 0 ? -dot(axisNear - vSegment0, vSegmentTangent0) : ${Va(-1e6)},
+        (endBitsF & 2) != 0 ? dot(axisNear - vSegment1, vSegmentTangent1) : ${Va(-1e6)},
+        (endBitsF & 4) != 0 ? dot(axisNear.xy - vEndFace0.xy, vEndFace0.zw) : ${Va(-1e6)},
+        (endBitsF & 8) != 0 ? dot(axisNear.xy - vEndFace1.xy, vEndFace1.zw) : ${Va(-1e6)}) / max(endLength, vec4(1e-9));
+      if (any(greaterThan(nearPx, vec4(-vRadiusPx - 1.0)))) {
+        // P220: 線の端の環の面(印 1・2)の外の交点でも、視線がその面の上の蓋の円板(端の中心から半径の内)を通る画素は真の形の内
+        // (蓋が見える)。その画素は環の面で切らず、深さは円板の点で取る(今の main は許し ±r の円柱の延ばしでここを埋めていた)。
+        for (int e = 0; e < 2; e++) {
+          if ((endBitsF & (1 << e)) == 0) continue;
+          vec3 capCenter = e == 0 ? vSegment0 : vSegment1;
+          vec3 capNormal = e == 0 ? -vSegmentTangent0 : vSegmentTangent1;
+          if (!(dot(surface - capCenter, capNormal) > 0.0)) continue;
+          float facing = dot(ray, capNormal);
+          if (abs(facing) < 1e-6) continue;
+          vec3 onCap = vWorld + (dot(capCenter - vWorld, capNormal) / facing) * ray;
+          vec3 fromCenter = onCap - capCenter;
+          if (dot(fromCenter, fromCenter) > vRadiusWorld * vRadiusWorld) continue;
+          surface = onCap;
+          endBitsF &= ~(1 << e);
+        }
+        // 端の面の画面の写し: 距離(device px)= s / |∇s|、向き = sign(c_k)·∇τ / |∇τ|。面が画素の箱に掛かる(|距離| < 半対角線)
+        // 断片の被覆は、画素の箱 ∩ 帯 ∩ 端の面の内 の凸多角形の面積(edgeArea)。箱の外で面の外の断片は捨て、面の内の断片は
+        // 今の被覆のまま(面が箱の外のとき、多角形の面積は帯の被覆と同じ値で、枝の境で連続)。
+        vec4 endPx = vec4(
+          (endBitsF & 1) != 0 ? -dot(surface - vSegment0, vSegmentTangent0) : ${Va(-1e6)},
+          (endBitsF & 2) != 0 ? dot(surface - vSegment1, vSegmentTangent1) : ${Va(-1e6)},
+          (endBitsF & 4) != 0 ? dot(surface.xy - vEndFace0.xy, vEndFace0.zw) : ${Va(-1e6)},
+          (endBitsF & 8) != 0 ? dot(surface.xy - vEndFace1.xy, vEndFace1.zw) : ${Va(-1e6)}) / max(endLength, vec4(1e-9));
+        if (any(greaterThanEqual(endPx, vec4(${Va(Ma)})))) discard;
+        if (any(greaterThan(endPx, vec4(${Va(-Ma)})))) {
+          vec2 acrossDir = length(acrossGrad) > 1e-6 ? normalize(acrossGrad) : vec2(1.0, 0.0);
+          vec2 axisDir0 = axisGradLength0 > 1e-12 ? vAxisGrad0 / axisGradLength0 : vec2(1.0, 0.0);
+          vec2 axisDir1 = axisGradLength1 > 1e-12 ? vAxisGrad1 / axisGradLength1 : vec2(1.0, 0.0);
+          vec4 dirSign = sign(vEndScale);
+          float nearFace = ${Va(-Ma)};
+          vec3 f0 = endPx.x > nearFace ? halfPlaneFrom(endPx.x, dirSign.x * axisDir0) : edgeOpen();
+          vec3 f1 = endPx.y > nearFace ? halfPlaneFrom(endPx.y, dirSign.y * axisDir1) : edgeOpen();
+          vec3 f2 = endPx.z > nearFace ? halfPlaneFrom(endPx.z, dirSign.z * axisDir0) : edgeOpen();
+          vec3 f3 = endPx.w > nearFace ? halfPlaneFrom(endPx.w, dirSign.w * axisDir1) : edgeOpen();
+          coverage = edgeArea(halfPlaneFrom(vAcrossPx - vRadiusPx, acrossDir), halfPlaneFrom(-vAcrossPx - vRadiusPx, -acrossDir), f0, f1, f2, f3);
+          if (coverage <= 0.0) discard;
+          alpha = coverage;
+        }
+      }
+    }
+    // 帯の組(uRibbonPass): 0 は被覆 1 の帯だけ、3 は被覆 1 未満の帯だけ(P220: 端の面の切りを掛けた後の被覆で振り分ける)。
+    if ((uRibbonPass == 3) != (coverage < 1.0)) discard;
+    // 交点は、区間の両端の環の面から半径の内(帯の四角形は画面で切るので、継ぎ目の画素の交点は隣の区間へ少しはみ出す)に限る。
+    // 曲がる線では、区間を延ばした円柱が本当の面より手前で視線に当たり、別の区間の帯が手前の面を覆う。外の帯は捨てる。
+    // P220: 線の端の側には継ぎ目が無いので許しを掛けない(上の端の面の切りが受け持つ)。
+    // P228(issue #441、計画 c27 の P7): 継ぎ目の側で交点が許しの外でも、視線がその継ぎ目の環の円板(中心から半径の内)を通るなら、
+    // 視線は円板で区間の管に入る(区間の管は両端の環の間にある)ので捨てず、深さは円板の点で取る。視線が軸に沿う区間(縮んで写る
+    // 区間)では、無限の円柱の手前の交点が環から遠くへ外れ、張り出しの画素を帯が捨てていた(今までは管の強制 core が塗っていた)。
+    for (int e = 0; e < 2; e++) {
+      if ((endBitsF & (1 << e)) != 0) continue;
+      vec3 ringCenter = e == 0 ? vSegment0 : vSegment1;
+      vec3 ringNormal = e == 0 ? -vSegmentTangent0 : vSegmentTangent1;
+      if (!(dot(surface - ringCenter, ringNormal) > vRadiusWorld)) continue;
+      float facing = dot(ray, ringNormal);
+      if (abs(facing) < 1e-6) continue;
+      vec3 onRing = vWorld + (dot(ringCenter - vWorld, ringNormal) / facing) * ray;
+      vec3 fromCenter = onRing - ringCenter;
+      if (dot(fromCenter, fromCenter) > vRadiusWorld * vRadiusWorld) continue;
+      surface = onRing;
+    }
+    if (((endBitsF & 1) == 0 && dot(surface - vSegment0, vSegmentTangent0) < -vRadiusWorld)
+      || ((endBitsF & 2) == 0 && dot(surface - vSegment1, vSegmentTangent1) > vRadiusWorld)) discard;
+    // 布の面(世界の z = 0)より下は描かない。
+    if (surface.z < 0.0) discard;
+    vec4 surfaceClip = uViewProj * vec4(surface, 1.0);
+    gl_FragDepth = clamp(0.5 + 0.5 * surfaceClip.z / surfaceClip.w, 0.0, 1.0);
+  }
+#endif
+  float tangentLength = length(vTangent);
+  vec3 T = tangentLength > 1e-6 ? vTangent / tangentLength : vec3(1.0, 0.0, 0.0);
+  vec3 toEye = uEye.w > 0.5 ? uEye.xyz - vWorld : uEye.xyz;
+  float eyeLength = length(toEye);
+  vec3 V = eyeLength > 1e-6 ? toEye / eyeLength : vec3(0.0, 0.0, 1.0);
+  vec3 N = normalize(vNormal);
+  if (ribbon) {
+    // 縁の帯の法線(手 3): 断面の円の、画面の横の位置 s = d / 半径 の点の法線は (横 s、目の側 √(1 − s²))。
+    // 画素が覆う s の区間 [s0, s1] で平均する(細い管では 1 画素が断面の大きな割合を覆い、点の法線では明暗が跳ぶ)。
+    vec3 front = V - dot(V, T) * T;
+    float frontLength = length(front);
+    front = frontLength > 1e-6 ? front / frontLength : V;
+    float inv = 1.0 / max(vRadiusPx, 1e-6);
+    float s0 = clamp((vAcrossPx - 0.5) * inv, -1.0, 1.0);
+    float s1 = clamp((vAcrossPx + 0.5) * inv, -1.0, 1.0);
+    float sMean = 0.5 * (s0 + s1);
+    float frontMean = s1 - s0 > 1e-4
+      ? (circleArea(s1) - circleArea(s0)) / (s1 - s0)
+      : sqrt(max(0.0, 1.0 - sMean * sMean));
+    N = normalize(sMean * N + frontMean * front);
+  }
+  // 撚り(D6): 位相 = 3D の弧長 / (間隔 × 太さ) + 傾き × (N · 画面の横)、画面の横 = normalize(cross(V, T))。
+  vec3 side = cross(V, T);
+  float sideLength = length(side);
+  float acrossN = sideLength > 1e-6 ? dot(N, side / sideLength) : 0.0;
+${n?oo(i):eo}
+}`,uo=`vec3 shadeThread(vec3 N, vec3 T, vec3 V, float ply) {
+  float diffuse = max(0.0, dot(N, uLight));
+  float brightness = uShading.x + uShading.y * diffuse;
+  return uColor * brightness * ply;
+}`,fo=$a(),po=$a(!0),mo=lo(uo),ho=`#version 300 es
+precision highp float;
+out vec4 outColor;
+void main() {
+  outColor = vec4(0.0);
+}`,go=lo(uo,!0),_o={x:-Math.SQRT1_2,y:-Math.SQRT1_2},vo=new Map;function yo(e){return{material:pt(e),uniforms:ft(e)}}function bo(e){let t=vo.get(e);if(t)return t;let n,r=/^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(e);if(r)n=[Number.parseInt(r[1],16)/255,Number.parseInt(r[2],16)/255,Number.parseInt(r[3],16)/255,1];else{let t=/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)(?:\s*,\s*(\d*\.?\d+)\s*)?\)$/i.exec(e);if(t)n=[Number(t[1])/255,Number(t[2])/255,Number(t[3])/255,t[4]===void 0?1:Number(t[4])];else if(typeof document<`u`){let t=document.createElement(`canvas`).getContext(`2d`);if(t){t.fillStyle=`#000000`,t.fillStyle=e;let r=String(t.fillStyle);r!==e&&(n=bo(r))}}}let i=n??[0,0,0,1];return vo.set(e,i),i}function xo(e,t,n,r){let i=it(e,t,n);if(!i)throw Error(`Unable to create a WebGL shader`);if(!e.getShaderParameter(i,e.COMPILE_STATUS)){let t=Ue(e,i,r);throw Pe(e,i),Error(`mesh shader: ${t??``}`)}return i}function So(e,t,n,r=fo,i=`mesh`){let a=e.createProgram();if(!a)throw Error(`Unable to create a WebGL program`);let o=[];try{if(o.push(xo(e,e.VERTEX_SHADER,r,i)),e.attachShader(a,o[0]),o.push(xo(e,e.FRAGMENT_SHADER,t,i)),e.attachShader(a,o[1]),e.linkProgram(a),!e.getProgramParameter(a,e.LINK_STATUS))throw Error(`mesh program: ${ze(e,a,i)??``}`);n?.push(...o.filter(e=>!Oe(e)))}catch(t){for(let t of o)Pe(e,t);throw e.deleteProgram(a),t}return a}function Co(e,t,n,r=fo){let i=[],a=[];try{for(let[o,s]of t.entries())i.push(So(e,s,a,r,`${n}/${o+1}`));return i}catch{for(let t of a)e.deleteShader(t);for(let t of i)e.deleteProgram(t);return null}}function wo(e,t,n,r=fo){return Y(e,r,t,t=>e.linkProgram(t),n)}function To(e,t,n,r,i){let a,o,s=``,c=()=>a===void 0&&o!==void 0,l=()=>{if(a!==void 0)return a;if(!ke(e))return a=i(),a;o??=n.map(([n,r],i)=>rt(e,{start:()=>wo(e,n,`${t}/${i+1}`,r),adopt:e=>e,sync:()=>null,failed:e=>{s||=e}}));let c=o.map(e=>e.poll());if(!c.some(e=>e===void 0)){if(c.some(e=>e===null)){for(let t of c)t&&e.deleteProgram(t);return a=null,a}return a=r(c),a}};return{poll:l,pending:c,settle:()=>(c()&&l(),!c()),error:()=>s}}var Eo={points:`uPoints`,shadowPoints:`uShadowPoints`,lines:`uLines`,texWidth:`uTexWidth`,sides:`uSides`,mode:`uMode`,viewProj:`uViewProj`,pixelScale:`uPixelScale`,radius:`uRadius`,widen:`uWiden`,minRadius:`uMinRadius`,plane:`uPlane`,light:`uLight`,color:`uColor`,shading:`uShading`,shadowColor:`uShadowColor`,fillAlpha:`uFillAlpha`,ply:`uPly`,eye:`uEye`,fringe:`uFringe`,viewport:`uViewport`,ribbonPass:`uRibbonPass`,cloth:`uCloth`,penumbra:`uPenumbra`,tuck:`uTuck`,shadowSplit:`uShadowSplit`,shadowPiece:`uShadowPiece`,orderTex:`uOrderTex`,orderRow0:`uOrderRow0`,remapP:`uRemapP`};function Do(e,t){let n={};for(let r of Object.keys(Eo))n[r]=e.getUniformLocation(t,Eo[r]);return{program:t,u:n}}function Oo(e,t){return typeof e==`number`&&Number.isFinite(e)?e:t}function ko(e){let t=new Uint32Array(e.length+1);for(let n=0;n<e.length;n+=1)t[n+1]=t[n]+e[n].center.length;let n=t[e.length],r=new Float64Array(n*3),i=new Float64Array(n*2),a=new Float64Array(n*2),o=new Float64Array(n);return e.forEach((e,n)=>{e.center.forEach((s,c)=>{let l=t[n]+c;r[l*3]=s.x,r[l*3+1]=s.y,r[l*3+2]=s.z,i[l*2]=e.shadow[c].x,i[l*2+1]=e.shadow[c].y,a[l*2]=e.normal[c].x,a[l*2+1]=e.normal[c].y,o[l]=e.lightSide[c]})}),{count:e.length,start:t,center:r,shadow:i,normal:a,lightSide:o}}function Ao(e,t,n,r,i,a){let o=e.fov>0?e.eye/e.near:1;return Ti(Math.max(n/2*t*o*r+i,a))}var jo=new Float64Array;function Mo(e,t,n){let r=e.center;jo.length<e.count&&(jo=new Float64Array(e.count));for(let i=0;i<e.count;i+=1){let a=e.start[i],o=e.start[i+1],s=0;for(let e=a;e<o;e+=1)s+=t[2]*r[e*3]+t[6]*r[e*3+1]+t[10]*r[e*3+2];jo[i]=o>a?s/(o-a):0,n[i]=i}let i=(t,n)=>{let i=e.start[t],a=e.start[t+1]-1;return n<3?r[i*3+n]:n<6?r[a*3+n-3]:a-i};n.subarray(0,e.count).sort((t,n)=>{let r=e.start[t]===e.start[t+1],a=e.start[n]===e.start[n+1];if(r||a)return Number(r)-Number(a)||t-n;let o=jo[t]-jo[n];if(o!==0)return o;for(let e=0;e<7;e+=1){let r=i(t,e)-i(n,e);if(r!==0)return r}return 0})}var No=new Float64Array,Po=new Float64Array,Fo=new Float64Array,Io=new Uint8Array,Lo=new Uint8Array,Ro=new Float64Array(16);function zo(e,t,n,r,i,a,o,s,c){let l=n-e,u=r-t,d=i-n,f=a-r,p=Math.sqrt(l*l+u*u),m=Math.sqrt(d*d+f*f);if(s||c)return(s?m:p)<.5;if(p<.5||m<.5)return!0;let h=Math.abs(l*f-u*d)/(p*m);return(l*d+u*f)/(p*m)<0||o*h>.5*Math.min(p,m)}function Bo(e,t,n,r,i,a){let o=e.start[e.count]??0;Po.length<o&&(No=new Float64Array(o*2),Po=new Float64Array(o),Fo=new Float64Array(o),Io=new Uint8Array(o),Lo=new Uint8Array(o));let s=r.view,c=r.proj,l=Ro;for(let e=0;e<4;e+=1)for(let t=0;t<4;t+=1){let n=0;for(let r=0;r<4;r+=1)n+=c[r*4+t]*s[e*4+r];l[e*4+t]=n}let u=l[0],d=l[1],f=l[3],p=l[4],m=l[5],h=l[7],g=l[8],_=l[9],v=l[11],y=l[12],b=l[13],x=l[15],S=i.pixelScale,C=i.radius,w=i.widen,T=i.minRadius,E=i.fringe,D=.5*i.viewportW,O=.5*i.viewportH,k=No,A=Po,j=i.tuck!==void 0&&i.tuck>0?i.tuck:0;for(let n=0,r=0;n<o;n+=1,r+=12){let i=t[r],o=t[r+1],s=t[r+2],c=f*i+h*o+v*s+x,l=S/(c>1e-6?c:1e-6),M=l>0?Math.max(C*l+w,T)/l:C,N=t[r+11],P=t[r+4],F=t[r+5],I=t[r+6];if(j>0){let n=t[r+7],i=t[r+3],a=e.start[n+1],o=a-e.start[n]>=3?t[(a-1)*12+3]:0,c=o-i,l=i<=c?i:c,u=i<=c?1:-1,d=dn(M,j,o),f=fn(l,M,d);if(f>0){s-=f;let e=_n(P,F,I,mn(l,M,d),u);P=e[0],F=e[1],I=e[2],N!==0&&(N=N<0?-1:1)}else N!==0&&t[(a-1)*12+3]>0&&(N=N<0?-1:1)}if(N!==0){let e=(N<0?1-Math.abs(N):Math.abs(N)-1)*M;i+=e*P,o+=e*F,s+=e*I}a&&(a[n*4]=i,a[n*4+1]=o,a[n*4+2]=s,a[n*4+3]=M);let L=f*i+h*o+v*s+x,R=L>1e-6?L:1e-6;k[n*2]=((u*i+p*o+g*s+y)/R+1)*D,k[n*2+1]=((d*i+m*o+_*s+b)/R+1)*O,A[n]=S/R*M+E}let M=Fo,N=Io,P=Lo;for(let r=0;r<e.count;r+=1){let i=e.start[r],a=e.start[r+1],o=a-i>=2;for(let e=i;e<a;e+=1){let t=e===i,n=e===a-1,r=t?e:e-1,s=n?e:e+1;N[e]=o&&zo(k[r*2],k[r*2+1],k[e*2],k[e*2+1],k[s*2],k[s*2+1],A[e],t,n)?1:0,M[e]=t?0:M[e-1]+Math.hypot(k[e*2]-k[r*2],k[e*2+1]-k[r*2+1])}let s=-1/0;for(let e=i;e<a;e+=1)N[e]&&(s=Math.max(s,M[e]+A[e])),P[e]=+(M[e]<=s);let c=1/0;for(let e=a-1;e>=i;--e){let n=e===a-1?e:e+1;N[n]&&(c=Math.min(c,M[n]-A[n]));let i=P[e]===1||M[n]>=c;t[e*12+7]=2*r+ +!!i}let l=r*4*Pa;if(o){n[l]=k[i*2],n[l+1]=k[i*2+1],n[l+2]=k[(i+1)*2],n[l+3]=k[(i+1)*2+1],n[l+4]=k[(a-1)*2],n[l+5]=k[(a-1)*2+1],n[l+6]=k[(a-2)*2],n[l+7]=k[(a-2)*2+1],n[l+8]=t[(a-1)*12+3],n[l+9]=i,n[l+10]=a-1,n[l+11]=+(j>0);for(let e=0;e<2;e+=1){let r=e===0?i:a-1,o=e===0?i+1:a-2,s=t[r*12],c=t[r*12+1],u=s-t[o*12],d=c-t[o*12+1],f=Math.hypot(u,d),p=l+12+4*e;j>0&&f>0?(n[p]=s,n[p+1]=c,n[p+2]=u/f,n[p+3]=d/f):n.fill(0,p,p+4)}}else n.fill(0,l,l+20)}}function Vo(e,t){let n=typeof t==`number`&&Number.isFinite(t)&&t>0?t/2:0;if(n===0)return new Float32Array;let r=Math.max(8,Math.min(64,Math.ceil(Math.PI/Math.acos(Math.max(-1,1-.05/n))))),i=[],a=[];for(let e=0;e<=r;e+=1)a.push(Math.cos(2*Math.PI*e/r),Math.sin(2*Math.PI*e/r));for(let t of e){let e=t.points,o=Math.floor(e.length/2);for(let t=0;t<o;t+=1){let o=e[2*t],s=e[2*t+1];if(Number.isFinite(o)&&Number.isFinite(s))for(let e=0;e<r;e+=1)i.push(o,s,o+n*a[2*e],s+n*a[2*e+1],o+n*a[2*e+2],s+n*a[2*e+3])}let s=t.closed&&o>2?o:o-1;for(let t=0;t<s;t+=1){let r=(t+1)%o,a=e[2*t],s=e[2*t+1],c=e[2*r],l=e[2*r+1],u=Math.hypot(c-a,l-s);if(!(u>0)||!Number.isFinite(u))continue;let d=-(l-s)/u*n,f=(c-a)/u*n;i.push(a+d,s+f,c+d,l+f,c-d,l-f,a+d,s+f,c-d,l-f,a-d,s-f)}}return Float32Array.from(i)}var Ho=[`KHR_parallel_shader_compile`,`EXT_color_buffer_float`,`EXT_color_buffer_half_float`,`EXT_depth_clamp`];function Uo(e){return e.getContext(`webgl2`,{antialias:!0,depth:!0,stencil:!0,preserveDrawingBuffer:!0})}function Wo(e,t,n=Uo(e),r){if(!n||r&&n.isContextLost?.())throw Error(`WebGL2 context is unavailable`);let i=()=>r?.aborted===!0||n.isContextLost?.()===!0,o=X(n,ct.points),s=X(n,ct.shadow),c=X(n,ct.lines),u=X(n,ct.transmitWindow),d=X(n,ct.transmitAbsorb),f=X(n,ct.transmitReflect),p=t.nonBlockingPrograms===!0;if(p?(je(n),Fe(n,r)):at(n),p)for(let e of Ho)n.getExtension(e);let m=[],h=e=>{let t=!1;return m.push({pending:()=>t&&e.pending(),settle:()=>!t||e.settle()}),{want:()=>{t=!0}}},g=!p,_=!1,v=(e,t)=>{if(e?.hairTarget){if(!g)_=!0;else return e.hairTarget(t)}},y=null,x=t.warmClock??(()=>performance.now()),S=-1/0,C=()=>t.drawRequested?.()!==!0&&t.inputPending?.()!==!0?!1:(S=x(),!0),w,T=!1,E,D=!1,O=!p,k=()=>g||O,A=(e,t,r,i)=>{let a=To(n,e,t,r,i),o=h(a);return{...a,poll:()=>(o.want(),a.poll()),warm:()=>a.poll()}},j=A(`mesh/core`,[[mo],[go],[ho]],e=>e.map(e=>Do(n,e)),()=>[Do(n,So(n,mo,void 0,fo,`mesh/core/1`)),Do(n,So(n,go,void 0,fo,`mesh/core/2`)),Do(n,So(n,ho,void 0,fo,`mesh/core/3`))]),M,N,P,F=!1,I=()=>{if(F)return!0;let e=j.poll();if(e===void 0)return!1;if(e===null)throw Error(`mesh ${j.error()}`);return[M,N,P]=e,F=!0,!0};p||I();let L,R=`#version 300 es
+precision highp float;
+uniform vec4 uColor;
+out vec4 outColor;
+void main() {
+  outColor = vec4(uColor.rgb * uColor.a, uColor.a);
+}`,z=`#version 300 es
+precision highp float;
+layout(location = 0) in vec2 aPosition;
+uniform mat4 uViewProj;
+uniform vec2 uOffset;
+uniform int uCover;
+uniform int uClampZ;
+void main() {
+  if (uCover == 1) {
+    int k = gl_VertexID;
+    gl_Position = vec4(k == 1 ? 3.0 : -1.0, k == 2 ? 3.0 : -1.0, 0.0, 1.0);
+  } else {
+    // P263(issue #504): 下絵の点は糸と同じ世界の座標(頁の CSS px)の布の面 z = 0 に置き、糸と同じ写しで clip へ。
+    // 布の面は場面の深さの範囲(糸の見積もり)を越えて広がる。深さの検査は切っているので、z で切らない(depth clamp か、無ければ寄せる)。
+    vec4 clip = uViewProj * vec4(aPosition + uOffset, 0.0, 1.0);
+    if (uClampZ == 1) clip.z = clamp(clip.z, -clip.w, clip.w);
+    gl_Position = clip;
+  }
+}`,ee=A(`mesh/print`,[[R,z]],e=>e[0],()=>So(n,R,void 0,z,`mesh/print/1`)),te=()=>{if(L)return L;let e=ee.poll();if(e===void 0)return;if(e===null)throw Error(`mesh ${ee.error()}`);let t=n.createVertexArray(),r=n.createBuffer();if(!t||!r)throw Error(`Unable to create print buffers`);return n.bindVertexArray(t),n.bindBuffer(n.ARRAY_BUFFER,r),n.enableVertexAttribArray(0),n.vertexAttribPointer(0,2,n.FLOAT,!1,0,0),n.bindVertexArray(null),L={program:e,vao:t,buffer:r,viewProj:n.getUniformLocation(e,`uViewProj`),offset:n.getUniformLocation(e,`uOffset`),clampZ:n.getUniformLocation(e,`uClampZ`),depthClamp:(()=>{let e=n.getExtension(`EXT_depth_clamp`);return typeof e?.DEPTH_CLAMP_EXT==`number`?e.DEPTH_CLAMP_EXT:void 0})(),cover:n.getUniformLocation(e,`uCover`),color:n.getUniformLocation(e,`uColor`)},L};n.STATIC_DRAW,n.ARRAY_BUFFER,n.FLOAT,n.FRAMEBUFFER,n.DEPTH_TEST,n.CULL_FACE,n.SAMPLE_ALPHA_TO_COVERAGE,n.TRIANGLE_FAN,n.TRIANGLES,n.STENCIL_TEST,n.ALWAYS,n.NOTEQUAL,n.EQUAL,n.KEEP,n.REPLACE,n.INVERT,n.STENCIL_BUFFER_BIT,n.BLEND,n.FUNC_ADD,n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ONE_MINUS_DST_ALPHA,n.DST_ALPHA,n.ZERO;let ne,B=[],V,H,U={first:0,count:0},re=new Float32Array(16),ie=(e,t)=>{for(let n=0;n<4;n+=1)for(let r=0;r<4;r+=1){let i=0;for(let t=0;t<4;t+=1)i+=e.proj[t*4+r]*e.view[n*4+t];t[n*4+r]=i}return t},ae=(e,t,r,i=!1,a)=>{let o=e.print;if(!o)return;let s=te();if(!s)return;if(Le(`print`),ne!==o.contours||V!==o.lines||!Object.is(H,o.width)){ne=o.contours,V=o.lines,H=o.width;let e=0;B=[];for(let t of o.contours){let n=Math.floor(t.points.length/2);n<3||(B.push({first:e/2,count:n}),e+=n*2)}let t=o.lines?Vo(o.lines,o.width):new Float32Array;U={first:e/2,count:t.length/2};let r=new Float32Array(e+t.length),i=0;for(let e of o.contours){let t=Math.floor(e.points.length/2);if(!(t<3))for(let n=0;n<t*2;n+=1)r[i++]=e.points[n]}r.set(t,i),n.bindBuffer(n.ARRAY_BUFFER,s.buffer),n.bufferData(n.ARRAY_BUFFER,r,n.STATIC_DRAW)}let c=Number.isFinite(o.opacity)?Math.min(1,Math.max(0,o.opacity)):0,l=bo(o.color);n.bindFramebuffer(n.FRAMEBUFFER,a??null),n.viewport(0,0,n.drawingBufferWidth,n.drawingBufferHeight),n.disable(n.DEPTH_TEST),n.depthMask(!1),n.disable(n.CULL_FACE),n.disable(n.SAMPLE_ALPHA_TO_COVERAGE),n.useProgram(s.program),n.bindVertexArray(s.vao),n.uniformMatrix4fv(s.viewProj,!1,t),n.uniform2f(s.offset,Oo(o.offsetX,0),Oo(o.offsetY,0)),n.enable(n.STENCIL_TEST),n.stencilMask(1),n.stencilFunc(n.ALWAYS,0,1),n.stencilOp(n.KEEP,n.KEEP,n.INVERT),n.colorMask(!1,!1,!1,!1),n.uniform1i(s.cover,0),n.uniform1i(s.clampZ,+(s.depthClamp===void 0)),s.depthClamp!==void 0&&n.enable(s.depthClamp);for(let e of B)Y||n.drawArrays(n.TRIANGLE_FAN,e.first,e.count);if(U.count>0&&(n.stencilFunc(n.ALWAYS,1,1),n.stencilOp(n.KEEP,n.KEEP,n.REPLACE),Y||n.drawArrays(n.TRIANGLES,U.first,U.count)),s.depthClamp!==void 0&&n.disable(s.depthClamp),n.colorMask(!0,!0,!0,!0),n.stencilMask(0),n.stencilFunc(n.NOTEQUAL,0,1),n.stencilOp(n.KEEP,n.KEEP,n.KEEP),n.uniform1i(s.cover,1),n.uniform4f(s.color,l[0],l[1],l[2],c),n.enable(n.BLEND),n.blendEquation(n.FUNC_ADD),i)c>=1?(n.blendFuncSeparate(n.ONE,n.ZERO,n.ZERO,n.ONE),Y||n.drawArrays(n.TRIANGLES,0,3),r?.(c,s)):r?.(c,s)||(n.uniform4f(s.color,l[0],l[1],l[2],c),n.enable(n.BLEND),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE),Y||n.drawArrays(n.TRIANGLES,0,3));else{n.blendFuncSeparate(n.ONE_MINUS_DST_ALPHA,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE),Y||n.drawArrays(n.TRIANGLES,0,3);let t=1-st(e).kappaDark;n.uniform4f(s.color,l[0]*t,l[1]*t,l[2]*t,c),n.blendFuncSeparate(n.DST_ALPHA,n.ONE,n.ZERO,n.ONE),Y||n.drawArrays(n.TRIANGLES,0,3)}n.stencilMask(255),n.disable(n.STENCIL_TEST),n.disable(n.BLEND),n.colorMask(!1,!1,!1,!0),n.uniform4f(s.color,0,0,0,bo(e.background)[3]),Y||n.drawArrays(n.TRIANGLES,0,3),n.colorMask(!0,!0,!0,!0),n.enable(n.BLEND),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE),n.depthMask(!0),n.enable(n.DEPTH_TEST),n.bindVertexArray(We),Re(`print`)},W=!1,oe=new Map,se=e=>{if(e===void 0)return;let t=oe.get(e);if(t)return t;let r=l(e)?.mesh?.light;if(!r)return;let i=[lo(r.glsl,!1,!1,r.emit===!0),lo(r.glsl,!0)],a={name:e,light:r,set:A(`mesh/light/${e}`,i.map(e=>[e]),e=>e,()=>Co(n,i,`mesh/light/${e}`)),failed:!1};return oe.set(e,a),a};for(let e of b)se(e);let ce=e=>{let t=jt;return t?t.opaqueUnavailable(e):!1},le=(e,t,r)=>({...Do(n,t),lit:e.light.uniforms.map(e=>n.getUniformLocation(t,e)),...r&&e.light.emit?{glowEmit:n.getUniformLocation(t,`uGlowEmit`)}:{}}),ue=e=>{if(e.tube||e.failed)return e.tube;let t=e.set.poll();if(t!==void 0){if(!t)e.failed=!0;else return e.tube=le(e,t[0],!0),e.ribbon=le(e,t[1],!1),e.tube}},K=new Map,de=new Map,fe=e=>{let t=de.get(e);if(!t){let r=se(e)?.light,i=r?.glsl??uo,a=[lo(i,!1,!0,r?.emit===!0),lo(i,!0,!0)];t=A(`mesh/plyNormal/${e}`,a.map(e=>[e]),e=>e,()=>Co(n,a,`mesh/plyNormal/${e}`)),de.set(e,t)}return t},pe=e=>{let t=K.get(e);if(t!==void 0)return t;let r=fe(e).poll();if(r===void 0)return null;let i=se(e)?.light,a=r?r.map((e,t)=>({...Do(n,e),lit:i?i.uniforms.map(t=>n.getUniformLocation(e,t)):void 0,glowEmit:i?.emit&&t===0?n.getUniformLocation(e,`uGlowEmit`):void 0,plyNormal:n.getUniformLocation(e,`uPlyNormal`)})):null;return K.set(e,a),a},me=new Map,he=(e,t,r=!1)=>{let i=`${e?.name??`standard`}/${t}`,a=me.get(i);if(!a){let r=e?.light.glsl??uo,o=[lo(r,!1,t,e?.light.emit===!0,!0),lo(r,!0,t,!1,!0)],s=r=>r.map((r,i)=>({...e?le(e,r,i===0):Do(n,r),sewTable:n.getUniformLocation(r,`uSewTable`),...t?{plyNormal:n.getUniformLocation(r,`uPlyNormal`)}:{}}));a=A(`mesh/sewn/${i}`,o.map(e=>[e,po]),s,()=>{let e=Co(n,o,`mesh/sewn/${i}`,po);return e?s(e):null}),me.set(i,a)}return r?a.warm():a.poll()},ge=t.reverseSegments===!0,q=t.causticZero===!0,_e=t.causticExact===!0,ve={gl:n,get vao(){return We},tubeMode:Ga,capMode:Ja,clothMode:Ka,shadowMode:qa,get edgeScreen(){return No},get edgeReach(){return Po},edgeFringe:Ba,needleGateGlsl:Wa,sewArcGlsl:Ua,plyMaxTilt:ao,plyProfileCode:e=>to[e]??to.wave,get reverseSegments(){return ge},get causticZero(){return q},get causticExact(){return _e},inputActive:()=>t.inputSign?.()===!0,lastStep:e=>Vn(e),colorChannels:bo,drawStrips:()=>Gn(),drawReverseStrip:()=>{Yn(),Y||n.drawElements(n.TRIANGLE_STRIP,gt,n.UNSIGNED_INT,0),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,Ke)},drawHairAtTubeDepth:(e,t)=>er(e,t),drawHairShadowAfterCompose:e=>$n(e),vertexShader:fo,texels:{width:Ia,mask:La,shift:Ra,perLine:Pa},passOf:e=>Do(n,e),useWithUniforms:e=>Wn(e),clothStage:()=>Qn(),isBandFrame:()=>W,unit:{index:[ct.transmitWindow,ct.transmitAbsorb,ct.transmitReflect],texture:[u,d,f]},lazySet:(e,t,n)=>A(`mesh/material`,e,t,n),wantedWaiter:h,framebufferCheck:()=>Jt(n),createProgram:(e,t,r)=>So(n,e,t,r),passBegin:e=>Le(e),passEnd:e=>Re(e),skipping:()=>Y},ye=new Map,xe=e=>{if(e===void 0)return;let t=ye.get(e);if(t)return t;let n=(l(e)?.mesh)?.stages?.(ve);return n&&ye.set(e,n),n},Se=t.passProbe,Ce=t.hairSeam===!0,we=t.hairPath,Te=t.hairProbe,Ee=t.shadowLowRes!==!1,De=t.workExact===!0,Oe=new Float64Array,Ae,J,Me,Ne=t.hairShadowLayer,Pe=t.hairPrecompute,Ie=!1,Y=!1,Le=e=>{Se&&(Y=Se.begin(e)===!1&&e!==`prepare`)},Re=e=>{Se&&(Y=!1,Se.end(e))},ze,Be,Ve=(e,t)=>{if(!e||ze)return t();ze=e,Be=e.enter(`draw`);try{return t()}finally{Be?.(),Be=void 0,ze=void 0}},Ue=(e,t)=>{let n=ze;if(!n)return t();Be?.(),Be=void 0;try{return n.measure(e,t)}finally{Be=n.enter(`draw`)}},We=n.createVertexArray(),Ke=n.createBuffer(),qe=n.createTexture(),Je=n.createTexture(),Ye=n.createTexture();if(!We||!Ke||!qe||!Je||!Ye)throw Error(`Unable to create WebGL mesh buffers`);n.bindVertexArray(We),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,Ke),n.bindVertexArray(null);for(let e of[qe,Je,Ye])n.bindTexture(n.TEXTURE_2D,e),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MIN_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MAG_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_WRAP_S,n.CLAMP_TO_EDGE),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_WRAP_T,n.CLAMP_TO_EDGE);n.bindTexture(n.TEXTURE_2D,null);let Ze,Qe=new Float32Array,$e=0,tt=new Float32Array,rt=0,it=new Float32Array,ot=0,ut,dt=0,ft=0,mt=0,ht=0,gt=0,_t=new Int32Array,vt=new Int32Array,yt=0,St=new Uint32Array,Ct=0,wt=null,Tt=-1,Et=(e,t,n,r)=>{let i=r;for(let a=0;a<e.count;a+=1){let o=t[a],s=e.start[o],c=e.start[o+1];if(!(c-s<2)){i>r&&(n[i++]=Fa);for(let e=2*s;e<2*c;e+=1)n[i++]=e}}},Dt=(e,t)=>{Mo(e,t,vt);let r=!1;for(let t=0;t<e.count;t+=1)if(vt[t]!==_t[t]){r=!0;break}r&&(_t.set(vt.subarray(0,e.count)),Et(e,_t,St,0),n.bindVertexArray(We),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,Ke),n.bufferSubData(n.ELEMENT_ARRAY_BUFFER,yt*Uint32Array.BYTES_PER_ELEMENT,St),n.bindVertexArray(null),Ct+=1)},Ot,At,jt,Pt={ambient:0,diffuse:0,specular:0,ply:0,plyPitch:0,plyContrast:0,plySlope:0},Ft=new Float32Array(16),It,Lt=t=>{let r=t.scale??1,i=Math.max(1,Math.round(t.cssW*r*t.dpr)),a=Math.max(1,Math.round(t.cssH*r*t.dpr)),o=t.cssW*r,s=t.cssH*r,c=t.dpr*r;Ze&&Ze.bitmapW===i&&Ze.bitmapH===a&&Ze.cssW===o&&Ze.cssH===s&&Ze.transform===c&&e.width===i&&e.height===a||(It=void 0,e.width=i,e.height=a,e.style.width=`${o}px`,e.style.height=`${s}px`,n.scissor(0,0,i,a),Ze={bitmapW:i,bitmapH:a,cssW:o,cssH:s,transform:c})},Rt=e=>{e.reverseSegments!==void 0&&(ge=e.reverseSegments===!0),e.causticZero!==void 0&&(q=e.causticZero===!0),e.causticExact!==void 0&&(_e=e.causticExact===!0),e.passProbe!==void 0&&(Se=e.passProbe),e.hairSeam!==void 0&&(Ce=e.hairSeam===!0),e.hairPath!==void 0&&(we=e.hairPath),e.hairProbe!==void 0&&(Te=e.hairProbe),e.hairShadowLayer!==void 0&&(Ne=e.hairShadowLayer),e.hairPrecompute!==void 0&&(Pe=e.hairPrecompute),e.shadowLowRes!==void 0&&(Ee=e.shadowLowRes!==!1),e.workExact!==void 0&&(De=e.workExact===!0),Lt(e)},zt=(e,t,n,r)=>{let i=n.count;if(!e||t!==r||e.length!==i+1)return!1;for(let t=0;t<=i;t+=1)if(e[t]!==n.start[t])return!1;return!0},Bt=(e,t)=>{if(e.length!==t.length)return!1;for(let n=0;n<e.length;n+=1)if(e[n]!==t[n])return!1;return!0},Vt=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],Ht,Ut=()=>{if(!Ht){let e=n.createBuffer();if(!e)throw Error(`Unable to create WebGL mesh buffers`);Ht={buffer:e,start:void 0,sides:0,tubeCount:0,capCount:0,shadowCount:0,ribbonCount:0,lineOrder:new Int32Array,nextOrder:new Int32Array,stripBase:0,stripIndex:new Uint32Array}}let e=Ht,t={buffer:e.buffer,start:e.start,sides:e.sides,tubeCount:e.tubeCount,capCount:e.capCount,shadowCount:e.shadowCount,ribbonCount:e.ribbonCount,lineOrder:e.lineOrder,nextOrder:e.nextOrder,stripBase:e.stripBase,stripIndex:e.stripIndex};Ht={buffer:Ke,start:ut,sides:dt,tubeCount:ft,capCount:mt,shadowCount:ht,ribbonCount:gt,lineOrder:_t,nextOrder:vt,stripBase:yt,stripIndex:St},Ke=t.buffer,ut=t.start,dt=t.sides,ft=t.tubeCount,mt=t.capCount,ht=t.shadowCount,gt=t.ribbonCount,_t=t.lineOrder,vt=t.nextOrder,yt=t.stripBase,St=t.stripIndex,Ct+=1,At=void 0,n.bindVertexArray(We),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,Ke),n.bindVertexArray(null)},Gt,Kt=0,qt=(e,t,n)=>{for(let e=0;e<16;e+=1)Vt[e]=n[e];zt(ut,dt,e,t)||(Ht&&zt(Ht.start,Ht.sides,e,t)?Ut():(Gt&&ut&&dt===Kt&&Bt(ut,Gt)&&Ut(),Xt(e,t,n)))},Yt=(e,t,n)=>{let r=Gt!==void 0&&ut!==void 0&&dt===Kt&&Bt(ut,Gt);Gt=e.start.slice(0,e.count+1),Kt=t,zt(ut,dt,e,t)||Ht&&zt(Ht.start,Ht.sides,e,t)||(r?(Xt(e,t,n),It&&(It.geometryValid=!1)):(Ut(),Xt(e,t,n),Ut()))},Xt=(e,t,r)=>{let i=e.count;At=void 0;let a=wi(e.start,i,t);ft=a.tubeCount,mt=a.capCount,ht=a.shadowCount,gt=0;for(let t=0;t<i;t+=1){let n=e.start[t+1]-e.start[t];n>=2&&(gt+=+(gt>0)+2*n)}let o=new Uint32Array(a.index.length+gt);o.set(a.index);for(let e=0;e<a.tubeCount;e+=3){let n=Math.floor(o[e]/t),r=Math.floor(o[e+1]/t),i=Math.floor(o[e+2]/t),a=Math.min(n,r,i);if(i===a)continue;let[s,c,l]=[o[e],o[e+1],o[e+2]];n===a?(o[e]=c,o[e+1]=l,o[e+2]=s):(o[e]=l,o[e+1]=s,o[e+2]=c)}_t.length<i&&(_t=new Int32Array(i),vt=new Int32Array(i)),Mo(e,r,_t),yt=a.index.length,Et(e,_t,o,yt),St=new Uint32Array(gt),St.set(o.subarray(yt)),Ct+=1,n.bindVertexArray(We),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,Ke),n.bufferData(n.ELEMENT_ARRAY_BUFFER,o,n.STATIC_DRAW),n.bindVertexArray(null),ut=e.start.slice(0,i+1),dt=t},Zt=(e,t)=>{let n=e.shadow;for(let r=0;r<e.count;r+=1){let i=e.start[r],a=e.start[r+1];for(let e=i;e<a;e+=1){let r=e>i?e-1:e,o=e+1<a?e+1:e,s=n[o*2]-n[r*2],c=n[o*2+1]-n[r*2+1],l=Math.hypot(s,c),u=e*za;t[u]=n[e*2],t[u+1]=n[e*2+1],t[u+2]=l>0?-c/l:0,t[u+3]=l>0?s/l:0}}},Qt=(e,t,r,i)=>{n.bindTexture(n.TEXTURE_2D,e),i&&n.texImage2D(n.TEXTURE_2D,0,n.RGBA32F,Ia,r,0,n.RGBA,n.FLOAT,null),n.texSubImage2D(n.TEXTURE_2D,0,0,0,Ia,r,n.RGBA,n.FLOAT,t)},$t=(e,t=!1,r)=>{let i=bo(e.background);n.bindFramebuffer(n.FRAMEBUFFER,r??null),n.viewport(0,0,n.drawingBufferWidth,n.drawingBufferHeight),n.colorMask(!0,!0,!0,!0),n.depthMask(!0),n.disable(n.SCISSOR_TEST),r&&(n.drawBuffers([n.COLOR_ATTACHMENT0,n.COLOR_ATTACHMENT1]),n.clearBufferfv(n.COLOR,1,[0,0,0,0]),n.drawBuffers([n.COLOR_ATTACHMENT0])),n.clearColor(i[0],i[1],i[2],t?0:i[3]),n.clearDepth(1),Y||n.clear(n.COLOR_BUFFER_BIT|n.DEPTH_BUFFER_BIT|(e.print?n.STENCIL_BUFFER_BIT:0))},an=(e,t,n,r,i,a)=>{let o=Oo((t.mesh??{}).cameraFov,45),s=t.view,c=Oo(s?.tilt,0),l=Oo(s?.turn,0),u=Oo(s?.zoom,1)>0?Oo(s?.zoom,1):1,d=s?.center??{x:n/2,y:r/2},f=Math.max(0,Oo(t.width,1)),p=0;if(i!==void 0)p=i;else for(let t=2;t<e.center.length;t+=3)e.center[t]>p&&(p=e.center[t]);return{camera:rn({tilt:c,turn:l,zoom:u,center:d,cssW:n,cssH:r,fov:o,rScene:a?tn(a,d):nn(e,d),zLimit:p,width:f}),zoom:u,center:d,width:f,zLimit:p}},on=new Float64Array,sn=new Float64Array,cn=new Float64Array,ln=(e,t)=>{let n=Na(t.mesh?.tuckRatio),r=e.band,i=e.bandNormal,a=Math.max(0,Oo(t.band?.width,0))/2;if(!(n>0)||!(a>0)||!r||!i)return e;let o=(e.start[e.count]??0)*3;on.length<o&&(on=new Float64Array(o),sn=new Float64Array(o),cn=new Float64Array(o));let s=on.subarray(0,o),c=sn.subarray(0,o),l=cn.subarray(0,o);return vn(e.start,e.count,e.center,r,i,a,n,s,c,l)===0?e:{...e,center:s,band:c,bandNormal:l}},un=null,dn=0,fn=new Float32Array,pn=new Int32Array,mn=new Float32Array(16),hn=(e,t)=>{let n=t.fuzz?.amount;return typeof n==`number`&&Number.isFinite(n)&&n>0&&!!t.band&&!!e.band&&e.count>0&&(e.start[e.count]??0)>0},gn=null,_n=(e,t,{camera:r,zoom:i,center:a,width:s,transform:c})=>{let u=t.fuzz,d=t.band,f=e.start[e.count]??0,p=Math.max(1,Math.ceil(f*3/Ia)),m=p>dn||!un;m&&(dn=Math.max(p,dn),fn=new Float32Array(Ia*dn*4)),Cn(e,fn);let h=e.band,g=e.bandNormal;for(let e=0;e<f;e+=1){let t=e*12,n=h[e*3],r=h[e*3+1],i=h[e*3+2],a=fn[t+4],o=fn[t+5],s=fn[t+6],c=g&&(o*i-s*r)*g[e*3]+(s*n-a*i)*g[e*3+1]+(a*r-o*n)*g[e*3+2]<0?-1:1;fn[t+8]=c*n,fn[t+9]=c*r,fn[t+10]=c*i}n.activeTexture(o),un||(un=n.createTexture(),n.bindTexture(n.TEXTURE_2D,un),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MIN_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MAG_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_WRAP_S,n.CLAMP_TO_EDGE),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_WRAP_T,n.CLAMP_TO_EDGE)),un&&Qt(un,fn,dn,m),n.activeTexture(n.TEXTURE0),pn.length<e.count&&(pn=new Int32Array(e.count)),Mo(e,r.view,pn),ie(r,mn);let _=i*(r.fov>0?r.eye:1)*c,v=hr(e,u,s,mn,_),y=Mt(t,Pt),b=t.light?.dir??{x:-Math.SQRT1_2,y:-Math.SQRT1_2},x=t.light?.elevation??Math.PI/4,S=r.view,C=l(t.material?.name)?.hair,w=C?.transmit?.(t,`band`);return{frame:{items:e,order:pn.subarray(0,e.count),fuzz:u,threadWidth:s,offsetX:Oo(e.offsetX,0),offsetY:Oo(e.offsetY,0),viewProj:mn,nearScale:v.scale,pixelScale:_,transform:c,eye:r.fov>0?[a.x+S[2]*r.eye,a.y+S[6]*r.eye,S[10]*r.eye,1]:[S[2],S[6],S[10],0],light:[b.x*Math.cos(x),b.y*Math.cos(x),Math.sin(x)],color:bo(C?.bandColor?.(t)??d.front),ambient:y.ambient,diffuse:y.diffuse,...w?{transmission:w}:{},layerAbove:w?C?.layerAbove?.(t):void 0,sheen:yo(t),seam:Ce,path:we??`precompute`,probe:Te,flow:e.flow,flowReach:typeof u.flowReach==`number`?u.flowReach:NaN,holeWindow:(typeof u.holeWindow==`number`?u.holeWindow:NaN)*s,onPrecompute:Pe,exact:De,lineBoxes:wn(e.count,t),band:{halfWidth:Math.max(0,Oo(d.width,0))/2,thickness:Ge(d.thickness),depth:Sn(e,t,r.view)}},bounds:v.bounds}},yn=(e,t,r,i)=>{let a=gn;if(gn=null,!t.fuzz||!t.band||!e.band||!hn(e,t))return;Ie=!0,Le(`hair`);let s;a?(s=a.frame,n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,un),n.activeTexture(n.TEXTURE0)):s=_n(e,t,r).frame,J??=Xr(n,We,La,Ra),J.draw(s,Y,i?{emissionTarget:i}:void 0),n.enable(n.BLEND),n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,null),n.activeTexture(n.TEXTURE0),Re(`hair`)},bn=(e,t,r)=>{Ie=!0,Le(`hair`);let i=gn??_n(e,t,r);gn=i,n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,un),n.activeTexture(n.TEXTURE0),J??=Xr(n,We,La,Ra),J.draw(i.frame,Y,{behind:!0,keep:!0}),n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,null),n.activeTexture(n.TEXTURE0),Re(`hair`)},xn,Sn=(e,t,n)=>{let r=e.band,i=e.bandNormal,a=Math.max(0,Oo(t.band?.width,0))/2,o=Ge(t.band?.thickness),s=e.start[e.count]??0,c=o>0&&i?(xn=Xe(e,a,o,xn)).thickness:void 0,l=0,u=-1/0,d=1/0;for(let t=0;t<s;t+=1){let o=c?c[t]:0;for(let s=0;s<4&&!(s>=2&&!c);s+=1){let c=s&1?-1:1,f=e.center[t*3]+c*r[t*3]*a+(s>=2?o*i[t*3]:0),p=e.center[t*3+1]+c*r[t*3+1]*a+(s>=2?o*i[t*3+1]:0),m=Math.max(0,e.center[t*3+2]+c*r[t*3+2]*a+(s>=2?o*i[t*3+2]:0));m>l&&(l=m);let h=n[2]*f+n[6]*p+n[10]*m+n[14];h>u&&(u=h),h<d&&(d=h)}}return{top:He(t.view)||t.view===void 0,slot:1/(e.count+1),zMax:l,hi:u,lo:d,row:[n[2],n[6],n[10],n[14]]}},wn=(e,t)=>{let n=Oe.subarray(0,e*6),r=Math.hypot(Math.max(0,Oo(t.band?.width,0))/2,Ge(t.band?.thickness))-Math.max(0,Oo(t.width,0))/2;if(r>0&&Number.isFinite(r))for(let t=0;t<e*6;t+=1)n[t]+=t%6<3?-r:r;return n},Tn=(e,t)=>{let n=t.fuzz?.shadow;return hn(e,t)&&typeof n==`number`&&Number.isFinite(n)&&n>0&&st(t).kappaDark>0},En=(e,t,i,a,s,c)=>{Ie=!0;let l=_n(t,i,a);gn=l,J??=Xr(n,We,La,Ra),Me??=mi(n),Ae??=Ci(n,r);let u=Ae.targets([]),d=i.light?.elevation??Math.PI/4,f=Y?null:Me.draw(J,{frame:l.frame,zLimit:s,tanBeta:nt(Oo(i.light?.size,0)),sinElevation:Oo(Math.sin(d),0),bandScale:a.zoom*a.transform,zoom:a.zoom,bounds:l.bounds,hook:Ne,exact:De});if(n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,null),n.activeTexture(n.TEXTURE0),!f||!u)return;c&&n.bindFramebuffer(n.FRAMEBUFFER,c),n.enable(n.BLEND),n.blendEquation(e.equation),n.colorMask(!e.alphaOnly,!e.alphaOnly,!e.alphaOnly,!0);let p=Dn(e.cloth,e.shadow,st(i),e.alphaOnly,i.fuzz.shadow);Ae.compose(e.alphaOnly,e.cloth,p.color,Y,{...f,strength:p.strength},On(f,[]))},Dn=(e,t,n,r,i)=>{if(r)return{color:t,strength:i};let a=1-n.kappaDark;return{color:[e[0]*a,e[1]*a,e[2]*a,1],strength:i}},On=(e,t)=>{let r=e?.box;if(!r)return null;let i=2.5*Math.max(e.scale,...t.map(e=>e.scale))+1,a=n.drawingBufferWidth,o=n.drawingBufferHeight,s=Math.min(a,Math.max(0,Math.floor(r[0]-i))),c=Math.min(o,Math.max(0,Math.floor(r[1]-i))),l=Math.min(a,Math.max(0,Math.ceil(r[2]+i))),u=Math.min(o,Math.max(0,Math.ceil(r[3]+i)));return[s,c,Math.max(1,l-s),Math.max(1,u-c)]},kn=(e,t)=>{gn=null,jt??=et(n,p&&ke(n));let r=jt.ready(t,t.material,{color:bo,forceAlphaShadow:t.print!==void 0}),i=xe(Un(t)),a=i?.bandAfter?.(t),o=!a||!p||i?.ready(t,`band`)!==!1;if(!r||!o){hn(e,t)&&(Ie=!0,J??=Xr(n,We,La,Ra),J.warm(we??`precompute`,pt(t)));return}let s=a&&!Y&&hn(e,t)?v(i,t):void 0;$t(t,t.print!==void 0,s);let c=Ze?.transform??1,u=n.drawingBufferWidth/c,d=n.drawingBufferHeight/c,{camera:f,zoom:m,center:h,width:g,zLimit:_}=an(e,t,u,d),y={camera:f,zoom:m,center:h,width:g,transform:c},b=ln(e,t),x=jt.draw(b,t,bo,Mt(t,Pt),f,t.material,{causticZero:q,forceAlphaShadow:t.print!==void 0,replayFace:a!==void 0,target:s,afterShadow:t.print?()=>ae(t,ie(f,re),void 0,!1,s):void 0,...Tn(b,t)?{joinShadow:e=>En(e,b,t,y,_,s)}:{},...b.band&&hn(b,t)&&l(t.material?.name)?.hair?.transmit?.(t,`band`)?{behind:()=>bn(b,t,y)}:{}});T=!0,yn(b,t,y,s),a&&(x||s)&&a(t,c,m,x,s),Rn(t),jt.provisional()&&(An=e,jn=t,Pn())},An,jn,Mn=!1,Pn=()=>{if(Mn)return;let e=globalThis.requestAnimationFrame;typeof e==`function`&&(Mn=!0,e.call(globalThis,Fn))},Fn=()=>{Mn=!1;let e=An,t=jn;!e||!t||!jt?.provisional()||i()?(An=void 0,jn=void 0):jt.linkSettled()?(An=void 0,jn=void 0,kr(e,t)):Pn()},In=``,Ln=!1,Rn=e=>{let t=e.material,n=Un(e),a=l(n)?.band?.warmScatter?.(e)===!0,o=`${n??`standard`}|${a}`;if(o===In||Ln)return;let s=globalThis.requestIdleCallback;typeof s==`function`&&(In=o,Ln=!0,s.call(globalThis,()=>{Ln=!1,r&&i()||jt?.warm(t,a)},{timeout:100}))},zn={},Bn=new WeakSet,Vn=e=>(Bn.add(e),e),Hn=Uint32Array.BYTES_PER_ELEMENT,Un=e=>e.material?.name,Wn=({program:e,u:t,sewTable:r,lit:i,plyNormal:a,applyMaterial:o})=>{let{style:s,play:c,camera:l,center:u,sides:d,pixelScale:f,width:p,widen:m,minRadius:h,plane:g,values:_,dir:v,elevation:y,thread:b,shadowRgb:x,penumbraTangent:S,penumbraSine:C,tuckRatio:w,clothColor:T,litLight:E}=zn,D=s.plyNormal,O=s.material,k=l.view;return n.useProgram(e),n.uniform1i(t.points,ct.points),n.uniform1i(t.shadowPoints,ct.shadow),n.uniform1i(t.lines,ct.lines),n.uniform1i(t.texWidth,Ia),n.uniform1i(t.sides,d),n.uniformMatrix4fv(t.viewProj,!1,Ft),n.uniform1f(t.pixelScale,f),n.uniform1f(t.radius,p/2),n.uniform1f(t.widen,m),n.uniform1f(t.minRadius,h),n.uniform3f(t.plane,u.x,u.y,g),n.uniform4f(t.shading,_.ambient,_.diffuse,_.specular,0),n.uniform3f(t.light,v.x*Math.cos(y),v.y*Math.cos(y),Math.sin(y)),n.uniform3f(t.color,b[0],b[1],b[2]),n.uniform4f(t.ply,_.ply,_.plyPitch,_.plyContrast,_.plySlope),l.fov>0?n.uniform4f(t.eye,u.x+k[2]*l.eye,u.y+k[6]*l.eye,k[10]*l.eye,1):n.uniform4f(t.eye,k[2],k[6],k[10],0),D&&a&&n.uniform4f(a,Oo(D.gain,0),to[D.profile]??to.wave,Oo(D.notch,0),0),E&&O&&i&&E.apply(n,i,O),O&&o?.(O),n.uniform4f(t.shadowColor,x[0],x[1],x[2],x[3]),n.uniform1f(t.fringe,Ba),n.uniform4f(t.penumbra,S,C,v.x,v.y),n.uniform1f(t.tuck,w),n.uniform3f(t.cloth,T[0],T[1],T[2]),n.uniform2f(t.viewport,n.drawingBufferWidth,n.drawingBufferHeight),n.uniform1i(t.orderTex,ct.transmitWindow),n.uniform1i(t.remapP,c?.remap?c.remap.points:0),r!=null&&n.uniform1i(r,+!!c?.sewn),n.uniform1i(t.orderRow0,c?.remap?c.remap.row0:0),t},Gn=()=>{zn.play?.remap?n.drawArrays(n.TRIANGLES,0,zn.remapVertices):n.drawElements(n.TRIANGLE_STRIP,gt,n.UNSIGNED_INT,zn.stripOffset)},Yn=()=>{if(wt??=n.createBuffer(),!wt)throw Error(`Unable to create reverse strip buffer`);if(n.bindVertexArray(We),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,wt),Tt!==Ct){let e=new Uint32Array(gt);for(let t=0;t<gt;t+=1)e[t]=St[gt-1-t];n.bufferData(n.ELEMENT_ARRAY_BUFFER,e,n.STATIC_DRAW),Tt=Ct}},Xn=e=>{let{center:t,plane:r,mainPass:i,u:a}=zn;n.bindVertexArray(We),n.enable(n.DEPTH_TEST),n.depthFunc(n.LESS),n.depthMask(!0),n.colorMask(!1,!1,!1,!1),Y||n.clear(n.DEPTH_BUFFER_BIT),e&&(n.useProgram(P.program),n.uniform1i(P.u.mode,Ka),n.uniformMatrix4fv(P.u.viewProj,!1,Ft),n.uniform3f(P.u.plane,t.x,t.y,r),Y||n.drawArrays(n.TRIANGLE_STRIP,0,4)),n.useProgram(i.program),n.enable(n.SAMPLE_ALPHA_TO_COVERAGE),n.enable(n.CULL_FACE),n.cullFace(n.BACK),n.uniform1i(a.mode,Ga),Y||n.drawElements(n.TRIANGLES,ft,n.UNSIGNED_INT,0),n.disable(n.CULL_FACE),mt>0&&(n.uniform1i(a.mode,Ja),Y||n.drawElements(n.TRIANGLES,mt,n.UNSIGNED_INT,ft*Hn)),n.disable(n.SAMPLE_ALPHA_TO_COVERAGE),n.colorMask(!0,!0,!0,!0),n.disable(n.DEPTH_TEST),n.bindVertexArray(null)},Z=e=>{let t=zn.u;n.uniform4f(t.shadowSplit,e.scale,e.kx,e.ky,0),n.uniform4f(t.shadowPiece,+!!e.cut,e.shrink,+!!e.weight,0),n.uniform1f(t.fringe,Ba*e.scale),Y||Gn()},Zn=(e,t)=>{n.depthFunc(e),n.colorMask(t,t,t,t),n.depthMask(!t),Y||Gn()},Qn=()=>{let{center:e,plane:t}=zn;Le(`cloth`),n.useProgram(P.program),n.uniform1i(P.u.mode,Ka),n.uniformMatrix4fv(P.u.viewProj,!1,Ft),n.uniform3f(P.u.plane,e.x,e.y,t),n.depthMask(!0),n.depthFunc(n.LESS),Y||n.clear(n.DEPTH_BUFFER_BIT),n.colorMask(!1,!1,!1,!1),Y||n.drawArrays(n.TRIANGLE_STRIP,0,4),n.colorMask(!0,!0,!0,!0),Re(`cloth`)},$n=e=>{let t=zn;if(!t.hairFrame||!(t.hairShadowStrength>0)||Y)return;Ie=!0,J??=Xr(n,We,La,Ra),Me??=mi(n),Ae??=Ci(n,r),Le(`shadow`);let i=Ae.targets([]),a=Me.draw(J,{frame:t.hairFrame,zLimit:t.zLimit,tanBeta:t.penumbraTangent,sinElevation:t.penumbraSine,bandScale:t.zoom*t.transform,zoom:t.zoom,bounds:t.hairBounds,hook:Ne,exact:De});if(a&&i){n.enable(n.BLEND),n.blendEquation(t.lightShadow&&!t.darkShadow?n.MAX:n.MIN),n.colorMask(!0,!0,!0,!0);let e=Dn(t.clothColor,t.shadowRgb,t.light,!1,t.hairShadowStrength);Ae.compose(!1,t.clothColor,e.color,Y,{...a,strength:e.strength},On(a,[]))}e(),Re(`shadow`)},er=(e,t)=>{Ie=!0,Le(`hair`),t&&(J??=Xr(n,We,La,Ra)),Xn(!t),J??=Xr(n,We,La,Ra),t?(J.draw(e,Y,{behind:!0,keep:!0}),n.bindVertexArray(We)):J.draw(e,Y),Re(`hair`)};for(let e of b)xe(e);let tr,rr=e=>{if(!p)return!0;let t=e=>e!==void 0,n=I(),r=Un(e),i=se(r),a=e.plyNormal?fe(i?i.name:`standard`).poll():null;(a===void 0||a===null&&i&&!t(i.set.poll()))&&(n=!1);let o=xe(r);return o&&!o.ready(e)&&(n=!1),e.print&&!t(ee.poll())&&(n=!1),n},ir=(e,t)=>{let n=e.fuzz?.amount;return typeof n==`number`&&Number.isFinite(n)&&n>0&&!e.band&&t?.traits?.roundHair!==!1},ar=(e,t)=>{let n=e.fuzz?.shadow;return t.kappaDark>0&&typeof n==`number`&&Number.isFinite(n)&&n>0?n:0},or=(e,t,r=!1)=>{if(!e.count||!e.start[e.count]||n.isContextLost?.())return!0;let i=Un(t),a=xe(i),o=!!(t.band&&e.band&&e.bandNormal),s=!0;if(!o){let e=r||rr(t);e||fr(!1);let n=se(i),o=n?.name??`standard`,c=t.plyNormal?fe(o).poll():null,l=c===void 0?void 0:he(n,c!==null,r),u=a?.sewProgramsReady?.(r,t)??!0;s=e&&l!==void 0&&u}if(o?hn(e,t):ir(t,be(i))){J??=Xr(n,We,La,Ra);let e=J.sewProgramsReady({path:we,probe:Te,exact:De},pt(t),ar(t,st(t))>0,a?.hairTarget!==void 0);s&&=e}return s},sr,cr=!1,lr=!1,ur=()=>_||m.some(e=>e.pending())||(J?.pending()??!1)||(Me?.pending()??!1)||(Ae?.pending()??!1)||(jt?.pending()??!1),dr=()=>(_=!1,[...m.map(e=>e.settle()),J?.settle()??!0,Me?.settle()??!0,Ae?.settle()??!0,jt?.settle()??!0].every(Boolean)),fr=(e=!0)=>{if(!p||!ur()||(lr||=e,cr))return;let t=globalThis.requestAnimationFrame;typeof t==`function`&&(cr=!0,t.call(globalThis,pr))},pr=()=>{if(cr=!1,i())return;if(t.inputPending?.()===!0||!dr()){fr(!1);return}if(!lr)return;lr=!1;let e=sr?.()===!0;t.onProgramsRedrawn?.(e)},mr=()=>new Promise(e=>{if(!p){e();return}let n=globalThis.MessageChannel,r=typeof n==`function`?new n:void 0,a=()=>{r?r.port2.postMessage(0):setTimeout(s,0)},o=()=>{r?.port1.close(),e()},s=()=>{try{if(i()){o();return}if(ur()){if(dr()){lr=!1;let e=sr?.()===!0;t.onProgramsRedrawn?.(e)}a();return}if(An&&jn&&jt?.provisional()){jt.linkSettled()&&Fn(),a();return}o()}catch(t){r?.port1.close(),console.error(t),e()}};r&&(r.port1.onmessage=s),s()}),hr=(e,t,n,r,i,a)=>{let o=null,s=1,c={amount:t.amount,length:Oo(t.length,0),curl:Oo(t.curl,0),lean:Oo(t.lean,0),width:Oo(t.width,0),tolerance:Oo(t.tolerance,0)},l=n/2+3*Math.max(0,c.length)*n+Wt(c,n),u=a?Array.from(a.lo):[1/0,1/0,1/0],d=a?Array.from(a.hi):[-1/0,-1/0,-1/0];a||(Oe.length<e.count*6&&(Oe=new Float64Array(e.count*6)),Oe.fill(NaN,0,e.count*6));for(let t=0;!a&&t<e.count;t+=1){let n=e.start[t],r=e.start[t+1],i=1/0,a=1/0,o=1/0,s=-1/0,c=-1/0,l=-1/0,f=r>n;for(let t=n;t<r;t+=1){let n=e.center[t*3],r=e.center[t*3+1],p=e.center[t*3+2];Number.isFinite(n)?(u[0]=Math.min(u[0],n),d[0]=Math.max(d[0],n),n<i&&(i=n),n>s&&(s=n)):f=!1,Number.isFinite(r)?(u[1]=Math.min(u[1],r),d[1]=Math.max(d[1],r),r<a&&(a=r),r>c&&(c=r)):f=!1,Number.isFinite(p)?(u[2]=Math.min(u[2],p),d[2]=Math.max(d[2],p),p<o&&(o=p),p>l&&(l=p)):f=!1}if(f){let e=t*6;Oe[e]=i,Oe[e+1]=a,Oe[e+2]=o,Oe[e+3]=s,Oe[e+4]=c,Oe[e+5]=l}}[...u,...d,l].every(Number.isFinite)&&(o={lo:u.map(e=>e-l),hi:d.map(e=>e+l)}),s=0;for(let e of[u[0]-l,d[0]+l])for(let t of[u[1]-l,d[1]+l])for(let n of[u[2]-l,d[2]+l]){let a=i/(r[3]*e+r[7]*t+r[11]*n+r[15]);!(a>=0)||!Number.isFinite(a)?s=1/0:s!==1/0&&(s=Math.max(s,a))}return{scale:s,bounds:o}},gr=!1,_r=()=>{gr||typeof globalThis.requestAnimationFrame!=`function`||(gr=!0,globalThis.requestAnimationFrame(vr))},vr=()=>{gr=!1;let n=It;n&&e.isConnected!==!1&&!i()&&(t.playing?.()!==!0&&t.drawRequested?.()!==!0&&(n.geometryValid?Or(n.items,n.style,void 0,!0):sr?.()),_r())},yr=e=>!e.band&&xe(Un(e))?.animate?.(e)===!0,br,xr=!1,Sr=(e,t,n,r)=>{It=void 0,T=!1,Or(e,t,n,!1,r),br&&={items:e,style:t,drawn:T},T&&y===null&&(y=performance.now()),T&&!g&&(g=!0,S=x(),Tr(),wr(e,t)),T&&(!n||n.cameraOnly)&&e.count>0&&(e.start[e.count]??0)>0&&yr(t)&&(It={items:e,style:t,geometryValid:!0},_r())},Cr,wr=(e,r)=>{if(!p||r.band&&!hn(e,r)||n.getExtension(`KHR_parallel_shader_compile`)===null||n.isContextLost?.())return;let o=globalThis.requestAnimationFrame;if(typeof o!=`function`)return;S=x();let s=Un(r),c=e=>se(e)===void 0?`standard`:e,l=[],u=()=>{let e=br;if(!e)return!0;if(!e.drawn)return!1;let t=or(e.items,e.style,!0),n=e.items.start[e.items.count]&&Yr(e.style)?ri():null;return!t||n===`pending`?!1:(xr=n!==null,xr&&Ar&&Br&&di(Ar,Br),br=void 0,fr(!1),!0)};e.count&&e.start[e.count]&&!e.sew&&(br={items:e,style:r,drawn:!0},l.push(u));let d=e=>e!==void 0,f=[],m=e=>{(Bn.has(e)?f:l).push(e)},h=new Set,g=[],_=e=>{let t=c(e);if(r.plyNormal){if(!h.has(t)&&t!==c(s)){h.add(t);let e=fe(t);m(()=>d(e.warm()))}}else{let t=se(e)?.set;t&&m(()=>d(t.warm()))}let n=xe(e);if(n)for(let e of n.warm())m(e)};for(let e of r.band?[]:[`standard`,...b])e!==(s??`standard`)&&(e!==`standard`&&!a(e)&&bt(e)?g.push(e):_(e));if(l.length===0&&g.length===0&&f.length===0)return;Cr=l;let v=0,y=()=>{l.length===0&&g.length===0&&f.length>0&&l.push(...f.splice(0))},C=()=>{if(Cr!==l||i())return;let e=x();if(t.drawRequested?.()===!0||t.inputPending?.()===!0){S=e,o.call(globalThis,C);return}for(let e=0;e<g.length;e+=1){if(a(g[e]))_(g[e]);else if(!xt(g[e]))continue;g.splice(e,1),--e}y();let n=v>0&&l[0]===u;if(e-S<3e3||!n&&ur()){o.call(globalThis,C);return}let r=!1;for(let e=0;e<l.length&&!(Bn.has(l[e])&&t.playing?.()===!0);e+=1){if(e>=v){if(r||v>0)break;v=e+1,r=!0}l[e]()&&(l.splice(e,1),--v,--e,y())}l.length>0||g.length>0||f.length>0||xr&&(t.stretchPreparationPending?.()===!0||Ar&&Br&&di(Ar,Br)===`pending`)?o.call(globalThis,C):Cr=void 0};o.call(globalThis,C)},Tr=()=>{let e=w;w=void 0,e&&(Ae??=Ci(n,r),Ae.targets(e),n.bindFramebuffer(n.FRAMEBUFFER,null),n.viewport(0,0,n.drawingBufferWidth,n.drawingBufferHeight)),Dr()},Er=(e,t)=>{e.warm(t),Ir()},Dr=()=>{let e=E;E=void 0;let t=D;if(D=!1,!(e===void 0&&!t||!ke(n)||n.isContextLost?.())){if(e!==void 0){let t=zr();t&&Er(t,e)}Nr()}},Or=(e,t,i,a=!1,l)=>{let d=Un(t),f=be(d);if(Ie=!1,An=void 0,jn=void 0,t.band&&e.band&&e.bandNormal){tr=d,W=!0,kn(e,t);return}O||(O=!0,Dr());let p=e.start[e.count]??0,m=p>0&&e.sew!==void 0&&e.arcOrigin!==void 0;if(!(m?or(e,t):rr(t))){l?.(m?`programs`:`other`);return}T=!0,tr=d,W=!1;let h=xe(d);if(e.count===0||p===0){if(Le(`clear`),$t(t,t.print!==void 0),Re(`clear`),t.print){let r=Ze?.transform??1,{camera:i}=an(e,t,n.drawingBufferWidth/r,n.drawingBufferHeight/r);ae(t,ie(i,re))}return}let _=st(t),y=zn;y.items=e,y.style=t,y.play=i,y.reuseGeometry=a,y.light=_;let b=h?.begin(y),x=t.fuzz,S=ir(t,f),C=b?.after&&S&&!Y?v(h,t):void 0,E=_.kappaDark>0,D=bo(t.background),k=lt(D,_),A=!0,j=!0;for(let e=0;e<3;e+=1)k[e]<=D[e]||(A=!1),k[e]>=D[e]||(j=!1);y.clothColor=D,y.shadowRgb=k,y.darkShadow=A,y.lightShadow=j;let F=t.print===void 0&&D[3]>=1&&(A||j);Le(`clear`),$t(t,t.print!==void 0||!b?.keepAlpha&&E&&!F,C),Re(`clear`),Le(`prepare`);let I=Ze?.transform??1,L=n.drawingBufferWidth/I,R=n.drawingBufferHeight/I,z=t.mesh??{},ee=Oo(z.threadWiden,0),te=Oo(z.threadMinRadius,G),ne=Na(z.tuckRatio),B=Mt(t,Pt),V=e.sew?.cameraBox??(i?.sewn?i.box:void 0),{camera:H,zoom:U,center:oe,width:ce,zLimit:le}=a?y:an(e,t,L,R,i?.zLimit??e.sew?.cameraZLimit,i?.box??V),K=U*(H.fov>0?H.eye:1)*I,de=e.sew?.cameraTable,fe=de&&Br?.key[0]===de?Br.sides:void 0,me=a?y.sides:i?.sides??fe??Ao(H,U,ce,I,ee,te);y.camera=H,y.zoom=U,y.center=oe,y.width=ce,y.zLimit=le,y.transform=I,y.pixelScale=K,y.sides=me,y.widen=ee,y.minRadius=te,y.tuckRatio=ne;let ge=!1,q=!1,_e=!1;i?(i.prepare(H.view,{camera:H,sides:me,pixelScale:K,width:ce,widen:ee,minRadius:te,tuck:ne}),C&&n.bindFramebuffer(n.FRAMEBUFFER,C)):a||Ue(`items`,()=>{let t=Math.max(1,Math.ceil(p*3/Ia));ge=t>$e,ge&&($e=t,Qe=new Float32Array(Ia*t*4)),Cn(e,Qe);let r=Math.max(1,Math.ceil(p/Ia));q=r>rt,q&&(rt=r,tt=new Float32Array(Ia*r*za)),Zt(e,tt);let i=Math.max(1,Math.ceil((Pa+ +!!e.sew)*e.count/Ia));_e=i>ot,_e&&(ot=i,it=new Float32Array(Ia*i*4));let a=b?.axis?b.axis(p):void 0;if(Bo(e,Qe,it,H,{pixelScale:K,radius:ce/2,widen:ee,minRadius:te,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight,tuck:ne},a),e.sew&&e.arcOrigin){let t=Math.max(Math.fround(B.plyPitch),Math.fround(1e-6));for(let n=0;n<e.count;n+=1){let r=n*Pa*4+8,i=it[r];if(!(i>0))continue;let a=Pa*e.count+n,o=a*4;it[o]=e.arcOrigin[n]%t,it[o+1]=e.sew.visible[n]/i,it[r+3]=(it[r+3]>0?1:-1)*(a+2)}}qt(e,me,H.view),Dt(e,H.view)});let ve=t.plyNormal,ye=h?.pass?h.pass(y):void 0,Se=se(d),ke=ve&&ye?.plyNormal!==!1?pe(Se?Se.name:`standard`):null,je=ke||!Se?void 0:ue(Se),Fe=i?.sewn||e.arcOrigin!==void 0?he(Se,!!ke):null,ze=Fe?.[0]??ke?.[0]??je??M,Be=Fe?.[1]??ke?.[1]??(je?Se?.ribbon:void 0)??N;y.litLight=Fe||ke!==null||je?Se?.light:void 0,y.mainPass=ze,y.clothPass=P,y.tubeCount=ft,y.capCount=mt,y.indexBytes=Hn,n.bindVertexArray(We),i||a?(n.activeTexture(o),n.bindTexture(n.TEXTURE_2D,qe),n.activeTexture(s),n.bindTexture(n.TEXTURE_2D,Je),n.activeTexture(c),n.bindTexture(n.TEXTURE_2D,Ye)):(Ue(`upload`,()=>{n.activeTexture(o),Qt(qe,Qe,$e,ge),n.activeTexture(s),Qt(Je,tt,rt,q),n.activeTexture(c),Qt(Ye,it,ot,_e)}),Ot=void 0),n.activeTexture(n.TEXTURE0),ie(H,Ft);let Ve=t.light?.dir??_o,He=t.light?.elevation??Math.PI/4;y.plane=2*H.depthExtent,y.values=B,y.dir=Ve,y.elevation=He,y.thread=bo(t.layers[0]?.color??`#ffffff`);let Ge=H.view,Ke=nt(Oo(t.light?.size,0)),Xe=Oo(Math.sin(He),0);y.penumbraTangent=Ke,y.penumbraSine=Xe,i?.remap&&(n.activeTexture(u),n.bindTexture(n.TEXTURE_2D,i.remap.texture),n.activeTexture(n.TEXTURE0));let et=Wn(Be),at=Wn(ze);y.u=at,n.disable(n.CULL_FACE),n.disable(n.SAMPLE_ALPHA_TO_COVERAGE),n.enable(n.DEPTH_TEST),n.enable(n.BLEND),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE),y.stripOffset=(ft+mt+ht)*Hn,y.remapVertices=i?.remap?e.count*(2*i.remap.points-2)*3:0;let X=V?{lo:[V.minX-le,V.minY-le,0],hi:[V.maxX+le,V.maxY+le,le]}:i?.centerBox,ct=x&&S?hr(e,x,ce,Ft,K,X):null,ut=ct?ct.scale:1,dt=ct?ct.bounds:null,pt=b?.transmit,gt=x&&S?{items:e,...i?.sewn?{geometryLineStride:Pa}:{},order:_t.subarray(0,e.count),fuzz:x,threadWidth:ce,offsetX:Oo(e.offsetX,0),offsetY:Oo(e.offsetY,0),viewProj:Ft,nearScale:ut,pixelScale:K,transform:I,eye:H.fov>0?[oe.x+Ge[2]*H.eye,oe.y+Ge[6]*H.eye,Ge[10]*H.eye,1]:[Ge[2],Ge[6],Ge[10],0],light:[Ve.x*Math.cos(He),Ve.y*Math.cos(He),Math.sin(He)],lightSizeTangent:Ke,color:y.thread,ambient:B.ambient,diffuse:B.diffuse,...pt?{transmission:pt}:{},layerAbove:pt?f?.hair?.layerAbove?.(t):void 0,sheen:yo(t),seam:Ce,path:we??`precompute`,probe:Te,flow:i?.flow??e.flow,flowReach:typeof x.flowReach==`number`?x.flowReach:NaN,holeWindow:(typeof x.holeWindow==`number`?x.holeWindow:NaN)*ce,onPrecompute:Pe,tuck:{ratio:ne,widen:ee,minRadius:te},...i?.orderSet?{orderSet:i.orderSet}:{},exact:De,...X?{}:{lineBoxes:Oe.subarray(0,e.count*6)}}:null,vt=gt?ar(t,_):0;if(y.hairFrame=gt,y.hairBounds=dt,y.hairShadowStrength=vt,Re(`prepare`),!(b?.shadow&&b.shadow())&&E){let e=Ee&&!b?.noShadowSplit?gi(t.shadow?.coreDownscale,t.shadow?.penumbraDownscale,Ke>0&&Xe>0):null,i=!!gt&&vt>0&&!Y,a=!!(e||i);a&&!g&&(w=e??[]);let o=a&&g;o&&(Ae??=Ci(n,r));let s=!!Ae&&o,c=s?Ae.targets(e??[]):null,l=c&&c.length>0?c:null;s&&(C&&n.bindFramebuffer(n.FRAMEBUFFER,C),n.useProgram(ze.program));let u=!F,d=F&&A?n.MIN:n.MAX;Le(`shadow`),n.disable(n.DEPTH_TEST),u&&n.colorMask(!1,!1,!1,!0),n.blendEquation(d);let f=F?Za:qa;if(!l)n.uniform1i(at.mode,f),Y||Gn();else{n.uniform1i(at.mode,f);for(let e of l)e.framebuffer===null&&Z(e);Ae.clear(Y),n.uniform1i(at.mode,qa),n.blendEquation(n.MAX);for(let e of l)e.framebuffer!==null&&(n.bindFramebuffer(n.FRAMEBUFFER,e.framebuffer),n.viewport(0,0,e.width,e.height),n.colorMask(!0,!0,!0,!0),Z(e));n.bindFramebuffer(n.FRAMEBUFFER,C??null),n.viewport(0,0,n.drawingBufferWidth,n.drawingBufferHeight),n.uniform4f(at.shadowSplit,0,0,0,0),n.uniform4f(at.shadowPiece,0,0,0,0),n.uniform1f(at.fringe,Ba)}let p=null;if(i&&gt&&!Y&&(Ie=!0,J??=Xr(n,We,La,Ra),Me??=mi(n),p=Me.draw(J,{frame:gt,zLimit:le,tanBeta:Ke,sinElevation:Xe,bandScale:U*I,zoom:U,bounds:dt,hook:Ne,exact:De}),C&&n.bindFramebuffer(n.FRAMEBUFFER,C),n.useProgram(ze.program),n.bindVertexArray(We),n.enable(n.BLEND),n.blendEquation(d),n.colorMask(!u,!u,!u,!0)),(l||p)&&Ae){n.enable(n.BLEND),n.blendEquation(d),n.colorMask(!u,!u,!u,!0);let e=On(p,l??[]),t=Dn(D,k,_,u,vt);Ae.compose(u,D,p?t.color:k,Y,p?{...p,strength:t.strength}:void 0,e),n.useProgram(ze.program),n.bindVertexArray(We)}n.blendEquation(n.FUNC_ADD),u&&(n.colorMask(!0,!0,!0,!0),n.blendFuncSeparate(n.DST_ALPHA,n.ONE_MINUS_DST_ALPHA,t.print?n.ZERO:n.ONE,t.print?n.ONE:n.ZERO),n.uniform1f(at.fillAlpha,D[3]),n.uniform1i(at.mode,Xa),Y||n.drawArrays(n.TRIANGLES,0,3),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE)),n.enable(n.DEPTH_TEST),Re(`shadow`)}let yt=b?.print;ae(t,Ft,yt,yt!==void 0,C),b?.body?b.body():(Qn(),Le(`tube`),n.useProgram(ze.program),n.enable(n.SAMPLE_ALPHA_TO_COVERAGE),n.enable(n.CULL_FACE),n.cullFace(n.BACK),n.uniform1i(at.mode,Ga),Y||n.drawElements(n.TRIANGLES,ft,n.UNSIGNED_INT,0),n.disable(n.CULL_FACE),mt>0&&(n.uniform1i(at.mode,Ja),Y||n.drawElements(n.TRIANGLES,mt,n.UNSIGNED_INT,ft*Hn)),n.disable(n.SAMPLE_ALPHA_TO_COVERAGE),Re(`tube`),Le(`ribbon`),n.useProgram(Be.program),n.uniform1i(et.mode,Ya),n.uniform1i(et.ribbonPass,0),n.depthFunc(n.LESS),n.depthMask(!0),n.colorMask(!0,!0,!0,!0),Y||Gn(),n.uniform1i(et.ribbonPass,3),Zn(n.LESS,!0),n.depthMask(!0),n.depthFunc(n.LESS),n.disable(n.BLEND),n.disable(n.DEPTH_TEST),n.bindVertexArray(null),Re(`ribbon`),gt&&(Ie=!0,Le(`hair`),J??=Xr(n,We,La,Ra),J.draw(gt,Y,C?{emissionTarget:C}:void 0),Re(`hair`)),b?.after&&b.after(C))},kr=(e,t,n,r)=>(sr=()=>kr(e,t),Ve(n,()=>Sr(e,t,void 0,r)),p&&(S=x()),fr(),T),Ar,jr=zi(n,Pa),Mr,Nr=()=>{if(Ar!==void 0)return Ar;if(!k())return D=!0,`wait`;Mr??=Li(n,Ia,Pa,jr,r);let e=Mr.poll();return e===void 0?`wait`:(Ar=e,e)},Pr,Fr,Ir=()=>Fr??=Nn(n,Ia,Pa,Qa),Lr,Rr=()=>Lr??=Nn(n,Ia,Pa,Qa,!0),zr=()=>{if(Pr===void 0)try{Pr=ka(n,Ia,Pa)}catch(e){console.error(e),Pr=null}return Pr},Br,Vr,Hr=(e,t,r)=>{let i=(e,t)=>{It&&(It.geometryValid=!1),n.bindTexture(n.TEXTURE_2D,e),n.texImage2D(n.TEXTURE_2D,0,n.RGBA32F,Ia,t,0,n.RGBA,n.FLOAT,null),n.bindTexture(n.TEXTURE_2D,null)};e>$e&&($e=e,Qe=new Float32Array(Ia*e*4),i(qe,e)),t>rt&&(rt=t,tt=new Float32Array(Ia*t*za),i(Je,t),Ot=void 0),r>ot&&(ot=r,it=new Float32Array(Ia*r*4),i(Ye,r))},Ur=(e,t,r)=>{let i=t.mesh??{},a=t.view;return[e,n.drawingBufferWidth,n.drawingBufferHeight,r,a?.tilt,a?.turn,a?.zoom,a?.center?.x,a?.center?.y,i.cameraFov,i.threadWiden,i.threadMinRadius,i.tuckRatio,t.width]},Wr=function*(e,t,r,i,a){let o=e.levels,s=o.length,c=o[0],l=c.start[c.count]??0,u=c.count,d=n.drawingBufferWidth/i,f=n.drawingBufferHeight/i,p=t.mesh??{},m=Oo(p.threadWiden,0),h=Oo(p.threadMinRadius,G),g=Na(p.tuckRatio),_=[];for(let e of o)_.push(an(e,t,d,f)),yield;let v=Float64Array.from(_,e=>e.zLimit),y=0;for(let e=1;e<s;e+=1)v[e]>v[y]&&(y=e);let b=Ao(_[y].camera,_[y].zoom,_[y].width,i,m,h),x=0;for(let e=0;e<u;e+=1){let t=c.start[e+1]-c.start[e];t>=2&&(x+=+(x>0)+2*t)}let S=Math.max(1,Math.ceil(l*3/Ia)),C=Math.max(1,Math.ceil(l/Ia)),w=Math.max(1,Math.ceil(Pa*u/Ia)),T=Ia*S*4,E=Ia*C*za,D=Ia*w*4,O=new Uint32Array(x*s),k=[],A=new Float64Array(6*s);for(let e=0;e<s;e+=1){let t=o[e];A.fill(1/0,6*e,6*e+3),A.fill(-1/0,6*e+3,6*e+6);for(let n=0;n<l;n+=1)for(let r=0;r<3;r+=1){let i=t.center[n*3+r];Number.isFinite(i)&&(i<A[6*e+r]&&(A[6*e+r]=i),i>A[6*e+3+r]&&(A[6*e+3+r]=i))}let n=new Int32Array(t.count);Mo(t,_[e].camera.view,n),k.push(n),Et(t,n,O,e*x),yield}let j=e.layers?.items??o,M=j.length,N=e.layers?.knots;if(!N){N=new Float32Array(M*u);for(let t=0;t<u;t+=1)for(let n=0;n<M;n+=1)N[t*M+n]=e.stretches[n]}let P=new Int32Array(u);for(let e=0;e<u;e+=1){let t=1;for(;t<M&&N[e*M+t]>N[e*M+t-1];)t+=1;P[e]=t}let F=u>0?c.start[1]-c.start[0]:0,I=F>0;for(let e=0;I&&e<u;e+=1)c.start[e]!==e*F&&(I=!1);I&&c.start[u]!==u*F&&(I=!1);let L=a.createSet(N,M,{points:S,shadow:C,lines:w},l,u,e.stackLift),R=!1;try{let t=new Float32Array(T),o=new Float32Array(E),c=new Float32Array(D);for(let e=0;e<M;e+=1){yield;let r=j[e],{camera:l,zoom:d,width:f}=_[Math.min(e,s-1)],p={pixelScale:d*(l.fov>0?l.eye:1)*i,radius:f/2,widen:m,minRadius:h,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight,tuck:g};if(t.fill(0),o.fill(0),c.fill(0),!I)Cn(r,t),Zt(r,o),Bo(r,t,c,l,p);else{let n=[];for(let t=0;t<u;t+=1)P[t]>e&&n.push(t);for(let e=0;e<n.length;e+=128){let i=n.slice(e,e+128),a=i.length,s={count:a,start:Uint32Array.from({length:a+1},(e,t)=>t*F),center:new Float64Array(a*F*3),shadow:new Float64Array(a*F*2),normal:new Float64Array(a*F*2),lightSide:new Float64Array(a*F)};i.forEach((e,t)=>{let n=e*F;s.center.set(r.center.subarray(n*3,(n+F)*3),t*F*3),s.shadow.set(r.shadow.subarray(n*2,(n+F)*2),t*F*2),s.normal.set(r.normal.subarray(n*2,(n+F)*2),t*F*2),s.lightSide.set(r.lightSide.subarray(n,n+F),t*F)});let u=new Float32Array(a*F*12),d=new Float32Array(a*F*za),f=new Float32Array(a*Pa*4);Cn(s,u),Zt(s,d),Bo(s,u,f,l,p),i.forEach((e,n)=>{let r=(e-n)*F;t.set(u.subarray(n*F*12,(n+1)*F*12),e*F*12);for(let r=0;r<F;r+=1)t[(e*F+r)*12+7]+=2*(e-n);o.set(d.subarray(n*F*za,(n+1)*F*za),e*F*za);let i=e*Pa*4;c.set(f.subarray(n*Pa*4,(n+1)*Pa*4),i),c[i+9]+=r,c[i+10]+=r}),yield}}for(let[n,r,i]of[[`points`,S,t],[`shadow`,C,o],[`lines`,w,c]])for(let t=0;t<r;t+=16)a.uploadRows(L,n,e,t,Math.min(16,r-t),i),yield}yield;let l=n.createBuffer();if(!l)throw Error(`Unable to create stretch strip buffer`);let d=n.getParameter(n.VERTEX_ARRAY_BINDING);n.bindVertexArray(null);let f=n.getParameter(n.ELEMENT_ARRAY_BUFFER_BINDING);return n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,l),n.bufferData(n.ELEMENT_ARRAY_BUFFER,O,n.STATIC_DRAW),n.bindBuffer(n.ELEMENT_ARRAY_BUFFER,f),n.bindVertexArray(d),R=!0,{key:r,levels:e.stretches,zLimits:v,sides:b,orders:k,boxes:A,strips:O,ribbon:x,stripBuffer:l,set:L,pointRows:S,shadowRows:C,lineRows:w,orderLevel:-1,generation:-1}}finally{R||a.deleteSet(L)}},Gr=Ia,Kr=function*(e,r,i,a,o,s,c){let l=e.gpu,u=l.count,d=l.wire.points,f=u*d,m=e.stretches,h=m.length,_=e.levels[0],v=n.drawingBufferWidth/a,y=n.drawingBufferHeight/a,b=r.mesh??{},w=Oo(b.threadWiden,0),T=Oo(b.threadMinRadius,G),E=Na(b.tuckRatio),D=en(_),O=function*(){let e=globalThis.requestAnimationFrame;if(typeof e!=`function`)return;let t=!1;for(e.call(globalThis,()=>{t=!0});!t;)yield`wait`},A=function*(){for(s.fence();!s.fenceDone();)yield`wait`;for(yield*O();s.pullNext();)yield`wait`},j=function*(){for(;p&&!c.urgent&&(C()||x()-S<3e3);)yield`wait`};if(s.inputsOwner()!==l.inputs)throw Error(`stretchGpu: 線ごとの入力がこの表のものでない`);for(;!k();)yield`wait`;let M=Ir();for(;;){let e=s.programsReady(l.wire.model),t=M.ready();if(e&&t)break;yield`wait`}for(;!g;)yield`wait`;let N=s.mrtPrimes(l.wire.model);if(N.length>0){yield*O();for(let e of N){for(;yield*j(),t.playing?.()===!0;)yield`wait`;e(),yield*O()}}if(yield*j(),s.inputsOwner()!==l.inputs)throw Error(`stretchGpu: 線ごとの入力がこの表のものでない`);s.begin(u,l.wire);let P,F=!1;try{for(let e=0;e<u;e+=Gr)s.bound(e,Math.min(u,e+Gr));n.flush(),yield;for(let e=0;e<u;e+=Gr)yield*j(),s.knots(m,e,Math.min(u,e+Gr),l.knots),n.flush(),yield;let e=an(_,r,v,y,0,D).camera.view;for(let t=0;t<h;t+=1)yield*j(),s.solve(m[t],-1),s.shape(),s.reduceBox(t),s.sort(t,h,e),n.flush(),yield;s.stageBoxes(),s.stageKnots(),yield*A();let t=Float64Array.from(s.readBoxes(h)),c=[];for(let e=0;e<h;e+=1){let n=t[6*e+5];c.push(an(_,r,v,y,Number.isFinite(n)&&n>0?n:0,D))}let p=Float64Array.from(c,e=>e.zLimit),g=0;for(let e=1;e<h;e+=1)p[e]>p[g]&&(g=e);let b=Ao(c[g].camera,c[g].zoom,c[g].width,a,w,T),x=s.readKnots(),S=h;for(let e=0;e<u;e+=1){let t=1;for(;t<32&&x[e*32+t]>x[e*32+t-1];)t+=1;t>S&&(S=t)}S=Math.min(S,32);let C=new Float32Array(u*S);for(let e=0;e<u;e+=1)for(let t=0;t<S;t+=1)C[e*S+t]=x[e*32+Math.min(t,31)];let O=Math.max(1,Math.ceil(f*3/Ia)),k=Math.max(1,Math.ceil(f/Ia)),N=Math.max(1,Math.ceil(Pa*u/Ia));P=o.createEmptySet(S,{points:O,shadow:k,lines:N},f,u);let I=o.textures(P),L=M.pass();if(!L)throw Error(`stretchGpu: 縁の印の pass を作れない`);let R=new Float32Array(16);for(let e=0;e<S;e+=1){yield*j();let{camera:t,zoom:r,width:i}=c[Math.min(e,h-1)];s.solve(0,e),s.shape(),s.pack(E,l.light,{texture:I.shadow,layer:e,rows:k},e,S),L.run({points:s.basePoints(),lines:s.baseLines(),pointCount:f,lineCount:u},{viewProj:ie(t,R),pixelScale:r*(t.fov>0?t.eye:1)*a,radius:i/2,widen:w,minRadius:T,tuck:E,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight},{points:I.points,pointRows:O,lines:I.lines,lineRows:N,pointLayer:e,lineLayer:e}),n.flush(),yield}yield*j(),s.writeKnots(I.lineE,I.eRows,S),s.stageOrders(h),s.stageZ(S),yield*A(),yield*j();let z=s.readOrders(h),{z:ee,tops:te}=s.readZ(S),ne=s.orderRows(),B=s.takeOrders();return s.end(),F=!0,{key:i,levels:m,zLimits:p,sides:b,orders:z,boxes:t,strips:new Uint32Array,ribbon:0,stripBuffer:null,set:P,pointRows:O,shadowRows:k,lineRows:N,orderLevel:-1,generation:-1,gpu:{orders:B,orderRows:ne,knots:C,layers:S,count:u,points:d,z:ee,tops:te}}}finally{F||(P&&o.deleteSet(P),s.end())}},qr=e=>{let t=Br;t&&t!==e&&(Ar?.deleteSet(t.set),t.stripBuffer&&n.deleteBuffer(t.stripBuffer),t.gpu&&n.deleteTexture(t.gpu.orders)),Hr(e.pointRows,e.shadowRows,e.lineRows),Br=e,xr&&Ar&&di(Ar,e)},Jr=()=>{let e=Vr;Vr=void 0,e&&e.steps.return(void 0)},Yr=e=>!e.band&&l(Un(e))?.traits?.tablePlay!==!1,Zr=(e,t)=>{if(!Yr(t))return;let n=e.levels,r=n.length;if(r<2||r>16||e.stretches.length!==r)return;if(e.gpu){let r=zr(),i=n[0];if(!r||e.gpu.count!==i.count||i.count===0||i.start[i.count]!==i.count*e.gpu.wire.points)return;let a=Nr();if(a===`wait`)return`wait`;if(!a)return;let o=Ze?.transform??1;return{pass:a,key:Ur(e,t,o),transform:o,gpu:r}}let i=e.layers;if(i&&(i.items.length<2||i.items.length>32||i.knots.length!==i.items.length*n[0].count||i.items.some(e=>e.count!==n[0].count))||!i&&r>32)return;let a=n[0];if(a.count===0||(a.start[a.count]??0)===0)return;let o=Nr();if(o===`wait`)return`wait`;if(!o)return;let s=Ze?.transform??1;return{pass:o,key:Ur(e,t,s),transform:s}},Qr=(e,t)=>e.length===t.length&&e.every((e,n)=>Object.is(e,t[n])),$r=(e,t,r,i=!1,a=!1)=>{if(n.isContextLost?.())return`refused`;p&&e.gpu&&C();let o=Zr(e,t);if(!o)return`refused`;if(o===`wait`)return`pending`;let{pass:s,key:c,transform:l,gpu:u}=o;if(Br&&Qr(Br.key,c))return ei(Br,e,t),`ready`;if(Vr&&!Qr(Vr.key,c)&&Jr(),!Vr){if(u&&u.inputsOwner()!==e.gpu?.inputs)return`refused`;u&&J&&t.fuzz!==void 0&&t.fuzz.amount>0&&(J.warmOrderSet(),fr(!1));let n={urgent:i||a};Vr={key:c,mode:n,steps:u?Kr(e,t,c,l,s,u,n):Wr(e,t,c,l,s)}}let d=Vr;for(d.mode.urgent=i||a;r();){let n;try{n=d.steps.next()}catch(e){throw Vr=void 0,e}if(n.done)return Vr=void 0,qr(n.value),ei(n.value,e,t),Yt(e.levels[0],n.value.sides,Vt),`ready`;if(n.value===`wait`)return`pending`}return`pending`},ei=(e,t,n)=>{let r=n.fuzz;if(!J||r===void 0||!(Number.isFinite(r.amount)&&r.amount>0))return;let i=e.gpu;J.prepareOrderSet(e.orders,t.levels[0].count,i?{texture:i.orders,blockRows:i.orderRows}:void 0),i&&fr(!1)},ti=(e,t)=>{let n=Zr(e,t);return n!==void 0&&n!==`wait`&&Br!==void 0&&Qr(Br.key,n.key)},ni=(e,t)=>{let n=e.length,r=Math.min(e[n-1],Math.max(e[0],Number.isFinite(t)?t:e[0])),i=0;for(let t=1;t<n-1;t+=1)r>=e[t]&&(i=t);let a=e[i+1]-e[i];return{k0:i,f:a>0?Math.min(1,Math.max(0,(r-e[i])/a)):0}},ri=()=>{let e=Rr(),t=p&&!e.ready()?`pending`:e.pass();if(t===null)return null;let n=jr.poll();return n===null?null:t===`pending`||n===void 0?`pending`:t},ii=e=>Math.ceil(e*6/Ia),ai=(e,t,r)=>{if(n.isContextLost?.()||!ti(e,t)||!Ar||!Br)return!1;let i=ri();if(i===`pending`)return r?.(`programs`),`pending`;if(!i)return!1;let a=di(Ar,Br);return a===`pending`&&r?.(`targets`),a===`pending`?`pending`:a!==null},oi,si,ci=(e,t)=>{if(e&&e.rows>=t)return e;let r=e?.texture??n.createTexture();if(r)return n.bindTexture(n.TEXTURE_2D,r),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MIN_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MAG_FILTER,n.NEAREST),n.texImage2D(n.TEXTURE_2D,0,n.RGBA32F,Ia,t,0,n.RGBA,n.FLOAT,null),n.bindTexture(n.TEXTURE_2D,null),{texture:r,rows:t}},li,ui,di=(e,t)=>{let r=ii(t.set.lineCount);if(li??=n.getParameter(n.MAX_TEXTURE_SIZE),Math.max(t.pointRows,t.shadowRows,r)>li||((t.pointRows>$e||t.shadowRows>rt||r>ot||!oi||t.pointRows>oi.rows||!si||r>si.rows)&&(n.activeTexture(n.TEXTURE0),Hr(t.pointRows,t.shadowRows,r),oi=ci(oi,t.pointRows),si=ci(si,r)),!oi||!si))return null;let i=oi.texture,a=si.texture,o=[i,oi.rows,Je,rt,a,si.rows,qe,$e,Ye,ot];ui&&Qr(ui.key,o)||(ui={key:o,status:e.checkSewTargets([i,Je,a,qe,Ye])});let s=ui.status();return s===void 0?`pending`:s?{points:qe,pointRows:t.pointRows,shadow:Je,shadowRows:t.shadowRows,lines:Ye,lineRows:r,basePoints:i,baseLines:a}:null},fi,pi=0,hi=new Float32Array,_i=(e,t)=>{let r=e.visible.length,i=Math.ceil(2*r/Ia),a=i>pi;if(n.activeTexture(n.TEXTURE0),!fi){if(fi=n.createTexture()??void 0,!fi)throw Error(`Unable to create sewing texture`);n.bindTexture(n.TEXTURE_2D,fi),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MIN_FILTER,n.NEAREST),n.texParameteri(n.TEXTURE_2D,n.TEXTURE_MAG_FILTER,n.NEAREST)}a&&(pi=i,hi=new Float32Array(Ia*pi*4));let o=Math.max(Math.fround(Mt(t).plyPitch),Math.fround(1e-6));for(let t=0;t<r;t+=1){let n=t*4;hi[n]=-e.material[t]%o,hi[n+1]=e.length[t],hi[n+2]=e.visible[t],hi[n+3]=0,hi[(r+t)*4]=e.stretch[t]}return Qt(fi,hi.subarray(0,Ia*i*4),i,a),n.bindTexture(n.TEXTURE_2D,null),fi},vi=(e,t,n)=>{if(!rr(n))return!1;sr=()=>vi(e,t,n);try{return bi(e,t,n)===`drawn`}finally{fr()}},yi=(e,t,r,i,a)=>{if(n.isContextLost?.()||Br?.key[0]!==e)return`refused`;let o=bi(e,t,r,i,a);return o===`drawn`&&(sr=()=>yi(e,t,r,!0)===`drawn`,fr()),o},bi=(e,t,r,i=!0,a)=>{let o=Zr(e,r);if(o===`wait`)return a?.(`other`),`pending`;if(!o||!Br||!Qr(Br.key,o.key))return`refused`;let s=o.pass,c=e.levels[0],l=Br,u=t.sew,d=u?ri():null;if(d===`pending`)return a?.(`programs`),`pending`;if(u){if(!d)return`refused`;if(!i)return`pending`;if(!rr(r))return a?.(`other`),`pending`;let e=se(Un(r)),t=r.plyNormal?pe(e?.name??`standard`):null,n=he(e,t!==null);if(n===void 0)return a?.(`programs`),`pending`;if(n===null)return`refused`}let f=u?di(s,l):null;if(f===`pending`)return a?.(`targets`),`pending`;if(u&&!f)return`refused`;let p=u?.frame.stretch??t.lines,m=t.e;if(p){m=-1/0;for(let e=0;e<p.length;e+=1)p[e]>m&&(m=p[e])}let h=ni(l.levels,m),g=l.zLimits[h.k0]+(l.zLimits[h.k0+1]-l.zLimits[h.k0])*h.f;typeof t.zLimit==`number`&&Number.isFinite(t.zLimit)&&(g=t.zLimit);let _,v=r.fuzz;if(!u&&v!==void 0&&Number.isFinite(v.amount)&&v.amount>0){let e=t.e;if(p){e=1/0;for(let t=0;t<p.length;t+=1)p[t]<e&&(e=p[t])}let n=ni(l.levels,e),r=ni(l.levels,m),i=n.k0,a=r.f>0?r.k0+1:r.k0,o=[1/0,1/0,1/0],s=[-1/0,-1/0,-1/0];for(let e=i;e<=a;e+=1)for(let t=0;t<3;t+=1)o[t]=Math.min(o[t],l.boxes[6*e+t]),s[t]=Math.max(s[t],l.boxes[6*e+3+t]);typeof t.zLimit==`number`&&Number.isFinite(t.zLimit)&&(s[2]=t.zLimit),_={lo:o,hi:s}}let y=ni(l.levels,t.e),b=y.f<.5?y.k0:y.k0+1,x=l.gpu,S=c;if(u){if(l.maxLinePoints===void 0){let e=0;for(let t=0;t<c.count;t+=1)e=Math.max(e,c.start[t+1]-c.start[t]);l.maxLinePoints=e}u.needles&&(S={...c,arcOrigin:Float64Array.from(u.frame.material,e=>-e),sew:{visible:u.frame.visible,needles:u.needles}})}return Sr(S,r,{...u?{sewn:!0,box:u.cameraBox}:{},zLimit:g,sides:l.sides,..._?{centerBox:_,orderSet:{orders:l.orders,index:b}}:{},...t.flow?{flow:t.flow}:{},...x?{remap:{texture:x.orders,row0:b*x.orderRows,points:x.points}}:{},prepare:(e,i)=>{if(qt(c,i.sides,e),!x&&l.stripBuffer&&l.ribbon===gt&&(l.orderLevel!==b||l.generation!==Ct)){n.bindVertexArray(We),n.bindBuffer(n.COPY_READ_BUFFER,l.stripBuffer);let e=Uint32Array.BYTES_PER_ELEMENT;n.copyBufferSubData(n.COPY_READ_BUFFER,n.ELEMENT_ARRAY_BUFFER,b*gt*e,yt*e,gt*e),n.bindBuffer(n.COPY_READ_BUFFER,null),n.bindVertexArray(null),_t.set(l.orders[b]),St.set(l.strips.subarray(b*gt,(b+1)*gt)),Ct+=1,l.orderLevel=b,l.generation=Ct}Ot=void 0;let a=f??{points:qe,pointRows:l.pointRows,shadow:Je,shadowRows:l.shadowRows,lines:Ye,lineRows:l.lineRows};if(u&&d&&f){let e={viewProj:ie(i.camera,Di),pixelScale:i.pixelScale,radius:i.width/2,widen:i.widen,minRadius:i.minRadius,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight,tuck:i.tuck},{basePoints:o,baseLines:p}=f;s.interpolate(l.set,t.e,void 0,{...a,points:o,lines:p},{texture:_i(u.frame,r),stretchBase:c.count,...l.maxLinePoints===void 0?{}:{maxLinePoints:l.maxLinePoints},edge:e}),d.run({points:o,lines:p,pointCount:l.set.pointCount,lineCount:c.count,sewnPoints:l.maxLinePoints??l.set.pointCount},e,a)}else s.interpolate(l.set,t.e,t.lines,a)}}),`drawn`},xi=(e,t,r)=>{if(n.isContextLost?.())return!1;let i=zr();if(!i)return!1;if(t.length<r*2*4)throw Error(`stretchInputs: 入力が短い`);return i.setInputs(e,t,r),!0},Si=(e,t,n)=>{let r=Br,i=r?.gpu;if(!r||!i||r.key[0]!==e)return;let a=i.layers,o=i.count,s=i.points,c=i.knots,l=Math.min(4,o),u=new Int32Array(l).fill(-1),d=new Float64Array(l).fill(-1/0),f=new Int32Array(l),p=new Float64Array(l);for(let e=0;e<o;e+=1){let r=t!==void 0&&t.length===o?t[e]:n,s=e*a,m=Math.min(c[s+a-1],Math.max(c[s],Number.isFinite(r)?r:c[s])),h=0;for(let e=1;e<a-1;e+=1)m>=c[s+e]&&c[s+e+1]>c[s+e]&&(h=e);let g=c[s+h],_=c[s+h+1],v=g<=0,y=v?Math.sqrt(Math.max(m,0)):m-g,b=v?Math.sqrt(Math.max(_,0)):_-g,x=b>0?Math.min(1,Math.max(0,y/b)):0,S=i.tops[h*o+e],C=S+(i.tops[(h+1)*o+e]-S)*x;if(!(C>d[l-1]))continue;let w=l-1;for(;w>0&&C>d[w-1];)d[w]=d[w-1],u[w]=u[w-1],f[w]=f[w-1],p[w]=p[w-1],--w;d[w]=C,u[w]=e,f[w]=h,p[w]=x}let m=0;for(let e=0;e<l;e+=1){let t=u[e];if(t<0)continue;let n=f[e]*o*s+t*s,r=n+o*s,a=p[e];for(let e=0;e<s;e+=1){let t=i.z[n+e]+(i.z[r+e]-i.z[n+e])*a;t>m&&(m=t)}}return m},Ti=(e,t,n)=>{let r=zr();if(r&&r.inputsOwner()===e.inputs)return r.probe(t,n,e.wire,e.count)},Ei,Di=new Float32Array(16),Oi=(e,t,r,i,a)=>{let o=e.start[e.count]??0,s=Ze?.transform??1,c=n.drawingBufferWidth/s,l=n.drawingBufferHeight/s,u=t.mesh??{},d=Oo(u.threadWiden,0),f=Oo(u.threadMinRadius,G),{camera:p,zoom:m,width:h,zLimit:g}=an(e,t,c,l),_=Math.max(1,Math.ceil(o*3/Ia)),v=Math.max(1,Math.ceil(o/Ia)),y=Math.max(1,Math.ceil(Pa*e.count/Ia)),b=new Float32Array(Ia*_*4),x=new Float32Array(Ia*y*4),S=new Float32Array(Ia*v*za);Ue(`items`,()=>{Cn(e,b),Zt(e,S),Bo(e,b,x,p,{pixelScale:m*(p.fov>0?p.eye:1)*s,radius:h/2,widen:d,minRadius:f,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight,tuck:i});for(let e=0,t=7;e<o;e+=1,t+=12)b[t]=2*Math.floor(b[t]/2)});let C=Ue(`upload`,()=>{let t=a.setBase(b,_,x,y,o,e.count);return Hr(_,v,y),t});return{key:r,items:e,tuck:i,zLimit:g,box:en(e),shadow:S,edgeBase:C,pointRows:_,shadowRows:v,lineRows:y,orderView:void 0,orderGeneration:-1}},ki,Ai=(e,t,n,r)=>{if(ki=void 0,!kt(t))return!1;if(!rr(t))return ki=`frame`,!1;let i=Ve(r,()=>ji(e,t,n));return i&&(sr=()=>Ai(e,t,n)),fr(),i},ji=(e,t,r)=>{if(e.count===0||(e.start[e.count]??0)===0)return!1;let i=Ir();if(p&&!i.ready())return ki=`edge`,!1;let a=i.pass();if(!a)return!1;let o=Na(t.mesh?.tuckRatio),c=Ei;c&&c.key===r&&c.items===e&&Object.is(c.tuck,o)||(c=Oi(e,t,r,o,a),Ei=c);let l=c;return Sr(e,t,{cameraOnly:!0,zLimit:l.zLimit,box:l.box,prepare:(t,r)=>{Ue(`items`,()=>{(At!==l||dt!==r.sides)&&(qt(e,r.sides,t),At=l);let n=l.orderView;n&&l.orderGeneration===Ct&&Object.is(n[0],t[2])&&Object.is(n[1],t[6])&&Object.is(n[2],t[10])||(Dt(e,t),l.orderView=[t[2],t[6],t[10]],l.orderGeneration=Ct)}),Ot!==l&&(Ue(`upload`,()=>{n.activeTexture(s),n.bindTexture(n.TEXTURE_2D,Je),n.texSubImage2D(n.TEXTURE_2D,0,0,0,Ia,l.shadowRows,n.RGBA,n.FLOAT,l.shadow),n.activeTexture(n.TEXTURE0)}),Ot=l),a.run(l.edgeBase,{viewProj:ie(r.camera,Di),pixelScale:r.pixelScale,radius:r.width/2,widen:r.widen,minRadius:r.minRadius,tuck:r.tuck,fringe:Ba,viewportW:n.drawingBufferWidth,viewportH:n.drawingBufferHeight},{points:qe,pointRows:l.pointRows,lines:Ye,lineRows:l.lineRows},!p)}}),!0};return Lt(t),{draw(e,t){kr(ko(e),t)},drawTyped(e,t,n,r){return S=x(),kr(e,t,n,r)},sewProgramsReady:or,sewHairLimit:e=>ir(e,be(Un(e)))?nr(n):1/0,sewTableReady:ai,drawStretch:vi,drawSewStretch:yi,prepareStretch:$r,whenProgramsSettled:mr,warmPending:()=>Cr!==void 0,cameraPending:()=>ki!==void 0,cameraLinkPending:()=>ki?ki===`frame`?ur():Fr?.ready()===!1:!1,firstImageAt:()=>y,setPassProbe:e=>{Se=e,Y=!1},stretchReady:ti,stretchInputs:xi,stretchGpuUsable:e=>{let t=zr();return t&&e&&k()?(Er(t,e),ke(n)&&!n.isContextLost?.()&&Nr()):t&&e&&(E=e),t!==null},stretchTop:Si,stretchShapeProbe:Ti,hairOrderTables:()=>J?.orderTables()??null,stretchKnots:()=>{let e=Br,t=e?.gpu;return e&&t?{grid:e.levels,layers:t.layers,count:t.count,knots:t.knots}:void 0},stretchStyleUsable:Yr,drawCamera:Ai,resize:Rt,materialNote:()=>{let e=se(tr),t=tr===void 0?void 0:ye.get(tr);return(Ie?t?.hairMaterialNote?.():void 0)||(e!==void 0&&(W?ce(e.name):e.failed)||(W?jt?.strategyUnavailable(tr)??!1:t?.failed()??!1)||W&&(jt?.boxWallUnavailable()??!1)?Nt:null)},hairNote:()=>Ie&&(J?.failed()??!1)?Kn:null,hairLayerNote:()=>Ie&&(J?.hairLayerMissing()??!1)?qn:null,hairPathNote:()=>{let e=Ie&&J?J.bodyPath():null;return J&&e?Jn(J.layerFormat(),e):null}}}function Go(e,t){let n=Number.isFinite(t)&&t>0?t:1;return Number.isInteger(n)?Math.round(e):Math.round(e*n)/n}function Ko(e){let{zeroCenter:t,viewportWidth:n,viewportHeight:r,panX:i,panY:a,devicePixelRatio:o}=e,s=t!==void 0&&Number.isFinite(t.x)&&Number.isFinite(t.y),c=s?t.x:n/2,l=s?t.y:r/2,u=Go(n/2+i-c,o),d=Go(r/2+a-l,o);return{offsetX:u,offsetY:d,center:{x:u+c,y:d+l}}}var qo=[[`createProgram`,`deleteProgram`],[`createShader`,`deleteShader`],[`createVertexArray`,`deleteVertexArray`],[`createFramebuffer`,`deleteFramebuffer`],[`createRenderbuffer`,`deleteRenderbuffer`],[`createBuffer`,`deleteBuffer`],[`createTexture`,`deleteTexture`],[`fenceSync`,`deleteSync`]];function Jo(e){let t=new Map,n=qo.map(([n,r])=>{let i=new Set,a=e[n],o=e[r];return t.set(n,(...t)=>{let n=a.apply(e,t);return n&&i.add(n),n}),t.set(r,t=>{t&&i.delete(t),o.call(e,t)}),()=>{if(!e.isContextLost())for(let t of i)o.call(e,t);i.clear()}});return{context:new Proxy(e,{get(e,n){if(t.has(n))return t.get(n);let r=Reflect.get(e,n,e);if(typeof r!=`function`)return r;let i=r.bind(e);return t.set(n,i),i}}),release(){e.isContextLost()||e.useProgram(null);for(let e of n)e()}}}function Yo({marks:e,redraw:t}){let n=!1,r=()=>e.warmPending?.()===!0||e.cameraPending?.()===!0;return{afterDraw(){n=r()},tick(){n&&!r()&&(n=!1,t())},armed:()=>n}}var Xo=1e-6;function Zo(e,t){let n=e*t;return n>0?n:0}function Qo(e,t,n){if(!(e>0))return 0;let r=Math.max(t,n),i=Math.ceil(3*e);return Number.isFinite(i)?Math.min(i,r):r}function $o(e,t){return e===0||t===1/0?1:Math.exp(-(e*e)/(2*t*t))}function es(e){let t=Number.isFinite(e)?e:0;return{x:Math.cos(t),y:-Math.sin(t)}}function ts(e){let t=Number.isFinite(e)?e:e>0?34e37:0,n=new Float32Array([t]);if(n[0]<t){let e=new Uint32Array(n.buffer);n[0]>0?e[0]+=1:n[0]<0?--e[0]:e[0]=1}return n[0]}function ns(e){let t=e.x.length,n=new Float64Array(t);for(let r=1;r<t;r+=1)n[r]=n[r-1]+Math.hypot(e.x[r]-e.x[r-1],e.y[r]-e.y[r-1]);return n}function rs(e){return Number.isNaN(e)||e<0?0:e}function is(e,t,n){let r=e.x.length,i=new Float64Array(r),a=new Int32Array(r);for(let o=0;o<r;o+=1){let s=e.r[o],c=t[o]-n*s,l=t[o]+n*s,u=0,d=r;for(;u<d;){let e=u+d>>1;t[e]<=c?u=e+1:d=e}let f=u-1;for(u=0,d=r;u<d;){let e=u+d>>1;t[e]>=l?d=e:u=e+1}let p=u<r&&t[u]>=l?u:-1;i[o]=f>=0&&p>=0?Math.min(s,Math.max(e.r[f],e.r[p])):s,a[o]=Math.round(i[o]*i[o])}return{rc:i,rc2:a}}function as(e,t){let n=e.x.length,r=new Float64Array(n),i=new Float64Array(n);if(n>=2)for(let t=0;t<n;t+=1)t===0?(r[t]=e.x[1]-e.x[0],i[t]=e.y[1]-e.y[0]):t===n-1?(r[t]=e.x[n-1]-e.x[n-2],i[t]=e.y[n-1]-e.y[n-2]):(r[t]=(e.x[t+1]-e.x[t-1])/2,i[t]=(e.y[t+1]-e.y[t-1])/2);let a=new Float64Array(n),o=new Float64Array(n);for(let s=0;s<n;s+=1){let c=e.r[s],l=0,u=0;for(let e=0;e<n;e+=1){let n=t[e]-t[s];if(Math.abs(n)>3*c)continue;let a=Math.exp(-(n*n)/(2*c*c));l+=a*r[e],u+=a*i[e]}let d=Math.hypot(l,u);d>0||(l=r[s],u=i[s],d=Math.hypot(l,u)),a[s]=d>0?l/d:1,o[s]=d>0?u/d:0}return{tx:a,ty:o}}function os(e,t){let n=Math.floor((e-1)/2),r=0;for(;r<e&&t(r);)r+=1;let i=0;for(;i<e&&t(e-1-i);)i+=1;return{lo:Math.min(r,n),hi:e-Math.min(i,e-1-n),trimHit:r>n||i>e-1-n}}function ss(e,t){let n=rs(t),r=e.map(e=>{let t=ns(e);return{...as(e,t),...is(e,t,n)}});return e.map((t,n)=>{let i=t.x.length,a=i=>{let a=t.x[i],o=t.y[i];for(let t=0;t<e.length;t+=1){if(t===n)continue;let i=e[t],s=r[t].rc2;for(let e=0;e<i.x.length;e+=1){let t=a-i.x[e],n=o-i.y[e];if(t*t+n*n<s[e])return!0}}return!1};return{...r[n],...os(i,a)}})}function cs(e,t){return e<t||e<=1e-6}var ls=64;function us(e,t,n,r,i=ls){let a=[];for(let o=0;o<=i;o+=1){let s=o/i,c=s*s,l=c*s,u=2*l-3*c+1,d=l-2*c+s,f=-2*l+3*c,p=l-c;a.push([u*e[0]+d*t[0]+f*n[0]+p*r[0],u*e[1]+d*t[1]+f*n[1]+p*r[1]])}return a}function ds(e){let{a:t,b:n}=e,r=Math.hypot(n.x-t.x,n.y-t.y),i=[t.tx*r,t.ty*r],a=[n.tx*r,n.ty*r];return{left:us([t.x-t.ty*t.w,t.y+t.tx*t.w],i,[n.x-n.ty*n.w,n.y+n.tx*n.w],a),right:us([t.x+t.ty*t.w,t.y-t.tx*t.w],i,[n.x+n.ty*n.w,n.y-n.tx*n.w],a)}}var fs=e=>e.left.concat(e.right.slice().reverse());function ps(e,t,n){let r=!1;for(let i=0,a=e.length-1;i<e.length;a=i++){let[o,s]=e[i],[c,l]=e[a];s>n!=l>n&&t<(c-o)*(n-s)/(l-s)+o&&(r=!r)}return r}function ms(e,t,n){let r=1/0;for(let i=0,a=e.length-1;i<e.length;a=i++){let[o,s]=e[a],[c,l]=e[i],u=c-o,d=l-s,f=u*u+d*d,p=f>0?((t-o)*u+(n-s)*d)/f:0;p=Math.max(0,Math.min(1,p)),r=Math.min(r,Math.hypot(t-o-p*u,n-s-p*d))}return r}function hs(e,t){let n=(e,t,n)=>(t[0]-e[0])*(n[1]-e[1])-(t[1]-e[1])*(n[0]-e[0]);for(let r=0;r+1<e.length;r+=1)for(let i=0;i+1<t.length;i+=1){let a=n(t[i],t[i+1],e[r]),o=n(t[i],t[i+1],e[r+1]),s=n(e[r],e[r+1],t[i]),c=n(e[r],e[r+1],t[i+1]);if((a>0&&o<0||a<0&&o>0)&&(s>0&&c<0||s<0&&c>0))return!0}return!1}function gs(e){if(!Number.isFinite(e))return 0;let t=e;for(;t>=Math.PI/2;)t-=Math.PI;for(;t<-Math.PI/2;)t+=Math.PI;return t}var _s=e=>Math.acos(Math.max(-1,Math.min(1,e)))*180/Math.PI;function vs(e,t){let n=Int32Array.from({length:e},(e,t)=>t),r=e=>{for(;n[e]!==e;)e=n[e];return e};for(let[e,i]of t){let t=r(e),a=r(i);t!==a&&(t<a?n[a]=t:n[t]=a)}return Int32Array.from({length:e},(e,t)=>r(t))}function ys(e,t,n,r){let i=1/0,a=1/0,o=-1/0,s=-1/0;for(let t of e)for(let[e,n]of t)e<i&&(i=e),e>o&&(o=e),n<a&&(a=n),n>s&&(s=n);return{x0:Math.max(0,Math.floor(i-t)),y0:Math.max(0,Math.floor(a-t)),x1:Math.min(n-1,Math.ceil(o+t)),y1:Math.min(r-1,Math.ceil(s+t))}}function bs(e,t){let{mask:n,graph:r,points:i}=e,a=Math.max(0,n.width|0),o=Math.max(0,n.height|0),s=a*o,c=n.data,l=r.strokes,u=l.length,d=t.strokeOverlap===`stack`,f=t.strokeOverlapBack,p=t.strokeOverlapBend,m=e=>{let[t,n]=e,r=l[t],a=i[t];if(!r||!a||r.x.length===0)return null;let o=r.x.length,s=ns(r),c=n===0?a.lo:a.hi-1;if(c<0||c>o-1)return null;let u=n===0?1:-1,d=f*r.r[c],p=c;for(;p>=0&&p<=o-1&&Math.abs(s[p]-s[c])<d;)p+=u;if(p<0||p>o-1)return null;let m=n===0?-1:1;return{x:r.x[p],y:r.y[p],tx:m*a.tx[p],ty:m*a.ty[p],w:r.r[p]}},h=[];r.junctions.forEach((e,t)=>{if(e.kind!==`X`)return;let n=e.under.map(([e,t])=>[e,t]),r={junction:t,over:e.over[0],under:n,fallback:null,bend:null,lower:null,upper:null,trim:`off`,repOver:e.over[0],repUnder:-1};if(h.push(r),e.underMany?r.fallback=`many`:n.length===2?e.underSelf&&(r.fallback=`self`):r.fallback=`no-pair`,r.fallback!==null)return;let i=m(n[0]),a=m(n[1]);if(!i||!a){r.fallback=`section`;return}if(r.lower={a:i,b:{x:a.x,y:a.y,tx:-a.tx,ty:-a.ty,w:a.w}},r.bend=_s(-(i.tx*a.tx+i.ty*a.ty)),r.bend>=p){r.fallback=`bend`;return}let o=ds(r.lower);hs(o.left,o.right)&&(r.fallback=`band`)});let g=Int32Array.from({length:u},(e,t)=>t);if(d){let e=h.map((e,t)=>t).filter(e=>h[e].fallback===null),t=e=>[h[e].under[0][0],h[e].under[1][0]],n=vs(u,e.map(t)),r=new Set(e.filter(e=>n[h[e].over]===n[h[e].under[0][0]])),i=e.filter(e=>!r.has(e)),a=vs(u,i.map(t)),o=new Set;for(let e of r){let t=h[e];(a[t.over]===a[t.under[0][0]]||a[t.over]===a[t.under[1][0]])&&o.add(a[t.over])}let s=new Set(i.filter(e=>o.has(a[h[e].under[0][0]])));g=vs(u,i.filter(e=>!s.has(e)).map(t));for(let e of r)h[e].fallback=`transitive`;for(let e of s)h[e].fallback=`component`}for(let e of h)e.repOver=g[e.over],e.repUnder=e.under.length===2?g[e.under[0][0]]:-1;let _=(e,t,n)=>{let r=l[e],a=i[e],o=r.x.length,s=0,c=1/0;for(let e=0;e<o;e+=1){let i=(r.x[e]-t)**2+(r.y[e]-n)**2;i<c&&(c=i,s=e)}return Math.sign(-(t-r.x[s])*a.ty[s]+(n-r.y[s])*a.tx[s])},v=[];for(let e of h){if(!t.strokeOverTrim){e.trim=`off`;continue}if(e.fallback!==null||!e.lower){e.trim=`skip`;continue}let n=fs(ds(e.lower)),s=l[e.over],c=i[e.over],u=s.x.length,d=ns(s),m=r.junctions[e.junction],h=0,g=1/0;for(let e=0;e<u;e+=1){let t=(s.x[e]-m.x)**2+(s.y[e]-m.y)**2;t<g&&(g=t,h=e)}let _=e=>{let t=h;for(;ps(n,s.x[t],s.y[t]);){if(t+e<0||t+e>u-1)return-1;t+=e}let r=d[t],i=f*s.r[t];for(;t+e>=0&&t+e<=u-1&&Math.abs(d[t]-r)<i;)t+=e;return t},y=_(-1),b=_(1);if(y<0||b<0||y>=b){e.trim=`section`;continue}let x=e=>({x:s.x[e],y:s.y[e],tx:c.tx[e],ty:c.ty[e],w:s.r[e]});if(e.upper={a:x(y),b:x(b)},_s(e.upper.a.tx*e.upper.b.tx+e.upper.a.ty*e.upper.b.ty)>=p){e.trim=`bend`;continue}let S=fs(ds(e.upper)),C=e.upper,w=1.5*Math.max(C.a.w,C.b.w,e.lower.a.w,e.lower.b.w),T=ys([n,S],w,a,o);e.trim=`applied`,v.push({c:e,top:e.over,lowerPoly:n,upperPoly:S,box:T,inWin:(e,t)=>(e-C.a.x)*C.a.tx+(t-C.a.y)*C.a.ty>=0&&(e-C.b.x)*C.b.tx+(t-C.b.y)*C.b.ty<=0,overlapped:!1})}if(v.length>1){let e=new Int32Array(s).fill(-1);v.forEach((t,n)=>{for(let r=t.box.y0;r<=t.box.y1;r+=1)for(let i=t.box.x0;i<=t.box.x1;i+=1){let o=r*a+i;c[o]&&t.inWin(i,r)&&(e[o]>=0&&e[o]!==n?(t.overlapped=!0,v[e[o]].overlapped=!0):e[o]=n)}})}let y=[];return d&&h.forEach((e,t)=>{if(e.fallback!==null||!e.lower)return;let n=ds(e.lower),r=fs(n);y.push({ci:t,c:e,edges:n,poly:r,box:ys([r],1,a,o)})}),{W:a,H:o,crosses:h,rep:g,plans:v,bands:y,sideOf:_}}function xs(e,t){let n=t[e.under[0][0]]??t[e.under[1][0]]??[1,0],r=t[e.under[1][0]]??n,i=Math.atan2(n[1],n[0]);return{angA:i,delta:gs(Math.atan2(r[1],r[0])-i)}}function Ss(e,t,n,r,i,a,o,s,c){return{gl:e,x:t,y:n,w:r,h:i,format:a,type:o,out:s,framebuffer:c}}function Cs(e,t){let{gl:n,x:r,y:i,w:a,h:o,format:s,type:c,framebuffer:l}=e,u=l?n.getParameter(n.READ_FRAMEBUFFER_BINDING):null;l&&n.bindFramebuffer(n.READ_FRAMEBUFFER,l);try{n.readPixels(r,i,a,o,s,c,t)}finally{l&&n.bindFramebuffer(n.READ_FRAMEBUFFER,u)}}var ws=e=>typeof e==`object`&&!!e&&`gl`in e&&`out`in e;function Ts(e){if(Array.isArray(e)){for(let t of e)if(!ws(t)||typeof t.gl?.readPixels!=`function`||typeof t.x!=`number`||typeof t.y!=`number`||typeof t.w!=`number`||typeof t.h!=`number`||typeof t.format!=`number`||typeof t.type!=`number`||!ArrayBuffer.isView(t.out)||![`[object Float32Array]`,`[object Int32Array]`,`[object Uint8Array]`].includes(Object.prototype.toString.call(t.out)))throw Error(`場の計算の読みの求めでない`);return e}if(ws(e))return[e];throw Error(`場の計算の読みの求めでない`)}function Es(e){return{gl:e,error:!0}}var Ds=e=>typeof e==`object`&&!!e&&`gl`in e&&`error`in e,Os=class extends Error{constructor(){super(`場の計算を取り消した`),this.name=`CancelledError`}};function ks(e){return e instanceof Os||e instanceof Error&&e.name===`CancelledError`}function As(e){if(e?.aborted)throw new Os}function js(e){let t=e.next();for(;!t.done;){let n=t.value;if(Ds(n)){t=e.next(n.gl.getError());continue}let r=Ts(n);try{for(let e of r)Cs(e,e.out)}catch(n){t=e.throw(n);continue}t=e.next(Array.isArray(n)?r.map(e=>e.out):void 0)}return t.value}function Ms(){let e=globalThis.MessageChannel;return typeof e==`function`?new Promise(t=>{let n=new e;n.port1.onmessage=()=>{n.port1.close(),t()},n.port2.postMessage(0)}):new Promise(e=>setTimeout(e,0))}var Ns=new WeakMap;function Ps(e,t,n){if(n&&n.bytes>=t)return n;let r=e.createBuffer();if(!r)throw Error(`読み戻しの buffer が作れない`);let i=Math.max(4,t);e.bindBuffer(e.PIXEL_PACK_BUFFER,r);try{e.bufferData(e.PIXEL_PACK_BUFFER,i,e.STREAM_READ)}catch(t){throw e.deleteBuffer(r),t}finally{e.bindBuffer(e.PIXEL_PACK_BUFFER,null)}return n&&e.deleteBuffer(n.buffer),{buffer:r,bytes:i}}var Fs=16;function Is(e){let t=e.getParameter(e.ACTIVE_TEXTURE),n=[];for(let t=0;t<Fs;t+=1)e.activeTexture(e.TEXTURE0+t),n.push(e.getParameter(e.TEXTURE_BINDING_2D));return e.activeTexture(t),{fb:e.getParameter(e.FRAMEBUFFER_BINDING),readFb:e.READ_FRAMEBUFFER_BINDING===void 0?void 0:e.getParameter(e.READ_FRAMEBUFFER_BINDING),vao:e.getParameter(e.VERTEX_ARRAY_BINDING),program:e.getParameter(e.CURRENT_PROGRAM),viewport:e.getParameter(e.VIEWPORT),active:t,units:n}}function Ls(e,t){e.bindFramebuffer(e.FRAMEBUFFER,t.fb),t.readFb!==void 0&&t.readFb!==t.fb&&e.bindFramebuffer(e.READ_FRAMEBUFFER,t.readFb),e.bindVertexArray(t.vao),e.useProgram(t.program),e.viewport(t.viewport[0],t.viewport[1],t.viewport[2],t.viewport[3]);for(let n=0;n<Fs;n+=1)e.activeTexture(e.TEXTURE0+n),e.bindTexture(e.TEXTURE_2D,t.units[n]);e.activeTexture(t.active)}async function Rs(e,t){for(;;)if(await Ms(),e.isContextLost()||e.getSyncParameter(t,e.SYNC_STATUS)===e.SIGNALED)return}async function zs(e){let t=e.fenceSync(e.SYNC_GPU_COMMANDS_COMPLETE,0);if(!t)throw Error(`読み戻しの fence が作れない`);try{e.flush(),await Rs(e,t)}finally{e.isContextLost()||e.deleteSync(t)}}function Bs(e,t){let n=new Map,r=e.map(e=>{let t=n.get(e.gl);t||(t={bytes:0},n.set(e.gl,t));let r=Math.ceil(t.bytes/4)*4;return t.bytes=r+e.out.byteLength,{req:e,offset:r}});for(let{req:e,offset:i}of r){let{gl:r}=e;if(r.isContextLost())continue;let a=n.get(r),o=a.buffer??=t(r,a.bytes);r.bindBuffer(r.PIXEL_PACK_BUFFER,o);try{Cs(e,i)}finally{r.bindBuffer(r.PIXEL_PACK_BUFFER,null)}}for(let[e,t]of n)t.buffer&&!e.isContextLost()&&(t.saved=Is(e));return{reads:r,contexts:n}}function Vs(e){for(let{req:{gl:t,out:n},offset:r}of e.reads){let i=e.contexts.get(t)?.buffer;if(i&&!t.isContextLost()&&n.length!==0){t.bindBuffer(t.PIXEL_PACK_BUFFER,i);try{t.getBufferSubData(t.PIXEL_PACK_BUFFER,r,n,0,n.length)}finally{t.bindBuffer(t.PIXEL_PACK_BUFFER,null)}}}}function Hs(e){for(let[t,{saved:n}]of e.contexts)n&&!t.isContextLost()&&Ls(t,n)}async function Us(e){let t=new Map;try{let n=Bs(e,(e,n)=>{let r=Ps(e,n,Ns.get(e));return Ns.delete(e),t.set(e,r),r.buffer});try{let e=await Promise.allSettled(Array.from(n.contexts,async([e,{buffer:t}])=>{t&&!e.isContextLost()&&await zs(e)}));for(let t of e)if(t.status===`rejected`)throw t.reason;Vs(n)}finally{Hs(n)}return e.map(e=>e.out)}finally{for(let[e,n]of t){if(e.isContextLost())continue;let t=Ns.get(e);t&&t.bytes>=n.bytes?e.deleteBuffer(n.buffer):(t&&e.deleteBuffer(t.buffer),Ns.set(e,n))}}}function Ws(e){try{e.return(void 0)}catch{}throw new Os}async function Gs(e,t){t?.aborted&&Ws(e);let n=e.next();for(;!n.done;){let r=n.value;if(Ds(r)){n=e.next(r.gl.NO_ERROR);continue}let i=Ts(r),a;try{a=i.length===0?[]:await Us(i)}catch(r){t?.aborted&&Ws(e),n=e.throw(r);continue}t?.aborted&&Ws(e),n=e.next(Array.isArray(r)?a:void 0)}return n.value}async function Ks(e){let t=e.length,n=Array(t),r=e.map(()=>new Map),i=t=>{try{Ws(e[t].job)}catch(e){n[t]={ok:!1,error:e}}},a=(t,a)=>{let o=e[t].job;try{let s=a();for(;;){if(s.done)return n[t]={ok:!0,value:s.value},null;let a=s.value;if(Ds(a)){s=o.next(a.gl.NO_ERROR);continue}let c=Ts(a);if(c.length===0){if(e[t].signal?.aborted)return i(t),null;s=o.next([])}else try{let e=r[t];return{i:t,batch:Bs(c,(t,n)=>{let r=Ps(t,n,e.get(t));return e.set(t,r),r.buffer}),returnOutputs:Array.isArray(a)}}catch(n){if(e[t].signal?.aborted)return i(t),null;s=o.throw(n)}}}catch(e){return n[t]={ok:!1,error:e},null}},o=async()=>{let n=[];for(let r=0;r<t;r+=1){if(r>0&&await Ms(),e[r].signal?.aborted){i(r);continue}let t=a(r,()=>e[r].job.next());t&&n.push(t)}for(;n.length>0;){let t=new Set;for(let{batch:e}of n)for(let[n,{buffer:r}]of e.contexts)r&&t.add(n);let r=new Map;await Promise.all(Array.from(t,async e=>{if(!e.isContextLost())try{await zs(e)}catch(t){r.set(e,t)}}));let o=[];for(let[t,s]of n.entries()){t>0&&await Ms();let n=e[s.i].job,c;try{try{for(let e of s.batch.contexts.keys())if(r.has(e))throw r.get(e);Vs(s.batch)}finally{Hs(s.batch)}c=()=>n.next(s.returnOutputs?s.batch.reads.map(({req:e})=>e.out):void 0)}catch(e){c=()=>n.throw(e)}if(e[s.i].signal?.aborted){i(s.i);continue}let l=a(s.i,c);l&&o.push(l)}n=o}};try{await o()}finally{for(let e of r)for(let[t,{buffer:n}]of e)t.isContextLost()||t.deleteBuffer(n)}return n.map(e=>e??{ok:!1,error:Error(`場の計算が終わらなかった`)})}var qs=Promise.resolve();function Js(e,t){let n=()=>t?.aborted?Promise.reject(new Os):e(),r=qs.then(n,n);return qs=r.catch(()=>void 0),r}var Ys=new WeakMap;function Xs(e,t){e&&Ys.set(e,t)}var Zs=new WeakMap;function Qs(e,t,n=``){let r=Ys.get(t);if(r===void 0)return e.checkFramebufferStatus(e.FRAMEBUFFER);let i=`${r}|${n}`,a=Zs.get(e);if(a?.has(i))return e.FRAMEBUFFER_COMPLETE;let o=e.checkFramebufferStatus(e.FRAMEBUFFER);return o===e.FRAMEBUFFER_COMPLETE&&(a||Zs.set(e,a=new Set),a.add(i)),o}var $s=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+`,ec=`
+const ivec2 NB[8] = ivec2[8](ivec2(-1, -1), ivec2(0, -1), ivec2(1, -1), ivec2(-1, 0), ivec2(1, 0), ivec2(-1, 1), ivec2(0, 1), ivec2(1, 1));
+bool inImg(ivec2 q) { return q.x >= 0 && q.y >= 0 && q.x < uSize.x && q.y < uSize.y; }
+ivec2 pxAt(int i) { return ivec2(i % uSize.x, i / uSize.x); }
+`,tc=`
+uniform highp sampler2D uPoly;
+uniform int uPolyW;
+uniform int uPolyN;
+vec2 vtx(int g) { return texelFetch(uPoly, ivec2(g % uPolyW, g / uPolyW), 0).xy; }
+bool inPoly(int st, vec2 q) {
+  bool ins = false;
+  int j = uPolyN - 1;
+  for (int i = 0; i < uPolyN; i++) {
+    vec2 a = vtx(st + i);
+    vec2 b = vtx(st + j);
+    if ((a.y > q.y) != (b.y > q.y) && q.x < (b.x - a.x) * (q.y - a.y) / (b.y - a.y) + a.x) ins = !ins;
+    j = i;
+  }
+  return ins;
+}
+bool inBox(ivec2 c, ivec4 b) { return c.x >= b.x && c.y >= b.y && c.x <= b.z && c.y <= b.w; }
+`,nc=`${$s}
+uniform highp isampler2D uPtI;
+uniform int uPW;
+ivec2 ptAt(int g) { return ivec2(g % uPW, g / uPW); }
+${tc}
+uniform highp sampler2D uMask;
+uniform highp sampler2D uTan;
+uniform isampler2D uPlanI;
+uniform highp sampler2D uPlanF;
+uniform int uNPlan;
+out int o;
+float distPoly(int st, vec2 q) {
+  float m = 3.0e38;
+  int j = uPolyN - 1;
+  for (int i = 0; i < uPolyN; i++) {
+    vec2 a = vtx(st + j);
+    vec2 v = vtx(st + i) - a;
+    float qq = dot(v, v);
+    float t = qq > 0.0 ? dot(q - a, v) / qq : 0.0;
+    t = clamp(t, 0.0, 1.0);
+    m = min(m, length(q - a - t * v));
+    j = i;
+  }
+  return m;
+}
+int sideOf(int st, int n, ivec2 c) {
+  int bi = 0;
+  int bb = 0x7fffffff;
+  for (int i = 0; i < n; i++) {
+    ivec2 e = texelFetch(uPtI, ptAt(st + i), 0).xy - c;
+    int d = e.x * e.x + e.y * e.y;
+    if (d < bb) {
+      bb = d;
+      bi = i;
+    }
+  }
+  ivec2 pt = texelFetch(uPtI, ptAt(st + bi), 0).xy;
+  vec2 t = texelFetch(uTan, ptAt(st + bi), 0).xy;
+  float v = -float(c.x - pt.x) * t.y + float(c.y - pt.y) * t.x;
+  return v > 0.0 ? 1 : (v < 0.0 ? -1 : 0);
+}
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int tp = -1;
+  if (texelFetch(uMask, c, 0).r > 0.5) {
+    vec2 q = vec2(c);
+    for (int t = 0; t < uNPlan; t++) {
+      if (!inBox(c, texelFetch(uPlanI, ivec2(0, t), 0))) continue;
+      vec4 A = texelFetch(uPlanF, ivec2(0, t), 0);
+      vec4 B = texelFetch(uPlanF, ivec2(1, t), 0);
+      if (dot(q - A.xy, A.zw) < 0.0 || dot(q - B.xy, B.zw) > 0.0) continue;
+      ivec4 J = texelFetch(uPlanI, ivec2(1, t), 0);
+      int pi = texelFetch(uPlanI, ivec2(2, t), 0).x;
+      bool inT = inPoly(J.x, q);
+      bool inL = inPoly(J.y, q);
+      bool cl = distPoly(J.y, q) < distPoly(J.x, q);
+      int sd = sideOf(J.z, J.w, c);
+      tp = (pi << 5) | (inT ? 1 : 0) | (inL ? 2 : 0) | (cl ? 4 : 0) | ((sd + 1) << 3);
+      break;
+    }
+  }
+  o = tp;
+}`,rc=`${$s}
+uniform isampler2D uProp;
+out int o;
+void main() { o = texelFetch(uProp, ivec2(gl_FragCoord.xy), 0).y; }`,ic=`
+uniform isampler2D uPlan;
+uniform int uWave;
+`,ac=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uTp;
+${ic}
+out ivec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int s = texelFetch(uS, c, 0).r;
+  int tp = texelFetch(uTp, c, 0).r;
+  int cand = -1;
+  if (tp >= 0) {
+    int pi = tp >> 5;
+    if (texelFetch(uPlan, ivec2(1, pi), 0).x == uWave) {
+      ivec4 A = texelFetch(uPlan, ivec2(0, pi), 0);
+      bool inT = (tp & 1) != 0;
+      if (inT && (s == A.y || s == A.z)) s = A.x;
+      else if (!inT && s == A.x && (tp & 6) != 0) cand = (((tp >> 3) & 3) - 1) == A.w ? A.y : A.z;
+    }
+  }
+  o = ivec4(s, cand, 0, 0);
+}`,oc=`${$s}
+uniform isampler2D uT;
+uniform ivec2 uSize;
+${ec}
+out ivec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  ivec4 v = texelFetch(uT, c, 0);
+  if (v.y >= 0 && v.z == 0) {
+    for (int i = 0; i < 8; i++) {
+      ivec2 q = c + NB[i];
+      if (!inImg(q)) continue;
+      ivec4 w = texelFetch(uT, q, 0);
+      if (w.x == v.y || (w.z != 0 && w.y == v.y)) {
+        v.z = 1;
+        break;
+      }
+    }
+  }
+  o = v;
+}`,sc=`${$s}
+uniform isampler2D uT;
+out int o;
+void main() {
+  ivec4 v = texelFetch(uT, ivec2(gl_FragCoord.xy), 0);
+  o = v.z != 0 ? v.y : v.x;
+}`,cc=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uFlag;
+uniform ivec2 uSize;
+out int o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int s = texelFetch(uS, c, 0).r;
+  o = s >= 0 && texelFetch(uFlag, ivec2(s, 0), 0).r != 0 ? c.y * uSize.x + c.x : -1;
+}`,lc=`float depthOf(int v) { return float(v) * (1.0 / 16777216.0); }`,uc=`${$s}
+uniform isampler2D uC;
+${lc}
+out int o;
+void main() {
+  int v = texelFetch(uC, ivec2(gl_FragCoord.xy), 0).r;
+  o = v;
+  gl_FragDepth = v >= 0 ? depthOf(v) : 1.0;
+}`,dc=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uC;
+uniform ivec2 uSize;
+uniform ivec4 uRoi;
+${ec}
+flat out int vVal;
+void main() {
+  int w = uRoi.z - uRoi.x + 1;
+  ivec2 c = uRoi.xy + ivec2(gl_VertexID % w, gl_VertexID / w);
+  gl_PointSize = 1.0;
+  gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+  vVal = -1;
+  int s = texelFetch(uS, c, 0).r;
+  if (s < 0) return;
+  int rp = texelFetch(uC, c, 0).r;
+  if (rp < 0) return;
+  int m = rp;
+  for (int i = 0; i < 8; i++) {
+    ivec2 q = c + NB[i];
+    if (!inImg(q) || texelFetch(uS, q, 0).r != s) continue;
+    m = min(m, texelFetch(uC, q, 0).r);
+  }
+  if (m >= rp) return;
+  vVal = m;
+  // viewport は roi なので、NDC は roi の内の座標で。
+  gl_Position = vec4((vec2(pxAt(rp) - uRoi.xy) + 0.5) / vec2(uRoi.zw - uRoi.xy + 1) * 2.0 - 1.0, 0.0, 1.0);
+}`,fc=`${$s}
+${lc}
+flat in int vVal;
+out int o;
+void main() {
+  o = vVal;
+  gl_FragDepth = depthOf(vVal);
+}`,pc=`${$s}
+uniform isampler2D uC;
+uniform ivec2 uSize;
+${ec}
+out int o;
+void main() {
+  int v = texelFetch(uC, ivec2(gl_FragCoord.xy), 0).r;
+  for (int i = 0; i < 1024 && v >= 0; i++) {
+    int w = texelFetch(uC, pxAt(v), 0).r;
+    if (w == v) break;
+    v = w;
+  }
+  o = v;
+}`,mc=`${$s}
+uniform highp isampler2D uPtI;
+uniform int uPW;
+ivec2 ptAt(int g) { return ivec2(g % uPW, g / uPW); }
+uniform isampler2D uS;
+uniform isampler2D uC;
+uniform isampler2D uRole;
+uniform ivec2 uSize;
+void main() {
+  int g = gl_VertexID;
+  ivec4 a = texelFetch(uPtI, ptAt(g), 0);
+  gl_PointSize = 1.0;
+  bool ok = a.x >= 0 && a.y >= 0 && a.x < uSize.x && a.y < uSize.y && texelFetch(uRole, ivec2(a.w, 0), 0).r != 0
+    && texelFetch(uS, a.xy, 0).r == a.w;
+  if (!ok) {
+    gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    return;
+  }
+  int r = texelFetch(uC, a.xy, 0).r;
+  ivec2 rp = ivec2(r % uSize.x, r / uSize.x);
+  gl_Position = vec4((vec2(rp) + 0.5) / vec2(uSize) * 2.0 - 1.0, 0.0, 1.0);
+}`,hc=`${$s}
+out int o;
+void main() { o = 1; }`,gc=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uC;
+uniform isampler2D uReach;
+uniform isampler2D uTp;
+uniform ivec2 uSize;
+${ic}
+${ec}
+out int o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int s = texelFetch(uS, c, 0).r;
+  int tp = texelFetch(uTp, c, 0).r;
+  if (tp >= 0 && s >= 0) {
+    int pi = tp >> 5;
+    if (texelFetch(uPlan, ivec2(1, pi), 0).x == uWave) {
+      ivec4 A = texelFetch(uPlan, ivec2(0, pi), 0);
+      if (s == A.x && texelFetch(uReach, pxAt(texelFetch(uC, c, 0).r), 0).r == 0) s = (((tp >> 3) & 3) - 1) == A.w ? A.y : A.z;
+    }
+  }
+  o = s;
+}`,_c=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uC;
+uniform isampler2D uRows;
+uniform ivec2 uSize;
+uniform int uTile;
+uniform int uTilesX;
+out vec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int k = texelFetch(uRows, ivec2(c.y, 0), 0).r;
+  ivec2 base = ivec2(c.x % uTilesX, c.x / uTilesX) * uTile;
+  float n = 0.0;
+  for (int j = 0; j < uTile; j++) {
+    for (int i = 0; i < uTile; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x >= uSize.x || q.y >= uSize.y) continue;
+      if (texelFetch(uS, q, 0).r == k && texelFetch(uC, q, 0).r == q.y * uSize.x + q.x) n += 1.0;
+    }
+  }
+  o = vec4(n, 0.0, 0.0, 0.0);
+}`,vc=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uTp;
+uniform isampler2D uProp;
+${ic}
+out int o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int s = texelFetch(uS, c, 0).r;
+  int tp = texelFetch(uTp, c, 0).r;
+  if (tp >= 0 && texelFetch(uPlan, ivec2(1, tp >> 5), 0).y != 0) s = texelFetch(uProp, c, 0).y;
+  o = s;
+}`,yc=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uRep;
+out int o;
+void main() {
+  int s = texelFetch(uS, ivec2(gl_FragCoord.xy), 0).r;
+  o = s >= 0 ? texelFetch(uRep, ivec2(s, 0), 0).r : -1;
+}`,bc=`
+uniform isampler2D uBand;
+uniform int uNBand;
+`,xc=`${$s}
+uniform isampler2D uL;
+uniform isampler2D uH;
+uniform int uWave;
+${tc}
+${bc}
+out ivec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int l = texelFetch(uL, c, 0).r;
+  int cl = -1;
+  if (l >= 0 && texelFetch(uH, c, 0).r < 0) {
+    vec2 q = vec2(c);
+    for (int b = 0; b < uNBand; b++) {
+      ivec4 B = texelFetch(uBand, ivec2(1, b), 0);
+      if (B.w != uWave || B.y != l) continue;
+      if (!inBox(c, texelFetch(uBand, ivec2(0, b), 0))) continue;
+      if (!inPoly(B.x, q)) continue;
+      cl = b;
+      break;
+    }
+  }
+  o = ivec4(cl, 0, 0, 0);
+}`,Sc=`${$s}
+uniform isampler2D uT;
+uniform isampler2D uL;
+uniform ivec2 uSize;
+${bc}
+${ec}
+out ivec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  ivec4 v = texelFetch(uT, c, 0);
+  if (v.x >= 0 && v.y == 0) {
+    int ru = texelFetch(uBand, ivec2(1, v.x), 0).z;
+    for (int i = 0; i < 8; i++) {
+      ivec2 q = c + NB[i];
+      if (!inImg(q)) continue;
+      ivec4 w = texelFetch(uT, q, 0);
+      if (texelFetch(uL, q, 0).r == ru || (w.y != 0 && w.x == v.x)) {
+        v.y = 1;
+        break;
+      }
+    }
+  }
+  o = v;
+}`,Cc=`${$s}
+uniform isampler2D uT;
+uniform isampler2D uH;
+out int o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  ivec4 v = texelFetch(uT, c, 0);
+  o = v.y != 0 ? v.x : texelFetch(uH, c, 0).r;
+}`,wc=`${$s}
+uniform isampler2D uH;
+uniform highp sampler2D uCl;
+uniform int uClW;
+uniform int uClN;
+out vec4 o;
+vec2 cl(int g) { return texelFetch(uCl, ivec2(g % uClW, g / uClW), 0).xy; }
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int h = texelFetch(uH, c, 0).r;
+  float bu = 0.0;
+  if (h >= 0) {
+    vec2 q = vec2(c);
+    int st = h * uClN;
+    float best = 3.0e38;
+    for (int i = 0; i + 1 < uClN; i++) {
+      vec2 a = cl(st + i);
+      vec2 v = cl(st + i + 1) - a;
+      float qq = dot(v, v);
+      float t = qq > 0.0 ? dot(q - a, v) / qq : 0.0;
+      t = clamp(t, 0.0, 1.0);
+      vec2 e = q - a - t * v;
+      float d = dot(e, e);
+      if (d < best) {
+        best = d;
+        bu = (float(i) + t) / float(uClN - 1);
+      }
+    }
+  }
+  o = vec4(bu, 0.0, 0.0, 0.0);
+}`,Tc=`${$s}
+uniform isampler2D uH;
+uniform highp sampler2D uU;
+${bc}
+out vec4 o;
+void main() {
+  int b = int(gl_FragCoord.y);
+  ivec4 box = texelFetch(uBand, ivec2(0, b), 0);
+  float u0 = 3.0e38;
+  float u1 = -3.0e38;
+  for (int y = box.y; y <= box.w; y++) {
+    for (int x = box.x; x <= box.z; x++) {
+      if (texelFetch(uH, ivec2(x, y), 0).r != b) continue;
+      float u = texelFetch(uU, ivec2(x, y), 0).r;
+      u0 = min(u0, u);
+      u1 = max(u1, u);
+    }
+  }
+  o = vec4(u0, u1, 0.0, 0.0);
+}`,Ec=`${$s}
+uniform isampler2D uS;
+uniform isampler2D uL;
+uniform isampler2D uH;
+uniform isampler2D uProp;
+uniform highp sampler2D uU;
+uniform highp sampler2D uRange;
+out ivec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int s = texelFetch(uS, c, 0).r;
+  int h = texelFetch(uH, c, 0).r;
+  float uu = 0.0;
+  if (h >= 0) {
+    float u = texelFetch(uU, c, 0).r;
+    vec4 R = texelFetch(uRange, ivec2(0, h), 0);
+    uu = R.y - R.x > 0.0 ? clamp((u - R.x) / (R.y - R.x), 0.0, 1.0) : clamp(u, 0.0, 1.0);
+  }
+  o = ivec4((s + 1) | ((h + 1) << 16), texelFetch(uProp, c, 0).y, texelFetch(uL, c, 0).r, floatBitsToInt(uu));
+}`,Dc=[[`pred`,null,nc],[`init`,null,rc],[`trimA`,null,ac],[`move`,null,oc],[`moved`,null,sc],[`ccInit`,null,cc],[`ccCopy`,null,uc],[`ccHook`,dc,fc],[`ccJump`,null,pc],[`reach`,mc,hc],[`island`,null,gc],[`count`,null,_c],[`restore`,null,vc],[`relabel`,null,yc],[`claim`,null,xc],[`ok`,null,Sc],[`take`,null,Cc],[`u`,null,wc],[`urange`,null,Tc],[`final`,null,Ec]];function Oc(e){let t=Dc,n={};for(let[r,i,a]of t){let t=e(i,a);if(!t)return null;n[r]=t}return n}function kc(e,t){let n=[];return e.forEach((r,i)=>{let a=0;for(let o=0;o<i;o+=1)t(e[o],r)&&(a=Math.max(a,n[o]+1));n.push(a)}),n}var Ac=e=>[e.c.over,e.c.under[0][0],e.c.under[1][0]];function*jc(e,t){let{gl:n,passes:r,W:i,H:a,K:o,maxTex:s}=e;if(i*a>1<<24)return`隠れた層の段には mask が大きすぎる(${i}×${a})`;let{texture:c,bind:l}=e,u=n.createRenderbuffer();if(!u)return`renderbuffer が作れない`;e.onRelease(()=>n.deleteRenderbuffer(u)),n.bindRenderbuffer(n.RENDERBUFFER,u),n.renderbufferStorage(n.RENDERBUFFER,n.DEPTH_COMPONENT32F,i,a),n.bindRenderbuffer(n.RENDERBUFFER,null);let d=new Map,f=()=>n.bindFramebuffer(n.FRAMEBUFFER,e.framebuffer),p=(t,r,o)=>{if(r!==i||o!==a)return f(),e.target(t,r,o);let s=d.get(t);if(s)n.bindFramebuffer(n.FRAMEBUFFER,s);else{let r=n.createFramebuffer();if(!r)return`framebuffer が作れない`;s=r,e.onRelease(()=>n.deleteFramebuffer(r)),d.set(t,s),n.bindFramebuffer(n.FRAMEBUFFER,s),n.framebufferTexture2D(n.FRAMEBUFFER,n.COLOR_ATTACHMENT0,n.TEXTURE_2D,t,0),n.framebufferRenderbuffer(n.FRAMEBUFFER,n.DEPTH_ATTACHMENT,n.RENDERBUFFER,u);let i=Qs(n,t,`depth32f`);if(i!==n.FRAMEBUFFER_COMPLETE)return`framebuffer が COMPLETE でない(0x${i.toString(16)})`}return n.viewport(0,0,i,a),null},m=(t,n,r,i)=>(f(),e.drawChanged(t,n,r,i)),h=()=>n.drawArrays(n.TRIANGLES,0,3),g=()=>c(n.R32I,i,a,n.RED_INTEGER,n.INT,null),_=()=>c(n.RGBA32I,i,a,n.RGBA_INTEGER,n.INT,null),v=(e,t,r)=>c(n.RGBA32I,e,t,n.RGBA_INTEGER,n.INT,r),y=e=>n.uniform2i(e.loc(`uSize`),i,a),b=t.plans;for(let e of b)e.overlapped&&(e.c.trim=`split`);let x=b.map((e,t)=>({pl:e,pi:t})).filter(({pl:e})=>!e.overlapped),S=t.bands,C=x.length?x[0].pl.lowerPoly.length:S.length?S[0].poly.length:1,w=2*x.length+S.length,T=Math.max(1,w*C),E=Math.min(1024,s),D=Math.ceil(T/E),O=Math.max(1,b.length),k=Math.max(1,S.length);if(D>s||O>s||k>s)return`隠れた層の段の帯が多すぎる`;let A=new Float32Array(4*E*D),j=0,M=e=>{if(e.length!==C)throw Error(`帯の多角形の頂点の数が揃わない`);let t=j;for(let[t,n]of e)A[4*j]=t,A[4*j+1]=n,j+=1;return t},N=Math.max(1,x.length),P=new Int32Array(12*N),F=new Float32Array(8*N);x.forEach(({pl:t,pi:n},r)=>{let i=M(t.upperPoly),a=M(t.lowerPoly),o=t.c.upper;P.set([t.box.x0,t.box.y0,t.box.x1,t.box.y1],12*r),P.set([i,a,e.starts[t.top],e.counts[t.top]],12*r+4),P.set([n,0,0,0],12*r+8),F.set([o.a.x,o.a.y,o.a.tx,o.a.ty],8*r),F.set([o.b.x,o.b.y,o.b.tx,o.b.ty],8*r+4)});let I=S.map(e=>M(e.poly)),L=c(n.RGBA32F,E,D,n.RGBA,n.FLOAT,A),R=g(),z=p(R,i,a);if(z)return z;{let t=r.pred,i=v(3,N,P),a=c(n.RGBA32F,2,N,n.RGBA,n.FLOAT,F);n.useProgram(t.program),l(t,0,`uPtI`,e.ptITex),l(t,1,`uPoly`,L),l(t,2,`uMask`,e.maskTex),l(t,3,`uTan`,e.tanTex),l(t,4,`uPlanI`,i),l(t,5,`uPlanF`,a),n.uniform1i(t.loc(`uPW`),e.PW),n.uniform1i(t.loc(`uPolyW`),E),n.uniform1i(t.loc(`uPolyN`),C),n.uniform1i(t.loc(`uNPlan`),x.length),h()}let ee=[g(),g(),g()],te=ee[0],ne=(...e)=>ee.find(t=>!e.includes(t));if(z=p(te,i,a),z)return z;n.useProgram(r.init.program),l(r.init,0,`uProp`,e.propTex),h();let B=[_(),_()],V=[g(),g(),g(),g()],H={x0:0,y0:0,x1:i-1,y1:a-1},U=e=>{let t={x0:i-1,y0:a-1,x1:0,y1:0};for(let n of e)t.x0=Math.min(t.x0,n.x0),t.y0=Math.min(t.y0,n.y0),t.x1=Math.max(t.x1,n.x1),t.y1=Math.max(t.y1,n.y1);return t.x0<=t.x1&&t.y0<=t.y1?t:H},re=function*(t,r,o,s,c,l){let u=t[0],d=t[1];for(let e of t){let t=r(e);if(t)return t}let f=Math.max(1,s),h=new Int32Array(4);for(;;){for(let e=0;e<f;e+=1){let e=p(d,i,a);if(e)return e;n.viewport(c.x0,c.y0,c.x1-c.x0+1,c.y1-c.y0+1),o(u);let t=u;u=d,d=t}if(l){let e=yield*l(u,d,h);if(e!==null)return e}else{let t=m(u,d,h);if(typeof t==`string`)return t;if(yield t,n.isContextLost())return e.lostReason;if(h[0]===0)return u}f*=2}},ie=new Int32Array(Math.max(1,o)),ae=c(n.R32I,Math.max(1,o),1,n.RED_INTEGER,n.INT,ie),W=function*(t,s,c,u){ie.fill(0);for(let e of s)ie[e]=1;n.bindTexture(n.TEXTURE_2D,ae),n.texSubImage2D(n.TEXTURE_2D,0,0,0,Math.max(1,o),1,n.RED_INTEGER,n.INT,ie);let d=V[0],f=null,g=null;for(let e of V){if(g=p(e,i,a),g)return g;n.useProgram(r.ccInit.program),l(r.ccInit,0,`uS`,t),l(r.ccInit,1,`uFlag`,ae),y(r.ccInit),h()}let _=()=>n.viewport(c.x0,c.y0,c.x1-c.x0+1,c.y1-c.y0+1),v=(e,t)=>p(t,i,a)||(_(),n.useProgram(r.ccJump.program),l(r.ccJump,0,`uC`,e),y(r.ccJump),h(),null),b=new Int32Array(4),x=u?.firstCheck;for(;;){for(let e=0;e<6;e+=1){let[e,o]=V.filter(e=>e!==d&&e!==f);if(g=p(e,i,a),!g){_(),n.enable(n.DEPTH_TEST),n.depthMask(!0),n.depthFunc(n.ALWAYS),n.useProgram(r.ccCopy.program),l(r.ccCopy,0,`uC`,d),h(),n.depthFunc(n.LESS);let e=r.ccHook;n.useProgram(e.program),l(e,0,`uS`,t),l(e,1,`uC`,d),y(e),n.uniform4i(e.loc(`uRoi`),c.x0,c.y0,c.x1,c.y1),n.drawArrays(n.POINTS,0,(c.x1-c.x0+1)*(c.y1-c.y0+1)),n.disable(n.DEPTH_TEST)}if(g||(g=v(e,o),g))return g;f=d,d=o}let o=u?.drawCount?.(d);if(typeof o==`string`)return o;let s=m(f,d,b);if(typeof s==`string`)return s;let S=[s];if(o&&S.push(o),x&&S.push(x),yield S.length===1?s:S,n.isContextLost())return e.lostReason;if(x&&x.out[0]!==0)return null;if(x=void 0,b[0]===0)return d}};if(x.length){let s=n.createFramebuffer();if(!s)return`framebuffer が作れない`;e.onRelease(()=>n.deleteFramebuffer(s));let u=n.createFramebuffer();if(!u)return`framebuffer が作れない`;e.onRelease(()=>n.deleteFramebuffer(u));let d=function*(t,i,a){let o=i.length,u=c(n.R32I,o,1,n.RED_INTEGER,n.INT,Int32Array.from(i)),d=c(n.RGBA32F,e.nTiles,o,n.RGBA,n.FLOAT,null),f=c(n.RGBA32F,1,o,n.RGBA,n.FLOAT,null),p=new Float32Array(4*o),m=yield*W(t,i,a,{drawCount:i=>{n.bindFramebuffer(n.FRAMEBUFFER,s);let a=e.target(d,e.nTiles,o);return a||(n.useProgram(r.count.program),l(r.count,0,`uS`,t),l(r.count,1,`uC`,i),l(r.count,2,`uRows`,u),y(r.count),n.uniform1i(r.count.loc(`uTile`),e.tile),n.uniform1i(r.count.loc(`uTilesX`),e.tilesX),h(),a=e.target(f,1,o),a)?a:(n.useProgram(e.sumAll.program),l(e.sumAll,0,`uSrc`,d),n.uniform1i(e.sumAll.loc(`uTiles`),e.nTiles),h(),Ss(n,0,0,1,o,n.RGBA,n.FLOAT,p,s))}});return typeof m==`string`?m:Float32Array.from({length:o},(e,t)=>p[4*t])},f=new Int32Array(8*O),_=kc(x,(e,t)=>Ac(e.pl).some(e=>Ac(t.pl).includes(e)));for(let e=0;e<b.length;e+=1)f.set([0,0,0,0,-1,0,0,0],8*e);x.forEach(({pl:e,pi:n},r)=>{let i=e.c,a=t.sideOf(e.top,i.lower.a.x,i.lower.a.y);f.set([e.top,i.under[0][0],i.under[1][0],a,_[r],0,0,0],8*n)});let S=v(2,O,f),C=()=>{n.bindTexture(n.TEXTURE_2D,S),n.texSubImage2D(n.TEXTURE_2D,0,0,0,2,O,n.RGBA_INTEGER,n.INT,f)},w=()=>{C();let t=ne(te),o=p(t,i,a);if(o)return o;let s=r.restore;return n.useProgram(s.program),l(s,0,`uS`,te),l(s,1,`uTp`,R),l(s,2,`uProp`,e.propTex),l(s,3,`uPlan`,S),h(),te=t,null},T=[...new Set(x.flatMap(({pl:e})=>Ac(e)))].filter(e=>e>=0&&e<o),E=new Map;for(let t of T){let n=x.filter(({pl:e})=>Ac(e).includes(t)).map(({pl:e})=>e.box),r=e.strokeBoxes[t];if(r){let t=e.propSteps;n.push({x0:Math.max(0,r[0]-t),y0:Math.max(0,r[1]-t),x1:Math.min(i-1,r[2]+t),y1:Math.min(a-1,r[3]+t)})}E.set(t,U(n))}let D=e=>U(e.map(e=>E.get(e))),k=new Map;{let e=yield*d(te,T,D(T));if(typeof e==`string`)return e;T.forEach((t,n)=>k.set(t,e[n]))}let A=new Int32Array(Math.max(1,o)),j=c(n.R32I,Math.max(1,o),1,n.RED_INTEGER,n.INT,A),M=g(),N=Math.max(..._)+1;for(let t=0;t<N;t+=1){let s=x.filter((e,n)=>_[n]===t),c=e=>{l(e,7,`uPlan`,S),n.uniform1i(e.loc(`uWave`),t)},g=1;for(let{pl:e}of s)g=Math.max(g,e.box.x1-e.box.x0+e.box.y1-e.box.y0+2);let v=te,b=ne(te),C=[...new Set(s.map(({pl:e})=>e.top))].filter(e=>e>=0&&e<o),T=D(C),E=yield*re(B,e=>{let t=p(e,i,a);if(t)return t;let o=r.trimA;return n.useProgram(o.program),l(o,0,`uS`,v),l(o,1,`uTp`,R),c(o),h(),null},e=>{n.useProgram(r.move.program),l(r.move,0,`uT`,e),y(r.move),h()},Math.min(g,24),U(s.map(({pl:e})=>e.box)),function*(e,t,o){let s=m(e,t,o,u);return typeof s==`string`?s:p(b,i,a)||(n.useProgram(r.moved.program),l(r.moved,0,`uT`,e),h(),yield*W(b,C,T,{firstCheck:s}))});if(typeof E==`string`)return E;A.fill(0);for(let{pl:e}of s)e.top>=0&&e.top<o&&(A[e.top]=1);if(n.bindTexture(n.TEXTURE_2D,j),n.texSubImage2D(n.TEXTURE_2D,0,0,0,Math.max(1,o),1,n.RED_INTEGER,n.INT,A),z=p(M,i,a),z)return z;n.clearBufferiv(n.COLOR,0,new Int32Array([0,0,0,0]));{let t=r.reach;n.useProgram(t.program),l(t,0,`uPtI`,e.ptITex),l(t,1,`uS`,b),l(t,2,`uC`,E),l(t,3,`uRole`,j),n.uniform1i(t.loc(`uPW`),e.PW),y(t),n.drawArrays(n.POINTS,0,e.P)}let O=ne(te,b);if(z=p(O,i,a),z)return z;{let e=r.island;n.useProgram(e.program),l(e,0,`uS`,b),l(e,1,`uC`,E),l(e,2,`uReach`,M),l(e,3,`uTp`,R),y(e),c(e),h()}let N=[...new Set(s.flatMap(({pl:e})=>Ac(e)))].filter(e=>e>=0&&e<o),P=yield*d(O,N,D(N));if(typeof P==`string`)return P;let F=new Map(N.map((e,t)=>[e,P[t]]));te=O;let I=!1;for(let{pl:e,pi:t}of s){let n=Ac(e).filter(e=>e>=0&&e<o);if(n.some(e=>F.get(e)>k.get(e)))e.c.trim=`split`,f[8*t+5]=1,I=!0;else for(let e of n)k.set(e,F.get(e))}if(I){let e=w();if(e)return e}}let P=new Set(b.filter(e=>e.c.trim===`split`).map(e=>e.c.over)),F=!1;for(let{pl:e,pi:t}of x)e.c.trim===`applied`&&P.has(e.c.over)&&(e.c.trim=`split`,f[8*t+5]=1,F=!0);if(F){let e=w();if(e)return e}}let oe=g();{let e=c(n.R32I,Math.max(1,o),1,n.RED_INTEGER,n.INT,o?Int32Array.from(t.rep):new Int32Array(1));if(z=p(oe,i,a),z)return z;n.useProgram(r.relabel.program),l(r.relabel,0,`uS`,te),l(r.relabel,1,`uRep`,e),h()}let se=[g(),g()],G=se[0];if(z=p(G,i,a),z)return z;n.clearBufferiv(n.COLOR,0,new Int32Array([-1,-1,-1,-1]));let ce=c(n.RGBA32F,i,a,n.RGBA,n.FLOAT,null),le=c(n.RGBA32F,1,k,n.RGBA,n.FLOAT,null);if(S.length){let e=kc(S,(e,t)=>e.c.repOver===t.c.repOver&&e.box.x0<=t.box.x1&&t.box.x0<=e.box.x1&&e.box.y0<=t.box.y1&&t.box.y0<=e.box.y1),t=new Int32Array(8*k);S.forEach((n,r)=>{t.set([n.box.x0,n.box.y0,n.box.x1,n.box.y1],8*r),t.set([I[r],n.c.repOver,n.c.repUnder,e[r]],8*r+4)});let o=v(2,k,t),u=Math.max(...e)+1;for(let t=0;t<u;t+=1){let s=1;S.forEach((n,r)=>{e[r]===t&&(s=Math.max(s,n.box.x1-n.box.x0+n.box.y1-n.box.y0+2))});let c=G,u=yield*re(B,e=>{let s=p(e,i,a);if(s)return s;let u=r.claim;return n.useProgram(u.program),l(u,0,`uL`,oe),l(u,1,`uH`,c),l(u,2,`uPoly`,L),l(u,3,`uBand`,o),n.uniform1i(u.loc(`uPolyW`),E),n.uniform1i(u.loc(`uPolyN`),C),n.uniform1i(u.loc(`uNBand`),S.length),n.uniform1i(u.loc(`uWave`),t),h(),null},e=>{let t=r.ok;n.useProgram(t.program),l(t,0,`uT`,e),l(t,1,`uL`,oe),l(t,2,`uBand`,o),y(t),h()},Math.min(s,24),U(S.filter((n,r)=>e[r]===t).map(e=>e.box)));if(typeof u==`string`)return u;let d=G===se[0]?se[1]:se[0];if(z=p(d,i,a),z)return z;n.useProgram(r.take.program),l(r.take,0,`uT`,u),l(r.take,1,`uH`,G),h(),G=d}let d=S[0].edges.left.length,f=Math.min(1024,s),m=Math.ceil(Math.max(1,S.length*d)/f);if(m>s)return`隠れた層の段の帯が多すぎる`;let g=new Float32Array(4*f*m);S.forEach((e,t)=>{if(e.edges.left.length!==d)throw Error(`帯の中心線の点の数が揃わない`);for(let n=0;n<d;n+=1){let r=t*d+n;g[4*r]=(e.edges.left[n][0]+e.edges.right[n][0])/2,g[4*r+1]=(e.edges.left[n][1]+e.edges.right[n][1])/2}});let _=c(n.RGBA32F,f,m,n.RGBA,n.FLOAT,g);if(z=p(ce,i,a),z||(n.useProgram(r.u.program),l(r.u,0,`uH`,G),l(r.u,1,`uCl`,_),n.uniform1i(r.u.loc(`uClW`),f),n.uniform1i(r.u.loc(`uClN`),d),h(),z=p(le,1,S.length),z))return z;n.useProgram(r.urange.program),l(r.urange,0,`uH`,G),l(r.urange,1,`uU`,ce),l(r.urange,2,`uBand`,o),h()}let ue=B[0];if(z=p(ue,i,a),z)return z;{let t=r.final;n.useProgram(t.program),l(t,0,`uS`,te),l(t,1,`uL`,oe),l(t,2,`uH`,G),l(t,3,`uProp`,e.propTex),l(t,4,`uU`,ce),l(t,5,`uRange`,le),h()}return f(),{tex:ue,bands:S}}var Mc=4096;function Nc(e,t,n,r){let i=Math.max(n-e,r-t)+1,a=16;for(;a>1&&i*a>16384;)a/=2;return a}function Pc(e){return e.map(e=>Int32Array.from(e.r,e=>Math.round(e*e)))}var Fc=(e,t)=>{let n=e.x.length;return Math.hypot(e.x[0]-t.x,e.y[0]-t.y)<=Math.hypot(e.x[n-1]-t.x,e.y[n-1]-t.y)?0:1};function Ic(e,t){let{mask:n,strokes:r,junctions:i,points:a}=e,o=n.width,s=n.height,c=Number.isFinite(t.strokeTBack)&&t.strokeTBack>0?t.strokeTBack:t.strokeTBack===1/0?1/0:0,l=t.strokeCornerMinSep,u=t.strokeOverlapBend,d=[],f=[],p={verts:new Int32Array,ends:[],k0:-1,k1:-1,jx:0,jy:0,nx:0,ny:0};return i.forEach((e,t)=>{if(e.kind!==`T`)return;let n={junction:t,kind:e.over.length>0?`T`:`corner`,fallback:null},i=d.length;if(d.push(n),n.kind===`T`){if(e.over.length>1){n.fallback=`over-many`;return}let t=e.over[0],l=r[t],d=a[t],m=[...new Set(e.ending)].filter(e=>e!==t&&e>=0&&e<r.length);if(!l||!d||m.length===0){n.fallback=`section`;return}let h=l.x.length,g=ns(l),_=0,v=1/0;for(let t=0;t<h;t+=1){let n=(l.x[t]-e.x)**2+(l.y[t]-e.y)**2;n<v&&(v=n,_=t)}let y=e=>e>=d.lo&&e<d.hi;if(!y(_)){n.fallback=`section`;return}let b=[];for(let t of m){let i=r[t],o=a[t];if(o.hi<=o.lo){n.fallback=`swallow`;return}let s=Fc(i,e)===0?o.lo:o.hi-1;b.push({x:i.x[s],y:i.y[s],tx:o.tx[s],ty:o.ty[s],w:i.r[s]})}let x=e=>b.some(t=>Math.abs(-(l.x[e]-t.x)*t.ty+(l.y[e]-t.y)*t.tx)<t.w),S=e=>{let t=_;for(;x(t);){if(!y(t+e))return-1;t+=e}let n=g[t],r=c*l.r[t];for(;Math.abs(g[t]-n)<r;){if(!y(t+e))return-1;t+=e}return t},C=S(-1),w=S(1);if(C<0||w<0||C>=w){n.fallback=`section`;return}let T=e=>({x:l.x[e],y:l.y[e],tx:d.tx[e],ty:d.ty[e],w:l.r[e]}),E=T(C),D=T(w);if(_s(E.tx*D.tx+E.ty*D.ty)>=u){n.fallback=`bend`;return}let O=fs(ds({a:E,b:D}));for(let e of m){let t=r[e],i=!1;for(let e=0;e<t.x.length&&!i;e+=1)!ps(O,t.x[e],t.y[e])&&ms(O,t.x[e],t.y[e])>=1&&(i=!0);if(!i){n.fallback=`swallow`;return}}let k=ys([O],1,o,s);if(k.x0>k.x1||k.y0>k.y1){n.fallback=`section`;return}let A=Nc(k.x0,k.y0,k.x1,k.y1),j=new Int32Array(2*O.length);O.forEach(([e,t],n)=>{j[2*n]=Math.round((e-k.x0)*A),j[2*n+1]=Math.round((t-k.y0)*A)}),f.push({...p,ci:i,kind:`T`,...k,q:A,verts:j,ends:m});return}let m=e.ending;if(m.length!==2){n.fallback=`ending-many`;return}let[h,g]=m;if(h===g||!r[h]||!r[g]){n.fallback=`sep`;return}let _=[];for(let t of m){let i=r[t],o=a[t];if(o.hi<=o.lo){n.fallback=`sep`;return}let s=Fc(i,e),c=s===0?o.lo:o.hi-1,l=s===0?1:-1,u=l*o.tx[c],d=l*o.ty[c],f=Math.hypot(u,d);if(!(f>0)){n.fallback=`sep`;return}_.push([u/f,d/f])}if(!(_s(_[0][0]*_[1][0]+_[0][1]*_[1][1])/2>=l)){n.fallback=`sep`;return}let v=_[0][0]+_[1][0],y=_[0][1]+_[1][1],b=Math.hypot(v,y);b>1e-9||(v=-_[0][1],y=_[0][0],b=1);let x=-y/b,S=v/b,C=_[0][0]*x+_[0][1]*S>=0?1:-1,w=0;for(let e of m)for(let t of r[e].r)t>w&&(w=t);let T=2*w,E={x0:Math.max(0,Math.floor(e.x-T)),y0:Math.max(0,Math.floor(e.y-T)),x1:Math.min(o-1,Math.ceil(e.x+T)),y1:Math.min(s-1,Math.ceil(e.y+T))};if(E.x0>E.x1||E.y0>E.y1){n.fallback=`sep`;return}let D=Nc(E.x0,E.y0,E.x1,E.y1);f.push({...p,ci:i,kind:`corner`,...E,q:D,k0:h,k1:g,jx:Math.round((e.x-E.x0)*D),jy:Math.round((e.y-E.y0)*D),nx:Math.round(x*C*Mc),ny:Math.round(S*C*Mc)})}),{cuts:d,raster:f}}function Lc(e,t,n){let r=[],i=[],a=new Map;for(let t of e.crosses){if(t.fallback!==null||!(t.repUnder>=0)||t.repOver===t.repUnder)continue;let e=`${t.repOver},${t.repUnder}`;a.has(e)||(a.set(e,r.length),r.push(t.repOver),i.push(t.repUnder))}let o=e.width*e.height,s=new Int32Array(o).fill(-1);if(r.length>0)for(let t=0;t<o;t+=1){let n=t<e.hidden.length?e.hidden[t]:-1;if(n<0)continue;let r=a.get(`${e.label[t]},${n}`);r!==void 0&&(s[t]=r)}return{strokeOf:Int32Array.from(n),over:Int32Array.from(r),under:Int32Array.from(i),width:e.width,height:e.height,scale:t,pair:s}}function Rc(e){return Number.isFinite(e)&&e>=0?e:1}function zc(e){let{center:t,start:n,count:r}=e,i=e.candidates,a=r>0?n[r]:0,o=2*e.radius,s=new Int32Array(a),c=new Int32Array(a).fill(-1),l=new Int32Array(a),u=new Int32Array(a),d=new Int32Array(a).fill(-1),f=[];for(let e=0;e<r;e+=1){let r=e<i.strokeOf.length?i.strokeOf[e]:-1;for(let a=n[e];a<n[e+1];a+=1){if(s[a]=e,r<0)continue;let n=Math.floor(t[a*3]*i.scale),o=Math.floor(t[a*3+1]*i.scale);if(!(n>=0&&o>=0&&n<i.width&&o<i.height))continue;let p=i.pair[o*i.width+n];p>=0&&p<i.over.length&&i.under[p]===r&&i.over[p]!==r&&(c[a]=p,l[a]=n,u[a]=o,d[a]=i.over[p],f.push(a))}}let p=o*o,m=o>1?o:1,h=new Map;for(let e of f){let n=`${Math.floor(t[e*3]/m)},${Math.floor(t[e*3+1]/m)}`,r=h.get(n);r||h.set(n,r=[]),r.push(e)}let g=new Int32Array(a+1),_=[],v=Array.from({length:r},()=>[]),y=new Int32Array(r).fill(-1),b=new Set;for(let e=0;e<a;e+=1)d[e]>=0&&b.add(d[e]);let x=Number.isFinite(p)&&p>=0;for(let e=0;e<r;e+=1){let r=e<i.strokeOf.length?i.strokeOf[e]:-1,a=n[e],o=n[e+1]-1;for(let n=a;n<=o;n+=1){if(g[n]=_.length,r<0||!x||!b.has(r)||n===a||n===o)continue;let i=t[n*3],c=t[n*3+1];if(!Number.isFinite(i)||!Number.isFinite(c))continue;let l=Math.floor(i/m),u=Math.floor(c/m);for(let n=u-1;n<=u+1;n+=1)for(let a=l-1;a<=l+1;a+=1){let o=h.get(`${a},${n}`);if(o)for(let n of o){if(d[n]!==r)continue;let a=s[n];if(a===e)continue;let o=i-t[n*3],l=c-t[n*3+1];o*o+l*l>p||(_.push(n),y[a]!==e&&(y[a]=e,v[e].push(a)))}}}}g[a]=_.length;let S=new Int32Array(r),C=Bc(r,v),w=0;for(let e=0;e<r;e+=1)C[e]&&(w+=1);let T=new Int32Array(r),E=Array.from({length:r},()=>[]);for(let e=0;e<r;e+=1)if(!C[e])for(let t of v[e])C[t]||(T[e]+=1,E[t].push(e));let D=[];for(let e=0;e<r;e+=1)!C[e]&&T[e]===0&&D.push(e);let O=0;for(let e=0;e<D.length;e+=1){let t=D[e];for(let e of E[t])S[t]+1>S[e]&&(S[e]=S[t]+1),--T[e],T[e]===0&&D.push(e);S[t]>O&&(O=S[t])}for(let e=0;e<r;e+=1)C[e]&&(S[e]=-1);let k=new Int32Array(a+1),A=[];for(let e=0;e<a;e+=1)if(k[e]=A.length,!C[s[e]])for(let t=g[e];t<g[e+1];t+=1){let e=_[t];C[s[e]]||A.push(e)}return k[a]=A.length,{P:a,q:Rc(e.press),twoR:o,stitchOf:s,candPair:c,candPx:l,candPy:u,nbrStart:k,nbr:Int32Array.from(A),layer:S,undetermined:w,maxLayer:O}}function Bc(e,t){let n=new Int32Array(e).fill(-1),r=new Int32Array(e),i=new Uint8Array(e),a=new Uint8Array(e),o=[],s=0;for(let c=0;c<e;c+=1){if(n[c]>=0)continue;let e=[[c,0]];for(n[c]=r[c]=s++,o.push(c),i[c]=1;e.length>0;){let c=e[e.length-1],l=c[0];if(c[1]<t[l].length){let a=t[l][c[1]];c[1]+=1,n[a]<0?(n[a]=r[a]=s++,o.push(a),i[a]=1,e.push([a,0])):i[a]&&n[a]<r[l]&&(r[l]=n[a])}else{if(e.pop(),e.length>0){let t=e[e.length-1][0];r[l]<r[t]&&(r[t]=r[l])}if(r[l]===n[l]){let e=[],t;do t=o.pop(),i[t]=0,e.push(t);while(t!==l);if(e.length>1)for(let t of e)a[t]=1}}}}return a}function Vc(e,t){let n=Math.ceil(e*t)+1;return Number.isFinite(n)&&n>0?Math.min(n,4096):1}var Hc=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+`,Uc=`
+uniform highp sampler2D uPts;
+uniform highp sampler2D uInfo;
+vec4 infoOf(int row) { return texelFetch(uInfo, ivec2(row, 0), 0); }
+vec4 ptOf(int i, int row) { return texelFetch(uPts, ivec2(i, row), 0); }
+`,Wc=`${Hc}${Uc}${`
+uniform highp sampler2D uSk;
+uniform int uSkW;
+uniform highp isampler2D uCell;
+uniform ivec2 uGrid;
+uniform ivec2 uCellO;
+uniform float uMaxD;
+uniform int uR;
+uniform int uUseTan;
+uniform float uTanCos;
+bool nearest(vec2 p, vec2 t, out vec2 best) {
+  float bd = uMaxD * uMaxD;
+  bool found = false;
+  best = vec2(0.0);
+  int cx = int(floor(p.x / ${8 .toFixed(1)})) - uCellO.x;
+  int cy = int(floor(p.y / ${8 .toFixed(1)})) - uCellO.y;
+  int y0 = max(0, cy - uR);
+  int y1 = min(uGrid.y - 1, cy + uR);
+  int x0 = max(0, cx - uR);
+  int x1 = min(uGrid.x - 1, cx + uR);
+  for (int gy = y0; gy <= y1; gy++) {
+    for (int gx = x0; gx <= x1; gx++) {
+      ivec2 c = texelFetch(uCell, ivec2(gx, gy), 0).xy;
+      for (int k = c.x; k < c.x + c.y; k++) {
+        vec4 s = texelFetch(uSk, ivec2(k % uSkW, k / uSkW), 0);
+        float ex = s.x - p.x;
+        float ey = s.y - p.y;
+        float d = ex * ex + ey * ey;
+        if (d >= bd) continue;
+        if (uUseTan == 1 && abs(t.x * s.z + t.y * s.w) < uTanCos) continue;
+        bd = d;
+        best = s.xy;
+        found = true;
+      }
+    }
+  }
+  return found;
+}
+`}
+out vec4 o;
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  if (float(q.x) >= infoOf(q.y).x) {
+    o = vec4(0.0);
+    return;
+  }
+  vec4 P = ptOf(q.x, q.y);
+  vec2 b;
+  o = nearest(P.xy, P.zw, b) ? vec4(b, 1.0, 0.0) : vec4(0.0);
+}`,Gc=`${Hc}${Uc}
+uniform highp sampler2D uNear;
+uniform int uChunk;
+uniform int uAffineDelta;
+out vec4 o;
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  int g = q.x % 3;
+  int ch = q.x / 3;
+  vec4 info = infoOf(q.y);
+  int n = int(info.x);
+  vec2 c = info.yz;
+  vec4 acc = vec4(0.0);
+  int i1 = min(n, (ch + 1) * uChunk);
+  for (int i = ch * uChunk; i < i1; i++) {
+    vec4 m = texelFetch(uNear, ivec2(i, q.y), 0);
+    if (m.z < 0.5) continue;
+    vec2 a = ptOf(i, q.y).xy - c;
+    // 変位を直接足し、収束付近で二つの大きな和を引く誤差を抑える。
+    vec2 b = uAffineDelta == 1 ? m.xy - ptOf(i, q.y).xy : m.xy - c;
+    if (g == 0) acc += vec4(1.0, a.x, a.y, a.x * a.x);
+    else if (g == 1) acc += vec4(a.x * a.y, a.y * a.y, b.x, b.y);
+    else acc += vec4(a.x * b.x, a.y * b.x, a.x * b.y, a.y * b.y);
+  }
+  o = acc;
+}`,Kc={similarity:0,affine:1,affineInfo:2},qc=`${Hc}${Uc}
+uniform highp sampler2D uCenterOrState;
+uniform int uMode;
+out vec4 o;
+void similarityCenter() {
+  int row = int(gl_FragCoord.x);
+  int n = int(infoOf(row).x);
+  if (n < 5 || texelFetch(uCenterOrState, ivec2(row, 0), 0).y > 0.5) {
+    o = vec4(0.0);
+    return;
+  }
+  // 先頭の点を原点にして、点の順に補償和を取る。遠い座標でも中心の丸めを抑える。
+  vec2 origin = ptOf(0, row).xy;
+  vec2 sum = vec2(0.0);
+  vec2 err = vec2(0.0);
+  for (int i = 1; i < n; i++) {
+    vec2 d = (ptOf(i, row).xy - origin) - err;
+    vec2 next = sum + d;
+    err = (next - sum) - d;
+    sum = next;
+  }
+  o = vec4(float(n), origin + sum / float(n), 0.0);
+}
+
+// 字全体の中心。空行は足し算に参加しない。
+void affineCenter() {
+  o = vec4(0.0);
+  if (int(texelFetch(uCenterOrState, ivec2(0), 0).w) % 4 != 0) return;
+  int rows = textureSize(uInfo, 0).x;
+  vec2 origin = vec2(0.0), sum = vec2(0.0), err = vec2(0.0);
+  int count = 0;
+  for (int row = 0; row < rows; row++) {
+    int n = int(infoOf(row).x);
+    if (n == 0) continue;
+    if (count == 0) origin = ptOf(0, row).xy;
+    count += n;
+    for (int i = 0; i < n; i++) {
+      vec2 d = (ptOf(i, row).xy - origin) - err;
+      vec2 next = sum + d;
+      err = (next - sum) - d;
+      sum = next;
+    }
+  }
+  if (count > 0) o = vec4(float(count), origin + sum / float(count), 0.0);
+}
+
+void main() {
+  if (uMode == ${Kc.similarity}) similarityCenter();
+  else if (uMode == ${Kc.affine}) affineCenter();
+  else {
+    vec4 c = texelFetch(uCenterOrState, ivec2(0), 0);
+    o = vec4(c.x > 0.0 ? infoOf(int(gl_FragCoord.x)).x : 0.0, c.yz, 0.0);
+  }
+}`,Jc=`${Hc}${Uc}
+uniform int uNormal;
+out vec4 o;
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  int n = int(infoOf(q.y).x);
+  if (q.x >= n) {
+    o = vec4(0.0);
+    return;
+  }
+  vec2 d = ptOf(min(n - 1, q.x + 3), q.y).xy - ptOf(max(0, q.x - 3), q.y).xy;
+  float len = length(d);
+  vec2 t = len > 0.0 ? d / len : vec2(0.0);
+  o = vec4(ptOf(q.x, q.y).xy, uNormal == 1 ? vec2(-t.y, t.x) : t);
+}`,Yc=`
+vec2 icpLinear(vec2 ab, vec2 p) {
+  return vec2(ab.x * p.x - ab.y * p.y, ab.y * p.x + ab.x * p.y);
+}
+vec2 icpMove(vec4 delta, vec2 p, vec2 center) {
+  return icpLinear(delta.xy, p - center) + delta.zw;
+}
+`,Xc=`${Hc}${Uc}${Yc}
+uniform highp sampler2D uSums;
+uniform highp sampler2D uState;
+uniform int uChunk;
+layout(location = 0) out vec4 oDelta;
+layout(location = 1) out vec4 oState;
+void main() {
+  int row = int(gl_FragCoord.x);
+  vec4 info = infoOf(row);
+  int n = int(info.x);
+  float applied = texelFetch(uState, ivec2(row, 0), 0).x;
+  // 変位 0 は恒等変換。対応不足・解なし・停止済みの行は適用回数を進めない。
+  oDelta = vec4(0.0);
+  oState = vec4(applied, 1.0, 0.0, 0.0);
+  if (n == 0) return;
+
+  vec4 s0 = vec4(0.0), s1 = vec4(0.0), s2 = vec4(0.0);
+  int chunks = (n + uChunk - 1) / uChunk;
+  for (int ch = 0; ch < chunks; ch++) {
+    s0 += texelFetch(uSums, ivec2(3 * ch, row), 0);
+    s1 += texelFetch(uSums, ivec2(3 * ch + 1, row), 0);
+    s2 += texelFetch(uSums, ivec2(3 * ch + 2, row), 0);
+  }
+  float count = s0.x;
+  if (10 * int(count) < max(50, 3 * n)) return;
+  vec2 aMean = s0.yz / count;
+  vec2 bMean = s1.zw / count;
+  float saa = s0.w + s1.y - count * dot(aMean, aMean);
+  if (!(saa >= 1e-9)) return;
+  float sxx = s2.x + s2.w - count * dot(aMean, bMean);
+  float sxy = s2.z - s2.y - count * (aMean.x * bMean.y - aMean.y * bMean.x);
+  // a - 1 を直接求め、絶対座標で変換前後の点を引かずに move を測る。
+  vec2 ab = vec2(sxx - saa, sxy) / saa;
+  vec4 delta = vec4(ab, (bMean - aMean) - icpLinear(ab, aMean));
+  if (any(isnan(delta)) || any(isinf(delta))) return;
+  float move2 = 0.0;
+  for (int i = 0; i < n; i++) {
+    vec2 d = icpMove(delta, ptOf(i, row).xy, info.yz);
+    move2 = max(move2, dot(d, d));
+  }
+  oDelta = delta;
+  oState = vec4(applied + 1.0, move2 < 1e-8 ? 1.0 : 0.0, 0.0, 0.0);
+}`,Zc=`
+uniform highp sampler2D uAffineState;
+int affineState() { return int(texelFetch(uAffineState, ivec2(0), 0).w); }
+`,Qc=`${Hc}${Uc}
+uniform highp sampler2D uSums;
+uniform int uChunk;
+layout(location = 0) out vec4 o0;
+layout(location = 1) out vec4 o1;
+layout(location = 2) out vec4 o2;
+void main() {
+  o0 = vec4(0.0); o1 = vec4(0.0); o2 = vec4(0.0);
+  for (int row = 0; row < textureSize(uInfo, 0).x; row++) {
+    int chunks = (int(infoOf(row).x) + uChunk - 1) / uChunk;
+    if (chunks == 0) continue;
+    vec4 s0 = vec4(0.0), s1 = vec4(0.0), s2 = vec4(0.0);
+    for (int ch = 0; ch < chunks; ch++) {
+      s0 += texelFetch(uSums, ivec2(3 * ch, row), 0);
+      s1 += texelFetch(uSums, ivec2(3 * ch + 1, row), 0);
+      s2 += texelFetch(uSums, ivec2(3 * ch + 2, row), 0);
+    }
+    o0 += s0; o1 += s1; o2 += s2;
+  }
+}`,$c=`
+vec2 affineMove(vec3 x, vec3 y, vec2 p, vec2 center) {
+  vec3 a = vec3(p - center, 1.0);
+  return vec2(dot(x, a), dot(y, a));
+}
+`,el=`${Hc}${Uc}${Zc}${$c}
+uniform highp sampler2D uCenter;
+uniform highp sampler2D uSum0;
+uniform highp sampler2D uSum1;
+uniform highp sampler2D uSum2;
+uniform float uReach;
+layout(location = 0) out vec4 oX;
+layout(location = 1) out vec4 oY;
+void main() {
+  int state = affineState();
+  int applied = state / 4;
+  oX = vec4(0.0);
+  oY = vec4(0.0, 0.0, 0.0, float(state));
+  if (state % 4 != 0) return;
+  oY.w = float(4 * applied + 1);
+
+  vec4 s0 = texelFetch(uSum0, ivec2(0), 0);
+  vec4 s1 = texelFetch(uSum1, ivec2(0), 0);
+  vec4 s2 = texelFetch(uSum2, ivec2(0), 0);
+  if (!(s0.x >= 6.0)) return;
+  oY.w = float(4 * applied + 2);
+  vec3 m[3];
+  m[0] = vec3(s0.w, s1.x, s0.y);
+  m[1] = vec3(s1.x, s1.y, s0.z);
+  m[2] = vec3(s0.y, s0.z, s0.x);
+  vec3 diag = vec3(s0.w, s1.y, s0.x);
+  vec2 b[3];
+  b[0] = s2.xz; b[1] = s2.yw; b[2] = s1.zw;
+  for (int c = 0; c < 3; c++) {
+    int q = c;
+    for (int r = c + 1; r < 3; r++) {
+      if (abs(m[r][c]) > abs(m[q][c])) q = r;
+    }
+    float pivot = abs(m[q][c]);
+    if (!(diag[c] > 0.0 && pivot >= 1e-9 && pivot / diag[c] >= 1e-3)) return;
+    vec3 mr = m[c]; m[c] = m[q]; m[q] = mr;
+    vec2 br = b[c]; b[c] = b[q]; b[q] = br;
+    for (int r = 0; r < 3; r++) {
+      if (r == c) continue;
+      float scale = m[r][c] / m[c][c];
+      for (int j = c; j < 3; j++) m[r][j] -= scale * m[c][j];
+      b[r] -= scale * b[c];
+    }
+  }
+  vec2 a = b[0] / m[0][0];
+  vec2 d = b[1] / m[1][1];
+  vec2 t = b[2] / m[2][2];
+  vec3 x = vec3(a.x, d.x, t.x);
+  vec3 y = vec3(a.y, d.y, t.y);
+  if (any(isnan(x)) || any(isinf(x)) || any(isnan(y)) || any(isinf(y))) return;
+
+  vec2 c = texelFetch(uCenter, ivec2(0), 0).yz;
+  float move2 = 0.0;
+  for (int row = 0; row < textureSize(uInfo, 0).x; row++) {
+    int n = int(infoOf(row).x);
+    for (int i = 0; i < n; i++) {
+      vec2 p = ptOf(i, row).xy;
+      vec2 d = affineMove(x, y, p, c);
+      float d2 = dot(d, d);
+      if (!(d2 <= uReach * uReach) || isinf(d2) || any(isinf(p + d))) return;
+      move2 = max(move2, d2);
+    }
+  }
+  oX = vec4(x, 0.0);
+  oY = vec4(y, float(4 * (applied + 1) + (move2 < 1e-8 ? 1 : 0)));
+}`,tl={similarity:0,affine:1,shift:2,pack:3},nl=`${Hc}${Uc}${Yc}${$c}
+uniform highp sampler2D uCenterOrShift;
+uniform highp sampler2D uDeltaOrX;
+uniform highp sampler2D uStateOrY;
+uniform int uMode;
+uniform int uFinal;
+uniform int uSearched;
+out vec4 o;
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  o = vec4(0.0);
+  if (float(q.x) >= infoOf(q.y).x) return;
+  vec2 p = ptOf(q.x, q.y).xy;
+  ivec2 row = ivec2(q.y, 0);
+  if (uMode == ${tl.similarity}) {
+    vec4 delta = texelFetch(uDeltaOrX, row, 0);
+    if (any(notEqual(delta, vec4(0.0)))) {
+      p += icpMove(delta, p, texelFetch(uCenterOrShift, row, 0).yz);
+    }
+    float applied = uFinal == 1 && q.x == 0 ? texelFetch(uStateOrY, row, 0).x : 0.0;
+    o = vec4(p, applied, 0.0);
+  } else if (uMode == ${tl.affine}) {
+    vec3 x = texelFetch(uDeltaOrX, ivec2(0), 0).xyz;
+    vec3 y = texelFetch(uStateOrY, ivec2(0), 0).xyz;
+    if (any(notEqual(x, vec3(0.0))) || any(notEqual(y, vec3(0.0)))) {
+      p += affineMove(x, y, p, texelFetch(uCenterOrShift, ivec2(0), 0).yz);
+    }
+    o = vec4(p, 0.0, 0.0);
+  } else if (uMode == ${tl.shift}) {
+    vec2 d = texelFetch(uCenterOrShift, row, 0).xy;
+    if (any(notEqual(d, vec2(0.0)))) p += d;
+    o = vec4(p, 0.0, 0.0);
+  } else {
+    o.xy = p;
+    if (q.x == 0 && uSearched == 1) o.zw = texelFetch(uCenterOrShift, row, 0).xy;
+    if (q.x == 1) o.z = ptOf(0, q.y).z;
+  }
+}`,rl=`${Hc}${Uc}
+uniform highp sampler2D uG;
+uniform ivec2 uSize;
+uniform ivec2 uOrigin;
+uniform int uTW;
+uniform int uBase;
+uniform int uTotal;
+uniform int uNC;
+uniform int uSide;
+uniform int uRad;
+uniform int uStep;
+uniform float uH;
+uniform float uRmed;
+out vec4 o;
+float gAt(int x0, int y0) {
+  int x = x0 - uOrigin.x;
+  int y = y0 - uOrigin.y;
+  if (x < 0 || y < 0 || x >= uSize.x || y >= uSize.y) return 0.0;
+  return texelFetch(uG, ivec2(x, y), 0).r;
+}
+bool inM(vec2 p) {
+  vec2 f = floor(p);
+  return gAt(int(f.x), int(f.y)) > 0.0;
+}
+float rAt(vec2 p) {
+  vec2 f = p - 0.5;
+  vec2 b = floor(f);
+  vec2 t = f - b;
+  int x0 = int(b.x);
+  int y0 = int(b.y);
+  return (1.0 - t.y) * ((1.0 - t.x) * gAt(x0, y0) + t.x * gAt(x0 + 1, y0)) + t.y * ((1.0 - t.x) * gAt(x0, y0 + 1) + t.x * gAt(x0 + 1, y0 + 1));
+}
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  int L = uBase + q.y * uTW + q.x;
+  if (L >= uTotal) {
+    o = vec4(0.0);
+    return;
+  }
+  int row = L / uNC;
+  int ci = L - row * uNC;
+  vec2 d = vec2(0.0);
+  if (ci > 0) {
+    int m = ci - 1;
+    d = vec2(float(-uRad + (m % uSide) * uStep), float(-uRad + (m / uSide) * uStep));
+  }
+  int n = int(infoOf(row).x);
+  float v = 0.0;
+  for (int i = 0; i < n; i += 2) {
+    vec4 P = ptOf(i, row);
+    vec2 x = P.xy + d;
+    if (!inM(x)) continue;
+    float c = rAt(x);
+    float ridge = c - 0.5 * (rAt(x + uH * P.zw) + rAt(x - uH * P.zw));
+    v += 1.0 + max(0.0, ridge) / uRmed;
+  }
+  o = vec4(v, 0.0, 0.0, 0.0);
+}`,il=`${Hc}${Uc}
+uniform highp sampler2D uScores;
+uniform highp sampler2D uBest;
+uniform int uBase;
+uniform int uNC;
+uniform int uSide;
+uniform int uRad;
+uniform int uStep;
+uniform float uCost;
+out vec4 o;
+float score(int i, int w) { return texelFetch(uScores, ivec2(i % w, i / w), 0).x; }
+void main() {
+  int row = int(gl_FragCoord.x);
+  int n = int(infoOf(row).x);
+  o = vec4(0.0);
+  if (n == 0) return;
+  int first = row * uNC;
+  ivec2 size = textureSize(uScores, 0);
+  int end = uBase + size.x * size.y;
+  if (first < uBase) o = texelFetch(uBest, ivec2(row, 0), 0);
+  else if (first < end) o.z = score(first - uBase, size.x);
+  for (int i = max(first + 1, uBase); i < min(first + uNC, end); i++) {
+    int m = i - first - 1;
+    vec2 d = vec2(float(-uRad + (m % uSide) * uStep), float(-uRad + (m / uSide) * uStep));
+    float raw = score(i - uBase, size.x);
+    float dist = length(d);
+    float weight = uCost * float(n) * 0.5 / float(max(1, uRad));
+    // 点数と罰の差を比べ、大きな点数から小さな罰を引く丸めを避ける。
+    bool better;
+    if (isnan(weight) || isinf(weight) || isinf(raw) || isinf(o.z)) {
+      float val = dist == 0.0 ? raw : raw - weight * dist;
+      float best = o.w == 0.0 ? o.z : o.z - weight * o.w;
+      better = val > best;
+    } else {
+      better = raw - o.z > weight * (dist - o.w);
+    }
+    if (better) o = vec4(d, raw, dist);
+  }
+}`,al=`${Hc}${Uc}
+uniform highp sampler2D uNear;
+out vec4 o;
+vec2 dispAt(int j, int row) {
+  vec4 m = texelFetch(uNear, ivec2(j, row), 0);
+  return m.z > 0.5 ? m.xy - ptOf(j, row).xy : vec2(0.0);
+}
+void main() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  vec4 info = infoOf(q.y);
+  int n = int(info.x);
+  if (q.x >= n) {
+    o = vec4(0.0);
+    return;
+  }
+  float sig = info.w;
+  int RR = min(n, int(ceil(3.0 * sig)));
+  int i = q.x;
+  vec2 w2 = vec2(0.0);
+  float ws = 0.0;
+  for (int j = max(0, i - RR); j <= min(n - 1, i + RR); j++) {
+    float dj = float(i - j);
+    float w = exp(-(dj * dj) / (2.0 * sig * sig));
+    w2 += w * dispAt(j, q.y);
+    ws += w;
+  }
+  vec2 dd = ws > 0.0 ? w2 / ws : vec2(0.0);
+  o = vec4(ptOf(i, q.y).xy + dd, length(dd), 0.0);
+}`,ol=`
+uniform int uTW;
+uniform int uBase;
+uniform int uTotal;
+int linearIndex() {
+  ivec2 q = ivec2(gl_FragCoord.xy);
+  return uBase + q.y * uTW + q.x;
+}
+vec4 linAt(highp sampler2D t, int w, int k) { return texelFetch(t, ivec2(k % w, k / w), 0); }
+`,sl=`
+uniform highp sampler2D uGP;
+uniform int uGPW;
+uniform highp isampler2D uGC;
+uniform ivec2 uGN;
+uniform float uGCell;
+vec4 gPt(int k) { return texelFetch(uGP, ivec2(k % uGPW, k / uGPW), 0); }
+ivec4 gRange(vec2 q, float r) {
+  vec2 top = vec2(uGN - 1);
+  vec2 lo = clamp(floor((q - r) / uGCell), vec2(0.0), top);
+  vec2 hi = clamp(floor((q + r) / uGCell), vec2(0.0), top);
+  return ivec4(lo, hi);
+}
+`,cl=`${Hc}${ol}${sl}
+uniform highp sampler2D uQ;
+uniform int uQW;
+uniform float uR0;
+uniform float uR1;
+uniform float uW1;
+uniform float uStop;
+out vec4 o;
+void main() {
+  int L = linearIndex();
+  if (L >= uTotal) {
+    o = vec4(0.0);
+    return;
+  }
+  vec4 Q = linAt(uQ, uQW, L);
+  bool m1 = Q.z > 0.5;
+  ivec4 g = gRange(Q.xy, m1 ? uR1 : uR0);
+  float best = 3.0e38;
+  // uStop(= −誤りの帯)より小さくなれば被うと決まるので、そこで止める。
+  for (int gy = g.y; gy <= g.w && best >= uStop; gy++) {
+    for (int gx = g.x; gx <= g.z && best >= uStop; gx++) {
+      ivec2 c = texelFetch(uGC, ivec2(gx, gy), 0).xy;
+      for (int k = c.x; k < c.x + c.y; k++) {
+        vec4 p = gPt(k);
+        vec2 e = p.xy - Q.xy;
+        best = min(best, e.x * e.x + e.y * e.y - (m1 ? uW1 : p.z));
+        if (best < uStop) break;
+      }
+    }
+  }
+  o = vec4(best, 0.0, 0.0, 0.0);
+}`,ll=`${Hc}${ol}${sl}
+uniform highp sampler2D uQ;
+uniform int uQW;
+uniform float uR;
+uniform highp sampler2D uJ;
+uniform int uJW;
+uniform int uJN;
+out vec4 o;
+void main() {
+  int L = linearIndex();
+  if (L >= uTotal) {
+    o = vec4(0.0);
+    return;
+  }
+  vec4 Q = linAt(uQ, uQW, L);
+  ivec4 g = gRange(Q.xy, uR);
+  float best = 3.0e38;
+  for (int gy = g.y; gy <= g.w; gy++) {
+    for (int gx = g.x; gx <= g.z; gx++) {
+      ivec2 c = texelFetch(uGC, ivec2(gx, gy), 0).xy;
+      for (int k = c.x; k < c.x + c.y; k++) {
+        vec4 p = gPt(k);
+        if (p.z == Q.z) continue;
+        vec2 e = p.xy - Q.xy;
+        best = min(best, e.x * e.x + e.y * e.y);
+      }
+    }
+  }
+  float bj = 3.0e38;
+  for (int k = 0; k < uJN; k++) {
+    vec2 e = linAt(uJ, uJW, k).xy - Q.xy;
+    bj = min(bj, e.x * e.x + e.y * e.y);
+  }
+  o = vec4(best, bj, 0.0, 0.0);
+}`,ul=[Wc,Gc,qc,Jc,Xc,nl,Qc,el,rl,il,al,`${Hc}${ol}
+uniform highp sampler2D uPl;
+uniform highp sampler2D uPI;
+uniform highp isampler2D uPr;
+uniform int uPrW;
+uniform int uPrN;
+uniform float uGapLo;
+uniform float uEps;
+uniform float uM;
+out vec4 o;
+ivec4 prAt(int k) { return texelFetch(uPr, ivec2(k % uPrW, k / uPrW), 0); }
+float l1(vec2 v) { return abs(v.x) + abs(v.y); }
+float cr(vec2 a, vec2 b) { return a.x * b.y - a.y * b.x; }
+float tol(vec2 u, vec2 v) { return 4.0 * (uEps * (l1(u) + l1(v)) + 9.6e-7 * l1(u) * l1(v)) + 1e-30; }
+bool sameSide(vec2 base, vec2 u, vec2 v) {
+  float o1 = cr(base, u);
+  float o2 = cr(base, v);
+  float t1 = tol(base, u);
+  float t2 = tol(base, v);
+  return (o1 > t1 && o2 > t2) || (o1 < -t1 && o2 < -t2);
+}
+void main() {
+  int L = linearIndex();
+  if (L >= uTotal) {
+    o = vec4(0.0, -1.0, -1.0, 0.0);
+    return;
+  }
+  int lo = 0;
+  int hi = uPrN - 1;
+  while (lo < hi) {
+    int mid = (lo + hi + 1) / 2;
+    if (prAt(mid).z <= L) lo = mid;
+    else hi = mid - 1;
+  }
+  ivec4 pr = prAt(lo);
+  int pi = pr.x;
+  int qi = pr.y;
+  int i = L - pr.z;
+  bool self = pi == qi;
+  vec4 A = texelFetch(uPl, ivec2(i, pi), 0);
+  vec4 B = texelFetch(uPl, ivec2(i + 1, pi), 0);
+  vec4 qb = texelFetch(uPI, ivec2(qi, 0), 0);
+  int nQ = int(texelFetch(uPI, ivec2(qi, 1), 0).x);
+  vec2 amin = min(A.xy, B.xy) - uM;
+  vec2 amax = max(A.xy, B.xy) + uM;
+  if (amax.x < qb.x || amax.y < qb.y || amin.x > qb.z || amin.y > qb.w) {
+    o = vec4(0.0, -1.0, -1.0, 0.0);
+    return;
+  }
+  vec2 ab = B.xy - A.xy;
+  float cnt = 0.0;
+  int j0 = -1;
+  int j1 = -1;
+  int jb = self ? i + 2 : 0;
+  vec4 C = texelFetch(uPl, ivec2(min(jb, max(nQ - 1, 0)), qi), 0);
+  for (int j = jb; j + 1 < nQ; j++) {
+    vec4 D = texelFetch(uPl, ivec2(j + 1, qi), 0);
+    vec4 Cj = C;
+    C = D;
+    if (self && abs(Cj.z - A.z) < uGapLo) continue;
+    vec2 cmin = min(Cj.xy, D.xy);
+    vec2 cmax = max(Cj.xy, D.xy);
+    if (cmax.x < amin.x || cmax.y < amin.y || cmin.x > amax.x || cmin.y > amax.y) continue;
+    if (sameSide(ab, Cj.xy - A.xy, D.xy - A.xy)) continue;
+    vec2 cd = D.xy - Cj.xy;
+    if (sameSide(cd, A.xy - Cj.xy, B.xy - Cj.xy)) continue;
+    cnt += 1.0;
+    if (j0 < 0) j0 = j;
+    j1 = j;
+  }
+  o = vec4(cnt, float(j0), float(j1), 0.0);
+}`];function dl(e,t){let n=ul.map(e=>t(e)),r=e.createFramebuffer();if(n.some(e=>e===null)||!r){for(let t of n)t&&e.deleteProgram(t.program);return r&&e.deleteFramebuffer(r),null}let[i,a,o,s,c,l,u,d,f,p,m,h]=n,g,_,v=e=>{let n=t(e);if(!n)throw Error(`当てはめの品質の観測の shader が作れない`);return n};return{near:i,sum:a,center:o,icpTan:s,icpSolve:c,apply:l,affineReduce:u,affineSolve:d,search:f,searchBest:p,smooth:m,seg:h,framebuffer:r,get cover(){return g??=v(cl)},get dup(){return _??=v(ll)}}}var fl=64,pl=1024,ml=1024,hl=1<<28,gl=-1e6,_l=e=>Number.isFinite(e)?e:gl,vl=15,yl=1024,bl=2**-24,xl=(e,t,n)=>{let r=Math.max(0,e-1),i=Math.max(0,t-1);return n?r>=2?(r-2)*(r-1)/2:0:r*i};function Sl(t,n,r){let i={quality:{queries:0,cpu:0},dup:{queries:0,cpu:0},intersect:{segPairs:0,cpu:0}},a=t.getParameter(t.MAX_TEXTURE_SIZE),o=[],s=0,c=0,l=0,u=0,d=0,f=0,p=0,m=0,h=null,g=null,_=null,v=1,y=1,b=1,x=new Float32Array,S=(e,n,r,i,o,s,c)=>{if(n<=0||r<=0||n>a||r>a)throw Error(`当てはめの texture が MAX_TEXTURE_SIZE(${a})を越える(${n}×${r})`);let l=t.createTexture();if(!l)throw Error(`当てはめの texture が作れない`);return c.push(l),t.activeTexture(t.TEXTURE0+vl),t.bindTexture(t.TEXTURE_2D,l),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_MIN_FILTER,t.NEAREST),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_MAG_FILTER,t.NEAREST),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_WRAP_S,t.CLAMP_TO_EDGE),t.texParameteri(t.TEXTURE_2D,t.TEXTURE_WRAP_T,t.CLAMP_TO_EDGE),t.texImage2D(t.TEXTURE_2D,0,e,n,r,0,i,o,s),Xs(l,e),l},C=(e,n,r,i)=>S(t.RGBA32F,e,n,t.RGBA,t.FLOAT,r,i),w=(e,n,r,i)=>{t.activeTexture(t.TEXTURE0+vl),t.bindTexture(t.TEXTURE_2D,e),t.texSubImage2D(t.TEXTURE_2D,0,0,0,n,r,t.RGBA,t.FLOAT,i)},T=()=>{if(t.isContextLost())throw Error(`当てはめの WebGL の context を失った`)},E=(e,r,i,a=[])=>{t.bindFramebuffer(t.FRAMEBUFFER,n.framebuffer),t.framebufferTexture2D(t.FRAMEBUFFER,t.COLOR_ATTACHMENT0,t.TEXTURE_2D,e,0),a.forEach((e,n)=>t.framebufferTexture2D(t.FRAMEBUFFER,t.COLOR_ATTACHMENT1+n,t.TEXTURE_2D,e,0)),a.length&&t.drawBuffers([t.COLOR_ATTACHMENT0,...a.map((e,n)=>t.COLOR_ATTACHMENT1+n)]);let o=Qs(t,e,a.map(()=>t.RGBA32F).join(`,`));if(o!==t.FRAMEBUFFER_COMPLETE)throw Error(`当てはめの framebuffer が COMPLETE でない(0x${o.toString(16)})`);t.viewport(0,0,r,i)},D=(e,n,r,i,a)=>{try{E(e,n,r,i),a()}finally{i.forEach((e,n)=>t.framebufferTexture2D(t.FRAMEBUFFER,t.COLOR_ATTACHMENT1+n,t.TEXTURE_2D,null,0)),t.drawBuffers([t.COLOR_ATTACHMENT0])}},O=(e,n,r,i)=>{t.activeTexture(t.TEXTURE0+n),t.bindTexture(t.TEXTURE_2D,i),t.uniform1i(e.loc(r),n)},k=()=>{t.bindVertexArray(r),t.disable(t.BLEND),t.disable(t.DEPTH_TEST),t.disable(t.SCISSOR_TEST),t.drawArrays(t.TRIANGLES,0,3)},A=function*(e,n){let r=new Float32Array(e*n*4);yield Ss(t,0,0,e,n,t.RGBA,t.FLOAT,r),T();let i=yield Es(t);if(i!==t.NO_ERROR)throw Error(`当てはめの WebGL の誤り(0x${i.toString(16)})`);return r},j=(e,t,n,r)=>{let i=1;for(let t of e)i=Math.max(i,t.length);let a=Math.max(1,e.length),o=new Float32Array(4*i*a);e.forEach((e,n)=>{let r=t?t[n]:null;for(let t=0;t<e.length;t+=1){let a=4*(n*i+t);o[a]=_l(e[t][0]),o[a+1]=_l(e[t][1]),r&&(o[a+2]=Number.isFinite(r[t][0])?r[t][0]:0,o[a+3]=Number.isFinite(r[t][1])?r[t][1]:0)}});let s=new Float32Array(4*a);return e.forEach((e,t)=>s.set(n(t),4*t)),{pts:C(i,a,o,r),inf:C(a,1,s,r),pw:i}},N=(e,n,r,i)=>{let a=n>0?Math.min(n,d+f):0;O(e,2,`uSk`,g),O(e,3,`uCell`,_),t.uniform1i(e.loc(`uSkW`),v),t.uniform2i(e.loc(`uGrid`),y,b),t.uniform2i(e.loc(`uCellO`),p,m),t.uniform1f(e.loc(`uMaxD`),a),t.uniform1i(e.loc(`uR`),Math.ceil(a/8)),t.uniform1i(e.loc(`uUseTan`),+!!r),t.uniform1f(e.loc(`uTanCos`),r?i:0)},P=(e,t,n,r,i,a,o,s)=>{let c=C(n,r,null,s);return I(e,t,c,n,r,i,a,o),c},I=(e,r,i,a,o,s,c,l)=>{E(i,a,o),t.useProgram(n.near.program),O(n.near,0,`uPts`,e),O(n.near,1,`uInfo`,r),N(n.near,s,c,l),k()},L=(e,r,i,a,o,s,c=!1)=>{E(a,o,s),t.useProgram(n.sum.program),O(n.sum,0,`uPts`,e),O(n.sum,1,`uInfo`,r),O(n.sum,2,`uNear`,i),t.uniform1i(n.sum.loc(`uChunk`),fl),t.uniform1i(n.sum.loc(`uAffineDelta`),+!!c),k()},R=(e,t,n)=>{let r=new Float64Array(12*n);for(let i=0;i<n;i+=1)for(let n=0;n<t;n+=3){let a=4*(i*t+n);for(let t=0;t<12;t+=1)r[12*i+t]+=e[a+t]}return r},z=function*(e,n,r,i){let a=new Float32Array(4*n);if(n<=0)return a;let o=Math.min(ml,Math.ceil(n/pl)),s=C(pl,o,null,r),c=pl*o;for(let r=0;r<n;r+=c){E(s,pl,o),t.useProgram(e.program),i(),t.uniform1i(e.loc(`uTW`),pl),t.uniform1i(e.loc(`uTotal`),n),t.uniform1i(e.loc(`uBase`),r),k();let l=yield*A(pl,o),u=Math.min(c,n-r);a.set(l.subarray(0,4*u),4*r)}return a},ee=(e,t,n)=>{let r=Math.max(1,Math.min(yl,t)),i=Math.max(1,Math.ceil(t/r)),a=new Float32Array(4*r*i);return a.set(e.subarray(0,4*t)),C(r,i,a,n)},ne=e=>Math.max(1,Math.min(yl,e)),B=(e,n,r,i,o,s,c)=>{let l=0,u=0;for(let e=0;e<r;e+=1)l=Math.max(l,n[4*e]),u=Math.max(u,n[4*e+1]);let d=Math.max(1,i),f=Math.min(a,2048);for(;Math.floor(l/d)+1>f||Math.floor(u/d)+1>f;)d*=2;let p=Math.floor(l/d)+1,m=Math.floor(u/d)+1,h=new Int32Array(r),g=new Int32Array(p*m);for(let e=0;e<r;e+=1){let t=Math.min(p-1,Math.max(0,Math.floor(n[4*e]/d))),r=Math.min(m-1,Math.max(0,Math.floor(n[4*e+1]/d)));h[e]=r*p+t,g[h[e]]+=1}let _=new Int32Array(2*p*m),v=0;for(let e=0;e<g.length;e+=1)_[2*e]=v,_[2*e+1]=g[e],v+=g[e];let y=new Int32Array(p*m),b=new Float32Array(4*Math.max(1,r));for(let e=0;e<r;e+=1){let t=h[e];b.set(n.subarray(4*e,4*e+4),4*(_[2*t]+y[t])),y[t]+=1}O(e,o,`uGP`,ee(b,Math.max(1,r),c)),O(e,s,`uGC`,S(t.RG32I,p,m,t.RG_INTEGER,t.INT,_,c)),t.uniform1i(e.loc(`uGPW`),ne(Math.max(1,r))),t.uniform2i(e.loc(`uGN`),p,m),t.uniform1f(e.loc(`uGCell`),d)},V=function*(e){let n=[];try{return yield*e(n)}finally{if(!t.isContextLost())for(let e of n)t.deleteTexture(e)}},H=(e,n,r)=>{t.useProgram(e.program),O(e,0,`uPts`,n),O(e,1,`uInfo`,r)},U=(e,r,i,a)=>{H(n.center,e,r),O(n.center,2,`uCenterOrState`,i),t.uniform1i(n.center.loc(`uMode`),a),k()},re=(e,r,i,a,{delta:o=r,state:s=r,final:c=!1,searched:l=!1}={})=>{H(n.apply,e,r),O(n.apply,2,`uCenterOrShift`,i),O(n.apply,3,`uDeltaOrX`,o),O(n.apply,4,`uStateOrY`,s),t.uniform1i(n.apply.loc(`uMode`),a),t.uniform1i(n.apply.loc(`uFinal`),+!!c),t.uniform1i(n.apply.loc(`uSearched`),+!!l),k()},ae=(e,r,i,a,o,s)=>{E(i,a,o),H(n.icpTan,e,r),t.uniform1i(n.icpTan.loc(`uNormal`),+!!s),k()},W=(e,r,i,a,o,s,c,l)=>{let u=!Number.isNaN(s),d=3*Math.ceil(i/fl),f=e,p=C(i,a,null,l),m=C(a,1,null,l),h=C(a,1,null,l),g=C(a,1,null,l),_=C(i,a,null,l),v=C(i,a,null,l),y=C(d,a,null,l),b=C(a,1,null,l);for(let e=0;e<c;e+=1)E(g,a,1),U(f,r,m,Kc.similarity),ae(f,g,_,i,a,!1),I(_,g,v,i,a,o,u,s),L(f,g,v,y,d,a),D(b,a,1,[h],()=>{H(n.icpSolve,f,g),O(n.icpSolve,2,`uSums`,y),O(n.icpSolve,3,`uState`,m),t.uniform1i(n.icpSolve.loc(`uChunk`),fl),k()}),E(p,i,a),re(f,r,g,tl.similarity,{delta:b,state:h,final:e===c-1}),[f,p]=[p,f],[m,h]=[h,m];return f},oe=function*(r,i,a,o,{reach:s,maxIter:c},l){let u=ie(c);if(!u)return{pts:r,applied:0,fallback:0};let d=o.length,f=3*Math.ceil(a/fl),p=r,m=C(a,d,null,l),h=C(1,1,null,l),g=C(1,1,null,l),_=C(1,1,null,l),v=C(1,1,null,l),y=C(d,1,null,l),b=C(a,d,null,l),x=C(f,d,null,l),S=[C(1,1,null,l),C(1,1,null,l),C(1,1,null,l)],T=0,j=()=>{E(v,1,1),U(p,i,h,Kc.affine),E(y,d,1),U(p,i,v,Kc.affineInfo),I(p,y,b,a,d,s,!1,0),L(p,y,b,x,f,d,!0),D(S[0],1,1,S.slice(1),()=>{t.useProgram(n.affineReduce.program),O(n.affineReduce,0,`uInfo`,y),O(n.affineReduce,1,`uSums`,x),t.uniform1i(n.affineReduce.loc(`uChunk`),fl),k()})},M=()=>{D(_,1,1,[g],()=>{H(n.affineSolve,p,i),O(n.affineSolve,2,`uCenter`,v),O(n.affineSolve,3,`uAffineState`,h),S.forEach((e,t)=>O(n.affineSolve,4+t,`uSum`+t,e)),t.uniform1f(n.affineSolve.loc(`uReach`),s),k()}),E(m,a,d),re(p,i,v,tl.affine,{delta:_,state:g}),[p,m]=[m,p],[h,g]=[g,h]},N=0;for(;;){for(let e=N;e<u;e+=1)j(),M();E(h,1,1);let t=(yield*A(1,1))[3];if(!Number.isFinite(t))throw Error(`affine ICP の状態が有限でない`);let n=Math.floor(t/4);if(t%4!=2)return{pts:p,applied:n,fallback:T};T+=1;let r;if(n===0)r=o.map(e=>e.map(([e,t])=>[Math.fround(e),Math.fround(t)]));else{E(p,a,d);let e=yield*A(a,d);r=o.map((t,n)=>t.map((t,r)=>{let i=4*(n*a+r);return[e[i],e[i+1]]}))}let i=K(r),c=[Math.fround(i[0]),Math.fround(i[1])],l=new Float32Array(4*d);r.forEach((e,t)=>l.set([e.length,...c,0],4*t)),w(y,d,1,l),I(p,y,b,a,d,s,!1,0),L(p,y,b,x,f,d);let m=R(yield*A(f,d),f,d),g=new Float64Array(12);for(let e=0;e<d;e+=1)for(let t=0;t<12;t+=1)g[t]+=m[12*e+t];let _=e(g,c);if(!_)return{pts:p,applied:n,fallback:T};let v=new Float32Array(4*a*d),S=0;if(r.forEach((e,t)=>e.forEach(([e,n],r)=>{let i=_[0]*e+_[1]*n+_[2],o=_[3]*e+_[4]*n+_[5];S=Math.max(S,Math.hypot(i-e,o-n));let s=4*(t*a+r);if(v[s]=i,v[s+1]=o,!Number.isFinite(v[s])||!Number.isFinite(v[s+1]))throw Error(`affine ICP の点に有限でない値がある`)})),w(p,a,d,v),N=n+1,N===u||S<1e-4)return{pts:p,applied:N,fallback:T};w(h,1,1,new Float32Array([0,0,0,4*N]))}},se=(e,r,i,a,o,d,f,p,m,g,_,v)=>{E(i,pl,a),H(n.search,e,r),O(n.search,2,`uG`,h),t.uniform2i(n.search.loc(`uSize`),s,c),t.uniform2i(n.search.loc(`uOrigin`),l,u),t.uniform1i(n.search.loc(`uTW`),pl),t.uniform1i(n.search.loc(`uTotal`),d),t.uniform1i(n.search.loc(`uNC`),f),t.uniform1i(n.search.loc(`uSide`),p),t.uniform1i(n.search.loc(`uRad`),m),t.uniform1i(n.search.loc(`uStep`),g),t.uniform1f(n.search.loc(`uH`),_),t.uniform1f(n.search.loc(`uRmed`),v),t.uniform1i(n.search.loc(`uBase`),o),k()},G=(e,r,i,a,{R:o,step:s,h:c,rmed:l,cost:u},d)=>{if(!(o>0))return{pts:e,shift:null};let f=Math.floor(2*o/s)+1,p=1+f*f,m=a*p;if(!(m<=hl))throw Error(`探索の候補が多すぎる(${a} 画 × ${p})`);let h=Math.min(ml,Math.ceil(m/pl)),g=C(pl,h,null,d),_=C(i,a,null,d),v=C(a,1,null,d),y=C(a,1,null,d);ae(e,r,_,i,a,!0);for(let e=0;e<m;e+=pl*h)se(_,r,g,h,e,m,p,f,o,s,c,l),E(y,a,1),t.useProgram(n.searchBest.program),O(n.searchBest,0,`uInfo`,r),O(n.searchBest,1,`uScores`,g),O(n.searchBest,2,`uBest`,v),t.uniform1i(n.searchBest.loc(`uBase`),e),t.uniform1i(n.searchBest.loc(`uNC`),p),t.uniform1i(n.searchBest.loc(`uSide`),f),t.uniform1i(n.searchBest.loc(`uRad`),o),t.uniform1i(n.searchBest.loc(`uStep`),s),t.uniform1f(n.searchBest.loc(`uCost`),u),k(),[v,y]=[y,v];let b=C(i,a,null,d);return E(b,i,a),re(e,r,v,tl.shift),{pts:b,shift:v}},ce={*begin(e,n,r,i,a){T(),s=e,c=n,l=a?a.ox:0,u=a?a.oy:0,d=a?a.width:e,f=a?a.height:n,p=Math.floor(l/8),m=Math.floor(u/8),t.pixelStorei(t.UNPACK_ALIGNMENT,1),x=i.slice(),h=S(t.R32F,s,c,t.RED,t.FLOAT,r,o),y=Math.ceil(s/8)+1,b=Math.ceil(c/8)+1;let w=i.length>>2,E=e=>{let t=Math.floor(i[4*e]/8)-p,n=Math.floor(i[4*e+1]/8)-m;return t>=0&&n>=0&&t<y&&n<b?n*y+t:-1},D=new Int32Array(y*b),O=new Int32Array(w);for(let e=0;e<w;e+=1)O[e]=E(e),O[e]>=0&&(D[O[e]]+=1);let k=new Int32Array(2*y*b),A=0;for(let e=0;e<D.length;e+=1)k[2*e]=A,k[2*e+1]=D[e],A+=D[e];v=Math.max(1,Math.min(1024,A));let j=Math.max(1,Math.ceil(A/v)),M=new Float32Array(4*v*j),N=new Int32Array(y*b);for(let e=0;e<w;e+=1){let t=O[e];if(t<0)continue;let n=k[2*t]+N[t];N[t]+=1,M.set(i.subarray(4*e,4*e+4),4*n)}g=C(v,j,M,o),_=S(t.RG32I,y,b,t.RG_INTEGER,t.INT,k,o)},*icpSums(e,t,n,r,i){return!e.length||!(n>0)?new Float64Array(12*e.length):yield*V(function*(a){let o=t!==null&&!Number.isNaN(r),{pts:s,inf:c,pw:l}=j(e,t,t=>[e[t].length,i[t][0],i[t][1],0],a),u=P(s,c,l,e.length,n,o,r,a),d=3*Math.ceil(l/fl),f=C(d,e.length,null,a);L(s,c,u,f,d,e.length);let p=yield*A(d,e.length);return R(p,d,e.length)})},*icpSimilarity(e,t,n,r){let i=e.length,a=Math.floor(r),o=e.map(()=>0),s=(e,t)=>{if(!Number.isFinite(e)||!Number.isFinite(t))throw Error(`相似 ICP の点に有限でない値がある`);return[e,t]};if(!i||!(t>0)||!(a>0)||!Number.isFinite(a)||e.every(e=>!e.length))return{rows:e.map(e=>e.map(([e,t])=>s(e,t))),applied:o};for(let t of e)for(let[e,n]of t)if(!Number.isFinite(Math.fround(e))||!Number.isFinite(Math.fround(n)))throw Error(`相似 ICP の入力が float32 で有限でない`);return yield*V(function*(r){let{pts:c,inf:l,pw:u}=j(e,null,t=>[e[t].length,0,0,0],r),d=W(c,l,u,i,t,n,a,r);E(d,u,i);let f=yield*A(u,i),p=e.map((e,t)=>{let n=4*t*u;return e.length&&(o[t]=f[n+2]),e.map((e,t)=>s(f[n+4*t],f[n+4*t+1]))});if(!o.every(Number.isFinite))throw Error(`相似 ICP の適用回数が有限でない`);return{rows:p,applied:o}})},*icpStages(e,t){let n=e.length,r=e.map(()=>[0,0]),i=e.map(()=>0),a=(e,t)=>{if(!Number.isFinite(e)||!Number.isFinite(t))throw Error(`ICP の点に有限でない値がある`);return[e,t]},o=t.similarity.reach>0?ie(t.similarity.maxIter):0,s=ie(t.affine.maxIter);for(let t of e)for(let[e,n]of t)a(Math.fround(e),Math.fround(n));return e.every(e=>!e.length)||!s&&!o&&!(t.search.R>0)?{rows:e.map(e=>e.map(([e,t])=>[Math.fround(e),Math.fround(t)])),affine:{applied:0,fallback:0},shift:r,applied:i}:yield*V(function*(a){let{pts:s,inf:c,pw:l}=j(e,null,t=>[e[t].length,0,0,0],a),u=yield*oe(s,c,l,e,t.affine,a),d=G(u.pts,c,l,n,t.search,a),f=o?W(d.pts,c,l,n,t.similarity.reach,t.similarity.tanCos,o,a):d.pts;E(C(l,n,null,a),l,n),re(f,c,d.shift??c,tl.pack,{searched:d.shift!==null});let p=yield*A(l,n);if(!p.every(Number.isFinite))throw Error(`ICP の読み戻しに有限でない値がある`);return{rows:e.map((e,t)=>{let n=4*t*l;return e.length&&(r[t]=[p[n+2],p[n+3]]),e.length>1&&(i[t]=p[n+6]),e.map((e,t)=>[p[n+4*t],p[n+4*t+1]])}),affine:{applied:u.applied,fallback:u.fallback},shift:r,applied:i}})},*search(e,t,n,r,i,a){let o=Math.floor(2*n/r)+1,s=1+o*o,c=e.length*s,l=new Float64Array(c);if(!e.length)return l;if(!(c<=hl))throw Error(`探索の候補が多すぎる(${e.length} 画 × ${s})`);return yield*V(function*(u){let{pts:d,inf:f}=j(e,t,t=>[e[t].length,0,0,0],u),p=Math.min(ml,Math.ceil(c/pl)),m=C(pl,p,null,u),h=pl*p;for(let e=0;e<c;e+=h){se(d,f,m,p,e,c,s,o,n,r,i,a);let t=yield*A(pl,p),u=Math.min(h,c-e);for(let n=0;n<u;n+=1)l[e+n]=t[4*n]}return l})},*snap(e,r,i,a,o){return!e.length||!(i>0)?{rows:e.map(e=>e.map(e=>[e[0],e[1]])),moved:0}:yield*V(function*(s){let c=!Number.isNaN(a),{pts:l,inf:u,pw:d}=j(e,r,t=>[e[t].length,0,0,o[t]],s),f=P(l,u,d,e.length,i,c,a,s),p=C(d,e.length,null,s);E(p,d,e.length),t.useProgram(n.smooth.program),O(n.smooth,0,`uPts`,l),O(n.smooth,1,`uInfo`,u),O(n.smooth,2,`uNear`,f),k();let m=yield*A(d,e.length),h=0;return{rows:e.map((e,t)=>e.map((e,n)=>{let r=4*(t*d+n);return m[r+2]>h&&(h=m[r+2]),[m[r],m[r+1]]})),moved:h}})},*quality(e,r,a,o,d){return T(),yield*V(function*(f){let p=[],m=6*a,h=e.length,g=null,_=1;if(h&&m>0){let t=j(e,null,t=>[e[t].length,0,0,0],f);_=t.pw,P(t.pts,t.inf,t.pw,h,m,!1,0,f),g=yield*A(t.pw,h)}e.forEach((e,t)=>{e.forEach((e,n)=>{let r=4*(t*_+n);p.push(g&&g[r+2]>.5?Math.hypot(g[r]-e[0],g[r+1]-e[1])/a:6)})});let v=[],y=[],b=[];e.forEach((e,t)=>{e.forEach((e,n)=>{Number.isFinite(e[0])&&Number.isFinite(e[1])&&(v.push(e[0]),y.push(e[1]),b.push(r[t][n]*M+1))})});let S=v.length,[C,w,T,E]=d,D=(e,t)=>e>=C&&e<=T+1&&t>=w&&t<=E+1,k=[],N=[],F=0;for(let e=w;e<=E;e+=1)for(let t=C;t<=T;t+=1){let n=t-l,r=e-u;n<0||r<0||n>=s||r>=c||!o[r*s+n]||(F+=1,k.push(t+.5),N.push(e+.5))}let I=k.length,L=0;for(let e=0;e<x.length>>2;e+=1){let t=x[4*e],n=x[4*e+1];D(t,n)&&(L+=1,k.push(t),N.push(n))}let R=k.length;i.quality.queries+=R;let V=0,H=0;if(S===0)H=L;else if(R>0){let e=1/0,r=1/0,o=1;for(let t=0;t<S;t+=1)e=Math.min(e,v[t]),r=Math.min(r,y[t]),b[t]>o&&(o=b[t]);let s=1,c=new Float32Array(4*S);for(let t=0;t<S;t+=1)c[4*t]=v[t]-e,c[4*t+1]=y[t]-r,c[4*t+2]=Number.isFinite(b[t])?b[t]*b[t]:-1,s=Math.max(s,c[4*t],c[4*t+1]);let l=new Float32Array(4*R);for(let t=0;t<R;t+=1)l[4*t]=k[t]-e,l[4*t+1]=N[t]-r,l[4*t+2]=t<I?0:1,s=Math.max(s,Math.abs(l[4*t]),Math.abs(l[4*t+1]));let u=Math.max(o,a),d=8*(4*s*bl*(u+1)+4*bl*(u*u+1))+1e-9,p=yield*z(n.cover,R,f,()=>{B(n.cover,c,S,Math.max(8,o/2),1,2,f),O(n.cover,0,`uQ`,ee(l,R,f)),t.uniform1i(n.cover.loc(`uQW`),ne(R)),t.uniform1f(n.cover.loc(`uR0`),o+1),t.uniform1f(n.cover.loc(`uR1`),a+1),t.uniform1f(n.cover.loc(`uW1`),a*a),t.uniform1f(n.cover.loc(`uStop`),-d)}),m=(e,t,n)=>{for(let r=0;r<S;r+=1){let i=n?a:b[r];if((v[r]-e)**2+(y[r]-t)**2<=i*i)return!0}return!1};for(let e=0;e<R;e+=1){let t=p[4*e],n=e>=I,r;t<-d?r=!0:t>d?r=!1:(i.quality.cpu+=1,r=m(k[e],N[e],n)),n?r||(H+=1):r&&(V+=1)}}return te(p,V,F,H,L)})},*intersect(e,r,o,s){let c=o.map(()=>[]);if(!o.length)return c;T();for(let[t,n]of o)i.intersect.segPairs+=xl(e[t].length,e[n].length,t===n);let l=e.map((e,t)=>{let n=r[t];if(e.length>a||!n||n.length<e.length)return!1;for(let t=0;t<e.length;t+=1)if(!Number.isFinite(e[t][0])||!Number.isFinite(e[t][1])||!Number.isFinite(n[t]))return!1;return!0}),u=!(s<1/0),d=[];if(o.forEach(([t,n],a)=>{let o=t===n;o&&u||(!l[t]||!l[n]?(i.intersect.cpu+=xl(e[t].length,e[n].length,o),c[a]=me(e[t],r[t],e[n],r[n],o,s)):e[t].length>=2&&e[n].length>=2&&d.push(a))}),!d.length)return c;if(e.length>a)throw Error(`交わりの折れ線が多すぎる(${e.length})`);return yield*V(function*(a){let u=1/0,f=1/0,p=2,m=0;e.forEach((e,t)=>{if(l[t]){p=Math.max(p,e.length);for(let n=0;n<e.length;n+=1)u=Math.min(u,e[n][0]),f=Math.min(f,e[n][1]),m=Math.max(m,Math.abs(r[t][n]))}}),Number.isFinite(u)||(u=0),Number.isFinite(f)||(f=0);let h=e.length,g=new Float32Array(4*p*h),_=new Float32Array(4*h*2),v=1;e.forEach((e,t)=>{if(!l[t])return;let n=1/0,i=1/0,a=-1/0,o=-1/0;for(let s=0;s<e.length;s+=1){let c=4*(t*p+s);g[c]=e[s][0]-u,g[c+1]=e[s][1]-f,g[c+2]=r[t][s],n=Math.min(n,g[c]),i=Math.min(i,g[c+1]),a=Math.max(a,g[c]),o=Math.max(o,g[c+1])}v=Math.max(v,a,o),_.set([n,i,a,o],4*t),_[4*(h+t)]=e.length});let y=16*v*bl+1e-6;for(let e=0;e<h;e+=1)_[4*e]-=y,_[4*e+1]-=y,_[4*e+2]+=y,_[4*e+3]+=y;let b=d.length,x=ne(b),w=Math.max(1,Math.ceil(b/x)),T=new Int32Array(4*x*w),E=[],D=0;if(d.forEach((t,n)=>{let[r,i]=o[t];T[4*n]=r,T[4*n+1]=i,T[4*n+2]=D,E.push(D),D+=e[r].length-1}),!(D<2**31))throw Error(`交わりの線分が多すぎる(${D})`);let k=s===-1/0?-1e30:s-((m+Math.abs(s))*2**-18+1e-6),A=yield*z(n.seg,D,a,()=>{O(n.seg,0,`uPl`,C(p,h,g,a)),O(n.seg,1,`uPI`,C(h,2,_,a)),O(n.seg,2,`uPr`,S(t.RGBA32I,x,w,t.RGBA_INTEGER,t.INT,T,a)),t.uniform1i(n.seg.loc(`uPrW`),x),t.uniform1i(n.seg.loc(`uPrN`),b),t.uniform1f(n.seg.loc(`uGapLo`),k),t.uniform1f(n.seg.loc(`uEps`),4*v*bl+1e-12),t.uniform1f(n.seg.loc(`uM`),y)});return d.forEach((t,n)=>{let[a,l]=o[t],u=a===l,d=e[a],f=e[l],p=[];for(let e=0;e+1<d.length;e+=1){let t=E[n]+e;if(!(A[4*t]>0))continue;let o=Math.max(u?e+2:0,A[4*t+1]),c=Math.min(f.length-2,A[4*t+2]);for(let t=o;t<=c;t+=1){i.intersect.cpu+=1;let n=he(d,r[a],f,r[l],e,t,u,s);n&&p.push(n)}}c[t]=p}),c})},*dup(e,r,a,o){T();let s=[],c=[],l=[];e.forEach((e,t)=>{for(let n of e)Number.isFinite(n[0])&&Number.isFinite(n[1])&&(s.push(n[0]),c.push(n[1]),l.push(r[t]))});let u=s.length;return i.dup.queries+=u,u?yield*V(function*(d){let f=1/0,p=1/0;for(let e=0;e<u;e+=1)f=Math.min(f,s[e]),p=Math.min(p,c[e]);let m=1,h=new Float32Array(4*u);for(let e=0;e<u;e+=1)h[4*e]=s[e]-f,h[4*e+1]=c[e]-p,h[4*e+2]=l[e],m=Math.max(m,h[4*e],h[4*e+1]);let g=a.filter(e=>Number.isFinite(e[0])&&Number.isFinite(e[1])),_=new Float32Array(4*Math.max(1,g.length));g.forEach((e,t)=>{_[4*t]=e[0]-f,_[4*t+1]=e[1]-p,m=Math.max(m,Math.abs(_[4*t]),Math.abs(_[4*t+1]))});let v=.5*o,y=v**2,b=2*o,x=b*b,S=8*(4*m*bl*(b+1)+4*bl*(x+1))+1e-9,C=yield*z(n.dup,u,d,()=>{B(n.dup,h,u,8,1,2,d),O(n.dup,0,`uQ`,ee(h,u,d)),O(n.dup,3,`uJ`,ee(_,Math.max(1,g.length),d)),t.uniform1i(n.dup.loc(`uQW`),ne(u)),t.uniform1f(n.dup.loc(`uR`),Number.isFinite(v)?Math.max(0,v)+1:0),t.uniform1i(n.dup.loc(`uJW`),ne(Math.max(1,g.length))),t.uniform1i(n.dup.loc(`uJN`),g.length)}),w=(e,t)=>a.some(n=>Math.hypot(n[0]-e,n[1]-t)<2*o),T=(t,n,i)=>{for(let a=0;a<e.length;a+=1)if(r[a]!==i){for(let r of e[a])if((r[0]-t)**2+(r[1]-n)**2<y)return!0}return!1},E=0;for(let e=0;e<u;e+=1){let t=C[4*e+1],n=!1,r;t<x-S?r=!0:t>x+S?r=!1:(n=!0,r=w(s[e],c[e]));let a=!1;if(!r){let t=C[4*e];t<y-S?a=!0:t>y+S?a=!1:(n=!0,a=T(s[e],c[e],l[e]))}n&&(i.dup.cpu+=1),a&&(E+=1)}return E}):0}};return{kernels:F(ce,js),steps:ce,dispose:()=>{if(!t.isContextLost()){t.bindFramebuffer(t.FRAMEBUFFER,null),t.bindVertexArray(null);for(let e of o)t.deleteTexture(e)}o.length=0},work:()=>({quality:{...i.quality},dup:{...i.dup},intersect:{...i.intersect}})}}function Cl(e,t,n){if(t<0||n<0||t>=e.width||n>=e.height)return-1;let r=n*e.width+t;return e.data[r]===1?r:-1}function wl(e,t,n){let r=t.x.length;if(r<2)return null;let i=n===0?0:r-1,a=n===0?Math.min(r-1,3):Math.max(0,r-1-3),o=t.x[i]|0,s=t.y[i]|0;if(Cl(e,o,s)<0)return null;let c=o+.5,l=s+.5,u=c-((t.x[a]|0)+.5),d=l-((t.y[a]|0)+.5),f=Math.hypot(u,d);return f>0?{ex:c,ey:l,ux:u/f,uy:d/f}:null}function Tl(e,t,n){let{ex:r,ey:i,ux:a,uy:o}=t,s=Al(e.width,e.height),c=0;for(;c<s;){let t=(c+1)*kl,s=Cl(e,Math.floor(r+a*t),Math.floor(i+o*t));if(s<0)break;if(!n(s))return-1;c+=1}return c}function El(e,t,n,r){let i=0;t.forEach((t,a)=>{for(let r=0;r<t.x.length;r+=1)n(Cl(e,t.x[r]|0,t.y[r]|0),i++);for(let n of[0,1]){let i=wl(e,t,n);r(2*a+n,t=>i?Tl(e,i,t):0)}})}function Dl(e,t,n,r,i){let a=new Uint8Array(n.length),o=[];if(!(r>0))return{runs:o,remove:a};let s=e.width,c=e.height,l=e.scale,u=r*l,d=(t,n)=>Cl(e,t,n)>=0,f=`points`in i,p=0,m=(e,t)=>e>=0?e:Number.isFinite(t)?2*t-1:1/0,h=(e,t,n,r)=>{let i=Math.floor(r),a=r*r;for(let r=-i;r<=i;r+=1){let o=n+r;if(!(o<0||o>=c))for(let n=-i;n<=i;n+=1){let i=t+n;i<0||i>=s||n*n+r*r>a||(e[o*s+i]=1)}}},g=new Uint8Array(s*c),_=(e,t)=>d(Math.floor(e*l),Math.floor(t*l)),v=(e,t,n,r)=>{let i=Math.hypot(n-e,r-t)*l,a=Math.max(1,Math.ceil(i/.25));for(let i=1;i<a;i+=1){let o=i/a;if(!_(e+(n-e)*o,t+(r-t)*o))return!1}return!0};if(t.forEach((t,n)=>{let r=t.x.length,a=e=>((t.x[e]|0)+.5)/l,s=e=>((t.y[e]|0)+.5)/l,c=new Uint8Array(r);for(let n=0;n<r;n+=1){let r=Cl(e,t.x[n]|0,t.y[n]|0);if(r<0)continue;let a=f?i.points[p+n]:i[r];c[n]=+(m(a,t.r[n])<u)}p+=r;let d=(e,t)=>{let n=a(e),r=s(e),i=a(t),o=s(t),c=i-n,u=o-r,d=Math.hypot(c,u);if(!(d>0))return!1;let f=.5/l;for(let i=e+1;i<t;i+=1)if(Math.abs((a(i)-n)*u-(s(i)-r)*c)/d>f)return!1;return v(n,r,i,o)},_=r=>{let a=wl(e,t,r);if(!a)return null;let{ex:o,ey:s,ux:c,uy:d}=a,p=2*n+r;if(f&&!(i.tailMax[p]<u))return null;let h=(f?i.tailSteps[p]:Tl(e,a,e=>m(i[e],NaN)<u))*kl;if(h<.5)return null;let g={x:o/l,y:s/l},_={x:(o+c*h)/l,y:(s+d*h)/l};return r===0?{a:_,b:g}:{a:g,b:_}},y=[_(0),_(1)],b=[!1,!1],x=0;for(;x<r;){if(!c[x]){x+=1;continue}let e=x;for(;e+1<r&&c[e+1];)e+=1;for(let n=x;n<=e;n+=1){let e=t.r[n];h(g,t.x[n]|0,t.y[n]|0,(Number.isFinite(e)?e:0)+1)}let i=[];x===0&&y[0]&&(i.push(y[0]),b[0]=!0);let l=x;for(;l<e;){let t=l+1;for(;t+1<=e&&d(l,t+1);)t+=1;(a(l)!==a(t)||s(l)!==s(t))&&i.push({a:{x:a(l),y:s(l)},b:{x:a(t),y:s(t)}}),l=t}e===r-1&&y[1]&&(i.push(y[1]),b[1]=!0),i.length>0&&o.push({stroke:n,stitches:i}),x=e+1}for(let e of[0,1]){let t=y[e];t&&!b[e]&&o.push({stroke:n,stitches:[t]})}}),o.length>0)for(let e=0;e<n.length;e+=1){let{a:t,b:i}=n[e];if(!(Math.hypot(i.x-t.x,i.y-t.y)<r))continue;let o=Math.floor((t.x+i.x)/2*l),u=Math.floor((t.y+i.y)/2*l);o<0||u<0||o>=s||u>=c||g[u*s+o]&&(a[e]=1)}return{runs:o,remove:a}}function Ol(e,t){if(t.runs.length===0&&!t.remove.some(e=>e===1))return e;let n=e.stitches.length,r=new Int32Array(n).fill(-1),i=[],a=[];for(let o=0;o<n;o+=1)t.remove[o]||(r[o]=i.length,i.push(e.stitches[o]),e.strokeOf&&a.push(e.strokeOf[o]));let o=[],s=[0];for(let t=0;t+1<e.starts.length;t+=1){for(let n=e.starts[t];n<e.starts[t+1];n+=1){let t=r[e.order[n]];t>=0&&o.push(t)}o.length>s[s.length-1]&&s.push(o.length)}for(let n of t.runs){for(let t of n.stitches)o.push(i.length),i.push({a:{...t.a},b:{...t.b}}),e.strokeOf&&a.push(n.stroke);s.push(o.length)}return{stitches:i,order:Int32Array.from(o),starts:Int32Array.from(s),...e.strokeOf?{strokeOf:Int32Array.from(a)}:{}}}var kl=.25,Al=(e,t)=>Math.ceil((e+t)/kl)+1,jl=256/kl;function Ml(e,t,n,r){let i=Number.isFinite(e)?e:0,a=Number.isFinite(t)?t:0,o=Math.hypot(i,a),s=o>0&&Number.isFinite(o);n[r]=s?Math.round(i/o*256):0,n[r+1]=s?Math.round(a/o*256):0}function Nl(e,t){let n=e.width*e.height,r=new Int32Array(2*n);for(let i=0;i<n;i+=1)e.data[i]!==0&&Ml(t[2*i],t[2*i+1],r,2*i);return r}function Pl(e,t,n,r,i,a){if(r===0&&i===0)return-1;let o=jl*t+jl/2,s=jl*n+jl/2,c=0;for(let t=1;t>=-1;t-=2){let n=0;for(;n<a;){let a=Math.floor((o+t*r*(n+1))/jl),c=Math.floor((s+t*i*(n+1))/jl);if(a<0||c<0||a>=e.width||c>=e.height||e.data[c*e.width+a]===0)break;n+=1}c+=n*kl+kl/2}return c}function Fl(e,t){let n=e.width,r=e.height,i=Nl(e,t),a=new Float32Array(n*r).fill(-1),o=Al(n,r);for(let t=0;t<r;t+=1)for(let r=0;r<n;r+=1){let s=t*n+r;e.data[s]!==0&&(a[s]=Pl(e,r,t,i[2*s],i[2*s+1],o))}return a}var Il=16384,Ll=`#version 300 es
+void main() {
+  vec2 p = vec2(float((gl_VertexID << 1) & 2), float(gl_VertexID & 2));
+  gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
+}`,Rl=[`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uMask;
+out ivec2 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  o = texelFetch(uMask, p, 0).r > 0.5 ? ivec2(-1) : p;
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uSeed;
+uniform int uStep;
+uniform ivec2 uSize;
+out ivec2 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  ivec2 best = ivec2(-1);
+  int bestD = 0;
+  for (int j = -1; j <= 1; j++) {
+    for (int i = -1; i <= 1; i++) {
+      ivec2 q = p + ivec2(i, j) * uStep;
+      if (q.x < 0 || q.y < 0 || q.x >= uSize.x || q.y >= uSize.y) continue;
+      ivec2 s = texelFetch(uSeed, q, 0).xy;
+      if (s.x < 0) continue;
+      ivec2 d = s - p;
+      int dd = d.x * d.x + d.y * d.y;
+      ivec2 bd = best - p;
+      if (best.x < 0 || dd < bestD || (dd == bestD && (d.y < bd.y || (d.y == bd.y && d.x < bd.x)))) {
+        best = s;
+        bestD = dd;
+      }
+    }
+  }
+  o = best;
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform highp sampler2D uMask;
+uniform isampler2D uSeed;
+uniform ivec2 uSize;
+out vec4 o;
+bool closer(ivec2 e, int ee, ivec2 d, int dd) {
+  return ee < dd || (ee == dd && (e.y < d.y || (e.y == d.y && e.x < d.x)));
+}
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  if (texelFetch(uMask, p, 0).r <= 0.5) {
+    o = vec4(0.0);
+    return;
+  }
+  // 画像の枠の外(外として扱う)の最寄りは軸に沿う 4 つのどれか。
+  ivec2 d = ivec2(-(p.x + 1), 0);
+  int dd = (p.x + 1) * (p.x + 1);
+  int r = uSize.x - p.x;
+  if (closer(ivec2(r, 0), r * r, d, dd)) { d = ivec2(r, 0); dd = r * r; }
+  int t = p.y + 1;
+  if (closer(ivec2(0, -t), t * t, d, dd)) { d = ivec2(0, -t); dd = t * t; }
+  int b = uSize.y - p.y;
+  if (closer(ivec2(0, b), b * b, d, dd)) { d = ivec2(0, b); dd = b * b; }
+  ivec2 s = texelFetch(uSeed, p, 0).xy;
+  if (s.x >= 0) {
+    ivec2 e = s - p;
+    int ee = e.x * e.x + e.y * e.y;
+    if (closer(e, ee, d, dd)) { d = e; dd = ee; }
+  }
+  vec2 f = vec2(d);
+  float r2 = float(dd);
+  o = vec4((f.x * f.x - f.y * f.y) / r2, 2.0 * f.x * f.y / r2, 1.0, 0.0);
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uSrc;
+uniform highp sampler2D uWeights;
+uniform int uRadius;
+uniform ivec2 uSize;
+out vec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  int lo = max(0, p.x - uRadius);
+  int hi = min(uSize.x - 1, p.x + uRadius);
+  vec4 s = vec4(0.0);
+  for (int q = lo; q <= hi; q++) {
+    float k = texelFetch(uWeights, ivec2(abs(q - p.x), 0), 0).r;
+    s += k * texelFetch(uSrc, ivec2(q, p.y), 0);
+  }
+  o = s;
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uSrc;
+uniform highp sampler2D uWeights;
+uniform highp sampler2D uMask;
+uniform int uRadius;
+uniform ivec2 uSize;
+uniform float uEpsilon;
+uniform float uZero;
+uniform vec2 uFallback;
+out vec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  if (texelFetch(uMask, p, 0).r <= 0.5) {
+    o = vec4(uFallback, 0.0, 1.0);
+    return;
+  }
+  int lo = max(0, p.y - uRadius);
+  int hi = min(uSize.y - 1, p.y + uRadius);
+  vec4 s = vec4(0.0);
+  for (int q = lo; q <= hi; q++) {
+    float k = texelFetch(uWeights, ivec2(abs(q - p.y), 0), 0).r;
+    s += k * texelFetch(uSrc, ivec2(p.x, q), 0);
+  }
+  float len = length(s.xy);
+  float c = s.z > 0.0 ? min(1.0, len / s.z) : 0.0;
+  if (!(c >= uEpsilon) || !(c > uZero)) {
+    o = vec4(uFallback, c > 0.0 ? c : 0.0, 1.0);
+    return;
+  }
+  float t = 0.5 * atan(s.y, s.x);
+  o = vec4(cos(t), sin(t), c, 1.0);
+}`],Q=null;function zl(){return typeof document<`u`?document.createElement(`canvas`):typeof OffscreenCanvas<`u`?new OffscreenCanvas(1,1):null}var Bl=(e,t)=>`${e}\u0000${t}`;function Vl(e,t,n,r){let i=Bl(t,n),a=e.gl,o=Me(a)?Hl(e,t,n,r):Y(a,t,n,e=>a.linkProgram(e),r),s=e.started.get(i);return s?s.push(o):e.started.set(i,[o]),o}function Hl(e,t,n,r){let i=e.gl,a=e.stepVs.get(t);if(!a){let n=i.createShader(i.VERTEX_SHADER);if(!n)return null;i.shaderSource(n,t),i.compileShader(n),e.stepVs.set(t,n),a=n}let o=i.createShader(i.FRAGMENT_SHADER);if(!o)return null;i.shaderSource(o,n),i.compileShader(o);let s=i.createProgram();return s?(i.attachShader(s,a),i.attachShader(s,o),i.linkProgram(s),{program:s,shaders:[o],name:r}):(i.deleteShader(o),null)}function Ul(e,t,n,r){let i=e.gl,a=Bl(t,n),o=e.started.get(a),s;if(o&&o.length>0){let t=o.shift();if(o.length===0&&e.started.delete(a),!t)return null;s=Re(i,t).program}else o&&e.started.delete(a),s=e.sharedVs?Kl(e,e.sharedVs,t,n,r):Wl(i,Y(i,t,n,e=>i.linkProgram(e),r));if(!s)return null;let c=new Map;return{program:s,loc:e=>(c.has(e)||c.set(e,i.getUniformLocation(s,e)),c.get(e)??null)}}function Wl(e,t){return t?Re(e,t).program:null}function Gl(e,t,n,r){let i=e.createShader(t);return i?(e.shaderSource(i,n),e.compileShader(i),e.getShaderParameter(i,e.COMPILE_STATUS)?i:(Ee(e,i,r),e.deleteShader(i),null)):null}function Kl(e,t,n,r,i){let a=e.gl,o=t.get(n);if(o===void 0&&(o=Gl(a,a.VERTEX_SHADER,n,i),t.set(n,o)),!o)return null;let s=Gl(a,a.FRAGMENT_SHADER,r,i);if(!s)return null;let c=a.createProgram();return c?(a.attachShader(c,o),a.attachShader(c,s),a.linkProgram(c),a.deleteShader(s),a.getProgramParameter(c,a.LINK_STATUS)?c:(Je(a,c,i),a.deleteProgram(c),null)):(a.deleteShader(s),null)}function ql(e,t){if(e.sharedVs)return t();let n=new Map;e.sharedVs=n;try{return t()}finally{e.sharedVs=null;for(let t of n.values())t&&e.gl.deleteShader(t)}}function Jl(e){let t=e.getExtension(`WEBGL_lose_context`);t&&(Le(e.canvas),t.loseContext())}function Yl(){let e=zl();if(!e)return`canvas が作れない`;typeof document<`u`&&J(e,`向きの場`);let t=e.getContext(`webgl2`,{alpha:!0,antialias:!1,depth:!1,stencil:!1,premultipliedAlpha:!1,preserveDrawingBuffer:!1});if(!t)return`WebGL2 の context が作れない`;if(!t.getExtension(`EXT_color_buffer_float`))return Jl(t),`EXT_color_buffer_float が無い`;let n=t.createFramebuffer(),r=t.createVertexArray();if(!n||!r)return Jl(t),`向きの場の shader が作れない`;let i={gl:t,lost:!1,flow:null,framebuffer:n,vao:r,skel:null,stroke:null,stack:null,fit:null,across:null,runAcross:null,started:new Map,startedGroups:new Map,sharedVs:null,stepVs:new Map};return e.addEventListener(`webglcontextlost`,()=>{i.lost=!0,Q===i&&(Q=null)}),i}function Xl(e){let t=Rl.map((t,n)=>Ul(e,Ll,t,`flow/${n+1}`));if(t.some(e=>e===null)){for(let n of t)n&&e.gl.deleteProgram(n.program);return null}let[n,r,i,a,o]=t;return{seed:n,jfa:r,angle:i,blurH:a,blurV:o}}function $(e,t,n,r,i,a,o){let s=e.createTexture();return s?(e.bindTexture(e.TEXTURE_2D,s),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MIN_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_MAG_FILTER,e.NEAREST),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_S,e.CLAMP_TO_EDGE),e.texParameteri(e.TEXTURE_2D,e.TEXTURE_WRAP_T,e.CLAMP_TO_EDGE),e.texImage2D(e.TEXTURE_2D,0,t,n,r,0,i,a,o),Xs(s,t),s):null}function Zl(e,t){let n=e=>e.map(e=>[Ll,e]);switch(t){case`flow`:return e.flow?[]:n(Rl);case`skeleton`:return e.skel?[]:n(du);case`stroke`:return e.stroke?[]:[...n(Gu),[xu,Su]];case`hidden`:return e.stroke&&e.stroke.hidden!==void 0?[]:Dc.map(([,e,t])=>[e??Ll,t]);case`stack`:return e.stack?[]:n(id);case`fit`:return e.fit?[]:n(ul);case`across`:return e.across?[]:n([md]);case`runAcross`:return e.runAcross?[]:n([vd])}}function Ql(){return new Promise(e=>{let t=globalThis.requestAnimationFrame,n=typeof document>`u`||document.visibilityState!==`hidden`;typeof t==`function`&&n?t.call(globalThis,()=>e()):setTimeout(e,16)})}async function $l(e){let t;try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return;Q=e}if(t=Q,je(t.gl),!ke(t.gl))return}catch{return}let n=[];try{let r=!1;for(let i of e){let e=t.startedGroups.get(i);if(!e){e=[];for(let[n,[a,o]]of Zl(t,i).entries()){let s=Vl(t,a,o,`${i}/${n+1}`);s&&e.push(s),r=!0}t.startedGroups.set(i,e)}n.push(...e)}if(n.length===0)return;r&&t.gl.flush()}catch{return}for(;;){if(t.lost||t.gl.isContextLost())return;let e=new Set;for(let n of t.started.values())for(let t of n)e.add(t);if(n.every(n=>!e.has(n)||Ie(t.gl,n)))return;await Ql()}}function eu(e,t,n){return Js(()=>Gs(tu(e,t),n),n)}function*tu(e,t){let{width:n,height:r}=e;if(n<=0||r<=0)return{ok:!0,field:{width:n,height:r,scale:e.scale,dir:new Float32Array,coherence:new Float32Array}};if(n>Il||r>Il)return{ok:!1,reason:`mask が大きすぎる(${n}×${r})`};try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}let n=Q;if(!n.flow&&(n.flow=ql(n,()=>Xl(n)),!n.flow))return{ok:!1,reason:`向きの場の shader が作れない`};let r=yield*nu(n,n.flow,e,t);return n.gl.isContextLost()?(n.lost=!0,Q===n&&(Q=null),{ok:!1,reason:`向きの場の WebGL の context を失った`}):r}catch(e){return{ok:!1,reason:`向きの場の計算に失敗した: ${String(e)}`}}}function*nu(e,t,n,r){let{gl:i}=e,{width:a,height:o}=n,s=i.getParameter(i.MAX_TEXTURE_SIZE);if(a>s||o>s)return{ok:!1,reason:`mask が MAX_TEXTURE_SIZE(${s})を越える`};let c=Zo(r.sigma,n.scale),l=Qo(c,a,o),u=new Float32Array(l+1);for(let e=0;e<=l;e+=1)u[e]=$o(e,c);let d=[],f=e=>{if(!e)throw Error(`texture が作れない`);return d.push(e),e};i.pixelStorei(i.UNPACK_ALIGNMENT,1);try{let s=f($(i,i.R8,a,o,i.RED,i.UNSIGNED_BYTE,ru(n))),c=f($(i,i.R32F,l+1,1,i.RED,i.FLOAT,u)),d=f($(i,i.RG16I,a,o,i.RG_INTEGER,i.SHORT,null)),p=f($(i,i.RG16I,a,o,i.RG_INTEGER,i.SHORT,null)),m=f($(i,i.RGBA32F,a,o,i.RGBA,i.FLOAT,null)),h=f($(i,i.RGBA32F,a,o,i.RGBA,i.FLOAT,null)),g=f($(i,i.RGBA32F,a,o,i.RGBA,i.FLOAT,null));i.bindFramebuffer(i.FRAMEBUFFER,e.framebuffer),i.bindVertexArray(e.vao),i.viewport(0,0,a,o),i.disable(i.BLEND),i.disable(i.DEPTH_TEST),i.disable(i.SCISSOR_TEST);let _=e=>{i.framebufferTexture2D(i.FRAMEBUFFER,i.COLOR_ATTACHMENT0,i.TEXTURE_2D,e,0);let t=Qs(i,e);return t===i.FRAMEBUFFER_COMPLETE?null:`framebuffer が COMPLETE でない(0x${t.toString(16)})`},v=(e,t,n,r)=>{i.activeTexture(i.TEXTURE0+t),i.bindTexture(i.TEXTURE_2D,r),i.uniform1i(e.loc(n),t)},y=()=>i.drawArrays(i.TRIANGLES,0,3),b=_(d);if(b)return{ok:!1,reason:b};i.useProgram(t.seed.program),v(t.seed,0,`uMask`,s),y();let x=d,S=p,C=1;for(;C*2<Math.max(a,o);)C*=2;let w=[];for(let e=C;e>=1;e=Math.floor(e/2))w.push(e);w.push(1),i.useProgram(t.jfa.program),i.uniform2i(t.jfa.loc(`uSize`),a,o);for(let e of w){if(b=_(S),b)return{ok:!1,reason:b};v(t.jfa,0,`uSeed`,x),i.uniform1i(t.jfa.loc(`uStep`),e),y();let n=x;x=S,S=n}if(b=_(m),b||(i.useProgram(t.angle.program),v(t.angle,0,`uMask`,s),v(t.angle,1,`uSeed`,x),i.uniform2i(t.angle.loc(`uSize`),a,o),y(),b=_(h),b)||(i.useProgram(t.blurH.program),v(t.blurH,0,`uSrc`,m),v(t.blurH,1,`uWeights`,c),i.uniform1i(t.blurH.loc(`uRadius`),l),i.uniform2i(t.blurH.loc(`uSize`),a,o),y(),b=_(g),b))return{ok:!1,reason:b};let T=es(r.angle);i.useProgram(t.blurV.program),v(t.blurV,0,`uSrc`,h),v(t.blurV,1,`uWeights`,c),v(t.blurV,2,`uMask`,s),i.uniform1i(t.blurV.loc(`uRadius`),l),i.uniform2i(t.blurV.loc(`uSize`),a,o),i.uniform1f(t.blurV.loc(`uEpsilon`),ts(r.epsilon)),i.uniform1f(t.blurV.loc(`uZero`),Xo),i.uniform2f(t.blurV.loc(`uFallback`),T.x,T.y),y();let E=new Float32Array(a*o*4);if(yield Ss(i,0,0,a,o,i.RGBA,i.FLOAT,E),i.isContextLost())return{ok:!1,reason:`向きの場の WebGL の context を失った`};let D=yield Es(i);if(D!==i.NO_ERROR)return{ok:!1,reason:`向きの場の WebGL の誤り(0x${D.toString(16)})`};let O=a*o,k=new Float32Array(2*O),A=new Float32Array(O);for(let e=0;e<O;e+=1){let t=E[4*e],n=E[4*e+1],r=E[4*e+2];if(!Number.isFinite(t)||!Number.isFinite(n)||!Number.isFinite(r))return{ok:!1,reason:`向きの場に有限でない値がある`};k[2*e]=t,k[2*e+1]=n,A[e]=r}return{ok:!0,field:{width:a,height:o,scale:n.scale,dir:k,coherence:A}}}finally{if(!i.isContextLost()){i.bindFramebuffer(i.FRAMEBUFFER,null),i.bindVertexArray(null);for(let e of d)i.deleteTexture(e)}}}function ru(e){let t=new Uint8Array(e.width*e.height),{data:n}=e;for(let e=0;e<t.length;e+=1)t[e]=n[e]===0?0:255;return t}var iu=8,au=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp usampler2D;
+uniform usampler2D uMask;
+uniform ivec2 uSize;
+out ivec2 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  o = texelFetch(uMask, p, 0).r != 0u ? ivec2(-1, uSize.y) : ivec2(p.y, p.y);
+}`,ou=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uSrc;
+uniform int uStep;
+uniform ivec2 uSize;
+out ivec2 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  ivec2 c = texelFetch(uSrc, p, 0).xy;
+  if (p.y - uStep >= 0) c.x = max(c.x, texelFetch(uSrc, ivec2(p.x, p.y - uStep), 0).x);
+  if (p.y + uStep < uSize.y) c.y = min(c.y, texelFetch(uSrc, ivec2(p.x, p.y + uStep), 0).y);
+  o = c;
+}`,su=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uCol;
+uniform ivec2 uSize;
+out int o;
+int gAt(int x, int y) {
+  ivec2 c = texelFetch(uCol, ivec2(x, y), 0).xy;
+  return min(y - c.x, c.y - y);
+}
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  int g = gAt(p.x, p.y);
+  if (g == 0) {
+    o = 0;
+    return;
+  }
+  int best = min(g * g, min((p.x + 1) * (p.x + 1), (uSize.x - p.x) * (uSize.x - p.x)));
+  for (int dx = 1; dx * dx < best; dx++) {
+    int l = p.x - dx;
+    if (l >= 0) {
+      int h = gAt(l, p.y);
+      best = min(best, dx * dx + h * h);
+    }
+    int r = p.x + dx;
+    if (r < uSize.x) {
+      int h = gAt(r, p.y);
+      best = min(best, dx * dx + h * h);
+    }
+  }
+  o = best;
+}`,cu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp usampler2D;
+uniform usampler2D uSrc;
+uniform int uStep;
+uniform ivec2 uSize;
+out uint o;
+int at(ivec2 q) {
+  if (q.x < 0 || q.y < 0 || q.x >= uSize.x || q.y >= uSize.y) return 0;
+  return texelFetch(uSrc, q, 0).r != 0u ? 1 : 0;
+}
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  if (at(p) == 0) {
+    o = 0u;
+    return;
+  }
+  int p2 = at(p + ivec2(0, -1));
+  int p3 = at(p + ivec2(1, -1));
+  int p4 = at(p + ivec2(1, 0));
+  int p5 = at(p + ivec2(1, 1));
+  int p6 = at(p + ivec2(0, 1));
+  int p7 = at(p + ivec2(-1, 1));
+  int p8 = at(p + ivec2(-1, 0));
+  int p9 = at(p + ivec2(-1, -1));
+  int b = p2 + p3 + p4 + p5 + p6 + p7 + p8 + p9;
+  int a = int(p2 == 0 && p3 == 1) + int(p3 == 0 && p4 == 1) + int(p4 == 0 && p5 == 1) + int(p5 == 0 && p6 == 1)
+        + int(p6 == 0 && p7 == 1) + int(p7 == 0 && p8 == 1) + int(p8 == 0 && p9 == 1) + int(p9 == 0 && p2 == 1);
+  bool c = uStep == 0 ? (p2 * p4 * p6 == 0 && p4 * p6 * p8 == 0) : (p2 * p4 * p8 == 0 && p2 * p6 * p8 == 0);
+  o = (b >= 2 && b <= 6 && a == 1 && c) ? 0u : 1u;
+}`,lu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp usampler2D;
+uniform usampler2D uA;
+uniform usampler2D uB;
+uniform ivec2 uSize;
+out int o;
+void main() {
+  ivec2 base = ivec2(gl_FragCoord.xy) * ${iu};
+  int m = 0;
+  for (int j = 0; j < ${iu}; j++) {
+    for (int i = 0; i < ${iu}; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x < uSize.x && q.y < uSize.y && texelFetch(uA, q, 0).r != texelFetch(uB, q, 0).r) m = 1;
+    }
+  }
+  o = m;
+}`,uu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uSrc;
+uniform ivec2 uSize;
+out int o;
+void main() {
+  ivec2 base = ivec2(gl_FragCoord.xy) * ${iu};
+  int m = 0;
+  for (int j = 0; j < ${iu}; j++) {
+    for (int i = 0; i < ${iu}; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x < uSize.x && q.y < uSize.y) m = max(m, texelFetch(uSrc, q, 0).r);
+    }
+  }
+  o = m;
+}`,du=[au,ou,su,cu,lu,uu,`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+precision highp usampler2D;
+uniform isampler2D uD2;
+uniform usampler2D uSkel;
+out ivec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  o = ivec4(texelFetch(uD2, p, 0).r, texelFetch(uSkel, p, 0).r != 0u ? 1 : 0, 0, 0);
+}`];function fu(e){let t=e.gl,n=du.map((t,n)=>Ul(e,Ll,t,`skeleton/${n+1}`));if(n.some(e=>e===null)){for(let e of n)e&&t.deleteProgram(e.program);return null}let[r,i,a,o,s,c,l]=n;return{colInit:r,colScan:i,row:a,zs:o,diff:s,reduce:c,pack:l}}function pu(e,t){return Js(()=>Gs(mu(e),t),t)}function*mu(e){let{width:t,height:n}=e;if(t<=0||n<=0)return{ok:!0,field:{width:Math.max(0,t),height:Math.max(0,n),skeleton:new Uint8Array,d2:new Int32Array}};if(t>Il||n>Il)return{ok:!1,reason:`mask が大きすぎる(${t}×${n})`};try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}let t=Q;if(!t.skel&&(t.skel=ql(t,()=>fu(t)),!t.skel))return{ok:!1,reason:`骨格の shader が作れない`};let n=yield*hu(t,t.skel,e);return t.gl.isContextLost()?(t.lost=!0,Q===t&&(Q=null),{ok:!1,reason:`骨格の WebGL の context を失った`}):n}catch(e){return{ok:!1,reason:`骨格の計算に失敗した: ${String(e)}`}}}function*hu(e,t,n){let{gl:r}=e,{width:i,height:a}=n,o=r.getParameter(r.MAX_TEXTURE_SIZE);if(i>o||a>o)return{ok:!1,reason:`mask が MAX_TEXTURE_SIZE(${o})を越える`};let s=[],c=e=>{if(!e)throw Error(`texture が作れない`);return s.push(e),e},l=`骨格の WebGL の context を失った`;r.pixelStorei(r.UNPACK_ALIGNMENT,1);try{let o=new Uint8Array(i*a);for(let e=0;e<o.length;e+=1)o[e]=n.data[e]===0?0:1;let s=c($(r,r.R8UI,i,a,r.RED_INTEGER,r.UNSIGNED_BYTE,o)),u=c($(r,r.R8UI,i,a,r.RED_INTEGER,r.UNSIGNED_BYTE,null)),d=c($(r,r.R8UI,i,a,r.RED_INTEGER,r.UNSIGNED_BYTE,null)),f=c($(r,r.RG32I,i,a,r.RG_INTEGER,r.INT,null)),p=c($(r,r.RG32I,i,a,r.RG_INTEGER,r.INT,null)),m=c($(r,r.R32I,i,a,r.RED_INTEGER,r.INT,null));r.bindFramebuffer(r.FRAMEBUFFER,e.framebuffer),r.bindVertexArray(e.vao),r.disable(r.BLEND),r.disable(r.DEPTH_TEST),r.disable(r.SCISSOR_TEST);let h=(e,t,n)=>{r.framebufferTexture2D(r.FRAMEBUFFER,r.COLOR_ATTACHMENT0,r.TEXTURE_2D,e,0);let i=Qs(r,e);return r.viewport(0,0,t,n),i===r.FRAMEBUFFER_COMPLETE?null:`framebuffer が COMPLETE でない(0x${i.toString(16)})`},g=(e,t,n,i)=>{r.activeTexture(r.TEXTURE0+t),r.bindTexture(r.TEXTURE_2D,i),r.uniform1i(e.loc(n),t)},_=()=>r.drawArrays(r.TRIANGLES,0,3),v=function*(e){let n=Math.ceil(i/iu),o=Math.ceil(a/iu),s=c($(r,r.R32I,n,o,r.RED_INTEGER,r.INT,null)),u=e(s,n,o);if(u)return u;for(;n>1||o>1;){let e=Math.ceil(n/iu),i=Math.ceil(o/iu),a=c($(r,r.R32I,e,i,r.RED_INTEGER,r.INT,null)),l=h(a,e,i);if(l)return l;r.useProgram(t.reduce.program),g(t.reduce,0,`uSrc`,s),r.uniform2i(t.reduce.loc(`uSize`),n,o),_(),s=a,n=e,o=i}let d=h(s,1,1);if(d)return d;let f=new Int32Array(4);return yield Ss(r,0,0,1,1,r.RGBA_INTEGER,r.INT,f),r.isContextLost()?l:f[0]},y=h(f,i,a);if(y)return{ok:!1,reason:y};r.useProgram(t.colInit.program),g(t.colInit,0,`uMask`,s),r.uniform2i(t.colInit.loc(`uSize`),i,a),_();let b=f,x=p;r.useProgram(t.colScan.program),r.uniform2i(t.colScan.loc(`uSize`),i,a);for(let e=1;e<a;e*=2){if(y=h(x,i,a),y)return{ok:!1,reason:y};g(t.colScan,0,`uSrc`,b),r.uniform1i(t.colScan.loc(`uStep`),e),_();let n=b;b=x,x=n}if(y=h(m,i,a),y)return{ok:!1,reason:y};r.useProgram(t.row.program),g(t.row,0,`uCol`,b),r.uniform2i(t.row.loc(`uSize`),i,a),_();let S=yield*v((e,n,o)=>h(e,n,o)||(r.useProgram(t.reduce.program),g(t.reduce,0,`uSrc`,m),r.uniform2i(t.reduce.loc(`uSize`),i,a),_(),null));if(typeof S==`string`)return{ok:!1,reason:S};let C=s,w=d,T=()=>{for(let e=0;e<2;e+=1){let n=h(e===0?u:w,i,a);if(n)return n;r.useProgram(t.zs.program),g(t.zs,0,`uSrc`,e===0?C:u),r.uniform1i(t.zs.loc(`uStep`),e),r.uniform2i(t.zs.loc(`uSize`),i,a),_()}return null},E=Math.ceil(Math.sqrt(S))+1,D=0,O=!0;for(;;){for(let e=0;e<E;e+=1){if(!O){let e=C;C=w,w=e}if(O=!1,y=T(),y)return{ok:!1,reason:y}}D+=E;let e=C,n=w,o=yield*v((o,s,c)=>h(o,s,c)||(r.useProgram(t.diff.program),g(t.diff,0,`uA`,e),g(t.diff,1,`uB`,n),r.uniform2i(t.diff.loc(`uSize`),i,a),_(),null));if(typeof o==`string`)return{ok:!1,reason:o};if(o===0)break;E=D}if(y=h(c($(r,r.RGBA32I,i,a,r.RGBA_INTEGER,r.INT,null)),i,a),y)return{ok:!1,reason:y};r.useProgram(t.pack.program),g(t.pack,0,`uD2`,m),g(t.pack,1,`uSkel`,w),_();let k=i*a,A=new Int32Array(4*k);if(yield Ss(r,0,0,i,a,r.RGBA_INTEGER,r.INT,A),r.isContextLost())return{ok:!1,reason:l};let j=yield Es(r);if(j!==r.NO_ERROR)return{ok:!1,reason:`骨格の WebGL の誤り(0x${j.toString(16)})`};let M=new Uint8Array(k),N=new Int32Array(k);for(let e=0;e<k;e+=1)N[e]=A[4*e],M[e]=A[4*e+1];return{ok:!0,field:{width:i,height:a,skeleton:M,d2:N}}}finally{if(!r.isContextLost()){r.bindFramebuffer(r.FRAMEBUFFER,null),r.bindVertexArray(null);for(let e of s)r.deleteTexture(e)}}}var gu=1024,_u=`
+uniform highp isampler2D uPtI;
+uniform int uPW;
+ivec2 ptAt(int g) { return ivec2(g % uPW, g / uPW); }
+`,vu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${_u}
+uniform isampler2D uPtJ;
+uniform int uP;
+out int o;
+bool hitIn(ivec2 a, int lo, int hi) {
+  for (int q = lo; q < hi; q++) {
+    ivec4 b = texelFetch(uPtI, ptAt(q), 0);
+    ivec2 e = a - b.xy;
+    if (e.x * e.x + e.y * e.y < b.z) return true;
+  }
+  return false;
+}
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int g = c.y * uPW + c.x;
+  if (g >= uP) {
+    o = 0;
+    return;
+  }
+  ivec2 a = texelFetch(uPtI, c, 0).xy;
+  ivec4 J = texelFetch(uPtJ, c, 0);
+  o = (hitIn(a, 0, J.y) || hitIn(a, J.y + J.z, uP)) ? 1 : 0;
+}`,yu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${_u}
+uniform highp sampler2D uPtF;
+uniform isampler2D uPtJ;
+uniform isampler2D uInside;
+uniform isampler2D uPtW;
+uniform int uP;
+out vec4 o;
+int st;
+int n;
+vec2 pos(int l) { return texelFetch(uPtF, ptAt(st + l), 0).xy; }
+float arcAt(int l) { return texelFetch(uPtF, ptAt(st + l), 0).w; }
+vec2 dAt(int l) {
+  if (n < 2) return vec2(0.0);
+  if (l == 0) return pos(1) - pos(0);
+  if (l == n - 1) return pos(n - 1) - pos(n - 2);
+  return (pos(l + 1) - pos(l - 1)) * 0.5;
+}
+bool insideAt(int l) { return texelFetch(uInside, ptAt(st + l), 0).r != 0; }
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int g = c.y * uPW + c.x;
+  if (g >= uP) {
+    o = vec4(1.0, 0.0, 0.0, 0.0);
+    return;
+  }
+  ivec4 J = texelFetch(uPtJ, c, 0);
+  int j = J.x;
+  st = J.y;
+  n = J.z;
+  vec4 P = texelFetch(uPtF, c, 0);
+  float sg = P.z;
+  float sk = P.w;
+  vec2 v = vec2(0.0);
+  if (sg > 0.0) {
+    float den = 2.0 * sg * sg;
+    ivec2 win = texelFetch(uPtW, c, 0).xy;
+    for (int l = win.x; l <= win.y; l++) {
+      float ds = arcAt(l) - sk;
+      v += exp(-(ds * ds) / den) * dAt(l);
+    }
+  }
+  float len = length(v);
+  if (!(len > 0.0)) {
+    v = dAt(j);
+    len = length(v);
+  }
+  vec2 t = len > 0.0 ? v / len : vec2(1.0, 0.0);
+  int m = (n - 1) / 2;
+  bool cut = false;
+  if (j < m) {
+    cut = true;
+    for (int l = 0; l <= j; l++) {
+      if (!insideAt(l)) {
+        cut = false;
+        break;
+      }
+    }
+  } else if (j > m) {
+    cut = true;
+    for (int l = j; l < n; l++) {
+      if (!insideAt(l)) {
+        cut = false;
+        break;
+      }
+    }
+  }
+  o = vec4(t, cut ? 0.0 : 1.0, 0.0);
+}`,bu=`
+uniform highp isampler2D uForbid;
+uniform int uCut;
+bool forbidden(ivec2 p, int k) {
+  if (uCut == 0) return false;
+  ivec4 f = texelFetch(uForbid, p, 0);
+  return f.x == k || f.y == k || f.z == k || f.w == k;
+}
+`,xu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${_u}
+${bu}
+uniform highp sampler2D uTan;
+uniform highp sampler2D uMask;
+uniform ivec2 uSize;
+uniform float uK;
+flat out ivec4 vSeed;
+void main() {
+  int g = gl_VertexID;
+  ivec2 c = ptAt(g);
+  ivec4 a = texelFetch(uPtI, c, 0);
+  gl_PointSize = 1.0;
+  bool ok = texelFetch(uTan, c, 0).z > 0.5 && a.x >= 0 && a.y >= 0 && a.x < uSize.x && a.y < uSize.y
+    && texelFetch(uMask, a.xy, 0).r > 0.5 && !forbidden(a.xy, a.w);
+  if (!ok) {
+    gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    vSeed = ivec4(-1);
+    return;
+  }
+  vec2 ndc = (vec2(a.xy) + 0.5) / vec2(uSize) * 2.0 - 1.0;
+  gl_Position = vec4(ndc, (float(a.w) + 0.5) / uK * 2.0 - 1.0, 1.0);
+  vSeed = ivec4(a.y * uSize.x + a.x, a.w, 0, g);
+}`,Su=`#version 300 es
+precision highp float;
+precision highp int;
+flat in ivec4 vSeed;
+out ivec4 o;
+void main() {
+  o = vSeed;
+}`,Cu=`
+${_u}
+uniform highp isampler2D uCutH;
+uniform highp isampler2D uCutL;
+uniform highp isampler2D uPtR2;
+uniform highp sampler2D uMask;
+uniform int uCutN;
+uniform int uLW;
+ivec4 gS;
+bool gOver;
+bool gHit;
+ivec4 cutH(int c, int r) { return texelFetch(uCutH, ivec2(c, r), 0); }
+ivec4 cutL(int i) { return texelFetch(uCutL, ivec2(i % uLW, i / uLW), 0); }
+void put(int k) {
+  gHit = true;
+  if (gS.x == k || gS.y == k || gS.z == k || gS.w == k) return;
+  if (gS.x < 0) gS.x = k;
+  else if (gS.y < 0) gS.y = k;
+  else if (gS.z < 0) gS.z = k;
+  else if (gS.w < 0) gS.w = k;
+  else gOver = true;
+}
+bool bandIn(int st, int n, ivec2 p) {
+  int d = -1;
+  int b = 0;
+  for (int i = 0; i < n; i++) {
+    ivec2 e = texelFetch(uPtI, ptAt(st + i), 0).xy - p;
+    int dd = e.x * e.x + e.y * e.y;
+    if (d < 0 || dd < d) {
+      d = dd;
+      b = i;
+    }
+  }
+  return d >= 0 && d <= texelFetch(uPtR2, ptAt(st + b), 0).r;
+}
+void cutApply(int c, ivec2 p) {
+  ivec4 h0 = cutH(c, 0);
+  ivec4 h1 = cutH(c, 1);
+  if (p.x < h0.y || p.x > h0.w || p.y < h0.z || p.y > h1.x) return;
+  int X = (p.x - h0.y) * h1.y;
+  int Y = (p.y - h0.z) * h1.y;
+  ivec4 h2 = cutH(c, 2);
+  if (h0.x == 0) {
+    int v0 = h1.z;
+    int n = h1.w;
+    bool ins = false;
+    ivec2 vj = cutL(v0 + n - 1).xy;
+    for (int i = 0; i < n; i++) {
+      ivec2 vi = cutL(v0 + i).xy;
+      if ((vi.y > Y) != (vj.y > Y)) {
+        int o = (vj.x - vi.x) * (Y - vi.y) - (X - vi.x) * (vj.y - vi.y);
+        if (vj.y > vi.y ? o > 0 : o < 0) ins = !ins;
+      }
+      vj = vi;
+    }
+    if (ins) {
+      for (int e = 0; e < h2.y; e++) put(cutL(h2.x + e).x);
+    }
+    return;
+  }
+  int side = (X - h2.x) * h2.z + (Y - h2.y) * h2.w;
+  if (side == 0) return;
+  ivec4 h3 = cutH(c, 3);
+  if (!bandIn(h3.x, h3.y, p) || !bandIn(h3.z, h3.w, p)) return;
+  put(side > 0 ? h1.w : h1.z);
+}
+`,wu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${Cu}
+out int o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  o = 0;
+  if (texelFetch(uMask, p, 0).r <= 0.5) return;
+  gS = ivec4(-1);
+  gOver = false;
+  for (int c = 0; c < uCutN; c++) cutApply(c, p);
+  o = gOver ? 1 : 0;
+}`,Tu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${Cu}
+uniform highp isampler2D uOver;
+uniform int uFlagRow;
+out vec4 o;
+void main() {
+  int c = int(gl_FragCoord.y) - uFlagRow;
+  ivec4 h0 = cutH(c, 0);
+  int y1 = cutH(c, 1).x;
+  // 入れ子の loop の break・continue は避ける(ANGLE の d3d11 で外の節の旗が立たなかった)。
+  bool f = false;
+  for (int y = h0.z; y <= y1; y++) {
+    for (int x = h0.y; x <= h0.w; x++) {
+      ivec2 p = ivec2(x, y);
+      if (!f && texelFetch(uOver, p, 0).r != 0) {
+        gS = ivec4(-1);
+        gOver = false;
+        gHit = false;
+        cutApply(c, p);
+        f = gHit;
+      }
+    }
+  }
+  o = vec4(f ? 1.0 : 0.0, 0.0, 0.0, 0.0);
+}`,Eu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${Cu}
+uniform highp sampler2D uFlags;
+uniform int uFlagRow;
+out ivec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  gS = ivec4(-1);
+  gOver = false;
+  if (texelFetch(uMask, p, 0).r > 0.5) {
+    for (int c = 0; c < uCutN; c++) {
+      if (texelFetch(uFlags, ivec2(0, uFlagRow + c), 0).r > 0.5) continue;
+      cutApply(c, p);
+    }
+  }
+  o = gS;
+}`,Du=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${bu}
+uniform isampler2D uSrc;
+uniform highp sampler2D uMask;
+uniform ivec2 uSize;
+out ivec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  if (texelFetch(uMask, p, 0).r <= 0.5) {
+    o = ivec4(-1);
+    return;
+  }
+  ivec4 best = texelFetch(uSrc, p, 0);
+  for (int j = -1; j <= 1; j++) {
+    for (int i = -1; i <= 1; i++) {
+      if (i == 0 && j == 0) continue;
+      ivec2 q = p + ivec2(i, j);
+      if (q.x < 0 || q.y < 0 || q.x >= uSize.x || q.y >= uSize.y) continue;
+      ivec4 v = texelFetch(uSrc, q, 0);
+      if (v.y < 0 || forbidden(p, v.y)) continue;
+      // 斜めの一歩は禁じの角を切らない(禁じの縁に沿って斜めにすり抜けると、帯の外に 4 連結で離れた屑ができる)。
+      if (i != 0 && j != 0 && (forbidden(p + ivec2(i, 0), v.y) || forbidden(p + ivec2(0, j), v.y))) continue;
+      int nd = v.z + ((i != 0 && j != 0) ? 7 : 5);
+      if (best.y < 0 || nd < best.z || (nd == best.z && (v.y < best.y || (v.y == best.y && v.x < best.x)))) {
+        best = ivec4(v.x, v.y, nd, v.w);
+      }
+    }
+  }
+  o = best;
+}`,Ou=128,ku=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uA;
+uniform isampler2D uB;
+uniform ivec2 uSize;
+uniform int uBitmapLabCh;
+uniform int uTile;
+uniform int uTilesX;
+out ivec4 o;
+int changed(ivec2 c) {
+  ivec2 base = c * ${iu};
+  int m = 0;
+  for (int j = 0; j < ${iu}; j++) {
+    for (int i = 0; i < ${iu}; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x < uSize.x && q.y < uSize.y && texelFetch(uA, q, 0) != texelFetch(uB, q, 0)) m = 1;
+    }
+  }
+  return m;
+}
+
+ivec4 tileBitmap(ivec2 c) {
+  int first = c.y * ${Ou};
+  ivec2 base = ivec2(c.x % uTilesX, c.x / uTilesX) * uTile;
+  ivec2 end = min(base + ivec2(uTile), uSize);
+  uvec4 bits = uvec4(0u);
+  for (int y = base.y; y < end.y; y++) {
+    for (int x = base.x; x < end.x; x++) {
+      ivec4 v = texelFetch(uA, ivec2(x, y), 0);
+      int label = (uBitmapLabCh == 2 ? v.z : v.y) - first;
+      if (label >= 0 && label < ${Ou}) {
+        bits[label / 32] |= 1u << (label % 32);
+      }
+    }
+  }
+  return ivec4(bits);
+}
+
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  if (uBitmapLabCh == 0) o = ivec4(changed(c), 0, 0, 0);
+  else o = tileBitmap(c);
+}`,Au=`
+uniform highp isampler2D uTileBitmap;
+uniform bool uTileBitmapOn;
+bool tileHasLabel(ivec2 c) {
+  if (!uTileBitmapOn) return true;
+  ivec4 bits = texelFetch(uTileBitmap, ivec2(c.x, c.y / ${Ou}), 0);
+  int word = (c.y % ${Ou}) / 32;
+  return (uint(bits[word]) & (1u << (c.y % 32))) != 0u;
+}
+`,ju=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${Au}
+uniform isampler2D uProp;
+uniform highp sampler2D uTan;
+uniform ivec2 uSize;
+uniform int uTile;
+uniform int uTilesX;
+uniform int uPW;
+out vec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  if (!tileHasLabel(c)) {
+    o = vec4(0.0);
+    return;
+  }
+  int k = c.y;
+  ivec2 base = ivec2(c.x % uTilesX, c.x / uTilesX) * uTile;
+  vec4 s = vec4(0.0);
+  for (int j = 0; j < uTile; j++) {
+    for (int i = 0; i < uTile; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x >= uSize.x || q.y >= uSize.y) continue;
+      ivec4 v = texelFetch(uProp, q, 0);
+      if (v.y != k) continue;
+      vec2 t = texelFetch(uTan, ivec2(v.w % uPW, v.w / uPW), 0).xy;
+      vec2 nv = vec2(-t.y, t.x);
+      s += vec4(nv.x * nv.x - nv.y * nv.y, 2.0 * nv.x * nv.y, 1.0, 0.0);
+    }
+  }
+  o = s;
+}`,Mu=`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uSrc;
+uniform int uTiles;
+out vec4 o;
+void main() {
+  int k = int(gl_FragCoord.y);
+  vec4 s = vec4(0.0);
+  for (int t = 0; t < uTiles; t++) s += texelFetch(uSrc, ivec2(t, k), 0);
+  o = s;
+}`,Nu=`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uSum;
+uniform float uFc;
+uniform float uZero;
+out vec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  vec4 s = texelFetch(uSum, ivec2(0, p.y), 0);
+  if (p.x == 0) {
+    o = s;
+    return;
+  }
+  float c = s.z > 0.0 ? min(1.0, length(s.xy) / s.z) : 0.0;
+  if (c < uFc || c <= uZero) {
+    o = vec4(c, 0.0, 0.0, 1.0);
+    return;
+  }
+  float t = atan(s.y, s.x) * 0.5;
+  o = vec4(c, cos(t), sin(t), 0.0);
+}`,Pu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${Au}
+uniform isampler2D uLab;
+uniform highp sampler2D uMask;
+uniform highp sampler2D uDirK;
+uniform highp sampler2D uMid;
+uniform int uLabCh;
+uniform int uK;
+uniform ivec2 uSize;
+uniform int uTile;
+uniform int uTilesX;
+uniform float uScale;
+uniform float uCosT;
+uniform float uSide;
+uniform vec2 uFb;
+out vec4 o;
+int labAt(ivec2 q) {
+  if (texelFetch(uMask, q, 0).r <= 0.5) return -1;
+  ivec4 v = texelFetch(uLab, q, 0);
+  int l = uLabCh == 2 ? v.z : v.y;
+  return (l >= 0 && l < uK) ? l : -1;
+}
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  if (!tileHasLabel(c)) {
+    o = vec4(0.0);
+    return;
+  }
+  int k = c.y;
+  vec4 dk = texelFetch(uDirK, ivec2(1, k), 0);
+  vec2 d = dk.w > 0.5 ? uFb : dk.yz;
+  float dl = length(d);
+  vec2 n = dl > 0.0 ? vec2(-d.y, d.x) / dl : vec2(0.0);
+  vec2 mid = texelFetch(uMid, ivec2(0, k), 0).xy;
+  ivec2 base = ivec2(c.x % uTilesX, c.x / uTilesX) * uTile;
+  const float RS = 0.70710678118654752;
+  vec4 s = vec4(0.0);
+  for (int j = 0; j < uTile; j++) {
+    for (int i = 0; i < uTile; i++) {
+      ivec2 q = base + ivec2(i, j);
+      if (q.x >= uSize.x || q.y >= uSize.y) continue;
+      if (labAt(q) != k) continue;
+      // 軸と斜めの寄与を整数で数える(打ち消しを厳密に 0 にする。f32 の和は残りを出す)。
+      ivec2 ax = ivec2(0);
+      ivec2 dg = ivec2(0);
+      int cnt = 0;
+      for (int dy = -1; dy <= 1; dy++) {
+        for (int dx = -1; dx <= 1; dx++) {
+          if (dx == 0 && dy == 0) continue;
+          ivec2 r = q + ivec2(dx, dy);
+          if (r.x < 0 || r.y < 0 || r.x >= uSize.x || r.y >= uSize.y) continue;
+          int l = labAt(r);
+          if (l < 0 || l == k) continue;
+          if (dx != 0 && dy != 0) dg -= ivec2(dx, dy);
+          else ax -= ivec2(dx, dy);
+          cnt++;
+        }
+      }
+      if (cnt == 0 || (ax == ivec2(0) && dg == ivec2(0))) continue;
+      vec2 a = vec2(ax) + vec2(dg) * RS;
+      float al = length(a);
+      if (!(al > 1e-12)) continue;
+      float dt = dot(a, n) / al;
+      float ad = min(abs(dt), 1.0);
+      if (!(ad > uCosT)) continue;
+      float side = dt > 0.0 ? 1.0 : -1.0;
+      if (side != uSide) continue;
+      float t = dot((vec2(q) + 0.5) / uScale - mid, n);
+      s += vec4(1.0, t, t * t, 0.0);
+    }
+  }
+  o = s;
+}`;function Fu(e){let t=new Float32Array([e]);if(t[0]>e){let e=new Uint32Array(t.buffer);t[0]>0?--e[0]:t[0]<0?e[0]+=1:t[0]=-14e-46}return t[0]}var Iu=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform isampler2D uProp;
+uniform highp sampler2D uTan;
+uniform int uPW;
+out vec4 o;
+void main() {
+  ivec4 v = texelFetch(uProp, ivec2(gl_FragCoord.xy), 0);
+  if (v.y < 0) {
+    o = vec4(0.0, 0.0, -1.0, 0.0);
+    return;
+  }
+  vec2 t = texelFetch(uTan, ivec2(v.w % uPW, v.w / uPW), 0).xy;
+  vec2 nv = vec2(-t.y, t.x);
+  o = vec4(nv.x * nv.x - nv.y * nv.y, 2.0 * nv.x * nv.y, float(v.y), 0.0);
+}`,Lu=`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uVec;
+uniform highp sampler2D uWeights;
+uniform int uRadius;
+uniform ivec2 uSize;
+uniform float uK;
+out vec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  int lo = max(0, p.x - uRadius);
+  int hi = min(uSize.x - 1, p.x + uRadius);
+  vec3 s = vec3(0.0);
+  for (int q = lo; q <= hi; q++) {
+    vec4 v = texelFetch(uVec, ivec2(q, p.y), 0);
+    if (v.z != uK) continue;
+    float k = texelFetch(uWeights, ivec2(abs(q - p.x), 0), 0).r;
+    s += k * vec3(v.xy, 1.0);
+  }
+  o = vec4(s, 0.0);
+}`,Ru=`#version 300 es
+precision highp float;
+precision highp int;
+uniform highp sampler2D uVec;
+uniform highp sampler2D uH;
+uniform highp sampler2D uWeights;
+uniform int uRadius;
+uniform ivec2 uRows;
+uniform float uK;
+out vec4 o;
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  if (texelFetch(uVec, p, 0).z != uK) discard;
+  int lo = max(uRows.x, p.y - uRadius);
+  int hi = min(uRows.y, p.y + uRadius);
+  vec3 s = vec3(0.0);
+  for (int q = lo; q <= hi; q++) {
+    float k = texelFetch(uWeights, ivec2(abs(q - p.y), 0), 0).r;
+    s += k * texelFetch(uH, ivec2(p.x, q), 0).xyz;
+  }
+  o = vec4(s, 1.0);
+}`;function zu(e){return{strokeOverlap:e.strokeOverlap===`stack`?`stack`:`exclusive`,strokeOverTrim:e.strokeOverTrim===!0,strokeOverlapBend:typeof e.strokeOverlapBend==`number`?e.strokeOverlapBend:NaN,strokeOverlapBack:typeof e.strokeOverlapBack==`number`?e.strokeOverlapBack:NaN}}var Bu=e=>e.strokeTCut===!0;function Vu(e){return{strokeTBack:e.strokeTBack===void 0?2.5:e.strokeTBack,strokeCornerMinSep:e.strokeCornerMinSep===void 0?15:e.strokeCornerMinSep,strokeOverlapBend:typeof e.strokeOverlapBend==`number`?e.strokeOverlapBend:NaN}}var Hu=e=>e.strokeOverlap===`stack`||e.strokeOverTrim===!0,Uu=e=>e.strokeRunAcross===!0&&e.strokeSigma===1/0;function Wu(e,t,n,r,i){let a=e.label.length,o=new Float32Array(r.buffer,r.byteOffset,r.length),s=new Int32Array(i).fill(-1);for(let t=0;t<a;t+=1){let n=e.label[t];n>=0&&n<i&&s[n]<0&&(s[n]=t)}let c=Array.from({length:i},(t,n)=>s[n]>=0?[e.dir[2*s[n]],e.dir[2*s[n]+1]]:null),l=n.bands.map(e=>xs(e.c,c)),u=n.bands.map(e=>e.c.repUnder),d=new Int32Array(a),f=new Int32Array(a),p=new Int32Array(a).fill(-1),m=new Float32Array(2*a),h=Float32Array.from(e.dir),g=Float32Array.from(e.coherence);for(let t=0;t<a;t+=1){let n=r[4*t],i=(n&65535)-1,a=(n>>>16)-1;if(d[t]=i,f[t]=r[4*t+2],a>=0){let{angA:e,delta:n}=l[a],r=e+n*o[4*t+3];p[t]=u[a],m[2*t]=Math.cos(r),m[2*t+1]=Math.sin(r)}i<0||i===e.label[t]||s[i]<0||(h[2*t]=e.dir[2*s[i]],h[2*t+1]=e.dir[2*s[i]+1],g[t]=e.coherence[s[i]])}return{width:e.width,height:e.height,scale:e.scale,label:f,dir:h,coherence:g,strokeCoherence:e.strokeCoherence,strokeDir:e.strokeDir,strokeOf:d,hidden:p,hiddenDir:m,crosses:t.crosses.map(e=>({junction:e.junction,fallback:e.fallback,trim:e.trim,repOver:e.repOver,repUnder:e.repUnder}))}}var Gu=[vu,yu,Du,ku,uu,ju,Mu,Nu,Pu,Iu,Lu,Ru];function Ku(e){let t=e.gl,n=Gu.map((t,n)=>Ul(e,Ll,t,`stroke/${n+1}`)),r=Ul(e,xu,Su,`stroke/seed`),i=t.createFramebuffer();if(n.some(e=>e===null)||!r||!i){for(let e of n)e&&t.deleteProgram(e.program);return r&&t.deleteProgram(r.program),i&&t.deleteFramebuffer(i),null}let[a,o,s,c,l,u,d,f,p,m,h,g]=n;return{inside:a,tangent:o,seed:r,prop:s,diff:c,reduce:l,sumTile:u,sumAll:d,dirK:f,momTile:p,vec:m,blurH:h,blurV:g,framebuffer:i}}function qu(e){let t=[wu,Tu,Eu].map((t,n)=>Ul(e,Ll,t,`stroke/cut/${n+1}`)),[n,r,i]=t;if(n&&r&&i)return{over:n,flag:r,forbid:i};for(let n of t)n&&e.gl.deleteProgram(n.program);return null}function Ju(e,t,n){let r=Math.max(0,e.width|0),i=Math.max(0,e.height|0),a=r*i,o=es(n),s=new Float32Array(2*a);for(let e=0;e<a;e+=1)s[2*e]=o.x,s[2*e+1]=o.y;let c=new Float32Array(2*t);for(let e=0;e<t;e+=1)c[2*e]=o.x,c[2*e+1]=o.y;return{width:r,height:i,scale:e.scale,label:new Int32Array(a).fill(-1),dir:s,coherence:new Float32Array(a),strokeCoherence:new Float32Array(t),strokeDir:c}}function Yu(e){let t=typeof e.strokePhaseAngle==`number`&&Number.isFinite(e.strokePhaseAngle)?e.strokePhaseAngle:20;return Math.cos(t*Math.PI/180)}var Xu=16,Zu=new Map;function Qu(e){let{width:t,height:n,data:r}=e,i=t*n,a=2166136261,o=16777619;for(let e=0;e<i;e+=1){let t=r[e]===0?0:1;a=Math.imul(a^t,16777619)>>>0,o=Math.imul(o,31)+t+1>>>0}return`${t}x${n}:${a.toString(16)}:${o.toString(16)}`}function $u(e,t,n,r,i){return Js(()=>Gs(ed(e,t,n,r),i),i)}function*ed(e,t,n,r){let{width:i,height:a}=e,o=t.length,s=0;for(let e of t)s+=e.x.length;if(i<=0||a<=0||s===0){let t=Ju(e,o,n.angle);if(Uu(n)&&(t.runAcross=yd(s,o)),t.strokeMoments=new Float32Array(7*o),Hu(n)){let e=t.label.length;t.strokeOf=new Int32Array(e).fill(-1),t.hidden=new Int32Array(e).fill(-1),t.hiddenDir=new Float32Array(2*e),t.crosses=[]}return Bu(n)&&(t.cuts=(r??[]).flatMap((e,t)=>e.kind===`T`?[{junction:t,kind:e.over.length>0?`T`:`corner`,fallback:`section`}]:[])),{ok:!0,field:t}}if(i>Il||a>Il)return{ok:!1,reason:`mask が大きすぎる(${i}×${a})`};try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}let i=Q;if(!i.stroke&&(i.stroke=ql(i,()=>Ku(i)),!i.stroke))return{ok:!1,reason:`画の場の shader が作れない`};let a=null;if(Hu(n)&&(i.stroke.hidden===void 0&&(i.stroke.hidden=ql(i,()=>Oc((e,t)=>Ul(i,e??Ll,t,`hidden/${Dc.findIndex(([,,e])=>e===t)+1}`)))),a=i.stroke.hidden,!a))return{ok:!1,reason:`隠れた層の段の shader が作れない`};let o=yield*td(i,i.stroke,e,t,s,n,a,r??[]);return i.gl.isContextLost()?(i.lost=!0,Q===i&&(Q=null),{ok:!1,reason:`画の場の WebGL の context を失った`}):o}catch(e){return{ok:!1,reason:`画の場の計算に失敗した: ${String(e)}`}}}function*td(e,t,n,r,i,a,o,s){let{gl:c}=e,{width:l,height:u}=n,d=r.length,f=c.getParameter(c.MAX_TEXTURE_SIZE);if(l>f||u>f)return{ok:!1,reason:`mask が MAX_TEXTURE_SIZE(${f})を越える`};let p=Math.min(gu,f),m=Math.ceil(i/p);if(m>f||d>f)return{ok:!1,reason:`画の点が多すぎる(${d} 画・${i} 点)`};let h=32,g=Math.min(f,4096);for(;Math.ceil(l/h)*Math.ceil(u/h)>g;)h*=2;let _=Math.ceil(l/h),v=_*Math.ceil(u/h),y=Math.ceil(d/Ou),b=rs(a.strokeReach),x=new Float32Array(p*m*4),S=new Int32Array(p*m*4),C=new Int32Array(p*m*4),w=new Int32Array(p*m*2),T=new Int32Array(d),E=0,D=0;for(let e=0;e<d;e+=1){let t=r[e],n=t.x.length,i=ns(t),{rc2:a}=is(t,i,b),o=D;T[e]=o;for(let r=0;r<n;r+=1,D+=1){let s=t.r[r];s>E&&(E=s),x[4*D]=t.x[r],x[4*D+1]=t.y[r],x[4*D+2]=s,x[4*D+3]=i[r],S[4*D]=t.x[r],S[4*D+1]=t.y[r],S[4*D+2]=a[r],S[4*D+3]=e,C[4*D]=r,C[4*D+1]=o,C[4*D+2]=n;let c=3*s,l=r;for(;l>0&&Math.abs(i[l-1]-i[r])<=c;)--l;let u=r;for(;u<n-1&&Math.abs(i[u+1]-i[r])<=c;)u+=1;w[2*D]=l,w[2*D+1]=u}}let O=[],k=e=>{if(!e)throw Error(`texture が作れない`);return O.push(e),e},A=null,j=null,M=[],N=`画の場の WebGL の context を失った`;c.pixelStorei(c.UNPACK_ALIGNMENT,1);try{let g=k($(c,c.R8,l,u,c.RED,c.UNSIGNED_BYTE,ru(n))),b=k($(c,c.RGBA32F,p,m,c.RGBA,c.FLOAT,x)),D=k($(c,c.RGBA32I,p,m,c.RGBA_INTEGER,c.INT,S)),O=k($(c,c.RGBA32I,p,m,c.RGBA_INTEGER,c.INT,C)),P=k($(c,c.RG32I,p,m,c.RG_INTEGER,c.INT,w)),F=k($(c,c.R32I,p,m,c.RED_INTEGER,c.INT,null)),I=k($(c,c.RGBA32F,p,m,c.RGBA,c.FLOAT,null)),L=k($(c,c.RGBA32I,l,u,c.RGBA_INTEGER,c.INT,null)),R=k($(c,c.RGBA32I,l,u,c.RGBA_INTEGER,c.INT,null)),z=a.strokeTileBitmapOff===!0?null:k($(c,c.RGBA32I,v,y,c.RGBA_INTEGER,c.INT,null)),ee=k($(c,c.RGBA32F,v,d,c.RGBA,c.FLOAT,null)),te=k($(c,c.RGBA32F,1,d,c.RGBA,c.FLOAT,null)),ne=new Float32Array(2*d);for(let e=0;e<d;e+=1){let t=r[e],i=t.x.length-1>>1;ne[2*e]=(t.x[i]+.5)/n.scale,ne[2*e+1]=(t.y[i]+.5)/n.scale}let B=k($(c,c.RG32F,1,d,c.RG,c.FLOAT,ne));c.bindFramebuffer(c.FRAMEBUFFER,t.framebuffer),c.bindVertexArray(e.vao),c.disable(c.BLEND),c.disable(c.DEPTH_TEST),c.disable(c.SCISSOR_TEST);let V=(e,t,n,r=``)=>{c.framebufferTexture2D(c.FRAMEBUFFER,c.COLOR_ATTACHMENT0,c.TEXTURE_2D,e,0);let i=Qs(c,e,r);return c.viewport(0,0,t,n),i===c.FRAMEBUFFER_COMPLETE?null:`framebuffer が COMPLETE でない(0x${i.toString(16)})`},H=(e,t,n,r)=>{c.activeTexture(c.TEXTURE0+t),c.bindTexture(c.TEXTURE_2D,r),c.uniform1i(e.loc(n),t)},U=()=>c.drawArrays(c.TRIANGLES,0,3),re=(e,n)=>{if(!z)return null;let r=V(z,v,y);if(r)return r;let i=t.diff;return c.useProgram(i.program),H(i,0,`uA`,e),c.uniform1i(i.loc(`uB`),0),c.uniform1i(i.loc(`uBitmapLabCh`),n),c.uniform2i(i.loc(`uSize`),l,u),c.uniform1i(i.loc(`uTile`),h),c.uniform1i(i.loc(`uTilesX`),_),U(),null},ie=(e,t)=>{H(e,4,`uTileBitmap`,z??t),c.uniform1i(e.loc(`uTileBitmapOn`),+!!z)},ae=(n,i,a)=>{let o=t.cut??ql(e,()=>qu(e));if(!o)return`画の切りの shader が作れない`;t.cut=o;let s=n.raster,h=new Int32Array(4*i*4),_=(e,t)=>4*(t*i+e),v=0;for(let e of s)v+=e.kind===`T`?e.verts.length/2+e.ends.length:0;let y=Math.min(gu,f),b=Math.max(1,Math.ceil(v/y));if(b>f)return`切りの表が大きすぎる`;let x=new Int32Array(4*y*b),S=0;s.forEach((e,t)=>{if(h.set([e.kind===`T`?0:1,e.x0,e.y0,e.x1],_(t,0)),e.kind===`T`){let n=e.verts.length/2;h.set([e.y1,e.q,S,n],_(t,1));for(let t=0;t<n;t+=1,S+=1)x[4*S]=e.verts[2*t],x[4*S+1]=e.verts[2*t+1];h.set([S,e.ends.length,0,0],_(t,2));for(let t of e.ends)x[4*S++]=t}else h.set([e.y1,e.q,e.k0,e.k1],_(t,1)),h.set([e.jx,e.jy,e.nx,e.ny],_(t,2)),h.set([T[e.k0],r[e.k0].x.length,T[e.k1],r[e.k1].x.length],_(t,3))});let C=new Int32Array(p*m);Pc(r).forEach((e,t)=>C.set(e,T[t]));let w=k($(c,c.RGBA32I,i,4,c.RGBA_INTEGER,c.INT,h)),E=k($(c,c.RGBA32I,y,b,c.RGBA_INTEGER,c.INT,x)),O=k($(c,c.R32I,p,m,c.RED_INTEGER,c.INT,C)),A=k($(c,c.R32I,l,u,c.RED_INTEGER,c.INT,null)),j=k($(c,c.RGBA32I,l,u,c.RGBA_INTEGER,c.INT,null)),M=e=>{c.useProgram(e.program),H(e,0,`uPtI`,D),H(e,1,`uCutH`,w),H(e,2,`uCutL`,E),H(e,3,`uPtR2`,O),H(e,4,`uMask`,g),c.uniform1i(e.loc(`uPW`),p),c.uniform1i(e.loc(`uCutN`),i),c.uniform1i(e.loc(`uLW`),y)},N=V(A,l,u);return N||(M(o.over),U(),N=V(a,4,d+i),N)||(c.viewport(0,d,1,i),M(o.flag),H(o.flag,5,`uOver`,A),c.uniform1i(o.flag.loc(`uFlagRow`),d),U(),N=V(j,l,u),N)?N:(M(o.forbid),H(o.forbid,5,`uFlags`,a),c.uniform1i(o.forbid.loc(`uFlagRow`),d),U(),j)},W=V(F,p,m);if(W||(c.useProgram(t.inside.program),H(t.inside,0,`uPtI`,D),H(t.inside,1,`uPtJ`,O),c.uniform1i(t.inside.loc(`uPW`),p),c.uniform1i(t.inside.loc(`uP`),i),U(),W=V(I,p,m),W))return{ok:!1,reason:W};c.useProgram(t.tangent.program),H(t.tangent,0,`uPtI`,D),H(t.tangent,1,`uPtF`,b),H(t.tangent,2,`uPtJ`,O),H(t.tangent,3,`uInside`,F),H(t.tangent,4,`uPtW`,P),c.uniform1i(t.tangent.loc(`uPW`),p),c.uniform1i(t.tangent.loc(`uP`),i),U();let oe=e=>r.map((t,n)=>{let r=t.x.length,i=new Float64Array(r),a=new Float64Array(r),o=-1,s=0;for(let t=0;t<r;t+=1){let r=4*(T[n]+t);i[t]=e[r],a[t]=e[r+1],e[r+2]>.5&&(o<0&&(o=t),s=t+1)}return{tx:i,ty:a,lo:Math.max(0,o),hi:s}}),se=Bu(a),G=o||se?new Float32Array(4*p*m):null,ce=null,le;if(G){if(se){if(yield Ss(c,0,0,p,m,c.RGBA,c.FLOAT,G),c.isContextLost())return{ok:!1,reason:N};ce=oe(G)}else{if(j=c.createFramebuffer(),!j)throw Error(`接線の読みの framebuffer が作れない`);c.bindFramebuffer(c.READ_FRAMEBUFFER,j),c.framebufferTexture2D(c.READ_FRAMEBUFFER,c.COLOR_ATTACHMENT0,c.TEXTURE_2D,I,0),c.bindFramebuffer(c.READ_FRAMEBUFFER,t.framebuffer),le=Ss(c,0,0,p,m,c.RGBA,c.FLOAT,G,j)}}let ue=ce?Ic({mask:n,strokes:r,junctions:s,points:ce},Vu(a)):null,K=null,de=ue?ue.raster.length:0;if(d+de>f)return{ok:!1,reason:`画と切りの節が多すぎる(${d} 画・${de} 節)`};let fe=k($(c,c.RGBA32F,4,d+de,c.RGBA,c.FLOAT,null));if(ue&&de>0){let e=ae(ue,de,fe);if(typeof e==`string`)return{ok:!1,reason:e};K=e}let pe=(e,t)=>{H(e,t,`uForbid`,K??D),c.uniform1i(e.loc(`uCut`),+!!K)};if(A=c.createRenderbuffer(),!A)throw Error(`renderbuffer が作れない`);if(c.bindRenderbuffer(c.RENDERBUFFER,A),c.renderbufferStorage(c.RENDERBUFFER,c.DEPTH_COMPONENT32F,l,u),c.bindRenderbuffer(c.RENDERBUFFER,null),c.framebufferRenderbuffer(c.FRAMEBUFFER,c.DEPTH_ATTACHMENT,c.RENDERBUFFER,A),W=V(L,l,u,`depth32f`),W)return c.framebufferRenderbuffer(c.FRAMEBUFFER,c.DEPTH_ATTACHMENT,c.RENDERBUFFER,null),{ok:!1,reason:W};c.clearBufferiv(c.COLOR,0,new Int32Array([-1,-1,-1,-1])),c.depthMask(!0),c.clearBufferfv(c.DEPTH,0,new Float32Array([1])),c.enable(c.DEPTH_TEST),c.depthFunc(c.LESS),c.useProgram(t.seed.program),H(t.seed,0,`uPtI`,D),H(t.seed,1,`uTan`,I),H(t.seed,2,`uMask`,g),c.uniform1i(t.seed.loc(`uPW`),p),c.uniform2i(t.seed.loc(`uSize`),l,u),c.uniform1f(t.seed.loc(`uK`),d),pe(t.seed,3),c.drawArrays(c.POINTS,0,i),c.disable(c.DEPTH_TEST),c.framebufferRenderbuffer(c.FRAMEBUFFER,c.DEPTH_ATTACHMENT,c.RENDERBUFFER,null);let me=(e,n,r)=>{let i=Math.ceil(l/iu),a=Math.ceil(u/iu),o=k($(c,c.R32I,i,a,c.RED_INTEGER,c.INT,null)),s=e(o,i,a);if(s)return s;for(;i>1||a>1;){let e=Math.ceil(i/iu),n=Math.ceil(a/iu),r=k($(c,c.R32I,e,n,c.RED_INTEGER,c.INT,null)),s=V(r,e,n);if(s)return s;c.useProgram(t.reduce.program),H(t.reduce,0,`uSrc`,o),c.uniform2i(t.reduce.loc(`uSize`),i,a),U(),o=r,i=e,a=n}return r&&c.bindFramebuffer(c.FRAMEBUFFER,r),V(o,1,1)||Ss(c,0,0,1,1,c.RGBA_INTEGER,c.INT,n,r)},he=(e,n,r,i)=>me((r,i,a)=>V(r,i,a)||(c.useProgram(t.diff.program),H(t.diff,0,`uA`,e),H(t.diff,1,`uB`,n),c.uniform2i(t.diff.loc(`uSize`),l,u),c.uniform1i(t.diff.loc(`uBitmapLabCh`),0),U(),null),r,i),ge=L,q=R,_e=()=>V(q,l,u)||(c.useProgram(t.prop.program),H(t.prop,0,`uSrc`,ge),H(t.prop,1,`uMask`,g),c.uniform2i(t.prop.loc(`uSize`),l,u),pe(t.prop,2),U(),null),ve=Qu(n),ye=Zu.get(ve),be=ye!==void 0&&ye>0?ye:Math.ceil(E*1.5)+2,xe=0,Se=0,Ce=0,we=!0,Te=new Int32Array(4);for(;;){for(let e=0;e<be;e+=1){if(!we){let e=ge;ge=q,q=e}if(we=!1,W=_e(),W)return{ok:!1,reason:W}}Ce+=be;let e=he(ge,q,Te);if(typeof e==`string`)return{ok:!1,reason:e};if(yield xe===0&&le?[e,le]:e,c.isContextLost())return{ok:!1,reason:N};if(xe+=1,Te[0]===0){Se=Ce;break}be=Ce}let Ee=q;if(W=re(Ee,1),W||(W=V(ee,v,d),W)||(c.useProgram(t.sumTile.program),H(t.sumTile,0,`uProp`,Ee),H(t.sumTile,1,`uTan`,I),ie(t.sumTile,Ee),c.uniform2i(t.sumTile.loc(`uSize`),l,u),c.uniform1i(t.sumTile.loc(`uTile`),h),c.uniform1i(t.sumTile.loc(`uTilesX`),_),c.uniform1i(t.sumTile.loc(`uPW`),p),U(),W=V(te,1,d),W)||(c.useProgram(t.sumAll.program),H(t.sumAll,0,`uSrc`,ee),c.uniform1i(t.sumAll.loc(`uTiles`),v),U(),W=V(fe,2,d),W))return{ok:!1,reason:W};c.useProgram(t.dirK.program),H(t.dirK,0,`uSum`,te),c.uniform1f(t.dirK.loc(`uFc`),ts(a.flowCoherence)),c.uniform1f(t.dirK.loc(`uZero`),Fu(Xo)),U();let De=null,Oe=null,ke=Ee;if(o&&G){let e=ce??oe(G);De=bs({mask:n,graph:{strokes:r,junctions:s},points:e},zu(a));let m=yield*jc({gl:c,passes:o,sumAll:t.sumAll,W:l,H:u,K:d,P:i,PW:p,maxTex:f,tile:h,tilesX:_,nTiles:v,starts:T,counts:Int32Array.from(r,e=>e.x.length),strokeBoxes:r.map(e=>{if(!e.x.length)return null;let t=e.x[0],n=e.y[0],r=t,i=n;for(let a=1;a<e.x.length;a+=1)t=Math.min(t,e.x[a]),n=Math.min(n,e.y[a]),r=Math.max(r,e.x[a]),i=Math.max(i,e.y[a]);return[t,n,r,i]}),propSteps:Ce,maskTex:g,propTex:Ee,tanTex:I,ptITex:D,tileTex:ee,texture:(e,t,n,r,i,a)=>k($(c,e,t,n,r,i,a)),target:V,bind:H,drawChanged:he,lostReason:N,framebuffer:t.framebuffer,onRelease:e=>M.push(e)},De);if(typeof m==`string`)return{ok:!1,reason:m};Oe=m,ke=m.tex}let Ae=Oe?2:1;if(Oe&&(W=re(ke,Ae),W))return{ok:!1,reason:W};let je=es(a.angle),J=Yu(a);for(let[e,r]of[[-1,2],[1,3]]){if(W=V(ee,v,d),W||(c.useProgram(t.momTile.program),H(t.momTile,0,`uLab`,ke),H(t.momTile,1,`uMask`,g),H(t.momTile,2,`uDirK`,fe),H(t.momTile,3,`uMid`,B),ie(t.momTile,ke),c.uniform1i(t.momTile.loc(`uLabCh`),Ae),c.uniform1i(t.momTile.loc(`uK`),d),c.uniform2i(t.momTile.loc(`uSize`),l,u),c.uniform1i(t.momTile.loc(`uTile`),h),c.uniform1i(t.momTile.loc(`uTilesX`),_),c.uniform1f(t.momTile.loc(`uScale`),n.scale),c.uniform1f(t.momTile.loc(`uCosT`),J),c.uniform1f(t.momTile.loc(`uSide`),e),c.uniform2f(t.momTile.loc(`uFb`),je.x,je.y),U(),W=V(fe,4,d),W))return{ok:!1,reason:W};c.viewport(r,0,1,d),c.useProgram(t.sumAll.program),H(t.sumAll,0,`uSrc`,ee),c.uniform1i(t.sumAll.loc(`uTiles`),v),U()}let Me=new Float32Array(16*(d+de));if(yield Ss(c,0,0,4,d+de,c.RGBA,c.FLOAT,Me),c.isContextLost())return{ok:!1,reason:N};let Ne=je,Pe=new Float32Array(d),Fe=new Float32Array(2*d);for(let e=0;e<d;e+=1){let t=16*e;if(!Number.isFinite(Me[t])||!Number.isFinite(Me[t+1])||!Number.isFinite(Me[t+2]))return{ok:!1,reason:`画の場に有限でない値がある`};let n=Me[t+4];if(!Number.isFinite(n)||!Number.isFinite(Me[t+5])||!Number.isFinite(Me[t+6]))return{ok:!1,reason:`画の場に有限でない値がある`};Pe[e]=n,Me[t+7]>.5?(Fe[2*e]=Ne.x,Fe[2*e+1]=Ne.y):(Fe[2*e]=Me[t+5],Fe[2*e+1]=Me[t+6])}let Ie=Uu(a)?bd(e,n,r,i,g,ke,!!Oe,Fe,Ne,e=>Me[16*e+2]>0,f,k):void 0;if(c.bindFramebuffer(c.FRAMEBUFFER,t.framebuffer),W=V(ke,l,u),W)return{ok:!1,reason:W};let Y=l*u,Le=new Int32Array(4*Y),Re=Ss(c,0,0,l,u,c.RGBA_INTEGER,c.INT,Le);if(yield Ie?[Re,Ie.read]:Re,c.isContextLost())return{ok:!1,reason:N};let ze=yield Es(c);if(ze!==c.NO_ERROR)return{ok:!1,reason:`画の場の WebGL の誤り(0x${ze.toString(16)})`};let Be=new Int32Array(Y),Ve=new Float32Array(2*Y),He=new Float32Array(Y);for(let e=0;e<Y;e+=1){let t=Le[4*e+1];t>=0&&t<d?(Be[e]=t,Ve[2*e]=Fe[2*t],Ve[2*e+1]=Fe[2*t+1],He[e]=Pe[t]):(Be[e]=-1,Ve[2*e]=Ne.x,Ve[2*e+1]=Ne.y)}if(a.strokeSigma!==1/0){let r=yield*nd(c,t,e.vao,l,u,d,Be,Ee,I,p,Zo(a.strokeSigma,n.scale),k);if(typeof r==`string`)return{ok:!1,reason:r};for(let e=0;e<Y;e+=1){if(Be[e]<0)continue;let t=r[4*e],n=r[4*e+1],i=r[4*e+2];if(!Number.isFinite(t)||!Number.isFinite(n)||!Number.isFinite(i))return{ok:!1,reason:`画の場に有限でない値がある`};let o=Math.hypot(t,n),s=Math.fround(i>0&&Number.isFinite(o/i)?Math.min(1,o/i):0);if(He[e]=s,cs(s,a.flowCoherence))Ve[2*e]=Ne.x,Ve[2*e+1]=Ne.y;else{let r=Math.atan2(n,t)/2;Ve[2*e]=Math.cos(r),Ve[2*e+1]=Math.sin(r)}}}let Ue=new Float32Array(7*d);for(let e=0;e<d;e+=1){let t=16*e,n=Fe[2*e],r=Fe[2*e+1],i=Math.hypot(n,r),a=i>0?-r/i:0,o=i>0?n/i:0,s=ne[2*e]*a+ne[2*e+1]*o,c=Math.fround(s),l=s-c;Ue[7*e]=c;for(let[n,r]of[[1,t+8],[4,t+12]]){let t=Me[r],i=Me[r+1],a=Me[r+2];if(!Number.isFinite(t)||!Number.isFinite(i)||!Number.isFinite(a))return{ok:!1,reason:`画の場に有限でない値がある`};Ue[7*e+n]=t,Ue[7*e+n+1]=i+t*l,Ue[7*e+n+2]=a+2*l*i+t*l*l}}let We={width:l,height:u,scale:n.scale,label:Be,dir:Ve,coherence:He,strokeCoherence:Pe,strokeDir:Fe},Ge={...De&&Oe?Wu(We,De,Oe,Le,d):We,strokeMoments:Ue},Ke=Ie?.finish();if(Ke&&(Ge.runAcross=Ke),ue){let e=ue.cuts.map(e=>({...e}));ue.raster.forEach((t,n)=>{Me[16*(d+n)]>.5&&(e[t.ci].fallback=`crowded`)}),Ge.cuts=e}if(ue&&ce&&a.strokeTCutProbe===!0){let e=new Int32Array(4*Y).fill(-1);if(K){if(W=V(K,l,u),W)return{ok:!1,reason:W};if(yield Ss(c,0,0,l,u,c.RGBA_INTEGER,c.INT,e),c.isContextLost())return{ok:!1,reason:N}}Ge.cutForbid=e,Ge.cutPoints=ce.map(e=>({tx:Array.from(e.tx),ty:Array.from(e.ty),lo:e.lo,hi:e.hi}))}return Zu.delete(ve),Zu.set(ve,Se),Zu.size>Xu&&Zu.delete(Zu.keys().next().value),{ok:!0,field:Ge}}finally{if(!c.isContextLost()){c.disable(c.DEPTH_TEST),c.bindFramebuffer(c.FRAMEBUFFER,null),c.bindVertexArray(null),j&&c.deleteFramebuffer(j);for(let e of O)c.deleteTexture(e);A&&c.deleteRenderbuffer(A);for(let e of M)e()}}}function*nd(e,t,n,r,i,a,o,s,c,l,u,d){let f=Qo(u,r,i),p=new Float32Array(f+1);for(let e=0;e<=f;e+=1)p[e]=$o(e,u);let m=new Int32Array(a).fill(r),h=new Int32Array(a).fill(i),g=new Int32Array(a).fill(-1),_=new Int32Array(a).fill(-1);for(let e=0;e<r*i;e+=1){let t=o[e];if(t<0)continue;let n=e%r,i=(e-n)/r;n<m[t]&&(m[t]=n),n>g[t]&&(g[t]=n),i<h[t]&&(h[t]=i),i>_[t]&&(_[t]=i)}let v=d($(e,e.R32F,f+1,1,e.RED,e.FLOAT,p)),y=d($(e,e.RGBA32F,r,i,e.RGBA,e.FLOAT,null)),b=d($(e,e.RGBA32F,r,i,e.RGBA,e.FLOAT,null)),x=d($(e,e.RGBA32F,r,i,e.RGBA,e.FLOAT,null));e.bindFramebuffer(e.FRAMEBUFFER,t.framebuffer),e.bindVertexArray(n);let S=t=>{e.framebufferTexture2D(e.FRAMEBUFFER,e.COLOR_ATTACHMENT0,e.TEXTURE_2D,t,0);let n=Qs(e,t);return n===e.FRAMEBUFFER_COMPLETE?null:`framebuffer が COMPLETE でない(0x${n.toString(16)})`},C=(t,n,r,i)=>{e.activeTexture(e.TEXTURE0+n),e.bindTexture(e.TEXTURE_2D,i),e.uniform1i(t.loc(r),n)},w=()=>e.drawArrays(e.TRIANGLES,0,3),T=S(y);if(T||(e.viewport(0,0,r,i),e.useProgram(t.vec.program),C(t.vec,0,`uProp`,s),C(t.vec,1,`uTan`,c),e.uniform1i(t.vec.loc(`uPW`),l),w(),T=S(x),T))return T;e.clearBufferfv(e.COLOR,0,new Float32Array([0,0,0,0]));for(let n=0;n<a;n+=1){let a=m[n],o=g[n],s=h[n],c=_[n];if(o<0)continue;let l=Math.max(0,a-f),u=Math.min(r-1,o+f);if(T=S(b),T||(e.viewport(l,s,u-l+1,c-s+1),e.useProgram(t.blurH.program),C(t.blurH,0,`uVec`,y),C(t.blurH,1,`uWeights`,v),e.uniform1i(t.blurH.loc(`uRadius`),f),e.uniform2i(t.blurH.loc(`uSize`),r,i),e.uniform1f(t.blurH.loc(`uK`),n),w(),T=S(x),T))return T;e.viewport(a,s,o-a+1,c-s+1),e.useProgram(t.blurV.program),C(t.blurV,0,`uVec`,y),C(t.blurV,1,`uH`,b),C(t.blurV,2,`uWeights`,v),e.uniform1i(t.blurV.loc(`uRadius`),f),e.uniform2i(t.blurV.loc(`uRows`),s,c),e.uniform1f(t.blurV.loc(`uK`),n),w()}e.viewport(0,0,r,i);let E=new Float32Array(4*r*i);if(yield Ss(e,0,0,r,i,e.RGBA,e.FLOAT,E),e.isContextLost())return`画の場の WebGL の context を失った`;let D=yield Es(e);return D===e.NO_ERROR?E:`画の場の WebGL の誤り(0x${D.toString(16)})`}var rd=`
+uniform int uPW;
+ivec2 ptAt(int g) { return ivec2(g % uPW, g / uPW); }
+`,id=[`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${rd}
+uniform highp sampler2D uPtF;
+uniform isampler2D uPtI;
+uniform isampler2D uPair;
+uniform int uP;
+uniform ivec2 uSize;
+uniform float uScale;
+uniform float uTwoR;
+uniform float uQ;
+uniform int uWin;
+out vec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int g = c.y * uPW + c.x;
+  if (g >= uP) {
+    o = vec4(1.0, 0.0, 0.0, 0.0);
+    return;
+  }
+  ivec4 I = texelFetch(uPtI, c, 0);
+  if (I.x < 0 || uQ == 1.0) {
+    o = vec4(1.0, 0.0, 0.0, 0.0);
+    return;
+  }
+  float m = 1.0;
+  if (uTwoR > 0.0) {
+    vec2 xy = texelFetch(uPtF, c, 0).xy;
+    float d2 = 1e38;
+    for (int dy = -uWin; dy <= uWin; dy++) {
+      int qy = I.z + dy;
+      for (int dx = -uWin; dx <= uWin; dx++) {
+        int qx = I.y + dx;
+        if (qx >= 0 && qy >= 0 && qx < uSize.x && qy < uSize.y && texelFetch(uPair, ivec2(qx, qy), 0).r == I.x) continue;
+        vec2 e = (vec2(float(qx), float(qy)) + 0.5) / uScale - xy;
+        d2 = min(d2, dot(e, e));
+      }
+    }
+    m = min(1.0, sqrt(d2) / uTwoR);
+  }
+  o = vec4(1.0 - (1.0 - uQ) * m, 0.0, 0.0, 0.0);
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${rd}
+uniform highp sampler2D uPtF;
+uniform isampler2D uPtI;
+uniform isampler2D uPtJ;
+uniform isampler2D uNbr;
+uniform highp sampler2D uSL;
+uniform int uP;
+uniform int uLayer;
+uniform float uClear;
+out vec4 o;
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int g = c.y * uPW + c.x;
+  o = vec4(0.0);
+  if (g >= uP) return;
+  if (texelFetch(uPtI, c, 0).w != uLayer) return;
+  ivec4 J = texelFetch(uPtJ, c, 0);
+  int j = g - J.x;
+  if (j <= 0 || j >= J.y - 1) return;
+  float best = 0.0;
+  for (int at = J.z; at < J.z + J.w; at++) {
+    int q = texelFetch(uNbr, ptAt(at), 0).r;
+    ivec2 qc = ptAt(q);
+    vec4 F = texelFetch(uPtF, qc, 0);
+    if (F.w < 0.5) continue;
+    vec2 sl = texelFetch(uSL, qc, 0).xy;
+    float zl = F.z * sl.x + sl.y + uClear;
+    if (zl > best) best = zl;
+  }
+  o = vec4(best, 0.0, 0.0, 0.0);
+}`,`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+${rd}
+uniform isampler2D uPtI;
+uniform isampler2D uPtJ;
+uniform highp sampler2D uSL;
+uniform highp sampler2D uSample;
+uniform int uP;
+uniform int uLayer;
+out vec4 o;
+float vAt(int g) { return texelFetch(uSample, ptAt(g), 0).r; }
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  int g = c.y * uPW + c.x;
+  if (g >= uP) {
+    o = vec4(1.0, 0.0, 0.0, 0.0);
+    return;
+  }
+  vec4 sl = texelFetch(uSL, c, 0);
+  if (texelFetch(uPtI, c, 0).w != uLayer) {
+    o = sl;
+    return;
+  }
+  ivec4 J = texelFetch(uPtJ, c, 0);
+  int st = J.x;
+  int n = J.y;
+  int j = g - st;
+  if (j <= 0 || j >= n - 1) {
+    o = vec4(sl.x, 0.0, 0.0, 0.0);
+    return;
+  }
+  // 上側の凸包の値 = a ≤ j ≤ b の 2 点を結ぶ線の j での値の最大(端点の標本は 0)。
+  float h = vAt(g);
+  for (int a = 0; a <= j; a++) {
+    float va = a == 0 ? 0.0 : vAt(st + a);
+    for (int b = j; b < n; b++) {
+      if (b == a) continue;
+      float vb = b == n - 1 ? 0.0 : vAt(st + b);
+      float t = va + (vb - va) * float(j - a) / float(b - a);
+      if (t > h) h = t;
+    }
+  }
+  o = vec4(sl.x, max(h, 0.0), 0.0, 0.0);
+}`];function ad(e){let t=e.gl,n=id.map((t,n)=>Ul(e,Ll,t,`stack/${n+1}`)),r=t.createFramebuffer();if(n.some(e=>e===null)||!r){for(let e of n)e&&t.deleteProgram(e.program);return r&&t.deleteFramebuffer(r),null}let[i,a,o]=n;return{squash:i,sample:a,hull:o,framebuffer:r}}function od(e){return js(cd(e))}function sd(e,t){let n={...e,center:Float64Array.from(e.center),start:Uint32Array.from(e.start)};return Js(()=>Gs(cd(n),t),t)}function*cd(e){try{let t=e.count>0?e.start[e.count]:0;if(t===0)return{ok:!0,s:new Float32Array,lift:new Float32Array,layer:new Int32Array(Math.max(0,e.count)),undetermined:0};let{width:n,height:r}=e.candidates;if(!(n>0&&r>0)||n>Il||r>Il)return{ok:!1,reason:`候補の場の大きさが扱えない(${n}×${r})`};if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}let i=Q;if(!i.stack&&(i.stack=ql(i,()=>ad(i)),!i.stack))return{ok:!1,reason:`積みの shader が作れない`};let a=yield*ld(i,i.stack,e,t);return i.gl.isContextLost()?(i.lost=!0,Q===i&&(Q=null),{ok:!1,reason:`積みの WebGL の context を失った`}):a}catch(e){return{ok:!1,reason:`積みの計算に失敗した: ${String(e)}`}}}function*ld(e,t,n,r){let{gl:i}=e,a=n.candidates,{width:o,height:s}=a,c=i.getParameter(i.MAX_TEXTURE_SIZE);if(o>c||s>c)return{ok:!1,reason:`候補の場が MAX_TEXTURE_SIZE(${c})を越える`};let l=zc(n),u=Math.min(gu,c),d=Math.ceil(r/u),f=l.nbr.length,p=Math.max(1,Math.ceil(f/u));if(d>c||p>c)return{ok:!1,reason:`積みの点が多すぎる(${r} 点・近い点 ${f})`};let m=new Float32Array(u*d*4),h=new Int32Array(u*d*4),g=new Int32Array(u*d*4);for(let e=0;e<n.count;e+=1){let t=n.start[e],r=n.start[e+1]-t,i=l.layer[e];for(let e=t;e<t+r;e+=1){let a=n.center[e*3+2],o=Number.isFinite(a);m[4*e]=n.center[e*3],m[4*e+1]=n.center[e*3+1],m[4*e+2]=o?a:0,m[4*e+3]=+!!o,h[4*e]=l.candPair[e],h[4*e+1]=l.candPx[e],h[4*e+2]=l.candPy[e],h[4*e+3]=i,g[4*e]=t,g[4*e+1]=r,g[4*e+2]=l.nbrStart[e],g[4*e+3]=l.nbrStart[e+1]-l.nbrStart[e]}}let _=new Int32Array(u*p);_.set(l.nbr);let v=[],y=e=>{if(!e)throw Error(`texture が作れない`);return v.push(e),e};i.pixelStorei(i.UNPACK_ALIGNMENT,1);try{let c=y($(i,i.R32I,o,s,i.RED_INTEGER,i.INT,a.pair)),f=y($(i,i.RGBA32F,u,d,i.RGBA,i.FLOAT,m)),v=y($(i,i.RGBA32I,u,d,i.RGBA_INTEGER,i.INT,h)),b=y($(i,i.RGBA32I,u,d,i.RGBA_INTEGER,i.INT,g)),x=y($(i,i.R32I,u,p,i.RED_INTEGER,i.INT,_)),S=y($(i,i.RGBA32F,u,d,i.RGBA,i.FLOAT,null)),C=y($(i,i.RGBA32F,u,d,i.RGBA,i.FLOAT,null)),w=y($(i,i.RGBA32F,u,d,i.RGBA,i.FLOAT,null));i.bindFramebuffer(i.FRAMEBUFFER,t.framebuffer),i.bindVertexArray(e.vao),i.disable(i.BLEND),i.disable(i.DEPTH_TEST),i.disable(i.SCISSOR_TEST);let T=e=>{i.framebufferTexture2D(i.FRAMEBUFFER,i.COLOR_ATTACHMENT0,i.TEXTURE_2D,e,0);let t=Qs(i,e);return i.viewport(0,0,u,d),t===i.FRAMEBUFFER_COMPLETE?null:`framebuffer が COMPLETE でない(0x${t.toString(16)})`},E=(e,t,n,r)=>{i.activeTexture(i.TEXTURE0+t),i.bindTexture(i.TEXTURE_2D,r),i.uniform1i(e.loc(n),t)},D=()=>i.drawArrays(i.TRIANGLES,0,3),O=T(S);if(O)return{ok:!1,reason:O};if(i.useProgram(t.squash.program),E(t.squash,0,`uPtF`,f),E(t.squash,1,`uPtI`,v),E(t.squash,2,`uPair`,c),i.uniform1i(t.squash.loc(`uPW`),u),i.uniform1i(t.squash.loc(`uP`),r),i.uniform2i(t.squash.loc(`uSize`),o,s),i.uniform1f(t.squash.loc(`uScale`),a.scale),i.uniform1f(t.squash.loc(`uTwoR`),Number.isFinite(l.twoR)?l.twoR:0),i.uniform1f(t.squash.loc(`uQ`),l.q),i.uniform1i(t.squash.loc(`uWin`),Vc(l.twoR,a.scale)),D(),Number.isFinite(n.clearance))for(let e=1;e<=l.maxLayer;e+=1){if(O=T(w),O||(i.useProgram(t.sample.program),E(t.sample,0,`uPtF`,f),E(t.sample,1,`uPtI`,v),E(t.sample,2,`uPtJ`,b),E(t.sample,3,`uNbr`,x),E(t.sample,4,`uSL`,S),i.uniform1i(t.sample.loc(`uPW`),u),i.uniform1i(t.sample.loc(`uP`),r),i.uniform1i(t.sample.loc(`uLayer`),e),i.uniform1f(t.sample.loc(`uClear`),n.clearance),D(),O=T(C),O))return{ok:!1,reason:O};i.useProgram(t.hull.program),E(t.hull,0,`uPtI`,v),E(t.hull,1,`uPtJ`,b),E(t.hull,2,`uSL`,S),E(t.hull,3,`uSample`,w),i.uniform1i(t.hull.loc(`uPW`),u),i.uniform1i(t.hull.loc(`uP`),r),i.uniform1i(t.hull.loc(`uLayer`),e),D();let a=S;S=C,C=a}if(O=T(S),O)return{ok:!1,reason:O};let k=new Float32Array(u*d*4);if(yield Ss(i,0,0,u,d,i.RGBA,i.FLOAT,k),i.isContextLost())return{ok:!1,reason:`積みの WebGL の context を失った`};let A=yield Es(i);if(A!==i.NO_ERROR)return{ok:!1,reason:`積みの WebGL の誤り(0x${A.toString(16)})`};let j=new Float32Array(r),M=new Float32Array(r);for(let e=0;e<r;e+=1){let t=k[4*e],n=k[4*e+1];j[e]=Number.isFinite(t)?t:1,M[e]=Number.isFinite(n)&&n>0?n:0}for(let e=0;e<n.count;e+=1)n.start[e+1]<=n.start[e]||(M[n.start[e]]=0,M[n.start[e+1]-1]=0);return{ok:!0,s:j,lift:M,layer:l.layer,undetermined:l.undetermined}}finally{if(!i.isContextLost()){i.bindFramebuffer(i.FRAMEBUFFER,null),i.bindVertexArray(null);for(let e of v)i.deleteTexture(e)}}}var ud=null;async function dd(e){let t=[];try{for(let n of e){if(n.signal?.aborted){n.reject(new Os);continue}let e=Math.max(0,Math.floor(n.input.width)||0),r=Math.max(0,Math.floor(n.input.height)||0);if(e>Il||r>Il){n.resolve({ok:!1,reason:`raster が大きすぎる(${e}×${r})`});continue}let i=pd();i.ok?t.push({e:n,made:i}):n.resolve({ok:!1,reason:i.reason})}let n=await Ks(t.map(({e,made:t})=>({job:ue(e.input,e.opts,t.steps),signal:e.signal})));t.forEach(({e,made:t},r)=>{let i=n[r];i.ok?t.lost()?e.resolve({ok:!1,reason:`当てはめの WebGL の context を失った`}):e.resolve(i.value):e.reject(i.error)})}catch(e){for(let{e:n}of t)n.reject(e)}finally{for(let{made:e}of t)e.dispose()}}function fd(e,t,n){return new Promise((r,i)=>{let a=ud;if(!a){let e=[];a=e,ud=e,Js(async()=>{ud===e&&(ud=null),await dd(e)}).catch(t=>{ud===e&&(ud=null);for(let n of e)n.reject(t)})}a.push({input:e,opts:t,signal:n,resolve:r,reject:i})})}function pd(){let e;try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}if(e=Q,!e.fit){let t=e,n=e=>ql(t,()=>Ul(t,Ll,e,`fit/${ul.indexOf(e)+1}`));if(e.fit=ql(t,()=>dl(t.gl,n)),!e.fit)return{ok:!1,reason:`当てはめの shader が作れない`}}}catch(e){return{ok:!1,reason:`当てはめの WebGL の用意に失敗した: ${String(e)}`}}let t=e,n=t.fit;if(!n)return{ok:!1,reason:`当てはめの shader が無い`};let r;try{r=Sl(t.gl,n,t.vao)}catch(e){return{ok:!1,reason:`当てはめの kernels が作れない: ${String(e)}`}}return{ok:!0,kernels:r.kernels,steps:r.steps,dispose:r.dispose,lost:()=>t.gl.isContextLost()?(t.lost=!0,Q===t&&(Q=null),!0):!1,work:r.work}}var md=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp usampler2D;
+precision highp isampler2D;
+uniform usampler2D uMask;
+uniform isampler2D uDirQ;
+uniform ivec2 uSize;
+uniform int uMaxSteps;
+out vec4 o;
+bool inCell(ivec2 v) {
+  if (v.x < 0 || v.y < 0) return false;
+  ivec2 i = v / ${jl};
+  return i.x < uSize.x && i.y < uSize.y && texelFetch(uMask, i, 0).r != 0u;
+}
+void main() {
+  ivec2 p = ivec2(gl_FragCoord.xy);
+  ivec2 k = texelFetch(uDirQ, p, 0).xy;
+  if (texelFetch(uMask, p, 0).r == 0u || (k.x == 0 && k.y == 0)) { o = vec4(-1.0, 0.0, 0.0, 1.0); return; }
+  ivec2 c = p * ${jl} + ${jl/2};
+  float sum = 0.0;
+  for (int side = 0; side < 2; side++) {
+    int sg = side == 0 ? 1 : -1;
+    int n = 0;
+    for (int m = 0; m < uMaxSteps; m++) {
+      if (!inCell(c + sg * k * (n + 1))) break;
+      n++;
+    }
+    sum += float(n) * ${kl.toFixed(2)} + ${(kl/2).toFixed(3)};
+  }
+  o = vec4(sum, 0.0, 0.0, 1.0);
+}`;function hd(e,t,n){return Js(()=>Gs(gd(e,t),n),n)}function*gd(e,t){let{width:n,height:r}=e;if(n<=0||r<=0)return{ok:!0,across:new Float32Array};if(n>Il||r>Il)return{ok:!1,reason:`mask が大きすぎる(${n}×${r})`};if(t.length<2*n*r)return{ok:!1,reason:`向きの場の大きさが mask と合わない`};try{if(Q&&(Q.lost||Q.gl.isContextLost())&&(Q=null),!Q){let e=Yl();if(typeof e==`string`)return{ok:!1,reason:e};Q=e}let n=Q;if(!n.across&&(n.across=Ul(n,Ll,md,`across`),!n.across))return{ok:!1,reason:`横切る長さの shader が作れない`};let r=yield*_d(n,n.across,e,t);return n.gl.isContextLost()?(n.lost=!0,Q===n&&(Q=null),{ok:!1,reason:`横切る長さの WebGL の context を失った`}):r}catch(e){return{ok:!1,reason:`横切る長さの計算に失敗した: ${String(e)}`}}}function*_d(e,t,n,r){let{gl:i}=e,{width:a,height:o}=n,s=i.getParameter(i.MAX_TEXTURE_SIZE);if(a>s||o>s)return{ok:!1,reason:`mask が MAX_TEXTURE_SIZE(${s})を越える`};let c=[],l=e=>{if(!e)throw Error(`texture が作れない`);return c.push(e),e};i.pixelStorei(i.UNPACK_ALIGNMENT,1);try{let s=a*o,c=new Uint8Array(s);for(let e=0;e<s;e+=1)c[e]=n.data[e]===0?0:1;let u=Nl(n,r),d=l($(i,i.R8UI,a,o,i.RED_INTEGER,i.UNSIGNED_BYTE,c)),f=l($(i,i.RG32I,a,o,i.RG_INTEGER,i.INT,u)),p=l($(i,i.RGBA32F,a,o,i.RGBA,i.FLOAT,null));i.bindFramebuffer(i.FRAMEBUFFER,e.framebuffer),i.bindVertexArray(e.vao),i.disable(i.BLEND),i.disable(i.DEPTH_TEST),i.disable(i.SCISSOR_TEST),i.framebufferTexture2D(i.FRAMEBUFFER,i.COLOR_ATTACHMENT0,i.TEXTURE_2D,p,0);let m=Qs(i,p);if(m!==i.FRAMEBUFFER_COMPLETE)return{ok:!1,reason:`framebuffer が COMPLETE でない(0x${m.toString(16)})`};i.viewport(0,0,a,o),i.useProgram(t.program),i.activeTexture(i.TEXTURE0),i.bindTexture(i.TEXTURE_2D,d),i.uniform1i(t.loc(`uMask`),0),i.activeTexture(i.TEXTURE1),i.bindTexture(i.TEXTURE_2D,f),i.uniform1i(t.loc(`uDirQ`),1),i.uniform2i(t.loc(`uSize`),a,o),i.uniform1i(t.loc(`uMaxSteps`),Al(a,o)),i.drawArrays(i.TRIANGLES,0,3);let h=new Float32Array(4*s);if(yield Ss(i,0,0,a,o,i.RGBA,i.FLOAT,h),i.isContextLost())return{ok:!1,reason:`横切る長さの WebGL の context を失った`};let g=yield Es(i);if(g!==i.NO_ERROR)return{ok:!1,reason:`横切る長さの WebGL の誤り(0x${g.toString(16)})`};let _=new Float32Array(s);for(let e=0;e<s;e+=1)_[e]=h[4*e];return{ok:!0,across:_}}finally{if(!i.isContextLost()){i.bindFramebuffer(i.FRAMEBUFFER,null),i.bindVertexArray(null);for(let e of c)i.deleteTexture(e)}}}var vd=`#version 300 es
+precision highp float;
+precision highp int;
+precision highp isampler2D;
+uniform sampler2D uMask;
+uniform isampler2D uLabel;
+uniform isampler2D uDirQ;
+uniform isampler2D uSamples;
+uniform isampler2D uTailPixels;
+uniform ivec2 uSize;
+uniform ivec2 uFallbackQ;
+uniform bool uStaged;
+uniform int uK;
+uniform int uSampleWidth;
+uniform int uTailWidth;
+uniform int uSampleCount;
+uniform int uMaxSteps;
+out vec4 o;
+ivec2 coord(int i, int width) {
+  return ivec2(i % width, i / width);
+}
+ivec2 directionQ(ivec2 p) {
+  ivec4 v = texelFetch(uLabel, p, 0);
+  int l = v.y;
+  if (uStaged) {
+    int s = (v.x & 65535) - 1;
+    if (s >= 0 && s < uK && s != l) {
+      ivec3 moved = texelFetch(uDirQ, ivec2(0, s), 0).xyz;
+      if (moved.z != 0) return moved.xy;
+    }
+  }
+  if (l >= 0 && l < uK) return texelFetch(uDirQ, ivec2(0, l), 0).xy;
+  return uFallbackQ;
+}
+bool inCell(ivec2 v) {
+  if (v.x < 0 || v.y < 0) return false;
+  ivec2 p = v / ${jl};
+  return p.x < uSize.x && p.y < uSize.y && texelFetch(uMask, p, 0).r > 0.0;
+}
+float widthAt(int i) {
+  if (i < 0) return -1.0;
+  ivec2 p = coord(i, uSize.x);
+  ivec2 k = directionQ(p);
+  if (k.x == 0 && k.y == 0) return -1.0;
+  ivec2 c = p * ${jl} + ${jl/2};
+  int steps = 0;
+  for (int sg = 1; sg >= -1; sg -= 2) {
+    for (int m = 1; m <= uMaxSteps; m++) {
+      if (!inCell(c + sg * k * m)) break;
+      steps++;
+    }
+  }
+  return float(steps + 1) * ${kl.toFixed(2)};
+}
+float tailMax(int start, int count) {
+  float widest = 0.0;
+  for (int i = 0; i < count; i++) {
+    int p = texelFetch(uTailPixels, coord(start + i, uTailWidth), 0).r;
+    float w = widthAt(p);
+    if (w < 0.0) return -1.0;
+    widest = max(widest, w);
+  }
+  return widest;
+}
+void main() {
+  ivec2 c = ivec2(gl_FragCoord.xy);
+  if (c.y * uSampleWidth + c.x >= uSampleCount) { o = vec4(0.0); return; }
+  ivec2 sampleAt = texelFetch(uSamples, c, 0).xy;
+  float w = sampleAt.y < 0 ? widthAt(sampleAt.x) : tailMax(sampleAt.x, sampleAt.y);
+  o = vec4(w, 0.0, 0.0, 1.0);
+}`;function yd(e,t){return{points:new Float32Array(e).fill(-1),tailSteps:new Int32Array(2*t),tailMax:new Float32Array(2*t).fill(-1/0)}}function bd(e,t,n,r,i,a,o,s,c,l,u,d){let{gl:f}=e,p=s.length/2,m=r+2*n.length,h=Math.min(m,gu,u),g=Math.ceil(m/h);if(!h||g>u||p>u)return;let _=e.runAcross??=Ul(e,Ll,vd,`runAcross`);if(!_)return;let v=new Int32Array(2*h*g),y=new Int32Array(2*n.length),b=[];El(t,n,(e,t)=>{v[2*t]=e,v[2*t+1]=-1},(e,t)=>{let n=b.length,i=-1;y[e]=t(e=>(e!==i&&b.push(e),i=e,!0)),v[2*(r+e)]=n,v[2*(r+e)+1]=b.length-n});let x=Math.max(1,Math.min(b.length,gu,u)),S=Math.max(1,Math.ceil(b.length/x));if(S>u)return;let C=new Int32Array(x*S);C.set(b);let w=new Int32Array(4*Math.max(1,p));for(let e=0;e<p;e+=1)Ml(Math.fround(s[2*e]),Math.fround(s[2*e+1]),w,4*e),w[4*e+2]=+!!l(e);let T=new Int32Array(2);Ml(Math.fround(c.x),Math.fround(c.y),T,0);let E=d($(f,f.RGBA32I,1,Math.max(1,p),f.RGBA_INTEGER,f.INT,w)),D=d($(f,f.RG32I,h,g,f.RG_INTEGER,f.INT,v)),O=d($(f,f.R32I,x,S,f.RED_INTEGER,f.INT,C)),k=d($(f,f.RGBA32F,h,g,f.RGBA,f.FLOAT,null));if(f.bindFramebuffer(f.FRAMEBUFFER,e.framebuffer),f.framebufferTexture2D(f.FRAMEBUFFER,f.COLOR_ATTACHMENT0,f.TEXTURE_2D,k,0),Qs(f,k)!==f.FRAMEBUFFER_COMPLETE)return;f.viewport(0,0,h,g),f.useProgram(_.program),[[`uMask`,i],[`uLabel`,a],[`uDirQ`,E],[`uSamples`,D],[`uTailPixels`,O]].forEach(([e,t],n)=>{f.activeTexture(f.TEXTURE0+n),f.bindTexture(f.TEXTURE_2D,t),f.uniform1i(_.loc(e),n)}),f.uniform2i(_.loc(`uSize`),t.width,t.height),f.uniform2i(_.loc(`uFallbackQ`),T[0],T[1]),f.uniform1i(_.loc(`uStaged`),+!!o),f.uniform1i(_.loc(`uK`),p),f.uniform1i(_.loc(`uSampleWidth`),h),f.uniform1i(_.loc(`uTailWidth`),x),f.uniform1i(_.loc(`uSampleCount`),m),f.uniform1i(_.loc(`uMaxSteps`),Al(t.width,t.height)),f.drawArrays(f.TRIANGLES,0,3);let A=new Float32Array(4*h*g);return{read:Ss(f,0,0,h,g,f.RGBA,f.FLOAT,A,e.framebuffer),finish:()=>{let e=new Float32Array(r),t=new Float32Array(y.length);for(let n=0;n<m;n+=1){let i=A[4*n];if(A[4*n+3]!==1||!Number.isFinite(i))return;if(n<r)e[n]=i;else{let e=n-r;t[e]=y[e]===0?-1/0:i<0?1/0:i}}return{points:e,tailSteps:y,tailMax:t}}}}var xd=/^[0-9a-f]{5}$/,Sd=/modif/i,Cd=e=>({ok:!1,reason:e}),wd=e=>typeof e==`object`&&!!e&&!Array.isArray(e),Td=e=>{if(!wd(e))return Cd(`not an object`);if(e.v!==1)return Cd(`v is not 1`);if(typeof e.cp!=`string`||!xd.test(e.cp))return Cd(`cp is not 5 lowercase hex digits`);if(e.form!==`base`&&e.form!==`Insatsu`)return Cd(`bad form`);if(!Array.isArray(e.s)||e.s.length===0)return Cd(`s is not a non-empty array`);if(e.n!==e.s.length)return Cd(`n does not match s.length`);if(typeof e.license!=`string`)return Cd(`license is not a string`);if(!e.license.includes(`https://creativecommons.org/licenses/by-sa/3.0/`))return Cd(`license lacks the CC BY-SA 3.0 URI`);if(!e.license.includes(`KanjiVG, © Ulrich Apel, http://kanjivg.tagaini.net`))return Cd(`license lacks the KanjiVG attribution`);if(!Sd.test(e.license))return Cd(`license lacks the notice of modification`);let t=[];for(let n=0;n<e.s.length;n++){let r=e.s[n];if(!wd(r))return Cd(`s[${n}] is not an object`);if(typeof r.t!=`string`)return Cd(`s[${n}].t is not a string`);let i=r.c;if(!Array.isArray(i))return Cd(`s[${n}].c is not an array`);if(i.length<8||(i.length-2)%6!=0)return Cd(`s[${n}].c length ${i.length} is not 2+6k (k>=1)`);if(!i.every(e=>typeof e==`number`&&Number.isInteger(e)))return Cd(`s[${n}].c has a non-integer`);t.push({t:r.t,c:[...i]})}return{ok:!0,char:{v:1,cp:e.cp,form:e.form,n:t.length,s:t,license:e.license}}},Ed=e=>{let t=[];for(let[n,r]of e)for(let e=n;e<=r;e++)t.push(e);return t},Dd=`r20260714`,Od=e=>e>=65024&&e<=65039||e>=917760&&e<=917999,kd;function Ad(e){kd??=new Intl.Segmenter(void 0,{granularity:`grapheme`});let t=[];for(let{segment:n}of kd.segment(e)){let e=[...n].map(e=>e.codePointAt(0)).filter(e=>!Od(e));e.length!==0&&t.push(e.length===1?e[0]:null)}return t}var jd=e=>e.toString(16).padStart(5,`0`),Md=(e,t)=>{try{return Promise.resolve(e(t))}catch(e){return Promise.reject(e)}};async function Nd(e,t){try{let n=await Md(e,`${t}index.json`);if(!n.ok)return null;let r=await n.json();if(typeof r!=`object`||!r)return null;let i=r.ranges;if(!Array.isArray(i))return null;for(let e of i)if(!Array.isArray(e)||e.length!==2||!e.every(e=>Number.isSafeInteger(e)))return null;return new Set(Ed(i))}catch{return null}}async function Pd(e,t,n){try{let r=await Md(e,`${t}${jd(n)}.json`);if(!r.ok)return`load-failed`;let i=Td(await r.json());return i.ok&&i.char.cp===jd(n)?i.char:`load-failed`}catch{return`load-failed`}}function Fd(e,t=`./kanjivg/`){let n,r=new Map;return async i=>{let a=new Map;try{let o=[...new Set(i)],s=n??=Nd(e,t),c=await s;c===null&&n===s&&(n=void 0),await Promise.all(o.map(async n=>{if(c===null){a.set(n,`load-failed`);return}if(!c.has(n)){a.set(n,`no-data`);return}let i=r.get(n);if(!i){let a=Pd(e,t,n);i=a,r.set(n,a),a.then(e=>{e===`load-failed`&&r.get(n)===a&&r.delete(n)})}a.set(n,await i)}))}catch{}for(let e of i)a.has(e)||a.set(e,`load-failed`);return a}}var Id=127;function Ld(e){return{inside:()=>!1,bounds:{x:0,y:0,w:0,h:0},mask:{width:0,height:0,scale:e,data:new Uint8Array},alphaGrid:{width:0,height:0,scale:e,alpha:new Uint8Array}}}function Rd(e,t){let n=e.canvas.width,r=e.canvas.height;if(n===0||r===0)return Ld(t);let i=e.getImageData(0,0,n,r).data,a=new Uint8Array(n*r),o=new Uint8Array(n*r),s=n,c=r,l=-1,u=-1;for(let e=0;e<r;e+=1)for(let t=0;t<n;t+=1){let r=e*n+t;o[r]=i[r*4+3],o[r]<=Id||(a[r]=1,s=Math.min(s,t),c=Math.min(c,e),l=Math.max(l,t),u=Math.max(u,e))}let d=(e,a)=>{let o=Math.floor(e*t),s=Math.floor(a*t);return o<0||o>=n||s<0||s>=r?!1:i[(s*n+o)*4+3]>Id},f={width:n,height:r,scale:t,data:a},p={width:n,height:r,scale:t,alpha:o};return l<s||u<c?{inside:d,bounds:{x:0,y:0,w:0,h:0},mask:f,alphaGrid:p}:{inside:d,mask:f,alphaGrid:p,bounds:{x:s/t,y:c/t,w:(l-s+1)/t,h:(u-c+1)/t}}}function zd(){let e=document.createElement(`canvas`),t=document.documentElement?.lang;return t&&(e.lang=t),e}var Bd;async function Vd(e,t,n,r,i){Bd??=new Intl.Segmenter(void 0,{granularity:`grapheme`});let a=e.canvas.width,o=e.canvas.height,s=[],c=``;for(let{segment:l}of Bd.segment(t)){await Ms();let t=new Uint8Array(a*o),u=e.measureText(c).width;e.save(),e.setTransform(1,0,0,1,0,0),e.clearRect(0,0,a,o),e.restore(),e.fillText(l,n+u,r);let d=e.getImageData(0,0,a,o).data;for(let e=0;e<t.length;e+=1)d[e*4+3]>Id&&(t[e]=1);s.push({text:l,mask:{width:a,height:o,scale:i,data:t}}),c+=l}return s}async function Hd(e,t,n,r){await document.fonts.load(t);let i=zd(),a=i.getContext(`2d`,{willReadFrequently:!0});if(!a)throw Error(`2D canvas context is unavailable`);a.font=t,a.textAlign=`left`,a.textBaseline=`alphabetic`;let o=a.measureText(e),s=o.actualBoundingBoxLeft,c=o.actualBoundingBoxAscent,l=s+o.actualBoundingBoxRight,u=c+o.actualBoundingBoxDescent;if(l===0||u===0){let t=Ld(n);return r?.glyphs===!0&&(Bd??=new Intl.Segmenter(void 0,{granularity:`grapheme`}),t.glyphs=[...Bd.segment(e)].map(({segment:e})=>({text:e,mask:{width:0,height:0,scale:n,data:new Uint8Array}}))),t}i.width=Math.ceil(l*n),i.height=Math.ceil(u*n),a.font=t,a.textAlign=`left`,a.textBaseline=`alphabetic`,a.scale(n,n),a.fillText(e,s,c);let d=Rd(a,n);return r?.glyphs===!0&&(d.glyphs=await Vd(a,e,s,c,n)),d}function Ud(e,t,n,r=`machine`){let i=e.length,a=()=>({order:Int32Array.from({length:i},(e,t)=>t),starts:Int32Array.from({length:i+1},(e,t)=>t)});if(i<=1||!Number.isFinite(t)||!Number.isFinite(n)||!(n>0))return a();let o=Math.sin(t),s=Math.cos(t),c=Math.cos(t),l=-Math.sin(t),u=new Float64Array(i),d=1/0;for(let t=0;t<i;t+=1){let{a:n}=e[t];u[t]=o*n.x+s*n.y,u[t]<d&&(d=u[t])}if(!Number.isFinite(d))return a();let f=new Float64Array(i),p=new Float64Array(i),m=new Map,h=new Int32Array(i);for(let t=0;t<i;t+=1){let{a:r,b:i}=e[t],a=c*r.x+l*r.y,o=c*i.x+l*i.y;f[t]=Math.min(a,o),p[t]=Math.max(a,o);let s=Math.round((u[t]-d)/n);h[t]=s;let g=m.get(s);g?g.push(t):m.set(s,[t])}let g=Int32Array.from({length:i},(e,t)=>t),_=e=>{for(;g[e]!==e;)g[e]=g[g[e]],e=g[e];return e},v=Array.from({length:i},()=>[]),y=Array.from({length:i},()=>[]);for(let[e,t]of m){let n=m.get(e+1);if(n){for(let e of t)for(let t of n)if(f[e]<p[t]&&f[t]<p[e]){v[e].push(t),y[t].push(e);let n=_(e),r=_(t);n!==r&&(g[n]=r)}}}let b=new Map,x=[];for(let t=0;t<i;t+=1){let n=_(t),r=b.get(n);r||(r={members:[],x0:1/0,x1:-1/0,y0:1/0},b.set(n,r),x.push(r));let{a:i,b:a}=e[t];r.members.push(t),r.x0=Math.min(r.x0,i.x,a.x),r.x1=Math.max(r.x1,i.x,a.x),r.y0=Math.min(r.y0,i.y,a.y)}let S=x.length,C=Int32Array.from({length:S},(e,t)=>t),w=e=>{for(;C[e]!==e;)C[e]=C[C[e]],e=C[e];return e};for(let e=0;e<S;e+=1)for(let t=e+1;t<S;t+=1){let n=x[e],r=x[t],[i,a]=n.x1-n.x0<=r.x1-r.x0?[n,r]:[r,n],o=(i.x0+i.x1)/2;if(o>=a.x0&&o<=a.x1){let n=w(e),r=w(t);n!==r&&(C[n]=r)}}let T=new Map;for(let e=0;e<S;e+=1){let t=w(e);T.set(t,Math.min(T.get(t)??1/0,x[e].x0))}let E=x.map((e,t)=>({c:e,p:t,g:w(t)}));E.sort((e,t)=>{if(e.g!==t.g){let n=T.get(e.g)-T.get(t.g);return n===0?e.g-t.g:n}return e.c.y0-t.c.y0||e.c.x0-t.c.x0||e.p-t.p});let D=Gd(i,v,y),O=new Int32Array(i),k=[0],A=0;for(let{c:e}of E)for(let t of Kd(e.members,D,h,v,y))A=Wd(t,r,O,A),k.push(A);return{order:O,starts:Int32Array.from(k)}}function Wd(e,t,n,r){let i=e.length;if(t===`hand`){let t=Math.floor((i-1)/2);for(let i=t;i>=0;--i)n[r++]=e[i];for(let a=t+1;a<i;a+=1)n[r++]=e[a]}else for(let t of e)n[r++]=t;return r}function Gd(e,t,n){let r=new Int32Array(e).fill(-1),i=[],a=e=>n[e].length===1&&t[n[e][0]].length===1;for(let o=0;o<e;o+=1){if(r[o]>=0)continue;let e=o;for(;a(e);)e=n[e][0];let s=i.length,c=[],l=e;for(;r[l]=s,c.push(l),t[l].length===1;){let e=t[l][0];if(n[e].length!==1)break;l=e}i.push(c)}return{of:r,lines:i}}function Kd(e,t,n,r,i){let a=[],o=new Set,s=[...new Set(e.map(e=>t.of[e]))],c=(e,n)=>i[e].some(e=>t.of[e]===n)||r[e].some(e=>t.of[e]===n),l=(e,n)=>{let r=t.lines[e];a.push(n===r[0]?r:[...r].reverse()),o.add(e)},u=e=>{let n=t.lines[e];return n.length===1?[n[0]]:[n[0],n[n.length-1]]},d=(e,t)=>{let r=e[0];for(let i of e){let e=Math.abs(n[i]-n[t]),a=Math.abs(n[r]-n[t]);(e<a||e===a&&i<r)&&(r=i)}return r},f=t.of[e[0]];for(l(f,e[0]);o.size<s.length;){let e=a[a.length-1],p=e[e.length-1],m=-1,h=-1;for(let e of t.lines[f])for(let n of[...i[e],...r[e]]){let e=t.of[n];if(e===f||o.has(e))continue;let r=d(u(e).filter(e=>c(e,f)),p);(m<0||r<h)&&(m=e,h=r)}if(m<0)for(let e of s){if(o.has(e))continue;let t=d(u(e),p);if(m<0){m=e,h=t;continue}let r=Math.abs(n[t]-n[p]),i=Math.abs(n[h]-n[p]);(r<i||r===i&&t<h)&&(m=e,h=t)}l(m,h),f=m}return a}function qd(e,t){if(e.length<1||e[0]!==0||e[e.length-1]!==t)return!1;for(let t=1;t<e.length;t+=1){let n=e[t];if(!Number.isInteger(n)||!(n>e[t-1]))return!1}return!0}function Jd(e,t){return qd(e,t)?e:[0,t]}function Yd(e,t,n){let r=new Float64Array(e.length),i=Jd(n,t.length);for(let n=0;n+1<i.length;n+=1)for(let a=i[n];a+1<i[n+1];a+=1){let n=e[t[a]].b,i=e[t[a+1]].a;r[t[a]]=Math.hypot(i.x-n.x,i.y-n.y)}return r}function Xd(e){return e===`linear`||e===`easeOut`?e:h.sewRelaxCurve}var Zd=e=>Math.min(e,Number.MAX_VALUE),Qd=(e,t)=>Zd(e/t*1e3),$d=(e,t)=>e>0?Zd(e/1e3*t):0,ef=(e,t)=>e>=t-4*2**-52*t;function tf(e,t,n){if(t<=e.enteredAt||t<e.relaxAt)return 1;let r=t-e.relaxAt;if(r>=e.relaxMs)return 0;let i=r/e.relaxMs;return n===`linear`?1-i:n===`easeOut`?(1-i)**2:(1-i)**2*(1+2*i)}function nf(e,t,n){let r=0;for(let i of e)r=Zd(r+i.base+i.extra*tf(i,t,n)+i.back);return r}var rf=2**-52/2,af=class{curve;delay;segments=[];pending=[0];pendingAbs=[0];keys=[];done=0;doneSum=0;constructor(e,t){this.curve=e,this.delay=t}push(e){let t=this.segments.length;this.segments.push(e);let n=e.base+e.extra+e.back;this.pending.push(this.pending[t]+n),this.pendingAbs.push(this.pendingAbs[t]+Math.abs(e.base)+Math.abs(e.extra)+Math.abs(e.back)),this.keys.push(e.enteredAt+this.delay)}advance(e){let{segments:t,curve:n}=this;for(;this.done<t.length;){let r=t[this.done];if(tf(r,e,n)!==0)break;this.doneSum=Zd(this.doneSum+r.base+r.extra*0+r.back),this.done+=1}}exact(e){let{segments:t,curve:n}=this,r=this.doneSum;for(let i=this.done;i<t.length;i+=1){let a=t[i];r=Zd(r+a.base+a.extra*tf(a,e,n)+a.back)}return r}shorter(e,t){let{segments:n,curve:r,keys:i,pending:a}=this,o=n.length,s=this.done,c=s,l=o;for(;c<l;){let e=c+l>>1;i[e]>t?l=e:c=e+1}let u=c,d=0;for(let e=s;e<u;e+=1){let i=n[e];d+=i.base+i.extra*tf(i,t,r)+i.back}let f=this.doneSum+d+(a[o]-a[u]),p=this.pendingAbs[o]*(1+2*(o+2)*rf),m=1.01*(3*(o-s)+3*(u-s)+2*(o+2)+8)*rf*p,h=e-f;return p<Number.MAX_VALUE/4&&Math.abs(h)>m?h<0:e<this.exact(t)}};function of(e,t,n){let r=t.enteredAt;e.advance(r);let i=Zd(r+Qd(Zd(t.base+t.extra+t.back),n));for(let t=0;t<64;t+=1){let t=r+(i-r)/2;if(t===r||t===i)break;e.shorter($d(t,n),t)?r=t:i=t}return i}function sf(e,t){let n=Jd(e.starts,e.order.length),r=t.speed>0?t.speed:h.sewSpeed,i=t.relaxRatio>0?t.relaxRatio:h.sewRelaxRatio,a=Number.isFinite(t.backScale)?Math.max(0,t.backScale):h.sewBackScale,o=Number.isNaN(t.groupLag)?h.stretchSectionLag:Math.max(0,Zd(t.groupLag)),s=Number.isNaN(t.relaxLag)?h.sewRelaxLag:Math.max(0,t.relaxLag),c=s===1/0?1/0:Qd(s,r),l=t.start>0?Math.min(t.start,3):0,u=Math.min(l,Math.max(0,t.lower||0)),d=l-u,f=u===0?e.base:Float64Array.from(e.base,(t,n)=>Zd(t+e.rates[n]*u)),p=Xd(t.relaxCurve),m=[],g=0;for(let t=0;t+1<n.length;t+=1){let s=Zd(t*o),l=[],u=new af(p,c),h=0;for(let o=n[t];o<n[t+1];o+=1){let s=e.order[o],p=Zd(e.rates[s]*d),m={line:s,base:f[s],extra:p,back:o+1<n[t+1]?Zd(a*e.gaps[s]):0,enteredAt:h,relaxAt:p>0?h+c:h,relaxMs:Qd(p/i,r)};l.push(m),u.push(m),h=of(u,m,r)}if(l.length===0)continue;let _=r===1/0?nf(l,h,p):$d(h,r),v=h;for(let e of l)e.relaxAt=Math.min(e.relaxAt,h),v=Math.max(v,Zd(e.relaxAt+e.relaxMs));m.push({segments:l,beginsAt:s,finish:h,settledAt:v,feed:_}),g=Math.max(g,Zd(s+v))}m.length>0&&g===0&&(g=Number.MIN_VALUE);function _(t,n){let i=t>=0?t:0,a=ef(i,g),{visible:o,stretch:s,length:c,material:h}=n;for(let t=0;t<e.base.length;t+=1)o[t]=0,s[t]=u,c[t]=f[t],h[t]=0;for(let{segments:e,beginsAt:t,finish:n,settledAt:f,feed:g}of m){let m=i-t,_=a||m>0&&ef(i,Zd(t+f)),v=_||m>0&&ef(i,Zd(t+n)),y=v?g:$d(m,r);for(let t of e){let{line:e,base:n,extra:r,back:i,enteredAt:a}=t,f=_?0:tf(t,m,p),g=Zd(n+r*f);if(s[e]=f===1?l:u+d*f,c[e]=g,!v&&m<=a)continue;let b=v?g:Math.min(g,Math.max(0,y));o[e]=b,b>0&&(h[e]=Math.max(0,y)),y-=g+i}}return n.done=a,n}return{duration:g,frameAt(t){let n=e.base.length;return _(t,{visible:new Float64Array(n),stretch:new Float64Array(n),length:new Float64Array(n),material:new Float64Array(n),done:!1})},frameInto:_}}function cf(e,t){let n=[],r=0;for(let i=0;i<e.count;i+=1){let a=t.visible[i];if(!(a>0))continue;let o=e.start[i],s=e.start[i+1];if(s===o)continue;let c=1;if(a<t.length[i]){let n=new Float64Array(s-o);for(let t=o+1;t<s;t+=1){let r=(t-1)*3,i=t*3,a=Math.hypot(e.center[i]-e.center[r],e.center[i+1]-e.center[r+1],e.center[i+2]-e.center[r+2]);n[t-o]=n[t-o-1]+a}let r=a/t.length[i]*n[n.length-1];if(!(r>0))continue;let l=n.findIndex(e=>e>=r);s=o+l+1,c=(r-n[l-1])/(n[l]-n[l-1])}n.push({line:i,first:o,end:s,fraction:c}),r+=s-o}let i=n.length,a={count:i,start:new Uint32Array(i+1),center:new Float64Array(r*3),shadow:new Float64Array(r*2),normal:new Float64Array(r*2),lightSide:new Float64Array(r),band:e.band&&new Float64Array(r*3),bandNormal:e.bandNormal&&new Float64Array(r*3),offsetX:e.offsetX,offsetY:e.offsetY,sourceLines:new Uint32Array(i),arcOrigin:new Float64Array(i)};return n.forEach(({line:n,first:r,end:i,fraction:o},s)=>{a.sourceLines[s]=n,a.arcOrigin[s]=-t.material[n];let c=a.start[s],l=(e,t,n)=>{if(t.set(e.subarray(r*n,i*n),c*n),o===1)return;let a=(c+i-r-1)*n;for(let e=a;e<a+n;e+=1)t[e]=t[e-n]+(t[e]-t[e-n])*o};l(e.center,a.center,3),l(e.shadow,a.shadow,2),l(e.normal,a.normal,2),l(e.lightSide,a.lightSide,1),e.band&&a.band&&l(e.band,a.band,3),e.bandNormal&&a.bandNormal&&l(e.bandNormal,a.bandNormal,3),a.start[s+1]=c+i-r}),a}function lf({forced:e,tableReady:t,model:n,start:r,hairLimited:i}){return e===`cpu`||!t||i?`cpu`:n!==`wire`||r<=2?`table`:`cpu`}var uf=1.5,df=1-1e-9,ff=.5,pf=.05,mf=.1,hf=(e,t,n,r,i,a)=>(n-e)*(a-t)-(r-t)*(i-e);function gf(e,t,n,r,i,a){let o=i-n,s=a-r,c=o*o+s*s,l=c>0?((e-n)*o+(t-r)*s)/c:0;return l=Math.max(0,Math.min(1,l)),[e-(n+l*o),t-(r+l*s)]}function _f(e,t,n,r,i,a){let[o,s]=gf(e,t,n,r,i,a);return Math.hypot(o,s)}var vf=8*2**-52,yf=2**-1022;function bf(e,t,n,r,i,a,o,s){let[c,l]=gf(e,t,n,r,i,a);if(o>0){let e=o*o;if(e>=yf&&Number.isFinite(e)){let t=c*c+l*l;if(t<e*(1-vf))return!0;if(t>e*(1+vf))return!1}}let u=Math.hypot(c,l);if(!Number.isNaN(u))return s?u<=o:u<o}function xf(e,t,n,r,i,a,o){return bf(e,t,n,r,i,a,o,!1)===!0}function Sf(e,t){let n=(e,t)=>e.x===t.x&&e.y===t.y;if(n(e.a,t.a)||n(e.a,t.b)||n(e.b,t.a)||n(e.b,t.b))return!1;let r=hf(t.a.x,t.a.y,t.b.x,t.b.y,e.a.x,e.a.y),i=hf(t.a.x,t.a.y,t.b.x,t.b.y,e.b.x,e.b.y),a=hf(e.a.x,e.a.y,e.b.x,e.b.y,t.a.x,t.a.y),o=hf(e.a.x,e.a.y,e.b.x,e.b.y,t.b.x,t.b.y);if((r>0&&i<0||r<0&&i>0)&&(a>0&&o<0||a<0&&o>0))return!0;let s=1e-9,c=(e,t,n,r)=>Math.abs(r)<=s&&Math.min(t.x,n.x)-s<=e.x&&e.x<=Math.max(t.x,n.x)+s&&Math.min(t.y,n.y)-s<=e.y&&e.y<=Math.max(t.y,n.y)+s;return c(e.a,t.a,t.b,r)||c(e.b,t.a,t.b,i)||c(t.a,e.a,e.b,a)||c(t.b,e.a,e.b,o)}function Cf(e,t,n){if(Sf(e,t))return 0<=n;let r=bf(e.a.x,e.a.y,t.a.x,t.a.y,t.b.x,t.b.y,n,!0),i=bf(e.b.x,e.b.y,t.a.x,t.a.y,t.b.x,t.b.y,n,!0),a=bf(t.a.x,t.a.y,e.a.x,e.a.y,e.b.x,e.b.y,n,!0),o=bf(t.b.x,t.b.y,e.a.x,e.a.y,e.b.x,e.b.y,n,!0);return r===void 0||i===void 0||a===void 0||o===void 0?!1:r||i||a||o}var wf=class{cell;gw;gh;cells;mark=[];stamp=0;constructor(e,t,n){this.cell=e,this.gw=t,this.gh=n,this.cells=Array.from({length:t*n},()=>[])}ix(e){let t=Math.floor(e/this.cell);return t<0?0:t>=this.gw?this.gw-1:t}iy(e){let t=Math.floor(e/this.cell);return t<0?0:t>=this.gh?this.gh-1:t}add(e,t,n,r,i){let a=this.ix(t),o=this.ix(r),s=this.iy(n),c=this.iy(i);for(let t=s;t<=c;t+=1)for(let n=a;n<=o;n+=1)this.cells[t*this.gw+n].push(e)}some(e,t,n,r,i){this.stamp+=1;let a=this.ix(e),o=this.ix(n),s=this.iy(t),c=this.iy(r);for(let e=s;e<=c;e+=1)for(let t=a;t<=o;t+=1)for(let n of this.cells[e*this.gw+t])if(this.mark[n]!==this.stamp&&(this.mark[n]=this.stamp,i(n)))return!0;return!1}};function Tf(e,t){let n=e.length,r=new Uint8Array(n);r[0]=1,r[n-1]=1;let i=[[0,n-1]];for(;i.length>0;){let[n,a]=i.pop(),o=-1,s=-1;for(let t=n+1;t<a;t+=1){let r=_f(e[t].x,e[t].y,e[n].x,e[n].y,e[a].x,e[a].y);r>s&&(s=r,o=t)}o>=0&&s>t&&(r[o]=1,i.push([o,a],[n,o]))}let a=[];for(let e=0;e<n;e+=1)r[e]&&a.push(e);return a}var Ef=()=>({stitches:[],order:new Int32Array,starts:Int32Array.of(0)});function Df(e,t,n){let{width:r,height:i,scale:a,data:o}=e,s=n.pitch;if(!(s>0)||!Number.isFinite(s)||!(r>0)||!(i>0)||!(a>0)||!Number.isFinite(a))return Ef();let c=n.strokes;return c===void 0?Nf(e,t,n,e=>o[e]===1,{x0:0,y0:0,x1:r-1,y1:i-1},null,!1,null):Af((n.only?[n.only]:Of(e,n)).map(r=>kf(e,t,n,c,r)),n.strokePhase!==void 0)}function Of(e,t){let{width:n,height:r,data:i}=e,a=t.strokes;if(a===void 0)return[];let o=t.hidden,s=new Map,c=(e,t,n)=>{let r=s.get(e);r===void 0?s.set(e,{x0:t,y0:n,x1:t,y1:n}):(t<r.x0&&(r.x0=t),t>r.x1&&(r.x1=t),r.y1=n)};for(let e=0;e<r;e+=1)for(let t=0;t<n;t+=1){let r=e*n+t;if(i[r]!==1)continue;let s=a[r];if(s>=0&&c(s,t,e),o!==void 0){let n=o[r];n>=0&&n!==s&&c(n,t,e)}}return[...s.keys()].sort((e,t)=>e-t).map(e=>({stroke:e,box:s.get(e)}))}function kf(e,t,n,r,i){let{data:a}=e,o=n.hidden,s=n.hiddenDir,c=n.strokePhase,l=i.stroke,u=i.box,d=o===void 0?e=>a[e]===1&&r[e]===l:e=>a[e]===1&&(r[e]===l||o[e]===l),f=o!==void 0&&s!==void 0?e=>a[e]===1&&o[e]===l:null,p=c&&n.strokeDir?Mf(e,t,n,c,n.strokeDir,r,o,l,u):null,m=Nf(e,t,n,d,u,f===null?null:{dir:s,at:f},!0,p),h={...m,strokeOf:new Int32Array(m.stitches.length).fill(l)};return c&&(h.stitchKind=m.stitchKind??new Uint8Array(m.stitches.length),h.lattices=p?[p.lattice]:[]),h}function Af(e,t){if(e.length===0)return{...Ef(),strokeOf:new Int32Array,...t?{stitchKind:new Uint8Array,lattices:[]}:{}};let n=[],r=[],i=[0],a=[],o=[],s=[];for(let c of e){let e=n.length;for(let e=0;e<c.stitches.length;e+=1)n.push(c.stitches[e]),a.push(c.strokeOf?c.strokeOf[e]:-1);if(t){for(let e=0;e<c.stitches.length;e+=1)o.push(c.stitchKind?c.stitchKind[e]:0);c.lattices&&s.push(...c.lattices)}for(let t=0;t<c.order.length;t+=1)r.push(c.order[t]+e);for(let t=1;t<c.starts.length;t+=1)i.push(c.starts[t]+e)}let c={stitches:n,order:Int32Array.from(r),starts:Int32Array.from(i),strokeOf:Int32Array.from(a)};return t&&(c.stitchKind=Uint8Array.from(o),c.lattices=s),c}var jf=e=>Number.isFinite(e)?e:NaN;function Mf(e,t,n,r,i,a,o,s,c){let{width:l,scale:u,data:d}=e;if(2*s+1>=i.length)return null;let f=i[2*s],p=i[2*s+1],m=Math.hypot(f,p);if(!(m>0)||!Number.isFinite(m))return null;let h={x:f/m,y:p/m},g={x:-h.y,y:h.x},_=-1,v=NaN,y=NaN;for(let e=c.y0;e<=c.y1;e+=1)for(let n=c.x0;n<=c.x1;n+=1){let r=e*l+n;if(d[r]!==1)continue;if(o!==void 0&&o[r]===s)return null;if(a[r]!==s)continue;if(n>=t.width||e>=t.height)return null;let i=2*(e*t.width+n),c=t.dir[i],u=t.dir[i+1];if(_<0){_=r,v=c,y=u;let e=Math.hypot(c,u);if(!(e>0)||!Number.isFinite(e)||Math.abs(c/e*g.x+u/e*g.y)>1e-6)return null}else if(!Object.is(c,v)||!Object.is(u,y))return null}if(_<0)return null;let b=n.pitch,x=r.edgeInset,S=r.spread,C=r.moments,w=7*s,T=e=>{if(w+6>=C.length)return null;let t=jf(C[w]),n=w+(e>0?4:1),r=jf(C[n]),i=jf(C[n+1]),a=jf(C[n+2]);if(!(r>0))return null;let o=i/r;if(!(Math.sqrt(Math.max(0,a/r-o*o))<=S*b))return null;let s=t+o-e*.5/u+e*x*b;return Number.isFinite(s)?{N:r,c:s}:null},E=T(1),D=T(-1),O=NaN,k=b;if(E&&D){let e=D.c-E.c;if(e>0){let t=e/Math.ceil(e/b);t>0&&Number.isFinite(t)&&1-t/b<=r.stretch&&(O=E.c,k=t)}}if(!Number.isFinite(O)&&(E||D)&&(O=(E&&D?E.N>=D.N?E:D:E??D).c),!Number.isFinite(O)){let e=_%l,t=(_-e)/l;O=(e+.5)/u*g.x+(t+.5)/u*g.y}return{lattice:{stroke:s,nx:g.x,ny:g.y,c0:O,pitch:k},d:h,phase:r}}function Nf(e,t,n,r,i,a,o,s){let{width:c,height:l,scale:u}=e,d=n.pitch,f=s?s.lattice.pitch:d,p=n.style??`machine`,m=n.step>0&&Number.isFinite(n.step)?n.step:.5,h=n.tol>0?n.tol:0,g=n.stop*d>0?n.stop*d:0,_=n.turn,v=n.split>=0?n.split*d:n.split<0?0:1/0,y=Number.isFinite(n.angle)?{x:Math.cos(n.angle),y:-Math.sin(n.angle)}:{x:1,y:0},b=(e,t)=>e>=0&&e<c&&t>=0&&t<l&&r(t*c+e),x=(e,t)=>b(Math.floor(e*u),Math.floor(t*u)),S=s?s.d:null,C=(e,n,i)=>{if(S!==null)return S;let s=Math.floor(e*u),d=Math.floor(n*u);if(o&&!(s>=0&&s<c&&d>=0&&d<l&&s<t.width&&d<t.height&&r(d*c+s)))return i;if(s>=0&&s<t.width&&d>=0&&d<t.height){let e=2*(d*t.width+s),n=a!==null&&s<c&&d<l&&a.at(d*c+s)?a.dir:t.dir,r=n[e],i=n[e+1],o=Math.hypot(r,i);if(o>0&&Number.isFinite(o))return{x:r/o,y:i/o}}return y},w=(e,t)=>e.x*t.x+e.y*t.y<0?{x:-e.x,y:-e.y}:e,T=c/u,E=l/u,D=f,O=Math.max(1,Math.min(4096,Math.ceil(T/D)+1)),k=Math.max(1,Math.min(4096,Math.ceil(E/D)+1)),A=new wf(Math.max(D,T/O,E/k),O,k),j=[],M=[],N=[],P=+!!s,F=e=>{let t=j.length;return j.push(e),M.push(-1),N.push(P),A.add(t,Math.min(e.a.x,e.b.x),Math.min(e.a.y,e.b.y),Math.max(e.a.x,e.b.x),Math.max(e.a.y,e.b.y)),t},I=(e,t,n)=>A.some(e-n,t-n,e+n,t+n,r=>{let{a:i,b:a}=j[r];return xf(e,t,i.x,i.y,a.x,a.y,n)}),L=(e,t)=>{let n=e.x*u,r=e.y*u,i=t.x*u,a=t.y*u,o=Math.floor(n),s=Math.floor(r);if(!b(o,s)||!b(Math.floor(i),Math.floor(a)))return!1;let c=i-n,l=a-r,d=Math.sign(c),f=Math.sign(l),p=+(d>0),m=+(f>0),h=0;for(;;){let e=d===0?1/0:(o+p-n)/c,t=f===0?1/0:(s+m-r)/l,i=Math.min(e,t,1);if(i>h&&!b(o,s))return!1;if(i===1)return!0;e===i&&(o+=d),t===i&&(s+=f),h=i}},R=!1,z=(e,t)=>{if(e.x===t.x&&e.y===t.y||!L(e,t))return!1;let n={a:e,b:t},r=1e-9;return!A.some(Math.min(e.x,t.x)-r,Math.min(e.y,t.y)-r,Math.max(e.x,t.x)+r,Math.max(e.y,t.y)+r,e=>Sf(n,j[e]))},ee=Math.ceil(4*(T+E)/m)+16,te=Math.PI/2*g+2*m,ne=new wf(A.cell,O,k),B=[],V=[],H=[],U=(e,t)=>{let n=V.length;V.push(e),H.push(t);let r=Math.min(O-1,Math.max(0,Math.floor(e.x/ne.cell))),i=Math.min(k-1,Math.max(0,Math.floor(e.y/ne.cell)));ne.cells[i*O+r].push(n),B.push(i*O+r)},re=()=>{for(let e of B)ne.cells[e].length=0;B.length=0,V.length=0,H.length=0},ie=(e,t)=>ne.some(e.x-g,e.y-g,e.x+g,e.y+g,n=>{if(Math.abs(H[n]-t)<=te)return!1;let r=V[n];return Math.hypot(r.x-e.x,r.y-e.y)<g}),ae=(e,t,n)=>{let r={x:n*t.x,y:n*t.y},i=[],a=P===3,o=R||a?L:(e,t)=>x(t.x,t.y),s=a?Math.min(h,1e-9):h,c=e,l=r;for(let e=0;e<ee;e+=1){let t=w(C(c.x,c.y,l),l),a=c.x+.5*m*t.x,u=c.y+.5*m*t.y,d=w(C(a,u,t),t),f=Math.max(-1,Math.min(1,d.x*r.x+d.y*r.y));if(Math.acos(f)>_)break;let p=m*d.x,h=m*d.y,v={x:c.x+p,y:c.y+h};if(!o(c,v)){let e=0,t=1;for(let n=0;n<64&&(t-e)*m>s;n+=1){let n=(e+t)/2;o(c,{x:c.x+p*n,y:c.y+h*n})?e=n:t=n}e>0&&i.push({x:c.x+p*e,y:c.y+h*e});break}let y=n*(e+1)*m;if(g>0&&(I(v.x,v.y,g)||ie(v,y)))break;i.push(v),U(v,y),c=v,l=d}return i},W=[],oe=(e,t)=>{let n=j[e],r=uf*f;return A.some(Math.min(n.a.x,n.b.x)-r,Math.min(n.a.y,n.b.y)-r,Math.max(n.a.x,n.b.x)+r,Math.max(n.a.y,n.b.y)+r,i=>i!==e&&M[i]===t&&Cf(n,j[i],r))},se=(e,t)=>{let n=W.length-1,r=e;t||n<0?n=-1:oe(e[0],n)||(oe(e[e.length-1],n)?r=[...e].reverse():n=-1),n<0&&(W.push([]),n=W.length-1);for(let e of r)M[e]=n,W[n].push(e)},G=(e,t)=>{let r=C(e.x,e.y,y);U(e,0);let i=ae(e,r,1),a=ae(e,r,-1);re();let o=[...a.reverse(),e,...i];if(o.length<2)return[];let s=o.length,c,l=z(o[0],o[s-1]);if(l)c=[[0,s-1]];else if(Number.isFinite(v)){let e=Tf(o,v);c=e.slice(1).map((t,n)=>[e[n],t])}else c=[];let u=[],f=R?Math.max(n.minLen,2*d-2*Math.min(h,m)):n.minLen,p=[],g=t,_=()=>{p.length!==0&&(se(p,g),g=!1,p=[])};for(let[e,t]of c){let n=o[e],r=o[t];if(Math.hypot(r.x-n.x,r.y-n.y)<f||!(l||z(n,r))){_();continue}let i=F({a:n,b:r});u.push(i),p.push(i)}return _(),u};function*ce(e,t,n){let r=(e.length-1)/2,i=[...e.keys()].sort((e,t)=>Math.abs(e-r)-Math.abs(t-r)||e-t);for(let r of i){let{a:i,b:a}=j[e[r]],o=Math.hypot(a.x-i.x,a.y-i.y),s=-(a.y-i.y)/o,c=(a.x-i.x)/o,l=n?s*n.x+c*n.y<0?-1:1:t;s*=l,c*=l;let u=Math.max(m,o/64),d=Math.floor(o/2/u);for(let e=0;e<=2*d;e+=1){let t=.5+(e%2==1?1:-1)*Math.ceil(e/2)*u/o,n={x:i.x+(a.x-i.x)*t,y:i.y+(a.y-i.y)*t};yield{c:K({x:n.x+f*s,y:n.y+f*c}),base:n}}}}let le=e=>x(e.x,e.y)&&!I(e.x,e.y,f*df),ue=s?s.lattice:null,K=e=>{if(ue===null)return e;let t=e.x*ue.nx+e.y*ue.ny,n=ue.c0+Math.round((t-ue.c0)/ue.pitch)*ue.pitch-t;return{x:e.x+n*ue.nx,y:e.y+n*ue.ny}},de=(e,t,n)=>{let r=e,i=null,a=0,o=n;for(;;){let e=[],n=null;for(let{c:a,base:s}of ce(r,t,i))if(le(a)&&(e=G(a,o),e.length>0)){n={x:a.x-s.x,y:a.y-s.y};break}if(e.length===0)return a;o=!1,a+=e.length,r=e,i=n}};function fe(t){let n=t.lattice,a=n.nx,o=n.ny,s=1/0,f=-1/0;for(let e=0;e<j.length;e+=1){if(N[e]!==1)continue;let{a:t,b:n}=j[e],r=t.x*a+t.y*o,i=n.x*a+n.y*o;s=Math.min(s,r,i),f=Math.max(f,r,i)}if(!(f>=s))return;let p=t.phase.tipGap*d,m=t.phase.edgeInset*d,_=t.phase.tipStop*d;if(!(p>=0)||!Number.isFinite(m))return;let v=.5*d,y=Math.min(3*d,T+E),b=(t,n)=>{let r=Math.floor(t*u),i=Math.floor(n*u);return!(r>=0&&r<c&&i>=0&&i<l&&e.data[i*c+r]===1)},S=g;P=3;for(let e=i.y0;e<=i.y1;e+=1)for(let t=i.x0;t<=i.x1;t+=1){if(!r(e*c+t))continue;let n=(t+.5)/u,i=(e+.5)/u,l=n*a+i*o,d=l>f+v?1:l<s-v?-1:0;if(d===0||I(n,i,p))continue;let C=NaN;for(let e=pf;e<=y;e+=pf){let t=n+d*e*a,r=i+d*e*o;if(!x(t,r)){b(t,r)&&(C=e);break}}if(!Number.isFinite(C))continue;let w=C-pf,T=C;for(let e=0;e<64&&T-w>Math.max(h,1e-9);e+=1){let e=(w+T)/2;x(n+d*e*a,i+d*e*o)?w=e:T=e}let E={x:n,y:i},D=e=>({x:n-d*e*a,y:i-d*e*o}),O=D(y);if(!L(E,O)){let e=0,t=y;for(let n=0;n<64&&t-e>1e-9;n+=1){let n=(e+t)/2;L(E,D(n))?e=n:t=n}O=D(e)}if(!A.some(Math.min(n,O.x),Math.min(i,O.y),Math.max(n,O.x),Math.max(i,O.y),e=>Cf({a:E,b:O},j[e],0)))continue;let k=d>0?f:s,M=l+d*T;g=_>0?_:0;for(let e=0;;e+=1){let t=M-d*(m+e*mf);if(!(d*(t-k)>=v))break;let r={x:n+(t-l)*a,y:i+(t-l)*o};if(x(r.x,r.y)&&G(r,!0).length>0)break}g=S}}let pe=s?ff:df,me=()=>{for(let e=i.y0;e<=i.y1;e+=1)for(let t=i.x0;t<=i.x1;t+=1){if(!r(e*c+t))continue;let n=K({x:(t+.5)/u,y:(e+.5)/u});if(s&&!x(n.x,n.y)||I(n.x,n.y,f*pe))continue;let i=G(n,!0);if(R||i.length===0)continue;let a=de(i,1,!1);de(i,-1,a>0)}};if(me(),s){R=!0,me(),R=!1,P=2;for(let e=i.y0;e<=i.y1;e+=1)for(let t=i.x0;t<=i.x1;t+=1){if(!r(e*c+t))continue;let n={x:(t+.5)/u,y:(e+.5)/u};I(n.x,n.y,d*df)||G(n,!0)}s.phase.tipFill&&fe(s)}let he=new Int32Array(j.length),ge=[0],q=0;for(let e of W)q=Wd(e,p,he,q),ge.push(q);let _e={stitches:j,order:he,starts:Int32Array.from(ge)};return s&&(_e.stitchKind=Uint8Array.from(N)),_e}function Pf(e,t,n,r,i,a,o){let s={x:e*n.x,y:e*n.y},c=-1/0,l=1/0;for(let[e,n,u,d]of[[s.x,t.x,r,a],[s.y,t.y,i,o]]){if(Math.abs(n)<1e-15){if(e<u||e>d)return;continue}let t=(u-e)/n,r=(d-e)/n;c=Math.max(c,Math.min(t,r)),l=Math.min(l,Math.max(t,r))}return l>c?{lo:c,hi:l}:void 0}function Ff(e,t){let{bounds:n}=e;if(!(n.w>0)||!(n.h>0))return[];let r=t.angle,i=t.pitch,a=t.phase,o=t.step>0?t.step:.5,s=Math.max(0,t.tol),c={x:Math.cos(r),y:-Math.sin(r)},l={x:Math.sin(r),y:Math.cos(r)},u=n.x,d=n.y,f=u+n.w,p=d+n.h;if(!(i>0)||!Number.isFinite(i))return[];let m=[l.x*u+l.y*d,l.x*f+l.y*d,l.x*u+l.y*p,l.x*f+l.y*p],h=Math.min(...m),g=Math.max(...m),_=Math.ceil((h-a)/i),v=Math.floor((g-a)/i),y=[],b=(e,t)=>({x:e*l.x+t*c.x,y:e*l.y+t*c.y});for(let n=_;n<=v;n++){let r=a+n*i,m=Pf(r,c,l,u,d,f,p);if(!m)continue;let h=m.hi-m.lo,g=Math.max(1,Math.ceil(h/o)),_=h/g,v=[],x=m.lo,S=b(r,x),C=e.inside(S.x,S.y),w=C?m.lo:void 0;for(let t=1;t<=g;t++){let n=t===g?m.hi:m.lo+t*_,i=b(r,n),a=e.inside(i.x,i.y);if(a!==C){let t=x,i=n,o=C,c=s>0?2*s:2**-52*Math.max(1,Math.abs(t),Math.abs(i));for(;i-t>c;){let n=(t+i)/2;if(n===t||n===i)break;let a=b(r,n);e.inside(a.x,a.y)===o?t=n:i=n}let l=(t+i)/2;a?w=l:w!==void 0&&(l>w&&v.push({lo:w,hi:l}),w=void 0)}x=n,C=a}w!==void 0&&m.hi>w&&v.push({lo:w,hi:m.hi});let T=[];for(let e of v){let n=T[T.length-1];n&&e.lo-n.hi<t.mergeGap?n.hi=e.hi:T.push({...e})}for(let e of T)e.hi-e.lo<t.minLen||y.push({a:b(r,e.lo),b:b(r,e.hi)})}return y}var If=32768;function Lf(e){return Math.floor(e.points.length/2)}function Rf(e,t){let n=[];for(let t=0;t+1<e.length;t+=2){let r=e[t],i=e[t+1],a=n.length;a>=2&&n[a-2]===r&&n[a-1]===i||n.push(r,i)}if(t&&n.length>=4){let e=n.length;n[e-2]===n[0]&&n[e-1]===n[1]&&(n.length-=2)}if(!t||n.length===0)return n;let r=0,i=n.length/2;for(let e=0;e<i;e++){let t=(e+1)%i;r+=n[2*e]*n[2*t+1]-n[2*t]*n[2*e+1]}if(r<0){let e=[];for(let t=i-1;t>=0;t--)e.push(n[2*t],n[2*t+1]);n.splice(0,n.length,...e)}let a=0;for(let e=1;e<i;e++){let t=n[2*e+1],r=n[2*a+1];(t<r||t===r&&n[2*e]<n[2*a])&&(a=e)}if(a===0)return n;let o=[];for(let e=0;e<i;e++){let t=(a+e)%i;o.push(n[2*t],n[2*t+1])}return o}function zf(e){let t=1/0,n=1/0;for(let r=0;r+1<e.length;r+=2)t=Math.min(t,e[r]),n=Math.min(n,e[r+1]);return[t,n,e.length>=2?e[1]:1/0,e.length>=2?e[0]:1/0]}function Bf(e,t){for(let n=0;n<e.key.length;n++){let r=e.key[n]-t.key[n];if(r!==0&&!Number.isNaN(r))return r}return e.inputIndex-t.inputIndex}function Vf(e,t){let n=e.map((e,t)=>{let n=Rf(e.points,e.closed);return{line:{points:n,closed:e.closed},inputIndex:t,hole:e.hole===!0,parent:e.parent,key:zf(n)}});if(t===`document`)return n.map(e=>e.line);let r=n.filter(e=>!e.hole).sort(Bf),i=[],a=new Set;for(let e of r){i.push(e.line);let t=n.filter(t=>t.hole&&t.parent===e.inputIndex).sort(Bf);for(let e of t)a.add(e.inputIndex),i.push(e.line)}let o=n.filter(e=>e.hole&&!a.has(e.inputIndex)).sort(Bf);for(let e of o)i.push(e.line);return i}function Hf(e){let t=[],n=[];for(let r=0;r+1<e.points.length;r+=2)t.push(e.points[r]),n.push(e.points[r+1]);e.closed&&t.length>0&&(t.push(t[0]),n.push(n[0]));let r=[0];for(let e=1;e<t.length;e++)r.push(r[e-1]+Math.hypot(t[e]-t[e-1],n[e]-n[e-1]));return{xs:t,ys:n,cumulative:r,length:r[r.length-1]??0}}function Uf(e,t,n){if(t<=0)return{x:e.xs[0],y:e.ys[0]};if(t>=e.length){let t=e.xs.length-1;return{x:e.xs[t],y:e.ys[t]}}let r=n.segment;for(;r<e.cumulative.length-1&&e.cumulative[r]<t;)r++;n.segment=r;let i=e.cumulative[r]-e.cumulative[r-1],a=i>0?(t-e.cumulative[r-1])/i:0;return{x:e.xs[r-1]+a*(e.xs[r]-e.xs[r-1]),y:e.ys[r-1]+a*(e.ys[r]-e.ys[r-1])}}function Wf(e,t,n=e.length){let r=0,i=n;for(;r<i;){let n=r+Math.floor((i-r)/2);e[n]<t?r=n+1:i=n}return r}function Gf(e,t,n=e.length){let r=0,i=n;for(;r<i;){let n=r+Math.floor((i-r)/2);e[n]<=t?r=n+1:i=n}return r}function Kf(e,t){if(t<=0)return{x:e.xs[0],y:e.ys[0]};if(t>=e.length){let t=e.xs.length-1;return{x:e.xs[t],y:e.ys[t]}}let n=Math.max(1,Wf(e.cumulative,t)),r=e.cumulative[n]-e.cumulative[n-1],i=r>0?(t-e.cumulative[n-1])/r:0;return{x:e.xs[n-1]+i*(e.xs[n]-e.xs[n-1]),y:e.ys[n-1]+i*(e.ys[n]-e.ys[n-1])}}function qf(e,t,n,r){let i=Lf(e),a={x:t.xs[n],y:t.ys[n]},o,s;if(r===0){let r=e.closed?(n-1+i)%i:n-1,a=e.closed?(n+1)%i:n+1;o={x:t.xs[r],y:t.ys[r]},s={x:t.xs[a],y:t.ys[a]}}else if(e.closed){let e=e=>(e%t.length+t.length)%t.length,i=t.cumulative[n];o=Kf(t,e(i-r)),s=Kf(t,e(i+r))}else{let e=t.cumulative[n];o=Kf(t,Math.max(0,e-r)),s=Kf(t,Math.min(t.length,e+r))}let c=a.x-o.x,l=a.y-o.y,u=s.x-a.x,d=s.y-a.y;return c===0&&l===0||u===0&&d===0?0:Math.atan2(Math.abs(c*d-l*u),c*u+l*d)*180/Math.PI}function Jf(e,t,n){if(Number.isNaN(t)||t>=180)return[];let r=Hf(e),i=Lf(e),a=Number.isNaN(n)||n<0?0:n,o=+!e.closed,s=e.closed?i:Math.max(1,i-1),c=[];for(let n=o;n<s;n++){let i=qf(e,r,n,a);i>t&&c.push({vertex:n,angle:i})}c.sort((e,t)=>t.angle-e.angle||e.vertex-t.vertex);let l=new Int32Array(i+1),u=e=>{for(let t=e+1;t<l.length;t+=t&-t)l[t]++},d=e=>{let t=0;for(let n=e;n>0;n-=n&-n)t+=l[n];return t},f=(e,t)=>e<t&&d(t)>d(e),p=r.cumulative,m=[];for(let t of c){let n=p[t.vertex],o=f(Gf(p,n-a,i),Wf(p,n+a,i));if(!o&&e.closed){let e=r.length-a,t=Wf(p,n-e,i),s=Gf(p,n+e,i);o=f(0,t)||f(s,i)}o||(m.push(t.vertex),u(t.vertex))}return m.sort((e,t)=>e-t)}function Yf(e,t,n,r,i,a){if(a.left<=0){a.capped=!0;return}--a.left;let o=Uf(t,r,n),s=Uf(t,i,n);(s.x!==o.x||s.y!==o.y)&&[o.x,o.y,s.x,s.y].every(Number.isFinite)&&e.push({a:o,b:s})}function Xf(e,t,n,r){let i=Lf(e),a=[t.xs[n]],o=[t.ys[n]],s=n;do s=e.closed?(s+1)%i:s+1,a.push(t.xs[s]),o.push(t.ys[s]);while(s!==r);let c=[0];for(let e=1;e<a.length;e++)c.push(c[e-1]+Math.hypot(a[e]-a[e-1],o[e]-o[e-1]));return{xs:a,ys:o,cumulative:c,length:c[c.length-1]??0}}function Zf(e){let t=e.length;for(let n=0;n<e.xs.length;n+=1)t=Math.max(t,Math.abs(e.xs[n]),Math.abs(e.ys[n]));return Number.isFinite(t)?t*2**-40:0}function Qf(e,t,n,r,i,a){if(!(n>0))return;let o={segment:1},s=t.length,c=n<1/0?Zf(t):0;n<c&&s>0&&(a.widened=!0);let l=Math.max(n,c);if(l!==1/0||r!==1/0){if(l===1/0){if(!i)Yf(e,t,o,0,s,a);else if(r===0)for(let n=0;n<3&&!a.capped;n++)Yf(e,t,o,n*s/3,n===2?s:(n+1)*s/3,a)}else if(r===1/0)i||Yf(e,t,o,0,s,a);else if(i){let n=Math.max(r===0?3:1,Math.round(s/(l+r)));for(let i=0;i<n&&!a.capped;i++){let c=i*s/n;Yf(e,t,o,c,r===0?i===n-1?s:(i+1)*s/n:c+l*s/(n*(l+r)),a)}}else{let n=Math.max(1,Math.round((s+r)/(l+r)));if(r===0)for(let r=0;r<n&&!a.capped;r++)Yf(e,t,o,r*s/n,r===n-1?s:(r+1)*s/n,a);else{let i=s/(n*l+(n-1)*r);for(let c=0;c<n&&!a.capped;c++){let u=c===0?0:c*(l+r)*i;Yf(e,t,o,u,c===n-1?s:u+l*i,a)}}}}}function $f(e,t,n,r,i){let a=[],o=[0],s=Number.isNaN(n)||n<0?0:n,c=Number.isNaN(r)||r<0?0:r,l={left:If,capped:!1,widened:!1};for(let n of e){if(l.capped)break;let e=Hf(n),r=e.length,u=a.length;if(i!==void 0&&r>0&&r>=c&&t>0){let r=Jf(n,i.threshold,i.window);if(n.closed&&r.length===0)Qf(a,e,t,s,!0,l);else if(n.closed&&r.length===1){let i=r[0];Qf(a,Xf(n,e,i,i),t,s,!0,l)}else{let i=n.closed?[...r,r[0]]:[0,...r,Lf(n)-1];for(let r=0;r+1<i.length;r++)Qf(a,Xf(n,e,i[r],i[r+1]),t,s,!1,l)}}else r>0&&r>=c&&t>0&&Qf(a,e,t,s,n.closed,l);a.length>u&&o.push(a.length)}let u={stitches:a,order:Array.from({length:a.length},(e,t)=>t),starts:o};return l.capped&&(u.capped=!0),l.widened&&(u.widened=!0),u}var ep=127.5;function tp(e){try{return np(e)}catch{return[]}}function np(e){let t=e.width,n=e.height,r=e.scale,i=e.alpha;if(!Number.isSafeInteger(t)||!Number.isSafeInteger(n)||t<=0||n<=0||!Number.isFinite(r)||r<=0||!(i instanceof Uint8Array)||i.length!==t*n)return[];let a=(e,r)=>e<0||r<0||e>=t||r>=n?0:i[r*t+e],o=t+1,s=o*(n+2),c=t+2,l=s+c*(n+1),u=new Int32Array(l),d=new Float64Array(l),f=new Float64Array(l);u.fill(-1);let p=(e,t)=>(t+1)*o+e+1,m=(e,t)=>s+(t+1)*c+e+1,h=(e,t,n,i,a)=>{let o=(ep-i)/(a-i);d[e]=(t+o+.5)/r,f[e]=(n+.5)/r},g=(e,t,n,i,a)=>{let o=(ep-i)/(a-i);d[e]=(t+.5)/r,f[e]=(n+o+.5)/r};for(let e=-1;e<n;e+=1)for(let n=-1;n<t;n+=1){let t=a(n,e),r=a(n+1,e),i=a(n+1,e+1),o=a(n,e+1),s=(t>=128?8:0)|(r>=128?4:0)|(i>=128?2:0)|o>=128;if(s===0||s===15)continue;let c=p(n,e),l=m(n+1,e),d=p(n,e+1),f=m(n,e);t>=128!=r>=128&&h(c,n,e,t,r),r>=128!=i>=128&&g(l,n+1,e,r,i),o>=128!=i>=128&&h(d,n,e+1,o,i),t>=128!=o>=128&&g(f,n,e,t,o);let _=(e,t)=>{u[e]=t};switch(s){case 1:_(f,d);break;case 2:_(d,l);break;case 3:_(f,l);break;case 4:_(l,c);break;case 5:t+r+i+o>=510?(_(f,c),_(l,d)):(_(f,d),_(l,c));break;case 6:_(d,c);break;case 7:_(f,c);break;case 8:_(c,f);break;case 9:_(c,d);break;case 10:t+r+i+o>=510?(_(c,l),_(d,f)):(_(c,f),_(d,l));break;case 11:_(c,l);break;case 12:_(l,f);break;case 13:_(l,d);break;case 14:_(d,f)}}let _=new Uint8Array(l),v=[];for(let e=0;e<l;e+=1){if(u[e]<0||_[e]!==0)continue;let t=[],n=e;for(;n>=0&&_[n]===0;)_[n]=1,t.push(n),n=u[n];if(n!==e||t.length<3)continue;let r=new Float64Array(t.length*2),i=0;for(let e=0;e<t.length;e+=1){let n=t[e],a=t[(e+1)%t.length];r[e*2]=d[n],r[e*2+1]=f[n],i+=d[n]*f[a]-d[a]*f[n]}let a=i/2;a!==0&&Number.isFinite(a)&&v.push({points:r,closed:!0,hole:a<0,parent:-1,area:a})}for(let e=0;e<v.length;e+=1){let t=v[e];if(!t.hole)continue;let n=t.points[0],r=t.points[1],i=-1;for(let e=0;e<v.length;e+=1){let t=v[e];!t.hole&&rp(t.points,n,r)&&(i<0||Math.abs(t.area)<Math.abs(v[i].area))&&(i=e)}t.parent=i}return v.map(({points:e,closed:t,hole:n,parent:r})=>({points:e,closed:t,hole:n,parent:r}))}function rp(e,t,n){let r=!1,i=e.length/2;for(let a=0,o=i-1;a<i;o=a,a+=1){let i=e[a*2],s=e[a*2+1],c=e[o*2],l=e[o*2+1];s>n!=l>n&&t<(c-i)*(n-s)/(l-s)+i&&(r=!r)}return r}var ip=[[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]];function ap(e,t){let n=Math.max(0,Math.floor(e.width)||0),r=Math.max(0,Math.floor(e.height)||0),i=n*r,a=e.r,o=e.skeleton;if(i===0)return{strokes:[],junctions:[]};let s=new Uint8Array(i),c=[];for(let e=0;e<i;e+=1)o[e]!==0&&a[e]>0&&(s[e]=1,c.push(e));if(c.length===0)return{strokes:[],junctions:[]};let l=(e,t)=>e>=0&&t>=0&&e<n&&t<r&&s[t*n+e]===1,u=new Map;for(let e of c){let t=e%n,r=(e-t)/n,i=[];for(let[e,a]of ip)l(t+a,r+e)&&(e===0||a===0||!l(t,r+e)&&!l(t+a,r))&&i.push((r+e)*n+t+a);u.set(e,i)}let d=e=>u.get(e).length,f=new Map,p=[];for(let e of c){if(d(e)===2||f.has(e))continue;let t=p.length,n=[],r=[e];for(f.set(e,t);r.length;){let e=r.pop();if(n.push(e),d(e)>=3)for(let n of u.get(e))d(n)>=3&&!f.has(n)&&(f.set(n,t),r.push(n))}p.push(n)}let m=[],h=new Uint8Array(i),g=new Set;for(let e=0;e<p.length;e+=1)for(let t of p[e])for(let n of u.get(t)){if(f.get(n)===e||g.has(`${t},${n}`))continue;let r=[t,n],i=t,a=n,o=!0;for(;!f.has(a);){let e=u.get(a).filter(e=>e!==i);if(e.length===0){o=!1;break}i=a,a=e[0],r.push(a)}if(g.add(`${t},${n}`),g.add(`${r[r.length-1]},${r[r.length-2]}`),o){for(let e of r)h[e]=1;m.push({a:e,b:f.get(a),path:r})}}let _=e=>{let t=0;for(let r=0;r+1<e.length;r+=1){let i=e[r]%n,a=e[r+1]%n,o=(e[r]-i)/n,s=(e[r+1]-a)/n;t+=Math.hypot(a-i,s-o)}return t},v=p.map(e=>{let t=0;for(let n of e)a[n]>t&&(t=a[n]);return t}),y=m.map(e=>_(e.path)),b=m.map(()=>!0),x=Array(p.length).fill(0);for(let e of m)x[e.a]+=1,x[e.b]+=1;let S=t.strokePrune;for(;;){let e=-1,t=1/0;for(let n=0;n<m.length;n+=1){let r=m[n];if(!b[n]||r.a===r.b)continue;let i=y[n];for(let[a,o]of[[r.a,r.b],[r.b,r.a]])x[a]===1&&x[o]>=3&&i<S*v[o]&&(e<0||i<t)&&(e=n,t=i)}if(e<0)break;b[e]=!1,--x[m[e].a],--x[m[e].b]}let C=p.map((e,t)=>t),w=e=>{for(;C[e]!==e;)C[e]=C[C[e]],e=C[e];return e},T=t.strokeMerge;for(let e=0;e<m.length;e+=1){let t=m[e];!b[e]||t.a===t.b||x[t.a]<3||x[t.b]<3||y[e]<T*(v[t.a]+v[t.b])&&(b[e]=!1,--x[t.a],--x[t.b],C[w(t.a)]=w(t.b))}let E=[];for(let e=0;e<m.length;e+=1)b[e]&&E.push({a:w(m[e].a),b:w(m[e].b),path:m[e].path});let D=new Map,O=new Map;for(let e=0;e<p.length;e+=1){let t=w(e);D.set(t,Math.max(D.get(t)??0,v[e]));let n=O.get(t)??[];for(let t of p[e])n.push(t);O.set(t,n)}let k=new Map;E.forEach((e,t)=>{k.has(e.a)||k.set(e.a,[]),k.get(e.a).push([t,0]),k.has(e.b)||k.set(e.b,[]),k.get(e.b).push([t,1])});let A=t.strokeReach,j=t.strokeJoin,M=(e,t)=>{let r=e[0]%n,i=(e[0]-r)/n,a=0,o=1;for(;o<e.length;o+=1){let r=e[o-1]%n,i=e[o]%n;if(a+=Math.hypot(i-r,(e[o]-i)/n-(e[o-1]-r)/n),a>=A*t)break}o>=e.length&&(o=e.length-1);let s=e[o]%n,c=s-r,l=(e[o]-s)/n-i,u=Math.hypot(c,l);return u>0?[c/u,l/u]:[0,0]},N=(e,t)=>t===0?E[e].path:E[e].path.slice().reverse(),P=(e,t)=>e*2+t,F=new Map,I=new Set,L=new Map;for(let[e,n]of k){if(n.length<2)continue;let r=D.get(e)??0,i=n.map(([e,t])=>M(N(e,t),r)),a=[];for(let e=0;e<n.length;e+=1)for(let t=e+1;t<n.length;t+=1){if(n[e][0]===n[t][0])continue;let r=i[e][0]*i[t][0]+i[e][1]*i[t][1],o=Math.acos(Math.max(-1,Math.min(1,-r)))*180/Math.PI;a.push([o,e,t])}a.sort((e,t)=>e[0]-t[0]||e[1]-t[1]||e[2]-t[2]);let o=new Set,s=[];for(let e of a){let[t,n,r]=e;t<j&&!o.has(n)&&!o.has(r)&&(o.add(n),o.add(r),s.push(e))}if(s.length>=2){I.add(e);let r=t.strokeOver?s[s.length-1]:s[0];if(s.length===2){let[,t,i]=s[0]===r?s[1]:s[0];L.set(e,{arms:[P(n[t][0],n[t][1]),P(n[i][0],n[i][1])],many:!1})}else L.set(e,{arms:null,many:!0});s=[r]}for(let[,e,t]of s)F.set(P(n[e][0],n[e][1]),n[t]),F.set(P(n[t][0],n[t][1]),n[e])}let R=(e,t)=>t===0?E[e].a:E[e].b,z=(e,t)=>{let n=R(e,t);return(k.get(n)?.length??0)<2?`tip`:I.has(n)?`cross`:`joint`},ee=[],te=new Uint8Array(E.length),ne=(e,t)=>{if(e.length===0){for(let n of t)e.push(n);return}let r=e[e.length-1],i=0;if(t[0]===r)i=1;else if(!op(r,t[0],n))for(let n of B(r,t[0]))e.push(n);for(let n=i;n<t.length;n+=1)e.push(t[n])},B=(e,t)=>{let r=e%n,i=(e-r)/n,o=t%n,c=(t-o)/n,l=Math.max(Math.abs(o-r),Math.abs(c-i)),u=[],d=!0;for(let e=1;e<l;e+=1){let t=Math.round(r+(o-r)*e/l),s=Math.round(i+(c-i)*e/l)*n+t;a[s]>0||(d=!1),u.push(s)}return d?u:V(e,t,e=>a[e]>0)??V(e,t,e=>s[e]===1)??u},V=(e,t,i)=>{let a=new Map;a.set(e,-1);let o=[e];for(let e=0;e<o.length;e+=1){let s=o[e];if(s===t)break;let c=s%n,l=(s-c)/n;for(let[e,t]of ip){let u=c+t,d=l+e;if(u<0||d<0||u>=n||d>=r)continue;let f=d*n+u;!a.has(f)&&i(f)&&(a.set(f,s),o.push(f))}}if(!a.has(t))return null;let s=[];for(let n=a.get(t);n!==e&&n!==-1;n=a.get(n))s.push(n);return s.reverse()};for(let e=0;e<E.length;e+=1){if(te[e])continue;let t=e,n=0,r=!1;for(let i=0;i<=E.length;i+=1){let i=F.get(P(t,n));if(!i)break;if(i[0]===e){r=!0;break}t=i[0],n=1-i[1]}r&&(t=e,n=0);let i=[],a=[],o=[],s=[],c=r?`closed`:z(t,n);!r&&c!==`tip`&&(a.push([R(t,n),0]),s.push([P(t,n),0]));let l=`closed`;for(;;){te[t]=1,ne(i,N(t,n));let e=1-n,r=F.get(P(t,e));if(!r){l=z(t,e),l!==`tip`&&(a.push([R(t,e),1]),s.push([P(t,e),1]));break}if(o.push(R(t,e)),te[r[0]]){ne(i,[i[0]]);break}t=r[0],n=r[1]}ee.push({seq:i,ends:[c,r?`closed`:l],endAt:a,passes:o,endKey:s})}let H=new Uint8Array(i);for(let e of c){if(h[e]||f.has(e)||H[e])continue;let t=[e];H[e]=1;let n=e,r=u.get(e)[0];for(;r!==void 0&&r!==e&&!H[r];){H[r]=1,t.push(r);let e=u.get(r).filter(e=>e!==n);n=r,r=e[0]}ee.push({seq:t,ends:[`closed`,`closed`],endAt:[],passes:[],endKey:[]})}let U=[];for(let e of ee){let t=sp(e.seq,n),r=e.ends;if(t.length<2)continue;r[0]===`closed`&&!op(t[0],t[t.length-1],n)&&(r=[`tip`,`tip`]);let i=e.endAt,a=e.endKey;if(r[0]!==`closed`){let e=t[0],o=t[t.length-1],s=e%n,c=o%n;c+(o-c)/n<s+(e-s)/n&&(t=t.slice().reverse(),r=[r[1],r[0]],i=i.map(([e,t])=>[e,1-t]),a=a.map(([e,t])=>[e,1-t]))}U.push({seq:t,ends:r,endAt:i,passes:e.passes,endKey:a})}let re=t.strokeRow,ie=e=>{let t=1/0,r=1/0;for(let i of e){let e=i%n,a=(i-e)/n;a<t&&(t=a),e<r&&(r=e)}return[re>0?Math.floor(t/re):t,r]},ae=U.map(e=>ie(e.seq)),W=[],oe=new Map,se=e=>{let t=oe.get(e);return t||(t={cls:e,over:[],ending:[]},oe.set(e,t)),t};U.forEach((e,t)=>{for(let[n]of e.endAt)se(n).ending.push(t)}),U.forEach((e,t)=>{for(let n of e.passes){let e=oe.get(n);e&&!e.over.includes(t)&&e.over.push(t)}});for(let e of[...oe.keys()].sort((e,t)=>e-t)){let t=oe.get(e);t.ending.length>0&&W.push(t)}let G=e=>I.has(e.cls)&&e.over.length===1?`X`:`T`,ce=U.length,le=cp(ce,ae,W.filter(e=>G(e)===`X`)),ue=Array(ce);le.forEach((e,t)=>{ue[e]=t});let K=le.map(e=>{let t=U[e],r=t.seq.length,i=new Int32Array(r),o=new Int32Array(r),s=new Float32Array(r);for(let e=0;e<r;e+=1){let r=t.seq[e];i[e]=r%n,o[e]=(r-i[e])/n,s[e]=a[r]}return{x:i,y:o,r:s,ends:[t.ends[0],t.ends[1]]}}),de=new Map;return U.forEach((e,t)=>{for(let[n,r]of e.endKey)de.set(n,[t,r])}),{strokes:K,junctions:W.map(e=>{let t=O.get(e.cls)??[],r=0,i=0;for(let e of t){let t=e%n;r+=t,i+=(e-t)/n}let a=G(e),o=(a===`T`&&e.over.length>1?e.over.slice(0,1):e.over).map(e=>ue[e]),s=[],c=!1,l=!1,u=a===`X`?L.get(e.cls):void 0;if(u){l=u.many;let e=u.arms?de.get(u.arms[0]):void 0,t=u.arms?de.get(u.arms[1]):void 0;e&&t&&(s=[[ue[e[0]],e[1]],[ue[t[0]],t[1]]],c=s[0][0]===o[0]||s[1][0]===o[0]||s[0][0]===s[1][0])}return{x:t.length?r/t.length:0,y:t.length?i/t.length:0,kind:a,over:o,ending:e.ending.map(e=>ue[e]),under:s,underSelf:c,underMany:l}})}}function op(e,t,n){let r=e%n,i=t%n;return Math.max(Math.abs(r-i),Math.abs((e-r)/n-(t-i)/n))===1}function sp(e,t){let n=e.slice();for(;;){if(n.length<2)return n;let e=n[n.length-1];if(n.indexOf(e)<n.length-1)n.pop();else break}for(;;){if(n.length<2)return n;if(n.lastIndexOf(n[0])>0)n.shift();else break}for(let t=0;t<e.length+2;t+=1){let e=new Map,t=null;for(let r=0;r<n.length;r+=1){let i=e.get(n[r]);if(i!==void 0){t=[i,r];break}e.set(n[r],r)}if(!t)break;n=n.slice(0,t[0]+1).concat(n.slice(t[1]+1))}for(let r=0;r<e.length+2;r+=1){let e=new Map,r=null;for(let i=0;i+1<n.length;i+=1){let a=n[i]%t,o=(n[i]-a)/t,s=n[i+1]%t,c=(n[i+1]-s)/t,l=s-a,u=c-o;if(Math.abs(l)!==1||Math.abs(u)!==1)continue;let d=l===u?0:1,f=`${Math.min(a,s)},${Math.min(o,c)}`,p=e.get(`${f},${1-d}`);if(p!==void 0){r=[p,i];break}e.set(`${f},${d}`,i)}if(!r)break;n=n.slice(0,r[0]+1).concat(n.slice(r[1]+1))}return n}function cp(e,t,n){let r=r=>{let i=Array.from({length:e},()=>[]),a=Array(e).fill(0);for(let e of n){let t=e.over[0];for(let n of new Set(e.ending))n!==t&&(i[n].push(t),a[t]+=1)}let o=(e,n)=>t[e][0]===t[n][0]?t[e][1]===t[n][1]?r[e]<r[n]:t[e][1]<t[n][1]:t[e][0]<t[n][0],s=[];for(let t=0;t<e;t+=1)a[t]===0&&s.push(t);let c=[];for(;s.length;){let e=0;for(let t=1;t<s.length;t+=1)o(s[t],s[e])&&(e=t);let t=s.splice(e,1)[0];c.push(t);for(let e of i[t])--a[e],a[e]===0&&s.push(e)}return c.length===e?c:null},i=Array.from({length:e},(e,t)=>t).sort((e,n)=>t[e][0]-t[n][0]||t[e][1]-t[n][1]||e-n),a=Array(e);i.forEach((e,t)=>{a[e]=t});let o=r(a);if(!o)return i;for(let t=0;t<8;t+=1){let t=Array(e);o.forEach((e,n)=>{t[e]=n});let n=r(t);if(!n)return i;if(n.every((e,t)=>e===o[t]))break;a=t,o=n}return o}var lp=2;function up(e){if(e.line)return[];let t=e.stroke;if(t){let e=[`skeleton`,`stroke`];return(t.overlap===`stack`||t.trim)&&e.push(`hidden`),t.runLen>0&&e.push(t.sigma===1/0?`runAcross`:`across`),t.source===`kanjivg`&&e.push(`fit`),t.overlap===`stack`&&e.push(`stack`),e}return e.flow?[`flow`]:[]}var dp=Object.keys(S),fp=(e,t)=>e===void 0||t===void 0?e===t:Object.is(e.sigma,t.sigma)&&Object.is(e.epsilon,t.epsilon)&&Object.is(e.stop,t.stop)&&Object.is(e.turn,t.turn)&&Object.is(e.split,t.split),pp=e=>typeof e==`number`&&Number.isFinite(e)&&e>0?e:200,mp=e=>typeof e==`number`&&e>0?e:0,hp=(e,t)=>{if(e===t)return!0;if(e===null||t===null||!Object.is(e.width,t.width)||!Object.is(e.height,t.height)||e.lines.length!==t.lines.length)return!1;for(let n=0;n<e.lines.length;n+=1){let r=e.lines[n],i=t.lines[n];if(r!==i){if(r.closed!==i.closed||r.ops!==i.ops||r.pts.length!==i.pts.length)return!1;for(let e=0;e<r.pts.length;e+=1)if(!Object.is(r.pts[e],i.pts[e]))return!1}}return!0},gp=(e,t)=>e===void 0||t===void 0?e===t:Object.is(e.size,t.size)&&Object.is(e.flatten,t.flatten)&&Object.is(e.closeGap,t.closeGap)&&hp(e.q,t.q),_p=(e,t)=>e===void 0||t===void 0?e===t:e.source===t.source&&gp(e.svg,t.svg)&&Object.is(e.stitch,t.stitch)&&Object.is(e.gap,t.gap)&&Object.is(e.minLength,t.minLength)&&e.place===t.place&&(e.place===`even`||Object.is(e.cornerAngle,t.cornerAngle)&&Object.is(e.cornerWindow,t.cornerWindow)),vp=(e,t)=>e===void 0||t===void 0?e===t:dp.every(n=>Object.is(e[n],t[n]));function yp(e){let t={...S};for(let n of dp){let r=e[n];typeof r==`number`&&!Number.isNaN(r)&&(t[n]=r)}return t}function bp(e){if(e.stitchLayout!==`stroke`||e.strokeSource!==`kanjivg`)return null;let t={...S,strokeFitCrossTol:1/0};return vp(yp(e),t)&&(t.strokeFitGlobalIter+=.5),{...e,...t}}var xp=(e,t)=>e===void 0||t===void 0?e===t:Object.is(e.prune,t.prune)&&Object.is(e.merge,t.merge)&&Object.is(e.join,t.join)&&Object.is(e.reach,t.reach)&&e.over===t.over&&Object.is(e.row,t.row)&&Object.is(e.sigma,t.sigma)&&Object.is(e.epsilon,t.epsilon)&&Object.is(e.stop,t.stop)&&Object.is(e.turn,t.turn)&&Object.is(e.split,t.split)&&e.overlap===t.overlap&&e.trim===t.trim&&Object.is(e.bend,t.bend)&&Object.is(e.back,t.back)&&e.phase===t.phase&&Object.is(e.phaseAngle,t.phaseAngle)&&Object.is(e.edgeInset,t.edgeInset)&&Object.is(e.spread,t.spread)&&Object.is(e.stretch,t.stretch)&&e.tipFill===t.tipFill&&Object.is(e.tipGap,t.tipGap)&&Object.is(e.tipStop,t.tipStop)&&e.tCut===t.tCut&&Object.is(e.tBack,t.tBack)&&Object.is(e.cornerMinSep,t.cornerMinSep)&&Object.is(e.runLen,t.runLen)&&e.source===t.source&&e.dataVersion===t.dataVersion&&vp(e.fit,t.fit),Sp=(e,t)=>e.text===t.text&&e.font===t.font&&_p(e.line,t.line)&&e.options.angle===t.options.angle&&e.options.pitch===t.options.pitch&&e.options.phase===t.options.phase&&e.options.step===t.options.step&&e.options.tol===t.options.tol&&e.options.mergeGap===t.options.mergeGap&&e.options.minLen===t.options.minLen&&fp(e.flow,t.flow)&&xp(e.stroke,t.stroke);function Cp(e){let t=e.line?.svg?.q;return JSON.stringify(e,(n,r)=>n===`q`&&t?{width:t.width,height:t.height,lines:t.lines.map(({closed:e,ops:t,pts:n})=>({closed:e,ops:t,pts:n}))}:n===`options`?Object.fromEntries(Object.entries(e.options).map(([e,t])=>[e,t===0?0:t])):typeof r==`number`?Object.is(r,-0)?`-0`:Number.isFinite(r)?r:String(r):r)}var wp=e=>({text:e.text,font:e.font,options:{angle:e.stitchLayout===`line`?0:e.angle,pitch:e.stitchLayout===`line`?0:e.pitch,phase:0,step:e.stitchLayout===`line`?0:Math.min(e.step,1/lp),tol:.05,mergeGap:e.stitchLayout===`line`?0:e.mergeGap,minLen:e.stitchLayout===`line`?0:e.minLen},...e.stitchLayout===`line`?{line:{...e.lineSource===`svg`?{source:`svg`,svg:{q:e.lineSvg??null,size:pp(e.lineSvgSize),flatten:e.lineFlatten??NaN,closeGap:mp(e.lineCloseGap)}}:{source:`text`},stitch:e.lineStitch,gap:e.lineGap,minLength:e.lineMinLength,...e.linePlace===`corner`?{place:`corner`,cornerAngle:e.lineCornerAngle,cornerWindow:e.lineCornerWindow}:{place:`even`}}}:{},...e.stitchLayout===`flow`?{flow:{sigma:e.flowSigma,epsilon:e.flowCoherence,stop:e.flowStop,turn:e.flowTurn,split:e.flowSplit}}:{},...e.stitchLayout===`stroke`?{stroke:{prune:e.strokePrune,merge:e.strokeMerge,join:e.strokeJoin,reach:e.strokeReach,over:e.strokeOver===`on`,row:e.strokeRow,sigma:e.strokeSigma,epsilon:e.flowCoherence,stop:e.flowStop,turn:e.flowTurn,split:e.flowSplit,overlap:e.strokeOverlap===`stack`?`stack`:`exclusive`,trim:e.strokeOverTrim!==`off`,bend:e.strokeOverlapBend,back:e.strokeOverlapBack,phase:e.strokePhase!==`off`,phaseAngle:e.strokePhaseAngle,edgeInset:e.strokeEdgeInset,spread:e.strokePhaseSpread,stretch:e.strokePhaseStretch,tipFill:e.strokeTipFill!==`off`,tipGap:e.strokeTipGap,tipStop:e.strokeTipStop,tCut:e.strokeTCut===`on`,tBack:e.strokeTBack,cornerMinSep:e.strokeCornerMinSep,runLen:e.strokeRunLen,...e.strokeSource===`kanjivg`?{source:`kanjivg`,dataVersion:e.strokeDataVersion,fit:yp(e)}:{source:`outline`}}}:{}}),Tp=e=>e.stitchStyle===`hand`?`hand`:`machine`,Ep=e=>e.map(({a:e,b:t})=>({a:{...e},b:{...t}}));function Dp(e,t){return Ff(e,t).filter(({a:e,b:t})=>Math.hypot(t.x-e.x,t.y-e.y)>0)}function Op(e,t,n,r,i,a,o,s,c){return Df(n,r,Ap(e,t,i,a,o,s,c))}async function kp(e,t,n,r,i,a,o,s,c,l){let u=Ap(e,t,i,a,o,s,c),d=u.pitch>0&&Number.isFinite(u.pitch)&&n.width>0&&n.height>0&&n.scale>0&&Number.isFinite(n.scale);if(!a||!d)return Df(n,r,u);let f=Of(n,u),p=[];for(let e of f)await Ms(),As(l),p.push(Df(n,r,{...u,only:e}));return Af(p,u.strokePhase!==void 0)}function Ap(e,t,n,r,i,a,o){return{angle:e.options.angle,pitch:e.options.pitch,step:e.options.step,tol:e.options.tol,minLen:e.options.minLen,stop:t.stop,turn:t.turn,split:t.split,style:n,...r?{strokes:r}:{},...r&&i?{hidden:i.hidden,hiddenDir:i.hiddenDir}:{},...r&&a?{strokeDir:a}:{},...r&&a&&o?{strokePhase:o}:{}}}function jp(e,t){if(e.phase&&e.overlap!==`stack`&&e.sigma===1/0&&t.strokeMoments&&t.strokeDir)return{moments:t.strokeMoments,edgeInset:e.edgeInset,spread:e.spread,stretch:e.stretch,tipFill:e.tipFill,tipGap:e.tipGap,tipStop:e.tipStop}}async function Mp(e,t,n,r,i){if(!r)return{ok:!1,reason:`向きの場を計算できない`};let a=e.mask;if(!a)return{ok:!1,reason:`字の mask が無い`};try{let e=await r(a,{sigma:n.sigma,epsilon:n.epsilon,angle:t.options.angle},i);return e.ok?{ok:!0,mask:a,field:e.field}:{ok:!1,reason:e.reason}}catch(e){if(ks(e))throw e;return{ok:!1,reason:`向きの場の計算に失敗した: ${String(e)}`}}}var Np=e=>`向きの場を作れないので平行で敷いた(${e||`理由は不明`})`,Pp=e=>({strokePrune:e.prune,strokeMerge:e.merge,strokeJoin:e.join,strokeReach:e.reach,strokeOver:e.over,strokeRow:e.row*lp}),Fp=(e,t)=>({strokeReach:t.reach,strokeSigma:t.sigma,...t.runLen>0&&t.sigma===1/0?{strokeRunAcross:!0}:{},flowCoherence:t.epsilon,angle:e.options.angle,strokeOverlap:t.overlap,strokeOverTrim:t.trim,strokeOverlapBend:t.bend,strokeOverlapBack:t.back,strokePhaseAngle:t.phaseAngle,strokeTCut:t.tCut,strokeTBack:t.tBack,strokeCornerMinSep:t.cornerMinSep});async function Ip(e,t,n){let r=await t.skeleton(e,n);if(As(n),!r.ok)return r;let{width:i,height:a,skeleton:o,d2:s}=r.field,c=new Float32Array(s.length);for(let e=0;e<c.length;e+=1)c[e]=Math.sqrt(s[e]);return{ok:!0,width:i,height:a,skeleton:o,r:c}}async function Lp(e,t,n,r,i,a=Ip){if(!r)return{ok:!1,reason:`画の場を計算できない`};let o=e.mask;if(!o)return{ok:!1,reason:`字の mask が無い`};try{let e=await a(o,r,i);if(As(i),!e.ok)return{ok:!1,reason:e.reason};let s=ap(e,Pp(n));if(s.strokes.length===0)return{ok:!1,reason:`画が 0 本`};let c=await r.field(o,s.strokes,Fp(t,n),s.junctions,i);return As(i),c.ok?{ok:!0,mask:o,field:c.field,strokes:c.field.label,graph:s.strokes}:{ok:!1,reason:c.reason}}catch(e){if(ks(e))throw e;return{ok:!1,reason:`画の場の計算に失敗した: ${String(e)}`}}}var Rp=e=>`画に分けられないので平行で敷いた(${e||`理由は不明`})`,zp=/^\s+$/u,Bp;function Vp(e){Bp??=new Intl.Segmenter(void 0,{granularity:`grapheme`});let t=[];for(let{segment:n}of Bp.segment(e)){let e=Ad(n);if(e.length===0)t.push({cp:null,blank:!0});else{let n=e[0];t.push({cp:n,blank:n!==null&&zp.test(String.fromCodePoint(n))})}}return t}async function Hp(e,t){let n=[...new Set(e.filter(e=>!e.blank&&e.cp!==null).map(e=>e.cp))],r;if(t&&n.length>0)try{r=await t(n)}catch{r=void 0}return e.map(e=>{if(e.blank)return null;if(e.cp===null)return{reason:`noData`};let t=r?.get(e.cp);return t===`no-data`?{reason:`noData`}:t===void 0||t===`load-failed`?{reason:`loadFailed`}:{char:t}})}var Up=e=>{let t={};for(let n of e)n!==void 0&&(t[n]=(t[n]??0)+1);return t};function Wp(e,t,n){let r=new Uint8Array(t*n),i=new Map,a=[];for(let o=0;o<t*n;o+=1){let s=e[o];if(!(s<0||r[o]))for(i.set(s,(i.get(s)??0)+1),r[o]=1,a.push(o);a.length;){let i=a.pop(),o=i%t,c=(i-o)/t;for(let i=-1;i<=1;i+=1){let l=c+i;if(!(l<0||l>=n))for(let n=-1;n<=1;n+=1){let i=o+n;if(i<0||i>=t)continue;let c=l*t+i;e[c]===s&&!r[c]&&(r[c]=1,a.push(c))}}}}return i}var Gp=(e,t)=>ss(e,t).reduce((t,n,r)=>t+e[r].x.length-(n.hi-n.lo),0);function Kp(e,t,n){let r={strokes:e.map(({x:e,y:t,r:n,ends:r})=>({x:e.slice(),y:t.slice(),r:n.slice(),ends:[...r]})),ranges:t.map(([e,t])=>[e,t])},i=0;return()=>{if(r){let{strokes:e,ranges:t}=r,a=0;for(let[r,i]of t)a+=Gp(e.slice(r,i),n);i=Gp(e,n)-a,r=void 0}return i}}var qp=(e,t)=>({...e,over:e.over.map(e=>e+t),ending:e.ending.map(e=>e+t),under:e.under.map(([e,n])=>[e+t,n])}),Jp=16,Yp=(e,t,n)=>t===0&&n===0?e:{strokes:e.strokes.map(e=>({x:Int32Array.from(e.x,e=>e+t),y:Int32Array.from(e.y,e=>e+n),r:e.r,ends:e.ends})),junctions:e.junctions.map(e=>({...e,x:e.x+t,y:e.y+n}))},Xp=(e,t)=>t(),Zp=e=>e?(t,n)=>e.measure(t,n):Xp,Qp=e=>(t,n)=>e?e.measureAsync(t,n):n();function $p(e,t){return t.place===`corner`?$f(e,t.stitch,t.gap,t.minLength,{threshold:t.cornerAngle,window:t.cornerWindow}):$f(e,t.stitch,t.gap,t.minLength)}var em=`縫い目の数が上限 ${If} を越えたので、先の線を縫わない`,tm=`縫い目の長さが座標の細かさより短いので、表せる最短の長さで縫う`;function nm(e){return[...e.widened?[tm]:[],...e.capped?[em]:[]]}function rm(e,t,n=Xp){let r=t.q;if(!r)return{ok:!1,note:`SVG が無いので、字の輪郭で縫う`};let i=r.height>0?t.size/r.height:t.size/r.width;if(r.lines.length===0||!Number.isFinite(i)||!(i>0))return{ok:!1,note:`SVG に縫える線が無いので、字の輪郭で縫う`};if(!Number.isFinite(r.width*i)||!Number.isFinite(r.height*i))return{ok:!1,note:`SVG の線が大きすぎて表せないので、字の輪郭で縫う`};let a=n(`source`,()=>{let e=m(r,i,t.flatten);return e.lines.every(e=>e.points.every(Number.isFinite))?{flattened:e,lines:Vf(e.lines.map(e=>{let n=e.points.length/2;return e.closed||!(t.closeGap>0)||n<3?e:Math.hypot(e.points[2*n-2]-e.points[0],e.points[2*n-1]-e.points[1])<=t.closeGap?{points:e.points,closed:!0}:e}),`document`)}:null});if(a===null)return{ok:!1,note:`SVG の線が大きすぎて表せないので、字の輪郭で縫う`};let{flattened:o,lines:s}=a,c=n(`place`,()=>$p(s,e));if(c.stitches.length===0)return{ok:!1,note:`SVG の線から縫い目ができないので、字の輪郭で縫う`};let l=[...o.note===null?[]:[o.note],...nm(c)];return{ok:!0,built:{stitches:c.stitches,bounds:{x:0,y:0,w:r.width*i,h:r.height*i},line:{order:Int32Array.from(c.order),starts:Int32Array.from(c.starts)},printLines:s,...l.length>0?{lineSvgNote:l.join(`。`)}:{}}}}async function im(e,t,n){let r=t.flow??t.stroke;if(e.line||!e.flow||!r||e.flow.sections[n])return;let i=e.flow,{hidden:a,hiddenDir:o,strokeDir:s,strokePhase:c}=i,l=await kp(t,r,i.mask,i.field,n,i.strokes,a&&o?{hidden:a,hiddenDir:o}:void 0,s,c);if(i.sections[n])return;let{order:u,starts:d}=i.run?Ol(l,i.run):l;i.sections[n]={order:u,starts:d}}function am(e,t,n,r){let i={build:t,stitches:Ep(e.stitches),bounds:{...e.bounds}};e.fallback!==void 0&&(i.fallback=e.fallback),e.lineSourceFallback!==void 0&&(i.lineSourceFallback=e.lineSourceFallback),e.lineSvgNote!==void 0&&(i.lineSvgNote=e.lineSvgNote),e.lineStitchNote!==void 0&&(i.lineStitchNote=e.lineStitchNote),e.printLines&&(i.printLines=e.printLines),e.line&&(i.flow={order:Int32Array.from(e.line.order),starts:Int32Array.from(e.line.starts)});let a=n.flow??n.stroke;if(!e.line&&e.flow&&a){let t=e.flow.sections[r];if(!t){let{hidden:i,hiddenDir:o,strokeDir:s,strokePhase:c}=e.flow,l=Op(n,a,e.flow.mask,e.flow.field,r,e.flow.strokes,i&&o?{hidden:i,hiddenDir:o}:void 0,s,c),{order:u,starts:d}=e.flow.run?Ol(l,e.flow.run):l;t={order:u,starts:d},e.flow.sections[r]=t}i.flow={order:Int32Array.from(t.order),starts:Int32Array.from(t.starts)}}if(e.stack){let t=e.stack;i.stack={strokeOf:Int32Array.from(t.strokeOf),over:Int32Array.from(t.over),under:Int32Array.from(t.under),width:t.width,height:t.height,scale:t.scale,pair:Int32Array.from(t.pair)}}if(e.crossFallbacks&&(i.crossFallbacks={...e.crossFallbacks}),e.dataFallbacks&&(i.dataFallbacks={...e.dataFallbacks}),e.dataChars!==void 0&&(i.dataChars=e.dataChars),e.dataGlyphs&&(i.dataGlyphs=e.dataGlyphs.map(e=>({...e,strokes:[e.strokes[0],e.strokes[1]]}))),e.dataObs){let{maskMismatch:t,crossTrim:n,finalSplit:r}=e.dataObs;i.dataObs={maskMismatch:t,get crossTrim(){return n()},finalSplit:r}}return i}async function om(e,t,n,r){if(n?.across)try{let i=await n.across(e,t,r);if(As(r),i.ok&&i.across.length===e.width*e.height)return i.across}catch(e){if(ks(e))throw e}return Fl(e,t)}async function sm(e,t,n,r,i,a,o,s,c){let l=a.label,u=a.hidden&&a.hiddenDir?{hidden:a.hidden,hiddenDir:a.hiddenDir}:void 0,d=jp(t,a),f=await kp(e,t,i,a,n,l,u,a.strokeDir,d,c),p=t.sigma===1/0?a.runAcross:void 0,m=p?.points instanceof Float32Array&&p.tailSteps instanceof Int32Array&&p.tailMax instanceof Float32Array&&p.points.length===o.reduce((e,t)=>e+t.x.length,0)&&p.tailSteps.length===2*o.length&&p.tailMax.length===2*o.length,h=t.runLen>0?m?p:await om(i,a.dir,s,c):[],g=Dl(i,o,f.stitches,t.runLen,h),_=g.runs.length>0||g.remove.some(e=>e===1),v=_?Ol(f,g):f,y={stitches:v.stitches,bounds:r,flow:{mask:i,field:a,strokes:l,sections:{[n]:{order:v.order,starts:v.starts}},...u??{},...a.strokeDir?{strokeDir:a.strokeDir}:{},...d?{strokePhase:d}:{},..._?{run:g}:{}}};if(t.overlap===`stack`&&a.hidden&&a.crosses){y.stack=Lc({width:a.width,height:a.height,label:a.label,hidden:a.hidden,crosses:a.crosses},i.scale,v.strokeOf??new Int32Array(v.stitches.length).fill(-1));let e={};for(let t of a.crosses)t.fallback!==null&&(e[t.fallback]=(e[t.fallback]??0)+1);y.crossFallbacks=e}return y}async function cm(e,t,n){let r=e.width*e.height,i=new Uint8Array(r);for(let e of t){await Ms(),As(n);let t=e.mask.data;for(let e=0;e<r;e+=1)t[e]&&(i[e]=1)}let a=0;for(let t=0;t<r;t+=1)i[t]!==+!!e.data[t]&&(a+=1);return a}function lm(e,t,{skeleton:n,r}){let{width:i,height:a}=e,o=i,s=a,c=-1,l=-1;for(let e=0;e<a;e+=1){let n=e*i,r=!1;for(let e=0;e<i;e+=1)t[n+e]&&(r=!0,e<o&&(o=e),e>c&&(c=e));r&&(e<s&&(s=e),l=e)}let u=0,d=0,f=i,p=a;c>=0&&(u=Math.max(0,Math.floor((o-Jp)/8)*8),d=Math.max(0,Math.floor((s-Jp)/8)*8),f=Math.min(i,c+1+Jp)-u,p=Math.min(a,l+1+Jp)-d);let m=c<0?{x0:0,y0:0,x1:0,y1:0}:{x0:o-u,y0:s-d,x1:c+1-u,y1:l+1-d},h=new Uint8Array(f*p),g=new Uint8Array(f*p),_=new Float32Array(f*p);for(let e=0;e<p;e+=1){let a=(e+d)*i+u,o=e*f;h.set(t.subarray(a,a+f),o),_.set(r.subarray(a,a+f),o);for(let e=0;e<f;e+=1)n[a+e]&&t[a+e]&&(g[o+e]=1)}return{width:f,height:p,mask:h,skeleton:g,r:_,box:m,origin:{x:u,y:d},whole:{width:i,height:a}}}async function um(e,t,n,r,i,a,o){let{region:s}=e,c={...s.bounds},l=Vp(t.text),u=await Hp(l,a);As(o);let d=u.filter(e=>e!==null&&`char`in e).length,f=s.mask,p=s.glyphs,m=!!f&&!!p&&p.length===l.length&&p.every(e=>e.mask.width===f.width&&e.mask.height===f.height&&e.mask.data.length===f.data.length),h=async(t,n,r)=>{if(e.skeleton)return e.skeleton;let i=await Ip(t,n,r);return i.ok&&(e.skeleton=i),i};if(!m||!i||!f){let e=Up(u.map(e=>e===null?void 0:`char`in e?`fitFailed`:e.reason)),a=await Lp(s,t,n,i,o,h);return a.ok?{...await sm(t,n,r,c,a.mask,a.field,a.graph,i,o),dataFallbacks:e,dataChars:d}:{stitches:Dp(s,t.options),bounds:c,fallback:Rp(a.reason),dataFallbacks:e,dataChars:d}}let g=f.width,_=f.height,v=g*_,y=i.fit??ge,b={...n.fit??S},x=e.maskMismatch??=await cm(f,p,o),C=[],w,T=(e,n={})=>({stitches:Dp(s,t.options),bounds:c,fallback:Rp(e),dataChars:d,...n}),E=(e,t=()=>0)=>{let n=0,r=C.map(e=>{let t=e.graph.strokes.length,r={cp:e.cp,source:e.source,strokes:[n,n+t]};return e.reason!==void 0&&(r.reason=e.reason),e.detail!==void 0&&(r.detail=e.detail),n+=t,r});return{dataFallbacks:Up(C.map(e=>e.reason)),dataGlyphs:r,dataObs:{maskMismatch:x,crossTrim:t,finalSplit:e}}};try{let a=await h(f,i,o);if(As(o),!a.ok)return T(a.reason,{dataFallbacks:Up(u.map(e=>e===null?void 0:`char`in e?`fitFailed`:e.reason))});let{skeleton:s,r:m}=a,x=Pp(n),S=e=>{let t=new Uint8Array(v);for(let n=0;n<v;n+=1)s[n]&&e[n]&&(t[n]=1);return t},D=e=>ap({width:g,height:_,skeleton:S(e),r:m},x),O=[];for(let t=0;t<l.length;t+=1){let r=l[t],i=u[t];if(i===null)continue;await Ms(),As(o);let s=p[t].mask.data;if(!(`char`in i)){O.push({kind:`plan`,plan:{at:t,cp:r.cp,source:`outline`,reason:i.reason,graph:D(s)}});continue}let c=e.windows.get(t);c||(c=lm(f,s,a),e.windows.set(t,c));let d={...c,mask:c.mask.slice(),skeleton:c.skeleton.slice(),r:c.r.slice(),box:{...c.box},origin:{...c.origin},whole:{...c.whole},char:i.char,skipQuality:!0};n.over&&(d.strokeOver=!0),O.push({kind:`fit`,at:t,cp:r.cp,gm:s,ox:c.origin.x,oy:c.origin.y,input:d})}As(o);let k=O.map(e=>{if(e.kind===`plan`)return e;let t;try{t=Promise.resolve(y(e.input,b,o)).then(e=>({ok:!0,res:e}),e=>({ok:!1,error:e}))}catch(e){t=Promise.resolve({ok:!1,error:e})}return{...e,got:t}});w=Promise.all(k.map(e=>e.kind===`fit`?e.got:void 0)).then(()=>void 0),C=[];for(let e of k){if(e.kind===`plan`){C.push(e.plan);continue}let t=await e.got,n;if(t.ok)n=t.res;else{if(ks(t.error))throw t.error;let e=t.error;n={ok:!1,reason:`fit threw: ${e instanceof Error?e.message:String(e)}`}}n.ok?C.push({at:e.at,cp:e.cp,source:`kanjivg`,graph:Yp(n.graph,e.ox,e.oy)}):(await Ms(),As(o),C.push({at:e.at,cp:e.cp,source:`outline`,reason:`fitFailed`,detail:n.reason,graph:D(e.gm)}))}As(o);let A=Fp(t,n);for(;;){let e=[],a=[],s=[];for(let t of C){let n=e.length;e.push(...t.graph.strokes);for(let e of t.graph.junctions)a.push(qp(e,n));s.push([n,e.length])}if(e.length===0)return T(`画が 0 本`,E(0));let l=await i.field(f,e,A,a,o);if(As(o),!l.ok)return T(l.reason,E(0));let u=l.field,m=Wp(u.strokeOf??u.label,u.width,u.height),h=0,g=[];if(C.forEach((e,t)=>{if(e.source!==`kanjivg`)return;let n=0;for(let e=s[t][0];e<s[t][1];e+=1)(m.get(e)??0)>=2&&(n+=1);n>0&&(h+=n,g.push(t))}),g.length>0){for(let e of g){await Ms(),As(o);let t=C[e];C[e]={at:t.at,cp:t.cp,source:`outline`,reason:`fieldSplit`,graph:D(p[t.at].mask.data)}}continue}let _=Kp(e,s,n.reach);return{...await sm(t,n,r,c,f,u,e,i,o),...E(h,_),dataChars:d}}}catch(e){if(await w,ks(e))throw e;return T(`画の場の計算に失敗した: ${String(e)}`,E(0))}}function dm(e,t,n,r,i){let a=0,o=0,s,c=[],l,u=[],d,f=[],p=async(t,n)=>{let r=await e(t,n,lp);return{contours:tp(r.alphaGrid),bounds:{...r.bounds}}},m=(e,t)=>{let n=f.findIndex(n=>n.text===e&&n.font===t);if(n>=0){let[e]=f.splice(n,1);return f.push(e),e.promise}o+=1;let r,i=Promise.resolve().then(()=>p(e,t)).catch(e=>{let t=f.indexOf(r);throw t>=0&&f.splice(t,1),e});return r={text:e,font:t,promise:i},f.push(r),f.length>4&&f.shift(),i},h=async(a,o,s,c,u)=>{let d=Zp(u),f=Qp(u),h=a.line;if(h){let e;if(h.svg){let t=rm(h,h.svg,d);if(t.ok)return t.built;e=t.note}let{contours:t,bounds:n}=await f(`source`,()=>(c?m:p)(a.text,a.font)),r=d(`source`,()=>Vf(t,`outline`)),i=d(`place`,()=>$p(r,h));return{stitches:i.stitches,bounds:{...n},line:{order:Int32Array.from(i.order),starts:Int32Array.from(i.starts)},...e===void 0?{}:{lineSourceFallback:e},...nm(i).length>0?{lineStitchNote:nm(i).join(`。`)}:{}}}let g=up(a);i&&g.length>0&&await i(g),As(g.length>0?s:void 0);let _=a.stroke;if(_&&_.source===`kanjivg`){let t=c&&l?.text===a.text&&l.font===a.font?l.value:void 0,i=t?.region??await f(`source`,()=>e(a.text,a.font,lp,{glyphs:!0}));As(s);let u={...t,region:i,windows:new Map(t?.windows)};return f(`place`,async()=>{let e=await um(u,a,_,o,n,r,s);return As(s),c&&(u.skeleton||!n||!i.mask)&&(l={text:a.text,font:a.font,value:u}),e})}let v=await f(`source`,()=>e(a.text,a.font,lp));if(_)return f(`place`,async()=>{let e={...v.bounds},t=await Lp(v,a,_,n,s);return t.ok?sm(a,_,o,e,t.mask,t.field,t.graph,n,s):{stitches:Dp(v,a.options),bounds:e,fallback:Rp(t.reason)}});let y=a.flow;return y?f(`place`,async()=>{let e={...v.bounds},n=await Mp(v,a,y,t,s);if(!n.ok)return{stitches:Dp(v,a.options),bounds:e,fallback:Np(n.reason)};let r=Op(a,y,n.mask,n.field,o);return{stitches:r.stitches,bounds:e,flow:{mask:n.mask,field:n.field,sections:{[o]:{order:r.order,starts:r.starts}}}}}):d(`place`,()=>({stitches:Dp(v,a.options),bounds:{...v.bounds}}))};return{get builds(){return a},get outlineBuilds(){return o},outline:m,keys:()=>({lru:c.map(({key:e})=>Cp(e)),prestage:l?JSON.stringify([l.text,l.font]):null}),warm(e){if(d||u.length>0)return Promise.resolve(`cancelled`);let t=new AbortController,{signal:n}=t,r=(async()=>{await Promise.resolve();try{return As(n),await h(wp(e),Tp(e),n,!1),n.aborted?`cancelled`:`done`}catch(e){return n.aborted||ks(e)?`cancelled`:`failed`}finally{d=void 0}})();return d={controller:t,promise:r},r},async get(e,t){let n=wp(e),r=Tp(e);s=n;let i=Qp(t);for(let e of u)Sp(e.key,n)||e.controller.abort();let o=c.findIndex(e=>Sp(e.key,n));if(o>=0){let[e]=c.splice(o,1);return c.push(e),i(`place`,async()=>(await im(e.built,e.key,r),am(e.built,e.build,e.key,r)))}let l=u.find(e=>Sp(e.key,n)&&!e.controller.signal.aborted);if(l){let e=await l.promise;return i(`place`,async()=>(await im(e,l.key,r),am(e,l.build,l.key,r)))}a+=1;let f=a,p=new AbortController,m=p.signal,g=d,_=g?g.promise.then(()=>((n.stroke||n.flow)&&As(m),h(n,r,m,!0,t))):h(n,r,m,!0,t),v={key:n,promise:_,controller:p,build:f};u.push(v),g?.controller.abort();try{let e=await _;if(s&&Sp(s,n)){let t=c.findIndex(e=>Sp(e.key,n));t>=0&&c.splice(t,1),c.push({key:n,built:e,build:f}),c.length>4&&c.shift()}return i(`place`,async()=>(await im(e,n,r),am(e,f,n,r)))}finally{let e=u.indexOf(v);e>=0&&u.splice(e,1)}}}}function fm(e){let t=!1,n=!1,r=0,i=()=>e.inputSeen()||e.inputPending();function a(){let o=e.generation();e.requestIdle(s=>{if(r=e.generation()===o?r+1:0,e.inputSeen()){e.clearInputSeen(),a();return}if(!n&&r<2){a();return}let c=e.advance(i,s,n);c===`pending`?a():(t=!1,n=!1,r=0,e.settle(c))})}return{pending:()=>t,schedule(e){e?.urgent&&(n=!0),t||(t=!0,a())}}}function pm(e){let t=Math.round(e.a.x*10),n=Math.round(e.a.y*10),r=Math.round(e.b.x*10),i=Math.round(e.b.y*10),a=Math.sin(t*12.9898+n*78.233+r*37.719+i*19.913)*43758.5453123;return 2*(a-Math.floor(a))-1}var mm=1e-12;function hm(e,t,n,r,i,a){let o=r.b.x-r.a.x,s=r.b.y-r.a.y,c=Math.hypot(o,s),l=c>0?-s/c:0,u=c>0?o/c:1,d=l,f=u,p=0;for(let r=0;r<n;r+=1){let a=t+(r===0?0:r-1),o=t+(r===n-1?r:r+1),s=e[o*3]-e[a*3],c=e[o*3+1]-e[a*3+1],m=Math.hypot(s,c),h=d,g=f;m>mm*Math.max(1,Math.abs(e[o*3+2]-e[a*3+2]))&&(h=-c/m,g=s/m,r>0&&h*d+g*f<0&&(h=-h,g=-g)),d=h,f=g,p+=h*l+g*u;let _=(t+r)*3;i[_]=h,i[_+1]=g,i[_+2]=0}let m=p<0?-1:1;for(let r=0;r<n;r+=1){let o=t+(r===0?0:r-1),s=t+(r===n-1?r:r+1),c=e[s*3]-e[o*3],l=e[s*3+1]-e[o*3+1],u=e[s*3+2]-e[o*3+2],d=(t+r)*3,f=m*i[d],p=m*i[d+1];i[d]=f,i[d+1]=p;let h=-u*p,g=u*f,_=c*p-l*f,v=Math.hypot(h,g,_);v>0?(h/=v,g/=v,_/=v):(h=0,g=0,_=1),a[d]=h,a[d+1]=g,a[d+2]=_}}var gm=[`source`,`place`,`items`,`upload`,`draw`],_m=e=>gm.includes(e),vm=()=>performance.now();function ym(e=vm){let t=NaN,n=null,r=[],i=t=>{if(!_m(t))throw Error(`段の名が無い: ${String(t)}`);if(n!==null)throw Error(`段 ${n} の中で段 ${t} を始めた(区間は重ならない)`);n=t;let i=e(),a=!1;return()=>{a||(a=!0,r.push({stage:t,start:i,end:e()}),n=null)}};return{begin(){t=e(),r.length=0,n=null},measure:(e,t)=>{let n=i(e);try{return t()}finally{n()}},measureAsync:(e,t)=>{let n=i(e),r;try{r=t()}catch(e){return n(),Promise.reject(e)}return Promise.resolve(r).finally(n)},enter:i,finish(n){let i=e(),a=Number.isFinite(t)?t:i,o=Object.fromEntries(gm.map(e=>[e,0]));for(let e of r)o[e.stage]+=e.end-e.start;return{start:a,end:i,total:i-a,stages:o,spans:r.map(e=>({...e})),stitches:n}}}}function bm(e){return e.length===0?[null,null]:(e.sort((e,t)=>e-t),[e.reduce((e,t)=>e+t,0)/e.length,e[Math.ceil(e.length*.95)-1]])}function xm(e,t=1/0){e.sort((e,t)=>e.at-t.at);let n={camera:0,typed:0,fallback:0},r=[],i=[],a,o=0,s=0;for(let{at:c,cpu:l,path:u}of e){if(n[u]+=1,a!==void 0){let e=c-a;e>t?(o+=1,s+=e):r.push(e)}Number.isFinite(l)&&i.push(l),a=c}return{paths:n,intervals:r,cpus:i,gaps:o,gapTotal:s}}function Sm(e,t,n){let r=e.filter(({at:e})=>e>=t&&e<n),{paths:i,intervals:a,cpus:o}=xm(r),[s,c]=bm(a),[l,u]=bm(o),d=r.length;return{frames:d,fps:d===0?0:d*1e3/(n-t),intervalMean:s,intervalP95:c,cpuMean:l,cpuP95:u,...i}}function Cm(e,t,n,r=100){let i=e.filter(({at:e})=>e>=t&&e<=n),{paths:a,intervals:o,cpus:s,gaps:c,gapTotal:l}=xm(i,r),u=o.reduce((e,t)=>e+t,0)/1e3,[d,f]=bm(o),p=Math.floor(o.length/2),m=o.length===0?null:(o[Math.floor((o.length-1)/2)]+o[p])/2,[h,g]=bm(s);return{frames:i.length,seconds:u,fps:u>0?o.length/u:null,intervalMean:d,intervalMedian:m,intervalP95:f,cpuMean:h,cpuP95:g,...a,gaps:c,gapTotal:l}}var wm=1e3;function Tm(e){return e!==null&&Number.isFinite(e)?e.toFixed(2):`—`}function Em({start:e,renderer:t,write:n,gapMs:r=100}){let i=e,a=[],o,s=!1,c=new Set,l=!1;return{frame(e){Number.isFinite(e.at)&&e.at>=i&&a.push(e)},pointerDown(e,t){c.size===0&&(l=!0,i=t,a=a.filter(({at:e})=>e>=t)),c.add(e)},pointerUp(e,o){if(!c.delete(e)||c.size>0)return;let s=Cm(a,i,o,r);a=[],i=o;let{frames:l,seconds:u,fps:d,intervalMean:f,intervalMedian:p,intervalP95:m,cpuMean:h,cpuP95:g,camera:_,typed:v,fallback:y,gaps:b,gapTotal:x}=s,S=[`1 回の操作`,`${l} コマ・${Tm(u)} 秒`,`${Tm(d)} コマ/秒`,`間隔 平均 ${Tm(f)} ms・中央値 ${Tm(p)} ms・p95 ${Tm(m)} ms`,`CPU 平均 ${Tm(h)} ms・p95 ${Tm(g)} ms`,`長い空き ${b} 回・計 ${Tm(x)} ms`,`カメラ ${_}・drawTyped ${v}・退き ${y}`];t&&S.push(t),n(S.join(`
+`))},tick(e){if(c.size>0||!Number.isFinite(e)||e-i<1e3)return;let r=a,u=i;if(a=a.filter(({at:t})=>t>=e),i=e,l)return;let d=Sm(r,u,e);if(d.frames===0&&s)return;s=d.frames===0,s||(o=d);let{fps:f,intervalMean:p,intervalP95:m,cpuMean:h,cpuP95:g,camera:_,typed:v,fallback:y}=o??d,b=[`1 秒の窓`,`${Tm(f)} コマ/秒${s?`（止まっている）`:``}`,`間隔 平均 ${Tm(p)} ms・p95 ${Tm(m)} ms`,`CPU 平均 ${Tm(h)} ms・p95 ${Tm(g)} ms`,`カメラ ${_}・drawTyped ${v}・退き ${y}`];t&&b.push(t),n(b.join(`
+`))}}}function Dm(e){let t=e.threadPoints;return typeof t==`number`&&Number.isInteger(t)&&t>=2?t:33}var Om=.02,km=dm(Hd,eu,{skeleton:pu,field:$u,fit:fd,across:hd},Fd(e=>fetch(e)),$l),Am=0,jm=[];function Mm(e){let t=bp(e);t&&typeof globalThis.requestIdleCallback==`function`&&globalThis.requestIdleCallback(()=>{Am+=1,km.warm(t).then(e=>{jm.push(e)})})}var Nm=null,Pm=0,Fm=null;function Im(e,t){if(e===t)return!0;if(e.length!==t.length)return!1;for(let n=0;n<e.length;n+=1)if(e[n]!==t[n])return!1;return!0}function Lm(e,t){return e.width===t.width&&e.height===t.height&&Object.is(e.scale,t.scale)&&Im(e.strokeOf,t.strokeOf)&&Im(e.over,t.over)&&Im(e.under,t.under)&&Im(e.pair,t.pair)}function Rm(e,t){return e===null||t===null?e===t:Object.is(e[1],t[1])&&(e[0]===t[0]||Lm(e[0],t[0]))}var zm={"no-pair":`下の対が無い`,many:`下の対が多い`,self:`同じ画の交わり`,section:`断面が取れない`,bend:`折れが上限以上`,band:`帯が取れない`,transitive:`併せが自身と交わる`,component:`併せの成分が割れる`};function Bm(e){if(!e)return null;let t=0,n=[];for(let r of Object.keys(zm)){let i=e[r]??0;i>0&&(t+=i,n.push(`${zm[r]} ${i}`))}return t>0?`重ねられず、重ねないで縫った交わりが ${t} 個(${n.join(`・`)})`:null}var Vm={noData:`データが無い`,loadFailed:`データを読めない`,fitFailed:`当てはめられない`,fieldSplit:`場で画が割れる`};function Hm(e,t){let n=[...e===void 0?[]:[e],...t];return n.length>0?n.join(`。`):null}function Um(e){if(!e)return null;let t=0,n=[];for(let r of Object.keys(Vm)){let i=e[r]??0;i>0&&(t+=i,n.push(`${Vm[r]} ${i}`))}return t>0?`書き順のデータを使えず、字の輪郭で分けた字が ${t} 個(${n.join(`・`)})`:null}function Wm(e,t){if(e===t)return!0;if(e.length!==t.length)return!1;for(let n=0;n<e.length;n+=1){let r=e[n],i=t[n];if(!Object.is(r.a.x,i.a.x)||!Object.is(r.a.y,i.a.y)||!Object.is(r.b.x,i.b.x)||!Object.is(r.b.y,i.b.y))return!1}return!0}function Gm(e,t){if(e===void 0||t===void 0)return e===t;if(e.length!==t.length)return!1;for(let n=0;n<e.length;n+=1)if(!Object.is(e[n],t[n]))return!1;return!0}var Km=null,qm=new Map;function Jm(e){Km=e}function Ym(){return Km}function Xm(e){if(Km===null||Km===h.material)return h;let t=qm.get(Km);return t||(t={...h,material:Km},qm.set(Km,t)),t}function Zm(e,t){let n=t.material,r=n?.surroundMode===`image`&&eh&&l(n.name)?.ui?.surroundImage?{...t,material:{...n,surroundImage:eh}}:t,i=e.view?{...r,view:e.view}:r;if(!e.mesh)return i;let{cameraFov:a,threadWiden:o,threadMinRadius:s,tuckRatio:c}=e.resolved;return{...i,...e.printLines?{print:{contours:Qm,lines:e.printLines,width:e.resolved.printWidth,color:e.resolved.printColor,opacity:e.resolved.printOpacity,offsetX:e.offsetX,offsetY:e.offsetY}}:e.printContours?{print:{contours:e.printContours,color:e.resolved.printColor,opacity:e.resolved.printOpacity,offsetX:e.offsetX,offsetY:e.offsetY}}:{},mesh:{cameraFov:a,threadWiden:o,threadMinRadius:s,tuckRatio:c}}}var Qm=Object.freeze([]),$m=null,eh;function th(e){eh=e}var nh=new WeakMap;function rh(e,t){nh.set(e,t)}function ih(e){$m=e}function ah(e,t){return t===`off`?{count:0,start:new Uint32Array(1),center:new Float64Array,shadow:new Float64Array,normal:new Float64Array,lightSide:new Float64Array,...e.band===void 0?{}:{band:new Float64Array,bandNormal:new Float64Array}}:e}var oh=new WeakMap,sh;function ch(){return sh??=new Promise(e=>{let t=globalThis.requestAnimationFrame;typeof t==`function`?t.call(globalThis,()=>e()):e()}),sh}function lh(){return new Promise(e=>{if(typeof MessageChannel==`function`){let t=new MessageChannel;t.port1.onmessage=()=>{t.port1.close(),e()},t.port2.postMessage(null)}else typeof setTimeout==`function`?setTimeout(e,0):e()})}function uh(e,t){let n=t/2,r={minX:1/0,minY:1/0,maxX:-1/0,maxY:-1/0};for(let t of e)for(let e of[...t.center,...t.shadow])r.minX=Math.min(r.minX,e.x-n),r.minY=Math.min(r.minY,e.y-n),r.maxX=Math.max(r.maxX,e.x+n),r.maxY=Math.max(r.maxY,e.y+n);if(Number.isFinite(r.minX+r.minY+r.maxX+r.maxY))return{x:(r.minX+r.maxX)/2,y:(r.minY+r.maxY)/2}}function dh(e){let t=e.getContext(`webgl2`);if(t){let e=t.getParameter(t.READ_FRAMEBUFFER_BINDING);t.bindFramebuffer(t.READ_FRAMEBUFFER,null),t.readPixels(0,0,1,1,t.RGBA,t.UNSIGNED_BYTE,new Uint8Array(4)),t.bindFramebuffer(t.READ_FRAMEBUFFER,e)}else e.getContext(`2d`)?.getImageData(0,0,1,1)}var fh;function ph(e){fh=e,window.__textweaving&&(window.__textweaving.setCamera=e)}var mh=(e,t,n)=>({x:e.x+t,y:e.y+n});function hh(e){return Number.isFinite(e)&&e>0?Math.min(e,2):1}function gh(e,t){return typeof e!=`number`||Number.isNaN(e)?0:Math.min(t,Math.max(0,e))}function _h(e){return typeof e!=`number`||!Number.isFinite(e)||e<=0?1:Math.min(e,3)}function vh(e,t){return typeof e==`number`&&Number.isFinite(e)&&e>0?e:t}function yh(e,t,n){return typeof e!=`number`||!Number.isFinite(e)?n:Math.min(t,Math.max(0,e))}function bh(e){return{smax:yh(e.wireSmax,1,fe),lref:vh(e.wireLref,80),alignScale:vh(e.alignScale,60)}}var xh=/^#[0-9a-f]{6}$/i;function Sh(e){return vh(e.bandWidth,h.bandWidth)}function Ch(e){return e.section===`band`}function wh(e){return Ch(e)?0:e.width}function Th(e){return Ch(e)?Sh(e):e.width}function Eh(e){return e.stretchMode!==`absolute`}function Dh(e){return typeof e.stretchUnit==`number`&&Number.isFinite(e.stretchUnit)?e.stretchUnit:h.stretchUnit}function Oh(e,t,n,r){if(Eh(r)||e===0)return e;let i=P(t,n),a=e*Dh(r)/i;return Number.isFinite(a)&&a>0?a:0}function kh(e,t,n){let r=Oh(3,e,t,n);return Math.max(3,r)}function Ah(e){return Math.max(0,Se(e.pitch,wh(e),e.elevation,e.shadowRatio))}function jh(e,t,n){if(t.stitchLayout!==`line`&&t.heightMode!==`free`)return d(e,n,t.k);let r=t.k*e;if(!Number.isFinite(r)||!(r>0))return 0;let i=t.heightMax;return typeof i!=`number`||Number.isNaN(i)?r:Math.max(0,Math.min(r,i))}function Mh(e,t){let n=new Float64Array(e.length);if(!Eh(t)){let e=Dh(t);return n.fill(e>0?e:0)}let r=Ah(t);for(let i=0;i<e.length;i+=1){let a=e[i],o=Math.hypot(a.b.x-a.a.x,a.b.y-a.a.y);n[i]=P(a,jh(o,t,r))}return n}function Nh(e){return e.stretchTiming===`section`?{...e,stretchTiming:`smooth`,stretchGroup:`section`,stretchOrder:`together`}:e}function Ph(e){let t=oe(e.material)?e.material:`standard`,r=Fh(e,t);for(let e of Object.keys(r)){let i=n(e);i!==null&&i!==t&&delete r[e]}let i=e,a=(t===`standard`?void 0:l(t)?.ui)?.normalize(i);return a?Object.assign(r,a):r}function Fh(e,t){let n=r(e.model)===r(`bezier`)?`bezier`:e.model,i=Number.isFinite(e.gravityAlpha)?e.gravityAlpha:h.gravityAlpha,a=Number.isFinite(e.gravityBeta)?e.gravityBeta:h.gravityBeta,o=2*Math.PI,s=bh(e);return{...e,linePlace:e.linePlace===`corner`?`corner`:`even`,printShow:e.printShow===`on`?`on`:`off`,threadShow:e.threadShow===`off`?`off`:`on`,printColor:xh.test(e.printColor)?e.printColor:h.printColor,printOpacity:Number.isFinite(e.printOpacity)?e.printOpacity:h.printOpacity,printWidth:Number.isFinite(e.printWidth)?e.printWidth:h.printWidth,perfOverlay:e.perfOverlay===`on`?`on`:`off`,stretch:gh(e.stretch,3),stretchMode:Eh(e)?`ratio`:`absolute`,stretchUnit:Dh(e),twist:gh(e.twist,we),cameraTilt:gh(e.cameraTilt,we),cameraTurn:Number.isFinite(e.cameraTurn)?e.cameraTurn:h.cameraTurn,cameraZoom:vh(e.cameraZoom,h.cameraZoom),cameraDragTilt:Number.isFinite(e.cameraDragTilt)?e.cameraDragTilt:h.cameraDragTilt,cameraDragTurn:Number.isFinite(e.cameraDragTurn)?e.cameraDragTurn:h.cameraDragTurn,cameraWheelZoom:Number.isFinite(e.cameraWheelZoom)?e.cameraWheelZoom:h.cameraWheelZoom,cameraPanX:Number.isFinite(e.cameraPanX)?e.cameraPanX:h.cameraPanX,cameraPanY:Number.isFinite(e.cameraPanY)?e.cameraPanY:h.cameraPanY,cameraFov:Number.isFinite(e.cameraFov)?e.cameraFov:h.cameraFov,threadWiden:Number.isFinite(e.threadWiden)?e.threadWiden:h.threadWiden,threadMinRadius:Number.isFinite(e.threadMinRadius)?e.threadMinRadius:h.threadMinRadius,tuckRatio:Number.isFinite(e.tuckRatio)?e.tuckRatio:h.tuckRatio,gravityAlpha:(i%o+o)%o,gravityBeta:Math.min(Math.PI/2,Math.max(0,a)),align:gh(e.align,1),phiMax:gh(e.phiMax,ye),phiRef:_h(e.phiRef),model:n,lightAzimuth:Number.isFinite(e.lightAzimuth)?e.lightAzimuth:h.lightAzimuth,stretchDuration:vh(e.stretchDuration,h.stretchDuration),stretchTiming:e.stretchTiming===`duration`||e.stretchTiming===`smooth`?e.stretchTiming:`speed`,stretchGroup:e.stretchGroup===`section`?`section`:`all`,stretchSpeed:vh(e.stretchSpeed,h.stretchSpeed),stretchSmoothAccel:Number.isFinite(e.stretchSmoothAccel)?e.stretchSmoothAccel:h.stretchSmoothAccel,stretchSmoothDecay:Number.isFinite(e.stretchSmoothDecay)?e.stretchSmoothDecay:h.stretchSmoothDecay,stretchSmoothSnap:Number.isFinite(e.stretchSmoothSnap)?e.stretchSmoothSnap:h.stretchSmoothSnap,stretchSectionLag:Number.isFinite(e.stretchSectionLag)?e.stretchSectionLag:h.stretchSectionLag,sewSpeed:vh(e.sewSpeed,h.sewSpeed),sewBackScale:Number.isFinite(e.sewBackScale)?Math.max(0,e.sewBackScale):h.sewBackScale,sewRelaxLag:Number.isFinite(e.sewRelaxLag)?Math.max(0,e.sewRelaxLag):h.sewRelaxLag,sewRelaxRatio:e.sewRelaxRatio>0?e.sewRelaxRatio:h.sewRelaxRatio,sewRelaxCurve:Xd(e.sewRelaxCurve),stretchOrder:e.stretchOrder===`together`?`together`:`sequence`,stretchLineDuration:vh(e.stretchLineDuration,h.stretchLineDuration),stitchStyle:e.stitchStyle===`hand`?`hand`:`machine`,stretchPull:Number.isFinite(e.stretchPull)?e.stretchPull:h.stretchPull,stretchPullDelay:Number.isFinite(e.stretchPullDelay)?e.stretchPullDelay:h.stretchPullDelay,wireSmax:s.smax,wireLref:s.lref,alignScale:s.alignScale,section:Ch(e)?`band`:`round`,bandWidth:Sh(e),bandFront:xh.test(e.bandFront)?e.bandFront:h.bandFront,bandBack:xh.test(e.bandBack)?e.bandBack:h.bandBack,bandThickness:Number.isFinite(e.bandThickness)?e.bandThickness:h.bandThickness,material:t,fuzzAmount:Number.isFinite(e.fuzzAmount)?e.fuzzAmount:h.fuzzAmount,fuzzLength:Number.isFinite(e.fuzzLength)?e.fuzzLength:h.fuzzLength,fuzzCurl:Number.isFinite(e.fuzzCurl)?e.fuzzCurl:h.fuzzCurl,fuzzLean:Number.isFinite(e.fuzzLean)?e.fuzzLean:h.fuzzLean,fuzzWidth:Number.isFinite(e.fuzzWidth)?e.fuzzWidth:h.fuzzWidth,fuzzOpacity:Number.isFinite(e.fuzzOpacity)?e.fuzzOpacity:h.fuzzOpacity,fuzzRootDark:Number.isFinite(e.fuzzRootDark)?e.fuzzRootDark:h.fuzzRootDark,fuzzTolerance:Number.isFinite(e.fuzzTolerance)?e.fuzzTolerance:h.fuzzTolerance,shadowPenumbraDownscale:Number.isFinite(e.shadowPenumbraDownscale)?e.shadowPenumbraDownscale:h.shadowPenumbraDownscale,shadowCoreDownscale:Number.isFinite(e.shadowCoreDownscale)?e.shadowCoreDownscale:h.shadowCoreDownscale,fuzzShadow:Number.isFinite(e.fuzzShadow)?e.fuzzShadow:h.fuzzShadow,fuzzShadowDownscale:Number.isFinite(e.fuzzShadowDownscale)?e.fuzzShadowDownscale:h.fuzzShadowDownscale,fuzzShadowTolerance:Number.isFinite(e.fuzzShadowTolerance)?e.fuzzShadowTolerance:h.fuzzShadowTolerance,fuzzShadowTaps:Number.isFinite(e.fuzzShadowTaps)?e.fuzzShadowTaps:h.fuzzShadowTaps,fuzzFlowReach:Number.isFinite(e.fuzzFlowReach)?e.fuzzFlowReach:h.fuzzFlowReach,fuzzHoleWindow:Number.isFinite(e.fuzzHoleWindow)?e.fuzzHoleWindow:h.fuzzHoleWindow,plyMode:e.plyMode===`normal`?`normal`:`shade`,plyProfile:e.plyProfile===`notch`||e.plyProfile===`scallop`?e.plyProfile:`wave`,plyGain:Number.isFinite(e.plyGain)?e.plyGain:h.plyGain,plyNotch:Number.isFinite(e.plyNotch)?e.plyNotch:h.plyNotch,light:{dir:T(e.lightAzimuth),elevation:e.elevation}}}function Ih(e,t,n,r,i,a,o,s=0,c=1/0){let l={dir:n.light.dir,elevation:n.elevation},u=Ah(n),d=gh(n.phiMax,ye),f=gh(n.twist,we),p=gh(n.align,1),m=bh(n),h=2*Math.PI,g={alpha:(n.gravityAlpha%h+h)%h,beta:Math.min(Math.PI/2,Math.max(0,n.gravityBeta))};s===0&&r.reserve?.(t.length);let _=0;for(let h=s;h<t.length;h+=1){let s=t[h],v=gh(i===void 0?n.stretch:i[h],3);if(o){let e=h*4;if(o.valid[h]===1&&Object.is(o.e[h],v)&&Object.is(o.ends[e],s.a.x)&&Object.is(o.ends[e+1],s.a.y)&&Object.is(o.ends[e+2],s.b.x)&&Object.is(o.ends[e+3],s.b.y))continue}if(_>=c)return h;if(_+=1,o){let e=h*4;o.valid[h]=1,o.e[h]=v,o.ends[e]=s.a.x,o.ends[e+1]=s.a.y,o.ends[e+2]=s.b.x,o.ends[e+3]=s.b.y}let y=Math.hypot(s.b.x-s.a.x,s.b.y-s.a.y),b=e.start[h],x=e.start[h+1]-b,S=jh(y,n,u),C=Oh(v,s,S,n),w=Eh(n)?void 0:kh(s,S,n);r.shapeInto(s,{e:C,H:S,p:n.p,n:x,phiMax:d,eRef:_h(n.phiRef),tau:a===void 0?f*pm(s):a,twist:f,gravity:g,align:p,...m,...w===void 0?{}:{eMax:w}},e.center,b*3);let T=Math.tan(l.elevation);for(let t=0;t<x;t+=1){let n=b+t,r=b+(t===0?0:t-1),i=b+(t===x-1?t:t+1),a=e.center[i*3]-e.center[r*3],o=e.center[i*3+1]-e.center[r*3+1],s=Math.hypot(a,o),c=-o/s,u=a/s;e.normal[n*2]=c,e.normal[n*2+1]=u,zh(e,n,l.dir,T),e.lightSide[n]=l.dir.x*c+l.dir.y*u}e.band&&e.bandNormal&&hm(e.center,b,x,s,e.band,e.bandNormal)}return t.length}var Lh=32;async function Rh(e,t,n,r,i,a,o,s=()=>!0){let c=0;for(;;){if(c=Ih(e,t,n,r,i,a,o,c,Lh),c>=t.length)return!0;if(await lh(),!s())return!1}}function zh(e,t,n,r){let i=e.center[t*3],a=e.center[t*3+1],o=e.center[t*3+2];if(o===0)e.shadow[t*2]=i,e.shadow[t*2+1]=a;else{let s=o/r;e.shadow[t*2]=i-n.x*s,e.shadow[t*2+1]=a-n.y*s}}function Bh(e,t,n){let r=Ch(t),i=(r?Sh(t):t.width)/2,a=r?Math.max(0,Number.isFinite(t.bandThickness)?t.bandThickness:0)+Om:2*i;return{center:e.center,start:e.start,count:e.count,candidates:n.candidates,press:n.press,radius:i,clearance:a}}function Vh(e,t,n,r,i,a){let o=a(Bh(e,r,i));if(!o.ok)return;let s=e.start[e.count];if(o.s.length<s||o.lift.length<s)return;let{s:c,lift:l}=o,u=Math.tan(r.elevation),d=r.light.dir;for(let n=0;n<s;n+=1){let r=c[n],i=l[n];if(r===1&&i===0)continue;let a=e.center[n*3+2]*r+i;t.center[n*3+2]=a,zh(t,n,d,u)}if(t.band&&t.bandNormal)for(let e=0;e<t.count;e+=1){let r=t.start[e];hm(t.center,r,t.start[e+1]-r,n[e],t.band,t.bandNormal)}}function Hh(e,t,n){let r=e.start[e.count];for(let i=0;i<r;i+=1)e.center[i*3]+=t,e.center[i*3+1]+=n,e.shadow[i*2]+=t,e.shadow[i*2+1]+=n;e.offsetX=t,e.offsetY=n}function Uh(e){return[Dm(e),e.model,e.section,e.bandWidth,e.light.dir.x,e.light.dir.y,e.lightAzimuth,e.elevation,e.pitch,wh(e),e.shadowRatio,e.k,e.stitchLayout,e.heightMode,e.heightMax,e.p,e.phiMax,e.phiRef,e.twist,e.align,e.wireSmax,e.wireLref,e.alignScale,e.gravityAlpha,e.gravityBeta,e.stretchMode,e.stretchUnit]}function Wh(e,t){if(!e||e.length!==t.length)return!1;for(let n=0;n<t.length;n+=1)if(!Object.is(e[n],t[n]))return!1;return!0}var Gh=6,Kh=[],qh=[];function Jh(e,t){if(e.candidates!==t.candidates||!Object.is(e.press,t.press)||!Object.is(e.radius,t.radius)||!Object.is(e.clearance,t.clearance)||e.count!==t.count)return!1;let n=e.count>0?e.start[e.count]:0;if((t.count>0?t.start[t.count]:0)!==n)return!1;for(let n=0;n<=e.count;n+=1)if(e.start[n]!==t.start[n])return!1;for(let r=0;r<n*3;r+=1)if(!Object.is(e.center[r],t.center[r]))return!1;return!0}function Yh(e,t){if(!t.ok)return;let n=Kh.findIndex(t=>Jh(t.job,e));n>=0&&Kh.splice(n,1),Kh.push({job:e,result:t}),Kh.length>Gh&&Kh.shift()}function Xh(e){for(let t=Kh.length-1;t>=0;--t)if(Jh(Kh[t].job,e))return Kh[t].result}function Zh(e){let t=e.count>0?e.start[e.count]:0;for(let n=Kh.length-1;n>=0;--n){let{job:r,result:i}=Kh[n];if(r.candidates===e.candidates&&r.count===e.count&&!((r.count>0?r.start[r.count]:0)!==t||i.s.length<t||i.lift.length<t))return i}}function Qh(e=od,t=e===od?e=>sd(e):async t=>e(t)){let n={},i={},a=0,o=(e,t)=>{let n=e*t;return a+=5,{count:e,start:new Uint32Array(e+1),center:new Float64Array(n*3),shadow:new Float64Array(n*2),normal:new Float64Array(n*2),lightSide:new Float64Array(n)}},s=(e,t)=>{t?e.band&&e.bandNormal&&e.band.length===e.center.length||(e.band=new Float64Array(e.center.length),e.bandNormal=new Float64Array(e.center.length),a+=2):(e.band=void 0,e.bandNormal=void 0)},c=(e,t,n)=>e!==void 0&&e.count===t&&e.lightSide.length===t*n,l=(e,t,n,r,i=!0)=>{i&&!c(e.out,t,n)&&(e.out=o(t,n)),c(e.base,t,n)&&e.memo||(e.base=o(t,n),e.memo={e:new Float64Array(t),ends:new Float64Array(t*4),valid:new Uint8Array(t)},e.key=void 0);let{base:l,memo:u}=e;r?l.band&&l.bandNormal&&l.band.length===l.center.length||(l.band=new Float64Array(l.center.length),l.bandNormal=new Float64Array(l.center.length),a+=2,u.valid.fill(0)):(l.band=void 0,l.bandNormal=void 0),i&&s(e.out,r)},u=(e,t,n)=>{let r=Dm(n);l(e,t.length,r,Ch(n));let i=e.base,a=e.out,o=e.memo,s=Uh(n);Wh(e.key,s)||o.valid.fill(0),e.key=s;for(let e=0;e<=t.length;e+=1)i.start[e]=e*r;return{base:i,out:a,memo:o}},d=(e,t,n,r,i,a)=>(t.start.set(e.start),t.center.set(e.center),t.shadow.set(e.shadow),t.normal.set(e.normal),t.lightSide.set(e.lightSide),t.band&&t.bandNormal&&e.band&&e.bandNormal&&(t.band.set(e.band),t.bandNormal.set(e.bandNormal)),i&&i.overlap===`stack`&&Vh(e,t,n,r,i,a),t),f=(e,t,i,a,o)=>{let s=u(n,e,t);return Ih(s.base,e,t,r(t.model),i,void 0,s.memo),d(s.base,s.out,e,t,a,o)},p=(e,t,r)=>{let a=n.base,o=n.memo;if(!c(a,e,t)||!o||a.band!==void 0!==r)return;l(i,e,t,r,!1);let s=i.base,u=i.memo;s.start.set(a.start),s.center.set(a.center),s.shadow.set(a.shadow),s.normal.set(a.normal),s.lightSide.set(a.lightSide),r&&a.band&&a.bandNormal&&s.band&&s.bandNormal&&(s.band.set(a.band),s.bandNormal.set(a.bandNormal)),u.e.set(o.e),u.ends.set(o.ends),u.valid.set(o.valid),i.key=n.key},m=async(e,t,n)=>{p(e.length,Dm(t),Ch(t));let a=u(i,e,t);return await Rh(a.base,e,t,r(t.model),n,void 0,a.memo),a},h=(e,t,r)=>{let a=n;n=i,i=a,l(i,e,t,r,!1),c(i.out,e,t)||(i.out=o(e,t),s(i.out,r))},g=Promise.resolve(),_=0,v=async(n,r,i,a)=>{let o=await m(n,r,i),s=e;if(a&&a.overlap===`stack`){let e;if(d(o.base,o.out,n,r,a,t=>(e=t,{ok:!1,reason:`積みは後で求める`})),e){let n=e,r=Float64Array.from(n.center),i=await t(n);Yh({...n,center:r,start:Uint32Array.from(n.start)},i),s=()=>i}}let c=d(o.base,o.out,n,r,a,s);return h(n.length,Dm(r),Ch(r)),c};return{build(t,n,r,i){return f(t,n,r,i,e)},buildAsync(e,t,n,r){let i=_>0;_+=1;let a=g.then(async()=>(i&&await lh(),v(e,t,n,r)));return g=a.then(()=>{--_},()=>{--_}),a},buildCached(n,r,i,a,o){return!a||a.overlap!==`stack`?f(n,r,i,a,e):f(n,r,i,a,e=>{let n=Xh(e);if(n)return n;let r={...e,center:Float64Array.from(e.center),start:Uint32Array.from(e.start)};return qh.some(e=>Jh(e,r))||(qh.push(r),Promise.resolve().then(()=>t(r)).then(e=>{Yh(r,e),o?.()}).catch(e=>console.error(e)).finally(()=>{let e=qh.indexOf(r);e>=0&&qh.splice(e,1)})),Zh(e)??{ok:!1,reason:`積みの持ち上げはまだ求まっていない`}})},get allocations(){return a}}}function $h(e){return e.map(e=>({center:e.center.map(e=>({x:e.x,y:e.y,z:e.z})),shadow:e.shadow.map(e=>({x:e.x,y:e.y})),normal:e.normal.map(e=>({x:e.x,y:e.y})),lightSide:e.lightSide.slice()}))}function eg(e){let t=[];for(let n=0;n<e.count;n+=1){let r=[],i=[],a=[],o=[];for(let t=e.start[n];t<e.start[n+1];t+=1)r.push({x:e.center[t*3],y:e.center[t*3+1],z:e.center[t*3+2]}),i.push({x:e.shadow[t*2],y:e.shadow[t*2+1]}),a.push({x:e.normal[t*2],y:e.normal[t*2+1]}),o.push(e.lightSide[t]);t.push({center:r,shadow:i,normal:a,lightSide:o})}return t}function tg(e,t){let n=e*t,r={count:e,start:new Uint32Array(e+1),center:new Float64Array(n*3),shadow:new Float64Array(n*2),normal:new Float64Array(n*2),lightSide:new Float64Array(n)};for(let n=0;n<=e;n+=1)r.start[n]=n*t;return r}async function ng(e,t,n,r,i){let a=tg(e.length,Dm(t));return await Rh(a,e,t,n,r,i),eg(a)}var rg=0,ig=0,ag,og=new WeakMap;function sg(){return Promise.resolve()}function cg(e,t){let n=og.get(t);return n&&n.seq!==e?n.promise:void 0}function lg(e){return e.context?.isContextLost?.()?void 0:e.renderer}function ug(e,t){if(e!==document.querySelector(`canvas`))return;let n=document.getElementById(`draw-unavailable`);n&&n.hidden===t&&(n.hidden=!t,Be())}function dg(e,t,n=!1){t.resuming&&lg(t)?.firstImageAt?.()!=null&&(t.resuming=!1,ug(e,!1),n=!0),n&&e.dispatchEvent(new Event(Dg))}function fg(e,t,n){if(t.pageHidden)return;let r=t.context??Uo(e);if(r&&(t.context=r,t.webgl=!0,t.mesh=!0),!r||r.isContextLost?.()){ug(e,!0);return}let i=new AbortController,a=r.getExtension(`WEBGL_lose_context`),o=a?void 0:Jo(r);try{t.renderer=Wo(e,{...n,nonBlockingPrograms:!0,onProgramsRedrawn:n=>{n&&t.logsDraw&&t.snapshot&&De(t.snapshot),dg(e,t,!0)},inputPending:M_,drawRequested:w_,inputSign:j_,playing:()=>t.snapshot?.playing===!0,stretchPreparationPending:()=>t.stretchIdle?.pending()===!0},o?.context??r,i.signal)}catch(t){if(i.abort(),o?.release(),!r.isContextLost())throw t;ug(e,!0);return}t.rendererLifetime=i,t.loseExtension=a??void 0,t.releaseResources=o?.release,t.rendererBuilds+=1,t.snapshot&&(t.snapshot.rendererBuilds=t.rendererBuilds)}function pg(e,t){t.logsDraw=e===document.querySelector(`canvas`),t.logsDraw&&J(e,`描き手`);let n,r=!1,i=()=>{t.rendererLifetime?.abort(),t.rendererLifetime=void 0,t.releaseResources?.(),t.releaseResources=void 0,t.loseExtension=void 0,t.renderer=void 0,t.cameraFallback=!1,t.stretchJob=void 0,t.stretchFrameSeq+=1,t.stretchGeneration+=1,B_.delete(e);let n=z_.get(e);n?.path===`table`&&(n.path=`cpu`)},a=()=>{if(t.pageHidden||t.renderer)return;t.resuming=!0,fg(e,t,{cssW:t.viewportWidth,cssH:t.viewportHeight,dpr:t.dpr});let n=t.snapshot;!t.renderer||!n||og.get(e)?.pending||S_||n.playing||(t.sewFrame?X_(t.sewFrame,e,!1):_g({...t.resolved,stretch:n.params.stretch},e,t.stretches,t.resolved.stretch).catch(e=>console.error(e)))},o=()=>{if(!n||!r||t.pageHidden)return;let e=n;n=void 0,e.restoreContext()};e.addEventListener(`webglcontextlost`,a=>{a.preventDefault(),i(),r=!0,t.pageHidden||ug(e,!0),n&&!t.pageHidden&&lh().then(o)}),e.addEventListener(`webglcontextrestored`,()=>{n=void 0,a()}),e.isConnected&&(window.addEventListener(`pagehide`,()=>{t.pageHidden=!0,t.context&&!t.context.isContextLost?.()&&t.loseExtension&&(n=t.loseExtension,r=!1,Le(e),n.loseContext()),i()}),window.addEventListener(`pageshow`,r=>{r.persisted&&(t.pageHidden=!1,t.context?.isContextLost?.()?(ug(e,!0),n&&lh().then(o)):a())}))}function mg(e,t){let n=0,r=!1,i=!1,a=Yo({marks:{cameraPending:()=>t.cameraFallback===!0&&(i||t.renderer?.cameraLinkPending?.()===!0),warmPending:()=>t.renderer?.warmPending?.()===!0},redraw:()=>_g({...t.resolved,stretch:t.snapshot?.params.stretch??t.resolved.stretch},e,t.stretches,t.resolved.stretch).catch(e=>console.error(e))}),o=()=>{!r&&lg(t)&&a.armed()&&typeof requestAnimationFrame==`function`&&(r=!0,requestAnimationFrame(s))},s=()=>{r=!1,a.armed()&&lg(t)&&e.isConnected!==!1&&!cg(n,e)&&(!T_()&&!t.snapshot?.playing&&a.tick(),o())};return e=>{n=e,i=!0,a.afterDraw(),i=!1,o()}}var hg;function gg(e,t,n,r){if(hg?.canvas===e){if(t)return hg.meter;hg.remove(),hg=void 0}if(!t)return;hg?.remove();let i=n?e.getContext(`webgl2`):null,a=i?.getExtension(`WEBGL_debug_renderer_info`),o=i&&a?i.getParameter(a.UNMASKED_RENDERER_WEBGL):null,s=document.createElement(`div`);s.id=`perf-overlay`,document.body.append(s);let c=Em({start:r,renderer:typeof o==`string`?o:null,write:e=>{s.textContent=e}}),l=new Set,u=({pointerId:e})=>{l.add(e),c.pointerDown(e,performance.now())},d=({pointerId:e})=>{l.delete(e)&&c.pointerUp(e,performance.now())},f=()=>{let e=performance.now();for(let t of l)c.pointerUp(t,e);l.clear()};e.addEventListener(`pointerdown`,u,!0),window.addEventListener(`pointerup`,d,!0),window.addEventListener(`pointercancel`,d,!0),window.addEventListener(`blur`,f);let p=r,m=()=>{let e=performance.now();e-p>=1e3&&(c.tick(e),p=e),h=window.setTimeout(m,Math.ceil(wm-(performance.now()-p)))},h=window.setTimeout(m,wm);return hg={canvas:e,meter:c,remove(){window.clearTimeout(h),e.removeEventListener(`pointerdown`,u,!0),window.removeEventListener(`pointerup`,d,!0),window.removeEventListener(`pointercancel`,d,!0),window.removeEventListener(`blur`,f),s.remove()}},c}function _g(e,t,n,r){rg+=1;let i=rg,a=t??(typeof document<`u`?document.querySelector(`canvas`):null);ig+=1;let o=vg(i,e,t,n,r).finally(()=>{--ig,s.pending=!1}),s={seq:i,promise:o,pending:!0};return ag=s,a&&og.set(a,s),o}async function vg(e,t,n,i,a){if(typeof document>`u`||typeof window>`u`)throw Error(`drawTextWeaving requires a browser DOM`);let o=n??document.querySelector(`canvas`);if(!o)throw Error(`The page needs a canvas element`);let s=!oh.has(o);s&&await ch();let c=ym();c.begin();let l=Ph(t),{light:u,...d}=l,f=a===void 0?l:{...l,stretch:gh(a,3)},p=$m?.q??null,m={...f,strokeDataVersion:Dd,lineSvg:p},h;try{h=await km.get(m,c)}catch(t){let n=ag;if(ks(t)&&n&&n.seq!==e)return n.promise;throw t}let g=cg(e,o);if(g)return g;let{build:_,stitches:v,bounds:y,flow:b,fallback:x,stack:S,crossFallbacks:C,dataFallbacks:w,dataChars:T,lineSourceFallback:E,lineSvgNote:D,lineStitchNote:O,printLines:k}=h;s&&await lh();let A=f.printShow===`on`?k:void 0,j=f.printShow===`on`&&!k?await c.measureAsync(`source`,()=>km.outline(f.text,f.font)):void 0,M=j?cg(e,o):void 0;if(M)return M;let N=f.stitchLayout===`line`&&f.lineSource===`svg`,P=S;P&&(Fm&&Lm(Fm,P)?P=Fm:Fm=P);let F=P&&f.strokeOverlap===`stack`?{overlap:`stack`,press:f.strokeOverlapPress,candidates:P}:void 0,I=F?[F.candidates,F.press]:null,R=b;if(!R){Nm?.builds!==_&&(Nm={builds:_,orders:{}});let e=f.stitchStyle===`hand`?`hand`:`machine`;R=Nm.orders[e],R||(R=c.measure(`items`,()=>Ud(v,f.angle,f.pitch,e)),Nm.orders[e]=R,Pm+=1)}let z=R.order,ee=oh.get(o),te=ee?.itemsStage??Qh(),ne=i!==void 0&&i.length===v.length?Float64Array.from(i,e=>gh(e,3)):void 0,B=Uh(f),V=Th(f),U=[...B,V],re=ee?.zeroCache,ie;if(re&&Wm(re.stitches,v)&&Wh(re.key,U))ie=re;else{ie=await c.measureAsync(`items`,async()=>{let e=await ng(v,f,r(f.model),v.map(()=>0),0);return{stitches:v,key:U,center:uh(e,V)}});let t=cg(e,o);if(t)return t;ee=oh.get(o)}s&&await lh();let ae=hh(window.devicePixelRatio),W=window.innerWidth,oe=window.innerHeight,se={cssW:W,cssH:oe,dpr:ae,scale:1},G=f.cameraTilt,ce=f.cameraTurn,le=f.cameraZoom,ue=ie.center,{offsetX:K,offsetY:de,center:fe}=Ko({zeroCenter:ue,viewportWidth:W,viewportHeight:oe,panX:f.cameraPanX,panY:f.cameraPanY,devicePixelRatio:ae}),pe=ee?.itemsCache,me;if(pe&&Wm(pe.stitches,v)&&Wh(pe.key,B)&&Object.is(pe.stretch,f.stretch)&&Gm(pe.stretches,ne)&&Object.is(pe.offsetX,K)&&Object.is(pe.offsetY,de)&&Rm(pe.stackKey,I))me=pe;else{let t=await c.measureAsync(`items`,async()=>{let e=await te.buildAsync(v,f,ne,F);return Hh(e,K,de),e}),n=cg(e,o);if(n){let e=oh.get(o);return e&&e.itemsStage===te&&e.itemsCache&&e.itemsCache.typed!==t&&(e.itemsCache=void 0),n}ee=oh.get(o),me={stitches:v,key:B,stretch:f.stretch,stretches:ne,offsetX:K,offsetY:de,stackKey:I,typed:t,items:c.measure(`items`,()=>eg(t))}}let he=me.typed,ge=me.items,q=ee;if(!q&&s){await lh();let t=cg(e,o);if(t)return t;q=oh.get(o)}let _e=!1;if(q||(_e=!0,q={webgl:!1,viewportWidth:W,viewportHeight:oe,dpr:ae,rendererBuilds:0,stretchFrameSeq:0,stretchGeneration:0,itemsStage:te,localStitches:v,resolved:f,typedItems:he,offsetX:0,offsetY:0,printContours:j?.contours,printLines:A},oh.set(o,q),pg(o,q),fg(o,q,se)),_e){await lh();let t=cg(e,o);if(t)return t}let ve=lg(q),ye=q.webgl?G:0,be=q.webgl?ce:0,xe=q.webgl?le:1,Se=ye!==0||be!==0||xe!==1,Ce=q.mesh!==void 0;ve?.resize(se),q.viewportWidth=W,q.viewportHeight=oe,q.dpr=ae;let we=Se||Ce?{tilt:ye,turn:be,zoom:xe,center:fe}:void 0,Te={x:y.x+K,y:y.y+de,w:y.w,h:y.h},Ee=q.stitchesCache,Oe=Ee&&Ee.local===me.stitches&&Object.is(Ee.offsetX,K)&&Object.is(Ee.offsetY,de)?Ee.stitches:c.measure(`items`,()=>v.map(({a:e,b:t})=>({a:mh(e,K,de),b:mh(t,K,de)})));q.stitchesCache={local:me.stitches,offsetX:K,offsetY:de,stitches:Oe},o.style.position=`fixed`,o.style.left=`0px`,o.style.top=`0px`,o.style.transform=`none`;let ke=b&&f.stitchLayout===`stroke`&&f.strokeSource===`kanjivg`,Ae={bounds:Te,offsetX:K,offsetY:de,params:d,stitches:Oe,items:ge,display:{scale:1,dpr:ae,cssW:W,cssH:oe},view:{tilt:ye,turn:be,zoom:xe,center:fe},stitchBuilds:_,printShow:f.printShow,threadShow:f.threadShow,outlineBuilds:km.outlineBuilds,stitchOrder:z,stitchSectionStarts:R.starts,stitchOrderBuilds:Pm,stitchLayout:b?f.stitchLayout===`stroke`?`stroke`:f.stitchLayout===`line`?`line`:`flow`:`flat`,stitchLayoutNote:x??null,lineSource:b&&f.stitchLayout===`line`&&k?`svg`:`text`,lineSourceNote:f.stitchLayout===`line`?Hm(N?E:void 0,[...D===void 0?[]:[D],...O===void 0?[]:[O],...N?$m?.notes??[]:[]]):null,strokeOverlapNote:F?Bm(C):null,strokeSourceNote:ke?Um(w):null,strokeSourceDataChars:ke?T??null:null,rendererBuilds:q.rendererBuilds,animFrames:window.__textweaving?.animFrames??0,playing:window.__textweaving?.playing??!1,sewFrame:()=>R_.get(o)??null,sewTimeline:()=>{let e=z_.get(o);if(!e)return null;let t=q.stretchJob?.tableAt;return{...e,waits:{...e.waits},tableAt:e.tableAt??(t!==void 0&&t>e.pressAt?t:null)}},typedAllocations:te.allocations,wireClamps:H().clamps,wireUnconverged:H().unconverged,peek:()=>$h(ge),stretches:()=>p_(q),...fh?{setCamera:fh}:{},stageTimes:void 0};q.stretches=ne,q.sewFrame=void 0,q.stretchFrameSeq+=1,q.stack=F,q.localStitches=v,q.resolved=f,q.typedItems=he,q.zeroCache=ie,q.itemsCache=me,q.offsetX=K,q.offsetY=de,q.printContours=j?.contours,q.printLines=A,q.view=we,q.snapshot=Ae,q.lineSvgRead=p!==null;let je=Zm(q,L(f)),J=Ot({mesh:q.mesh,drawCamera:ve?.drawCamera!==void 0,layout:Ae.stitchLayout,stacked:q.stack!==void 0,threadShow:f.threadShow}),Me=J&&ve?.drawCamera?.(d_(q,he,me,ne,z,R.starts),je,me,c)===!0,Ne=f.perfOverlay===`on`||hg?.canvas===o;q.cameraFallback=J&&!Me&&ve?.cameraPending?.()===!0;let Pe=Me;if(ve&&!Me){let e=u_(q,he,ne,z,R.starts);Pe=ve.drawTyped(ah(e,f.threadShow),je,c)===!0}if((q.watchAfterDraw??=mg(o,q))(e),ve&&window.__textweavingStageSync===!0&&c.measure(`draw`,()=>dh(o)),Ae.stageTimes=c.finish(Oe.length),ve&&Ne){let{end:e,total:t}=Ae.stageTimes;gg(o,f.perfOverlay===`on`,q.webgl,e)?.frame({at:e,cpu:t,path:Me?`camera`:q.cameraFallback?`fallback`:`typed`})}let Fe=window.__textweaving===void 0;if(window.__textweaving=Ae,Pe&&q.logsDraw&&De(Ae),dg(o,q),h_(q)){let e=Ug(q);e.gpu&&Kg(q,e)}return q.stretchGeneration+=1,F_(q),Fe&&Mm(m),Ae}function yg(e){let t=e??document.querySelector(`canvas`);if(t)return oh.get(t)?.webgl}function bg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.snapshot?.strokeOverlapNote??null:null}function xg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.snapshot?.strokeSourceNote??null:null}function Sg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.snapshot?.strokeSourceDataChars??null:null}function Cg(e){let t=e??(typeof document>`u`?null:document.querySelector(`canvas`));if(t)return oh.get(t)?.snapshot?.lineSource}function wg(e){let t=e??(typeof document>`u`?null:document.querySelector(`canvas`));if(t)return oh.get(t)?.lineSvgRead}function Tg(e){let t=e??(typeof document>`u`?null:document.querySelector(`canvas`));return t?oh.get(t)?.snapshot?.lineSourceNote??null:null}function Eg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.snapshot?.stitchLayoutNote??null:null}var Dg=`textweaving:programs-redrawn`;async function Og(e){let t=e??document.querySelector(`canvas`);if(!t)return;let n=nh.get(t),r=n?.();for(;;){for(;r;)await r,r=n?.();let e=og.get(t);if(e?.pending){await e.promise;continue}let i=oh.get(t)?.renderer;if(await i?.whenProgramsSettled?.(),r=n?.(),!r&&og.get(t)===e&&oh.get(t)?.renderer===i)return}}var kg=()=>{let e=document.querySelector(`canvas`);return e?oh.get(e)?.renderer:void 0};typeof window<`u`&&typeof document<`u`&&(window.__textweavingProbe={whenProgramsSettled:()=>Og(),warmPending:()=>kg()?.warmPending?.()===!0,warmState:()=>({started:Am,pending:Am>jm.length,outcomes:[...jm]}),stitchCacheKeys:()=>km.keys(),firstImageAt:()=>{let e=kg()?.firstImageAt?.();return typeof e==`number`?e:null},setPassProbe:e=>{let t=kg();return t?.setPassProbe?(t.setPassProbe(e),!0):!1}});function Ag(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.renderer?.hairNote?.()??null:null}function jg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.renderer?.hairLayerNote?.()??null:null}function Mg(e){let t=e??document.querySelector(`canvas`);return t?oh.get(t)?.renderer?.materialNote?.()??null:null}function Ng(e,t){let n=t??document.querySelector(`canvas`);if(!n)return;let r=oh.get(n);r?.snapshot&&(r.snapshot.playing=e)}var Pg=Float64Array.from({length:9},(e,t)=>2*(t/8)**2),Fg=Float64Array.from([...Pg,5/2,3]);function Ig(e){let t=e.model===`wire`?Pg:Fg;if(!Eh(e))return t;let n=_h(e.phiRef);return!(n>0&&n<t[t.length-1])||t.some(e=>Math.abs(e-n)<=1e-9)?t:Float64Array.from([...t,n].sort((e,t)=>e-t))}function Lg(e){return e.mesh===!0&&lg(e)?.drawStretch!==void 0&&e.snapshot!==void 0&&e.resolved.threadShow!==`off`}var Rg=64,zg=0;function Bg(e){if(e.stack!==void 0)return!1;let t=Vg(e.resolved);return t!==void 0&&lg(e)?.stretchGpuUsable?.(t)===!0}function Vg(e){let t=e.model;return t===`wire`||t===`bezier`||t===`catenary`||t===`arch`?t:void 0}function Hg(e){return Number.isFinite(e.p)&&e.p>0?e.p:1}function Ug(e){let t=e.stack,n=[...Uh(e.resolved),t?.candidates??null,t?.press??null,Bg(e)],r=e.stretchJob;if(r&&Wh(r.key,n)&&Object.is(r.offsetX,e.offsetX)&&Object.is(r.offsetY,e.offsetY)&&Wm(r.stitches,e.localStitches))return r.stitches=e.localStitches,r;r?.controller.abort();let i={stitches:e.localStitches,key:n,offsetX:e.offsetX,offsetY:e.offsetY,steps:(function*(){})(),controller:new AbortController};if(n[n.length-1]===!0)for(i.steps=qg(i,e.resolved);!i.steps.next().done;);else i.steps=Jg(i,e.resolved,t);return e.stretchJob=i,i}var Wg=8;function Gg(e,t){let n=e.stitches,r=n.length,i=Ah(t),a=gh(t.align,1),{alignScale:o}=bh(t),s=t.model===`wire`,c=gh(t.twist,we),l=new Float32Array(r*Wg);for(let u=0;u<r;u+=1){let r=n[u],d=jh(Math.hypot(r.b.x-r.a.x,r.b.y-r.a.y),t,i),f=u*Wg;l[f]=r.a.x+e.offsetX,l[f+1]=r.a.y+e.offsetY,l[f+2]=r.b.x-r.a.x,l[f+3]=r.b.y-r.a.y,l[f+4]=s?ce(r,{align:a,alignScale:o}):c*pm(r),l[f+5]=s&&re(r)?1:0,l[f+6]=d,l[f+7]=P(r,d)}return l}function Kg(e,t){let n=lg(e);t.gpu&&t.inputsSent!==n&&n?.stretchInputs?.(t.gpu.inputs,Gg(t,e.resolved),t.stitches.length)===!0&&(t.inputsSent=n)}function*qg(e,t){let n=e.stitches,r=n.length,i=Dm(t),a=Ig(t),o=new Float64Array(r*i*3);for(let t=0;t<r;t+=1){let{a:r,b:a}=n[t];o[t*i*3]=r.x+e.offsetX,o[t*i*3+1]=r.y+e.offsetY,o[(t*i+i-1)*3]=a.x+e.offsetX,o[(t*i+i-1)*3+1]=a.y+e.offsetY}let s={count:r,start:Uint32Array.from({length:r+1},(e,t)=>t*i),center:o,shadow:new Float64Array,normal:new Float64Array,lightSide:new Float64Array,offsetX:e.offsetX,offsetY:e.offsetY},c=2*Math.PI,l=bh(t),u=Vg(t)??`wire`,d={model:u,inputs:e,count:r,wire:{model:u,phiMax:gh(t.phiMax,ye),p:u===`arch`?Hg(t):t.p,...u===`arch`?{archTable:Float32Array.from(k(Hg(t)))}:{},eRef:_h(t.phiRef),twist:gh(t.twist,we),alpha:(t.gravityAlpha%c+c)%c,beta:Math.min(Math.PI/2,Math.max(0,t.gravityBeta)),smax:l.smax,lref:l.lref,ratio:Eh(t),unit:Dh(t),points:i},light:{x:t.light.dir.x,y:t.light.dir.y,tanElevation:Math.tan(t.elevation)},knots:!0};e.gpu=d;let f=Array.from(a,()=>s);e.grid=a,e.levels={levels:f,stretches:a,gpu:{...d,knots:!1}},e.table={levels:f,stretches:a,gpu:d}}function*Jg(e,t,n){let i=e.stitches,a=i.length,o=Ig(t),s=o.length,c=Dm(t),{reserve:l,...u}=r(t.model),d=Array.from(o,()=>({count:a,start:Uint32Array.from({length:a+1},(e,t)=>t*c),center:new Float64Array(a*c*3),shadow:new Float64Array(a*c*2),normal:new Float64Array(a*c*2),lightSide:new Float64Array(a*c),offsetX:e.offsetX,offsetY:e.offsetY})),f=Math.min(Rg,Math.max(1,a)),p={count:f,start:Uint32Array.from({length:f+1},(e,t)=>t*c),center:new Float64Array(f*c*3),shadow:new Float64Array(f*c*2),normal:new Float64Array(f*c*2),lightSide:new Float64Array(f*c)};for(let n=0;n<s;n+=1){let r={...t,stretch:o[n]},s=d[n];for(let t=0;t<a;t+=f){let n=Math.min(f,a-t),o={...p,count:n,start:p.start.subarray(0,n+1)};Ih(o,i.slice(t,t+n),r,u),zg+=n,Hh(o,e.offsetX,e.offsetY),s.center.set(o.center.subarray(0,n*c*3),t*c*3),s.shadow.set(o.shadow.subarray(0,n*c*2),t*c*2),s.normal.set(o.normal.subarray(0,n*c*2),t*c*2),s.lightSide.set(o.lightSide.subarray(0,n*c),t*c),yield}}let m=n?yield*Xg(e,t,n,d):void 0;m||(e.grid=o,e.tops=yield*Yg(d,a),e.levels={levels:d,stretches:o},yield);let h=yield*r_(e,t,d,o);if(m){for(let e=0;e<s;e+=1)yield*$g(d[e],t,m,()=>[e,e,0]);if(h){let e=h.items.length;for(let n=0;n<e;n+=1)yield*$g(h.items[n],t,m,t=>Qg(o,h.knots[t*e+n]))}e.grid=o,e.tops=yield*Yg(d,a),e.levels={levels:d,stretches:o},yield}if(h){let t=h.items.length,n=new Float64Array(t*a);for(let e=0;e<t;e+=1){let t=h.items[e];for(let r=0;r<a;r+=1){let i=0;for(let e=t.start[r];e<t.start[r+1];e+=1)t.center[e*3+2]>i&&(i=t.center[e*3+2]);n[e*a+r]=i,(r+1)%Rg===0&&(yield)}yield}e.layerTops=n}e.table=h?{levels:d,stretches:o,layers:h}:e.levels,m?.fix&&e.table&&(e.table.stackLift=m.fix)}function*Yg(e,t){let n=new Float64Array(e.length*t);for(let r=0;r<e.length;r+=1){let i=e[r];for(let e=0;e<t;e+=1){let a=0;for(let t=i.start[e];t<i.start[e+1];t+=1)i.center[t*3+2]>a&&(a=i.center[t*3+2]);n[r*t+e]=a,(e+1)%Rg===0&&(yield)}}return n}function*Xg(e,t,n,r){let i=[];for(let a of r){let r=a.start[a.count],o=Float64Array.from(a.center.subarray(0,r*3));for(let t=0;t<r;t+=1)o[t*3]-=e.offsetX,o[t*3+1]-=e.offsetY;let s={...a,center:o},c,l=!1,u=e.controller.signal;for(sd(Bh(s,t,n),u).then(e=>{c=e},e=>{ks(e)||console.error(e),l=!0}),yield;c===void 0&&!l;)yield`wait`;let d=c;i.push(d&&d.ok&&d.s.length>=r&&d.lift.length>=r?{s:d.s,lift:d.lift}:void 0)}return i.fix=yield*Zg(e,t,n,r,i),i}function*Zg(e,t,n,r,i){let a=r.length;if(a<2)return;let o=Math.floor(a/2),s=r[o],c=s.start[s.count],l=Float64Array.from(s.center.subarray(0,c*3));for(let t=0;t<c;t+=1)l[t*3]-=e.offsetX,l[t*3+1]-=e.offsetY;let u=zc(Bh({...s,center:l},t,n));yield;let d=i[o],f=new Int32Array(c).fill(-1);for(let e=0;e<c;e+=1){let t=-1/0;for(let n=u.nbrStart[e];n<u.nbrStart[e+1];n+=1){let r=u.nbr[n],i=l[r*3+2]*(d?d.s[r]:1)+(d?d.lift[r]:0);i>t&&(t=i,f[e]=u.stitchOf[r])}}yield;let p=new Int32Array(c).fill(-1),m=new Int32Array(c).fill(-1),h=new Float32Array(c);for(let e=0;e<s.count;e+=1){let t=s.start[e],n=s.start[e+1],r=new Int32Array(n-t).fill(-1),i=-1;for(let e=t;e<n;e+=1)f[e]>=0&&(i=e),r[e-t]=i;i=-1;for(let e=n-1;e>=t;--e){f[e]>=0&&(i=e);let n=r[e-t],a=i;n>=0&&a>=0?(p[e]=f[n],m[e]=f[a],h[e]=a>n?(e-n)/(a-n):0):(n>=0||a>=0)&&(p[e]=m[e]=f[n>=0?n:a])}(e+1)%Rg===0&&(yield)}let g=new Float32Array(c*a);for(let e=0;e<a;e+=1){let t=i[e];if(t)for(let n=0;n<c;n+=1)g[n*a+e]=t.lift[n]}let _=Math.tan(t.elevation),v=t.light.dir,y=_!==0&&Number.isFinite(_)?[-v.x/_,-v.y/_]:[0,0],b=new Float64Array(s.count);for(let e=0;e<s.count;e+=1){let t=0;for(let n=s.start[e];n<s.start[e+1];n+=1){let e=1/0,r=-1/0;for(let t=0;t<a;t+=1){let i=g[n*a+t];i<e&&(e=i),i>r&&(r=i)}p[n]>=0&&r-e>t&&(t=r-e)}b[e]=t}return{depL:p,depR:m,weight:h,lift:g,grid:Float64Array.from(Ig(t)),shadowShift:y,range:b}}function Qg(e,t){let n=e.length,r=Math.min(e[n-1],Math.max(e[0],Number.isFinite(t)?t:e[0])),i=0;for(let t=1;t<n-1;t+=1)r>=e[t]&&(i=t);let a=Math.min(n-1,i+1),o=e[a]-e[i];return[i,a,o>0?Math.min(1,Math.max(0,(r-e[i])/o)):0]}function*$g(e,t,n,r){let i=Math.tan(t.elevation),a=t.light.dir;for(let t=0;t<e.count;t+=1){let[o,s,c]=r(t),l=n[o],u=n[s];for(let n=e.start[t];n<e.start[t+1];n+=1){let t=l?l.s[n]:1,r=l?l.lift[n]:0,o=t+((u?u.s[n]:1)-t)*c,s=r+((u?u.lift[n]:0)-r)*c;(o!==1||s!==0)&&(e.center[n*3+2]=e.center[n*3+2]*o+s,zh(e,n,a,i))}(t+1)%Rg===0&&(yield)}}var e_=32,t_=.1;function n_(e,t){return e<=0?t/4:(e+t)/2}function*r_(e,t,n,i){let a=e.stitches,o=a.length,s=i.length;if(o===0||s<2||s>e_||Ch(t)||n.some(e=>e.count!==o))return;let c=Dm(t);if(n.some(e=>e.start[o]!==o*c))return;let l,{reserve:u,...d}=r(t.model),f=(n,r)=>{let i=n.length;if(i===0)return[];(!l||l.count<i)&&(l={count:i,start:Uint32Array.from({length:i+1},(e,t)=>t*c),center:new Float64Array(i*c*3),shadow:new Float64Array(i*c*2),normal:new Float64Array(i*c*2),lightSide:new Float64Array(i*c)});let o={...l,count:i,start:l.start.subarray(0,i+1)};if(Ih(o,n.map(e=>a[e]),t,d,r),zg+=i,o.start[i]!==i*c)throw Error(`stretchLayersSteps: 線の点の数が threadPoints でない`);return Hh(o,e.offsetX,e.offsetY),n.map((e,t)=>({e:r[t],center:o.center.slice(t*c*3,(t+1)*c*3),shadow:o.shadow.slice(t*c*2,(t+1)*c*2),normal:o.normal.slice(t*c*2,(t+1)*c*2),lightSide:o.lightSide.slice(t*c,(t+1)*c)}))},p=(e,t)=>{let r=n[e],a=t*c;return{e:i[e],center:r.center.slice(a*3,(a+c)*3),shadow:r.shadow.slice(a*2,(a+c)*2),normal:r.normal.slice(a*2,(a+c)*2),lightSide:r.lightSide.slice(a,a+c)}},m=(e,t,n)=>{let r=0;for(let i=0;i<e.center.length;i+=1){let a=Math.abs((e.center[i]+t.center[i])/2-n.center[i]);a<=r||(r=Number.isFinite(a)?a:1/0)}return r},h=[],g=[];for(let e=0;e<o;e+=1){h.push(Array.from({length:s},(t,n)=>p(n,e)));for(let t=0;t+1<s;t+=1)g.push({line:e,left:h[e][t],right:h[e][t+1]});(e+1)%Rg===0&&(yield)}for(;g.length>0;){let e=new Map;for(let t=0;t<g.length;t+=Rg){let n=g.slice(t,t+Rg),r=f(n.map(e=>e.line),n.map(e=>n_(e.left.e,e.right.e)));n.forEach((t,n)=>{let i=m(t.left,t.right,r[n]);if(!(i>t_))return;let a=e.get(t.line)??[];a.push({q:t,mid:r[n],error:i}),e.set(t.line,a)}),yield}let t=[],n=0;for(let[r,i]of e){let e=h[r];i.sort((e,t)=>t.error-e.error);for(let{q:n,mid:a}of i){if(e.length>=e_)break;e.splice(e.indexOf(n.left)+1,0,a),t.push({line:r,left:n.left,right:a},{line:r,left:a,right:n.right})}n+=1,n%Rg===0&&(yield)}g=t}let _=s;for(let e of h)e.length>_&&(_=e.length);let v=_,y=new Float32Array(o*v),b=[];for(let t=0;t<v;t+=1){let r={count:o,start:n[0].start.slice(),center:new Float64Array(o*c*3),shadow:new Float64Array(o*c*2),normal:new Float64Array(o*c*2),lightSide:new Float64Array(o*c),offsetX:e.offsetX,offsetY:e.offsetY};for(let e=0;e<o;e+=1){let n=h[e],i=n[Math.min(t,n.length-1)],a=e*c;r.center.set(i.center,a*3),r.shadow.set(i.shadow,a*2),r.normal.set(i.normal,a*2),r.lightSide.set(i.lightSide,a),y[e*v+t]=i.e,(e+1)%Rg===0&&(yield)}b.push(r),yield}return{items:b,knots:y}}var i_=4,a_;function o_(e,t,n){let i=e.stretchJob,a=e.localStitches,o=a.length;if(!i||i.stitches!==a||o===0||n===i.levels&&i.table!==i.levels)return;if(n.gpu)return lg(e)?.stretchTop?.(n,t,gh(e.resolved.stretch,3));let s=n.layers;if(s&&n===i.table&&i.layerTops)return s_(s,i.layerTops,o,t,gh(e.resolved.stretch,3),n.stackLift);let c=i.grid,l=i.tops;if(!c||!l||l.length!==c.length*o)return;let u=c.length,d=gh(e.resolved.stretch,3),f=Math.min(i_,o),p=new Int32Array(f).fill(-1),m=new Float64Array(f).fill(-1/0);for(let e=0;e<o;e+=1){let n=t!==void 0&&t.length===o?t[e]:d,r=Math.min(c[u-1],Math.max(c[0],Number.isFinite(n)?n:c[0])),i=0;for(let e=1;e<u-1;e+=1)r>=c[e]&&(i=e);let a=c[i+1]-c[i],s=a>0?Math.min(1,Math.max(0,(r-c[i])/a)):0,h=l[i*o+e],g=h+(l[(i+1)*o+e]-h)*s;if(!(g>m[f-1]))continue;let _=f-1;for(;_>0&&g>m[_-1];)m[_]=m[_-1],p[_]=p[_-1],--_;m[_]=g,p[_]=e}let h=Dm(e.resolved);a_&&a_.start[1]===h||(a_={count:1,start:Uint32Array.from([0,h]),center:new Float64Array(h*3),shadow:new Float64Array(h*2),normal:new Float64Array(h*2),lightSide:new Float64Array(h)});let g=a_,{reserve:_,...v}=r(e.resolved.model),y=0;for(let n of p){if(n<0)continue;let r=t!==void 0&&t.length===o?t[n]:d;Ih(g,[a[n]],e.resolved,v,[r]);for(let e=0;e<h;e+=1)g.center[e*3+2]>y&&(y=g.center[e*3+2])}return y}function s_(e,t,n,r,i,a){let o=e.items.length,s=e.knots,c=r!==void 0&&r.length===n,l=a&&c?(e,t)=>c_(a,r,e,r[t]):void 0,u=Math.min(i_,n),d=new Int32Array(u).fill(-1),f=new Float64Array(u).fill(-1/0),p=new Int32Array(u),m=new Float64Array(u);for(let e=0;e<n;e+=1){let c=r!==void 0&&r.length===n?r[e]:i,h=e*o,g=Math.min(s[h+o-1],Math.max(s[h],Number.isFinite(c)?c:s[h])),_=0;for(let e=1;e<o-1;e+=1)g>=s[h+e]&&s[h+e+1]>s[h+e]&&(_=e);let v=s[h+_],y=s[h+_+1],b=v<=0,x=b?Math.sqrt(Math.max(g,0)):g-v,S=b?Math.sqrt(Math.max(y,0)):y-v,C=S>0?Math.min(1,Math.max(0,x/S)):0,w=t[_*n+e],T=w+(t[(_+1)*n+e]-w)*C+(l&&a?.range?a.range[e]:0);if(!(T>f[u-1]))continue;let E=u-1;for(;E>0&&T>f[E-1];)f[E]=f[E-1],d[E]=d[E-1],p[E]=p[E-1],m[E]=m[E-1],--E;f[E]=T,d[E]=e,p[E]=_,m[E]=C}let h=0;for(let t=0;t<u;t+=1){let n=d[t];if(n<0)continue;let r=e.items[p[t]],i=e.items[p[t]+1],a=m[t];for(let e=r.start[n];e<r.start[n+1];e+=1){let t=r.center[e*3+2]+(i.center[e*3+2]-r.center[e*3+2])*a+(l?l(e,n):0);t>h&&(h=t)}}return h}function c_(e,t,n,r){let i=e.grid.length,a=t=>{let[r,a,o]=Qg(e.grid,t),s=e.lift[n*i+r];return s+(e.lift[n*i+a]-s)*o},o=e.depL[n];if(o<0)return 0;let s=a(r),c=a(t[o])-s,l=e.depR[n];return c+((l<0?c:a(t[l])-s)-c)*e.weight[n]}function l_(e){let t=e.resolved,n=Ah(t),r=[n,t.k,t.heightMode,t.heightMax,t.stitchLayout],i=e.flowL0;if(i&&Wm(i.stitches,e.localStitches)&&Wh(i.key,r))return i.l0;let a=Float64Array.from(e.localStitches,e=>P(e,jh(Math.hypot(e.b.x-e.a.x,e.b.y-e.a.y),t,n)));return e.flowL0={stitches:e.localStitches,key:r,l0:a},a}function u_(e,t,n,r,i){if(t.count!==e.localStitches.length)return t;let a=f_(e,n,r,i);return a?{...t,flow:a}:t}function d_(e,t,n,r,i,a){let o=e.resolved,s=[r,i,a,o.stretchGroup,o.stretch,o.stretchMode,Dh(o),o.material,o.fuzzAmount],c=e.cameraFlow;if(c&&c.key===n&&c.source===t&&Wh(c.inputs,s))return c.items;let l=u_(e,t,r,i,a);return e.cameraFlow={key:n,source:t,inputs:s,items:l},l}function f_(e,t,n,r){let i=e.resolved;if(!(Number.isFinite(i.fuzzAmount)&&i.fuzzAmount>0)&&l(i.material)?.traits?.flow!==!0)return;let a=e.localStitches.length;return{stretches:t!==void 0&&t.length===a?t:new Float64Array(a).fill(gh(i.stretch,3)),l0:l_(e),mode:Eh(i)?`ratio`:`absolute`,unit:Dh(i),order:n,starts:r,group:i.stretchGroup}}function p_(e){return e.stretches?Array.from(e.stretches):e.localStitches.map(()=>e.resolved.stretch)}function m_(e){let t=e.resolved.fuzzAmount;return e.snapshot?.stitchLayout===`line`&&!(Number.isFinite(t)&&t>0)}function h_(e){let t=e.renderer;if(!Lg(e)||Ch(e.resolved)||t?.prepareStretch===void 0)return!1;let n=t.stretchStyleUsable;return n===void 0||n(Zm(e,L(e.resolved)))}function g_(e){if(!h_(e))return!1;let t=Ug(e);return t.table!==void 0&&e.renderer?.stretchReady?.(t.table,Zm(e,L(e.resolved)))===!0}function __(e,t,n){let r=e.renderer;if(!h_(e)||!r?.prepareStretch)return`refused`;let i=Ug(e),a=Zm(e,L(e.resolved)),o=m_(e);if(Kg(e,i),i.gpu&&i.table)return v_(i,i.table,r,r.prepareStretch,a,t,n);for(;!i.table&&t();){if(o&&i.levels&&r.stretchReady?.(i.levels,a)!==!0){if(r.prepareStretch(i.levels,a,t,!1,n)===`refused`)return`refused`;continue}let e=i.steps.next();if(e.done&&!i.table)return`refused`;if(e.value===`wait`)break}return i.table?v_(i,i.table,r,r.prepareStretch,a,t,n):`pending`}function v_(e,t,n,r,i,a,o){let s=e.tableAt!==void 0&&n.stretchReady?.(t,i)===!0,c=r(t,i,a,!1,o);return c===`ready`&&!s&&(e.tableAt=performance.now()),c}var y_=!1,b_=!1;function x_(){if(b_||typeof window>`u`||typeof window.addEventListener!=`function`)return;b_=!0;let e=()=>{y_=!0};for(let t of[`pointerdown`,`keydown`,`input`])window.addEventListener(t,e,{capture:!0,passive:!0})}var S_=!1;function C_(e){S_=e}function w_(){return S_||ig>0}function T_(){return w_()||M_()}var E_=180,D_=`body > details`,O_=0;function k_(){--O_,O_>0&&requestAnimationFrame(k_)}function A_(e){e.target instanceof Element&&e.target.closest(D_)&&(O_===0&&requestAnimationFrame(k_),O_=E_)}if(typeof window<`u`&&typeof window.addEventListener==`function`)for(let e of[`pointermove`,`pointerdown`])window.addEventListener(e,A_,{capture:!0,passive:!0});function j_(){let e=globalThis.document?.querySelector(D_);if(!e)return!1;try{if(e.querySelector(`select:open`))return!0}catch{}return O_>0&&e.matches(`:hover`)}function M_(){let e=globalThis.navigator?.scheduling;return typeof e?.isInputPending==`function`&&e.isInputPending()===!0}var N_=12,P_=4;function F_(e,t){h_(e)&&(e.stretchIdle??=fm({requestIdle(e){x_(),typeof globalThis.requestIdleCallback==`function`?globalThis.requestIdleCallback(e,{timeout:200}):setTimeout(()=>e(),16)},generation:()=>e.stretchGeneration,inputSeen:()=>y_,clearInputSeen(){y_=!1},inputPending:M_,advance(t,n,r){let i=performance.now(),a=zg,o=n&&!n.didTimeout?N_:P_,s=()=>{if(t()||zg-a+Rg>512)return!1;let e=performance.now()-i;return e>=o?!1:!n||n.didTimeout||n.timeRemaining()>1||e===0};try{return __(e,s,r)}catch(e){return console.error(e),`refused`}},settle(t){let n=e.stretchWaiters;e.stretchWaiters=void 0;for(let r of n??[])r(t===`ready`&&g_(e))}})).schedule(t)}var I_=new WeakMap,L_=new WeakMap,R_=new WeakMap,z_=new WeakMap,B_=new WeakMap,V_=new WeakMap;function H_(e){let t=(z_.get(e)?.press??0)+1,n=performance.now(),r=oh.get(e),i=r?.snapshot?.playing===!0,a=r?.stretchIdle?.pending()===!0,o=r!==void 0&&g_(r),s=o?r.stretchJob:void 0;B_.delete(e),V_.delete(e),s?.table&&B_.set(e,s.table);let c={press:t,pressAt:n,programsAt:null,playbackAt:null,firstVisibleAt:null,tableAt:s?.tableAt??null,path:null,playingAtPress:i,tableReadyAtPress:o,preparationAtPress:a,planAt:null,ticks:0,longestTickMs:0,waits:{drawing:0,programs:0,targets:0,other:0}};return z_.set(e,c),c}function U_(e,t=performance.now()){let n=z_.get(e);n&&n.playbackAt===null&&(n.programsAt=t,n.playbackAt=performance.now())}function W_(e){if(!e)return;R_.delete(e);let t=oh.get(e);t&&(t.sewFrame=void 0)}function G_(e,t){let n=oh.get(e),r=n&&lg(n),i=z_.get(e),a=!0;if(n&&r&&n.resolved.threadShow!==`off`){let o=Zm(n,L(n.resolved)),s=B_.get(e),c=!1;s&&i?.path!==`cpu`&&I_.get(e)!==`cpu`&&(c=r.sewTableReady?.(s,o,t)===`pending`);let l=r.sewProgramsReady?.(n.typedItems,o)??!0;l||t?.(`programs`),a=l&&!c}return a}function K_(e){let t=oh.get(e),n=t?.snapshot;if(!t||!n)return;let{stitchOrder:r,stitchSectionStarts:i}=n,a=l_(t);return{order:r,starts:i,base:a,rates:Eh(t.resolved)?a:Mh(t.localStitches,t.resolved),gaps:Yd(t.localStitches,r,i)}}function q_(e,t){let n={minX:1/0,minY:1/0,maxX:-1/0,maxY:-1/0};for(let r=0;r<e.length;r+=1){if(!(t.visible[r]>0))continue;let{a:i,b:a}=e[r],o=Math.min(1,t.visible[r]/t.length[r]),s=i.x+(a.x-i.x)*o,c=i.y+(a.y-i.y)*o;n.minX=Math.min(n.minX,i.x,s),n.minY=Math.min(n.minY,i.y,c),n.maxX=Math.max(n.maxX,i.x,s),n.maxY=Math.max(n.maxY,i.y,c)}return n}function J_(e,t){let{stitchOrder:n,stitchSectionStarts:r}=t,i=new Float32Array(e.localStitches.length*4);for(let t=0;t+1<r.length;t+=1){let a=r[t],o=r[t+1];if(a>=o)continue;let{a:s,b:c}=e.localStitches[n[a]];for(let e=a;e<o;e+=1)i.set([s.x,s.y,c.x,c.y],n[e]*4)}return i}function Y_(e,t,n,r){if(!Number.isFinite(n))return!1;let i=K_(e);if(!i)return!1;let a=t.width/(t.fuzz?.amount??0);if(!(a>0&&Number.isFinite(a)))return!1;let o=0;for(let e=0;e<i.base.length;e+=1)if(o+=Math.ceil((i.base[e]+i.rates[e]*r)/a)+1,o>=n)return!0;return!1}function X_(e,t,n=!e.done,r=!0,i){let a=oh.get(t),o=a?.snapshot;if(!a||!o||e.visible.length!==a.localStitches.length)return;let s=lg(a),c=hg?.canvas===t?hg.meter:void 0,l=c?performance.now():0,{visible:u,stretch:d,done:f}=e,p=f?{...a.resolved,stretch:d[0]??0}:a.resolved,m=r=>{a.stretchFrameSeq+=1,a.itemsCache=void 0,a.stretches=f?void 0:d,a.resolved=p,a.sewFrame=e,o.playing=n,R_.set(t,{visible:u,stretch:d,done:f,material:e.material,path:r})};if(!s){m(`cpu`);return}if(!r&&u.some(e=>e>0))return`pending`;let h=z_.get(t),g=Zm(a,L(a.resolved)),_=B_.get(t);if(h&&h.path===null){let e=o.params.stretch,n=I_.get(t),r=n!==`cpu`&&_!==void 0&&s.sewTableReady?.(_,g,i);if(r===`pending`)return`pending`;let c=r?s.sewHairLimit?.(g)??1/0:1/0;h.path=lf({...n?{forced:n}:{},tableReady:r===!0,model:a.resolved.model,start:e,hairLimited:Y_(t,g,c,Math.max(0,Math.min(e,3)))})}let v=!f&&h_(a)?q_(o.stitches,e):void 0,y=v&&_&&a.stretchJob?.table===_&&(_.gpu||_.layers)?o_(a,d,_):void 0,b=`cpu`;if(v&&_&&h?.path===`table`){let n=V_.get(t);!n&&(g.fuzz?.amount??0)>0&&(n=J_(a,o),V_.set(t,n));let c=d.reduce((e,t)=>e+t,0)/Math.max(1,d.length),l=s.drawSewStretch?.(_,{e:c,sew:{frame:e,cameraBox:v,...n?{needles:n}:{}},...y===void 0?{}:{zLimit:y}},g,r,i);if(l===`pending`)return l;if(l===`drawn`){b=`table`;let{localStitches:t,resolved:n,stack:r,offsetX:i,offsetY:s}=a;o.peek=()=>{let o=(a.levelStage??=Qh()).buildCached(t,n,e.stretch,r);return Hh(o,i,s),eg(cf(o,e))}}}if(b===`cpu`){let n=a.itemsStage.buildCached(a.localStitches,p,e.stretch,a.stack);a.itemsCache=void 0,Hh(n,a.offsetX,a.offsetY);let r=cf(n,e),c=V_.get(t);c||(c=J_(a,o),V_.set(t,c));let l=new Float32Array(r.count*4),d=new Float64Array(r.count);r.sourceLines.forEach((e,t)=>{l.set(c.subarray(e*4,e*4+4),t*4),d[t]=u[e]}),r.sew={visible:d,needles:l,...v?{cameraBox:v}:{},...v&&_?{cameraTable:_}:{},...y===void 0?{}:{cameraZLimit:y}};let m=s.drawTyped(ah(r,p.threadShow),g,void 0,i);if(m===!1&&!a.resuming)return`pending`;o.peek=()=>eg(r),f&&(o.items=o.peek(),m===!0&&a.logsDraw&&De(o))}if(m(b),dg(t,a),c){let e=performance.now();c.frame({at:e,cpu:e-l,path:`typed`})}if(h&&h.playbackAt!==null&&h.firstVisibleAt===null){for(let e=0;e<u.length;e+=1)if(u[e]>0){h.firstVisibleAt=performance.now();break}}o.animFrames+=1,o.typedAllocations=a.itemsStage.allocations}function Z_(e,t,n,r){let i=n??document.querySelector(`canvas`);if(!i)return;let a=oh.get(i);if(!a?.snapshot)return;a.stretchFrameSeq+=1,a.resolved={...a.resolved,stretch:gh(e,3)},a.stretches=!t&&r!==void 0&&r.length===a.localStitches.length?Float64Array.from(r,e=>gh(e,3)):void 0,a.itemsCache=void 0,a.sewFrame=void 0;let o=a.snapshot,s=lg(a);if(!s)return o.playing=!t,o;let c=Zm(a,L(a.resolved)),l=!1,u,d=a.resolved.model===`wire`&&(a.stretches?a.stretches.some(e=>e>2):a.resolved.stretch>2);if(!t&&!d&&Lg(a)&&h_(a)){let e=Ug(a);if(e.table&&s.stretchReady?.(e.table,c)===!0)u=e.table;else if(m_(a)&&!e.gpu&&!a.stack){for(;!e.levels&&!e.steps.next().done;);e.levels&&s.prepareStretch?.(e.levels,c,()=>!0,!0)===`ready`&&(u=e.levels)}(u===void 0||u!==e.table)&&F_(a,{urgent:!0})}if(I_.get(i)===`cpu`&&(u=void 0),u){let e=hg?.canvas===i?hg.meter:void 0,t=e?performance.now():0,n=a.stretches?Float32Array.from(a.stretches):void 0,r=f_(a,a.stretches,o.stitchOrder,o.stitchSectionStarts),d=o_(a,a.stretches,u);if(l=s.drawStretch?.(u,{e:a.resolved.stretch,lines:n,...r?{flow:r}:{},...d===void 0?{}:{zLimit:d}},c)===!0,l&&e){let n=performance.now();e.frame({at:n,cpu:n-t,path:`typed`})}}if(l){let e=a.resolved,t=a.stretches,n=a.localStitches,r=a.stack,i=a.offsetX,s=a.offsetY;o.peek=()=>{let o=(a.levelStage??=Qh()).buildCached(n,e,t,r);return Hh(o,i,s),eg(o)}}else{let e=a.stretchFrameSeq,n=()=>{if(lg(a)!==s)return;let r=hg?.canvas===i?hg.meter:void 0,c=r?performance.now():0;a.typedItems=a.itemsStage.buildCached(a.localStitches,a.resolved,a.stretches,a.stack,()=>{a.stretchFrameSeq===e&&oh.get(i)===a&&a.snapshot===o&&n()}),Hh(a.typedItems,a.offsetX,a.offsetY);let l=u_(a,a.typedItems,a.stretches,o.stitchOrder,o.stitchSectionStarts),u=s.drawTyped(ah(l,a.resolved.threadShow),Zm(a,L(a.resolved)));if(r){let e=performance.now();r.frame({at:e,cpu:e-c,path:`typed`})}let d=a.localStitches,f=a.resolved,p=a.stretches,m=a.stack,h=a.offsetX,g=a.offsetY;o.peek=()=>{let e=(a.levelStage??=Qh()).buildCached(d,f,p,m);return Hh(e,h,g),eg(e)},t&&(o.items=eg(a.typedItems),u===!0&&a.logsDraw&&De(o))};n()}return L_.set(i,l?`table`:`cpu`),dg(i,a),o.animFrames+=1,o.playing=!t,o.typedAllocations=a.itemsStage.allocations,o}var Q_=3e3;function $_(e,{from:t,to:n,duration:r}){if(e<0)return t;if(r<=0||e>=r)return n;if(t===n)return t;let i=e/r,a=i*i*(3-2*i);return t+(n-t)*a}function ev(e){let t=null,n=()=>{let t=e.duration?.();return typeof t==`number`&&Number.isFinite(t)&&t>0?t:Q_},r=()=>{t&&(t.frame!==null&&cancelAnimationFrame(t.frame),t=null,e.playing(!1))},i=n=>{let r=t;if(!r)return;r.startedAt===null&&(r.startedAt=n);let a=n-r.startedAt,o=a>=r.duration,s=$_(a,{from:r.from,to:r.to,duration:r.duration}),c=o?void 0:r.lines?.map(e=>$_(a,{from:e,to:r.to,duration:r.duration}));e.draw(s,o,c),o?(t=null,e.finish(r.to)):r.frame=requestAnimationFrame(i)};return{play(r){if(t?.to===r)return;let a=e.start?.()??e.value(),o=e.drawnStretches?.()?.slice();if(!t&&(o?o.every(e=>e===r):a===r))return;let s=t;s?.frame!==null&&s?.frame!==void 0&&cancelAnimationFrame(s.frame),t={from:a,lines:o,to:r,duration:n(),startedAt:null,frame:null},e.playing(!0),e.reducedMotion()?(e.draw(r,!0),t=null,e.finish(r)):t.frame=requestAnimationFrame(i)},stop:r}}var tv=4,nv=2**-53;function rv(e,t,n,r,i,a){let o=e.length;if(o===0)return;let s=(n,r)=>{let i=t[n];return i>0?Math.min(1,Math.max(0,(r-e[n])/i)):+(r>=e[n])},c=new Float64Array(o);for(let t=1;t<o;t+=1)c[t]=Math.min(e[t],c[t-1]+i);let l=1;for(;l<o;)l*=2;let u=null,d=(t,n)=>{if(t<0)return-1;if(!u){u=new Float64Array(2*l).fill(1/0);for(let t=0;t<o;t+=1)u[l+t]=e[t]-t*i;for(let e=l-1;e>=1;--e)u[e]=Math.min(u[2*e],u[2*e+1])}let r=l+t;if(u[r]<=n)return t;for(;;){if(r===1)return-1;if(r%2==1&&u[r-1]<=n){--r;break}r=Math.floor(r/2)}for(;r<l;)r=u[2*r+1]<=n?2*r+1:2*r;return r-l},f=[];for(let t=0;t<o&&!(n<c[t]);t+=1){let o=n-t*i;f.length=0;let l=t,u;for(;;){let e=n-(t-l)*i;if(e<0||e<c[l]){u=0;break}let r=s(l,e);if(l===0){u=r;break}if(r>=1){u=1;break}if(r>0){f.push(l),--l;continue}let a=n-(t-l+1)*i;if(a<0||a<c[l-1]){u=0;break}let p=d(l-1,o);for(;p>=0&&s(p,n-(t-p)*i)<=0;)p=d(p-1,o);if(p<0){u=0;break}f.push(-(l-p)),l=p}let p=u;for(let e=f.length-1;e>=0;--e){let a=f[e];if(a>=0)p=Math.min(1,1-(1-r*p)*(1-s(a,n-(t-a)*i)));else if(-a<=tv)for(let e=0;e<-a;e+=1)p=Math.min(1,1-(1-r*p));else p=Math.min(1,p*r**+-a),p<nv&&(p=0)}if(p>0)a(t,p);else if(n<=e[t])break}}function iv(e,t,n,r,i,a=0,o=0){let s=Float64Array.from(t),c=Number.isFinite(r)&&r>0;if(c&&a>0&&o>0)return ov(s,e,t,n,r,i,a,o);if(c&&a>0)return av(s,e,t,n,r,i,a);let l=c?Math.floor(Math.max(0,i)/r):1/0,u=0;for(let a=0;a<e.length;a+=1){let o=e[a],c=t[o];if(c===n)s[o]=n;else{if(u<l)s[o]=n;else if(u===l)s[o]=$_(i-u*r,{from:c,to:n,duration:r});else break;u+=1}}return s}function av(e,t,n,r,i,a,o){let s=Math.max(0,a),c=Math.floor(s/i),l=0,u=0;for(let a=0;a<t.length;a+=1){let d=t[a],f=n[d];if(f===r){e[d]=r;continue}let p=Math.min(1,Math.max(0,(s-u*i)/i)),m=u===0?p:Math.min(1,1-(1-o*l)*(1-p));if(m<=0&&u>c)break;m>=1?e[d]=r:m>0&&(e[d]=f+(r-f)*(m*m*(3-2*m))),l=m,u+=1}return e}function ov(e,t,n,r,i,a,o,s){let c=[];for(let i=0;i<t.length;i+=1){let a=t[i];n[a]===r?e[a]=r:c.push(a)}let l=c.length,u=new Float64Array(l);for(let e=0;e<l;e+=1)u[e]=e*i;return rv(u,new Float64Array(l).fill(i),Math.max(0,a),o,s,(t,i)=>{let a=c[t],o=n[a];e[a]=i>=1?r:o+(r-o)*(i*i*(3-2*i))}),e}function sv(e){if(e.length===0)return 0;let t=0;for(let n=0;n<e.length;n+=1)t+=e[n];return t/e.length}function cv(e){let t=null,n=()=>{t&&(t.frame!==null&&cancelAnimationFrame(t.frame),t=null,e.playing(!1))},r=n=>{let i=t;if(!i)return;i.startedAt===null&&(i.startedAt=n);let a=n-i.startedAt;if(a>=i.total){let n=new Float64Array(i.from.length).fill(i.to);i.current=n,t=null,e.draw(n,i.to,!0),e.finish(i.to);return}let o=iv(i.order,i.from,i.to,i.lineMs,a,i.pull,i.delay);i.current=o,e.draw(o,sv(o),!1),i.frame=requestAnimationFrame(r)};return{play(n){if(t?.to===n)return;let i=Array.from(e.order()),a=i.length,o=t?.current??e.drawnStretches?.(),s=o?.length===a?o.slice():new Float64Array(a).fill(e.start?.()??e.value());if(!t&&s.every(e=>e===n))return;t?.frame!==null&&t?.frame!==void 0&&cancelAnimationFrame(t.frame);let c=n<sv(s)?i:i.reverse(),l=0;for(let e=0;e<s.length;e+=1)s[e]!==n&&(l+=1);let u=e.lineDuration(),d=e.pull?.()??0,f=e.pullDelay?.()??0,p=Number.isFinite(u)&&u>0?l*u:0,m=t!==null;if(t={order:c,from:s,to:n,lineMs:u,pull:d,delay:f,total:p,startedAt:null,frame:null,current:s},m||e.playing(!0),e.reducedMotion()){let r=new Float64Array(a).fill(n);t=null,e.draw(r,n,!0),e.finish(n)}else t.frame=requestAnimationFrame(r)},stop:n}}var lv=class e extends EventTarget{static fps=60;snap;_accel=0;_decay=0;_brake=0;scalar;n;pos;tgt;vel;dir;perp;active=!1;_phase=`idle`;d0=0;constructor(e,t,n,r={}){super();let i=r.value??0;this.scalar=typeof i==`number`;let a=this.scalar?1:Array.isArray(i)?i.length:0;if(!(a>=1))throw RangeError(`SmoothInOut: value must be a number or a non-empty number[]`);if(this.n=a,this.pos=new Float64Array(a),this.tgt=new Float64Array(a),this.vel=new Float64Array(a),this.dir=new Float64Array(a),this.perp=new Float64Array(a),this.read(i,this.pos,`value`),this.tgt.set(this.pos),this.accel=e,this.decay=t,!(n>=0)||!Number.isFinite(n))throw RangeError(`SmoothInOut: snap must be >= 0 (got ${n})`);this.snap=n,this.brake=r.brake??2}get axes(){return this.n}get accel(){return this._accel}set accel(e){if(!(e>0)||!Number.isFinite(e))throw RangeError(`SmoothInOut: accel must be > 0 (got ${e})`);this._accel=e}get decay(){return this._decay}set decay(e){if(!(e>0&&e<1))throw RangeError(`SmoothInOut: decay must be in (0, 1) (got ${e})`);this._decay=e}get brake(){return this._brake}set brake(e){if(!(e>0)||!Number.isFinite(e))throw RangeError(`SmoothInOut: brake must be > 0 (got ${e})`);this._brake=e}get value(){return this.out(this.pos,1)}get target(){return this.out(this.tgt,1)}get velocity(){return this.out(this.vel,1/e.fps)}get speed(){let t=0;for(let e=0;e<this.n;e++)t+=this.vel[e]*this.vel[e];return Math.sqrt(t)/e.fps}get idle(){return!this.active}get phase(){return this._phase}get progress(){return!this.active||!(this.d0>0)?1:Math.min(1,Math.max(0,1-this.dist()/this.d0))}get eta(){if(!this.active)return 0;if(!(this.snap>0))return 1/0;let t=e.fps,n=this._accel*t*t,r=-Math.log(1-this._decay)*t,i=this._brake*n,a=0;for(let e=0;e<this.n;e++)a+=(this.tgt[e]-this.pos[e])**2;a=Math.sqrt(a);let o=0;if(a>0)for(let e=0;e<this.n;e++)o+=this.vel[e]*(this.tgt[e]-this.pos[e])/a;let s=0;if(o<0){let e=-o/i;s+=e,a+=-o*e/2,o=0}if(a<=this.snap)return s*1e3;let c=0,l=o-r*a;if(l<0){let e=.5*r*n,t=n+r*o;c=-2*l/(t+Math.sqrt(t*t-4*e*l))}let u=a-o*c-.5*n*c*c;return u<=this.snap?(s+c)*1e3:(s+c+Math.log(u/this.snap)/r)*1e3}to(e){return this.read(e,this.tgt,`target`),this.active=!0,this.d0=this.dist(),this}jump(e){return this.read(e,this.pos,`value`),this.tgt.set(this.pos),this.vel.fill(0),this.active=!1,this._phase=`idle`,this}stop(){return this.active&&(this.jump(this.value),this.dispatchEvent(new Event(`stop`))),this}step(t){if(!this.active)return this.value;let n=t/1e3;if(!(n>0))return this.value;let r=e.fps,i=this._accel*r*r,a=-Math.log(1-this._decay)*r,o=this._brake*i,s=this.n,c=this.pos,l=this.tgt,u=this.vel,d=this.dir,f=this.perp,p=0;for(let e=0;e<s;e++){let t=l[e]-c[e];d[e]=t,p+=t*t}p=Math.sqrt(p);let m=0;if(p>0){for(let e=0;e<s;e++)d[e]/=p;for(let e=0;e<s;e++)m+=u[e]*d[e]}else d.fill(0);let h=0;for(let e=0;e<s;e++)f[e]=u[e]-m*d[e],h+=f[e]*f[e];h=Math.sqrt(h);let g=0,_=0;if(h>0){let e=h/o;e>=n?(_=(h-.5*o*n)*n,g=h-o*n):_=.5*h*e}let v=n,y=0,b=`brake`;if(m<0){let e=-m/o;e>=n?(y=m*n+.5*o*n*n,m+=o*n,v=0):(y=.5*m*e,m=0,v-=e),p-=y}if(v>0&&p>0){let e=0,t=m-a*p;if(t<0){let n=.5*a*i,r=i+a*m;e=-2*t/(r+Math.sqrt(r*r-4*n*t))}let n,r;e>=v?(n=p-m*v-.5*i*v*v,r=m+i*v,n<0&&(n=0),b=`in`):(n=Math.max(0,p-m*e-.5*i*e*e)*Math.exp(-a*(v-e)),r=a*n,b=`out`),y+=p-n,m=r}let x=h>0?_/h:0,S=h>0?g/h:0;for(let e=0;e<s;e++)c[e]+=y*d[e]+x*f[e],u[e]=m*d[e]+S*f[e];this._phase=b;let C=0;for(let e=0;e<s;e++){let t=l[e]-c[e];C+=t*t}return Math.sqrt(C)<=this.snap&&g===0&&m>=0&&(c.set(l),u.fill(0),this.active=!1,this._phase=`idle`,this.dispatchEvent(new Event(`done`))),this.value}dist(){let e=0;for(let t=0;t<this.n;t++)e+=(this.tgt[t]-this.pos[t])**2;return Math.sqrt(e)}out(e,t){return this.scalar?e[0]*t:Array.from(e,e=>e*t)}read(e,t,n){if(this.scalar){if(typeof e!=`number`||!Number.isFinite(e))throw TypeError(`SmoothInOut: ${n} must be a finite number`);t[0]=e}else{if(!Array.isArray(e)||e.length!==this.n)throw RangeError(`SmoothInOut: ${n} must be a number[] of length ${this.n}`);for(let r=0;r<this.n;r++){let i=e[r];if(typeof i!=`number`||!Number.isFinite(i))throw TypeError(`SmoothInOut: ${n}[${r}] must be a finite number`);t[r]=i}}}};function uv(e,t,n,r){let i=new Float64Array(e.length);for(let a=0;a<e.length;a+=1)i[a]=e[a]===t?0:1e3*Math.abs(t-e[a])*n[a]/r;return i}function dv(e,t){let n=0,r=0;for(let t=0;t<e.length;t+=1)n=Math.max(n,e[t]),r+=e[t];return t?n:r}var fv=e=>Math.min(1,Math.max(0,e)),pv=(e,t,n)=>n>=1?t:n<=0?e:e+(t-e)*n;function mv(e,t,n,r,i,a,o=0,s=0){let c=Float64Array.from(t);if(i>=dv(r,a))return c.fill(n);let l=Math.max(0,i);if(a){for(let e=0;e<t.length;e+=1){let i=t[e];if(i===n)continue;let a=r[e];c[e]=pv(i,n,a>0?fv(l/a):1)}return c}let u=o>0;if(u&&s>0)return hv(c,e,t,n,r,l,o,s);let d=0,f=0,p=0;for(let i=0;i<e.length;i+=1){let a=e[i],s=t[a];if(s===n)continue;let m=r[a],h=m>0?fv((l-d)/m):+(l>=d),g=p===0||!u?h:Math.min(1,1-(1-o*f)*(1-h));if(g<=0)break;c[a]=pv(s,n,g),f=g,d+=m,p+=1}return c}function hv(e,t,n,r,i,a,o,s){let c=[];for(let e=0;e<t.length;e+=1)n[t[e]]!==r&&c.push(t[e]);let l=c.length,u=new Float64Array(l),d=new Float64Array(l),f=0;for(let e=0;e<l;e+=1)u[e]=f,d[e]=i[c[e]],f+=d[e];return rv(u,d,a,o,s,(t,i)=>{let a=c[t];e[a]=pv(n[a],r,i)}),e}function gv(e){if(e.length===0)return 0;let t=0;for(let n=0;n<e.length;n+=1)t+=e[n];return t/e.length}function _v(e){let t=null,n=()=>{t&&(t.frame!==null&&cancelAnimationFrame(t.frame),t=null,e.playing(!1))},r=(n,r)=>{let i=new Float64Array(n).fill(r);t=null,e.draw(i,r,!0),e.finish(r)},i=n=>{let a=t;if(!a)return;a.startedAt===null&&(a.startedAt=n);let o=n-a.startedAt;if(o>=a.total){r(a.from.length,a.to);return}let s=mv(a.order,a.from,a.to,a.durations,o,a.together,a.pull,a.delay);a.current=s,e.draw(s,gv(s),!1),a.frame=requestAnimationFrame(i)};return{play(n){if(t?.to===n)return;let a=Array.from(e.order()),o=e.rates(),s=o.length,c=t?.current??e.drawnStretches?.(),l=c?.length===s?c.slice():new Float64Array(s).fill(e.start?.()??e.value());if(!t&&l.every(e=>e===n))return;t?.frame!==null&&t?.frame!==void 0&&cancelAnimationFrame(t.frame);let u=n<gv(l)?a:a.reverse(),d=e.together(),f=d?0:e.pull?.()??0,p=d?0:e.pullDelay?.()??0,m=uv(l,n,o,e.speed()),h=dv(m,d),g=t!==null;t={order:u,from:l,to:n,durations:m,together:d,pull:f,delay:p,total:h,startedAt:null,frame:null,current:l},g||e.playing(!0),e.reducedMotion()||!(Number.isFinite(h)&&h>0)?r(s,n):t.frame=requestAnimationFrame(i)},stop:n}}var vv=e=>Number.isFinite(e)&&e>0?e:h.stretchSmoothAccel,yv=e=>e>0&&e<1?e:h.stretchSmoothDecay,bv=e=>Number.isFinite(e)&&e>0?e:h.stretchSmoothSnap;function xv(e){if(e.length===0)return 0;let t=0;for(let n=0;n<e.length;n+=1)t+=e[n];return t/e.length}function Sv(e,t,n,r,i){let a=Float64Array.from(t),o=0;for(let s=0;s<e.length;s+=1){let c=e[s];if(i<=o)break;let l=r[c];a[c]=i>=o+l?n:t[c]+(n-t[c])*(i-o)/l,o+=l}return a}var Cv=1024,wv=1e-13,Tv=0;function Ev(e,t,n,r){let i=0;for(let a=0;a<e.length;a+=1){let o=e[a];i+=Math.abs(t[o]-n)*r[o]}return i}function Dv(e,t,n,r,i,a,o,s){let c=Cv,l=dv(r,!1),u=e=>e/c*l,d=a=>(Tv+=1,Ev(e,mv(e,t,n,r,a,!1,o,s),n,i)),f=new Float64Array(1025).fill(NaN);f[0]=a,f[c]=0;let p=e=>{let t=f[e];return Number.isNaN(t)&&(t=d(u(e)),f[e]=t),t},m=wv*a,h=0;return{stretches(i){for(;h>0&&p(h)<=i;)--h;let a=h+1;if(!(p(a)<=i)&&a<c){let e=!Number.isNaN(f[h+1]),t=c;for(let n=1;;n=e?n*2:1){let e=Math.min(a+n,c);if(p(e)<=i||e===c){t=e;break}a=e}for(;t-a>1;){let e=a+Math.floor((t-a)/2);p(e)<=i?t=e:a=e}h=t-1}else a>=c&&(h=1023);let l=u(h),g=u(h+1),_=p(h)-i,v=p(h+1)-i,y;if(!(_>0))y=l;else if(!(v<0))y=g;else{let e=0,t=_,n=v,r=l,a=_,o=p(h+1)===0?l:g,s=p(h+1)===0?_:v,c=p(h+1)===0;for(let u=0;u<12;u+=1){let u=s===a?NaN:o-s*(o-r)/(s-a);if(u>l&&u<g||(u=c?l+(g-l)/2:(l*v-g*_)/(v-_)),u>l&&u<g||(u=l+(g-l)/2),u<=l||u>=g)break;let f=d(u),p=f-i;if(f!==0&&(r=o,a=s,o=u,s=p),p<0?(g=u,v=p,n=p,c=f===0,e===-1&&(_/=2),e=-1):(l=u,_=p,t=p,e===1&&(v/=2),e=1),Math.abs(p)<=m)break}if(Math.min(t,-n)<=m)y=t<-n?l:g;else{for(;;){let e=l+(g-l)/2;if(e<=l||e>=g)break;d(e)-i>0?l=e:g=e}y=g}}return mv(e,t,n,r,y,!1,o,s)}}}function Ov(e){let t=null,n=()=>{t&&(t.frame!==null&&cancelAnimationFrame(t.frame),t=null,e.playing(!1))},r=(n,r)=>{let i=new Float64Array(n).fill(r);t=null,e.draw(i,r,!0),e.finish(r)},i=n=>{let s=t;if(!s)return;if(s.together){o(s,s.together,n);return}if(s.warp){a(s,s.warp,n);return}if(s.last!==null&&(s.driver.step(n-s.last),s.driver.idle)){r(s.from.length,s.to);return}s.last=n;let c=Sv(s.seq,s.from,s.to,s.ex,s.L0-s.driver.value);s.current=c,e.draw(c,xv(c),!1),s.frame=requestAnimationFrame(i)},a=(t,n,a)=>{n.startedAt===null&&(n.startedAt=a);let o=a-n.startedAt,s;if(o>0){let e=n.probe;if(e.jump(t.L0),e.to(0),e.step(o),e.idle){r(t.from.length,t.to);return}s=n.solver.stretches(e.value)}else s=Float64Array.from(t.from);t.current=s,e.draw(s,xv(s),!1),t.frame=requestAnimationFrame(i)},o=(t,n,a)=>{n.startedAt===null&&(n.startedAt=a);let o=a-n.startedAt,s=Float64Array.from(t.from);if(o>0){let e=n.probe;if(e.jump(t.L0),e.to(0),e.step(o),e.idle){r(t.from.length,t.to);return}let i=1-e.value/t.L0;if(i>=1)s.fill(t.to);else if(i>0)for(let e=0;e<s.length;e+=1)s[e]=t.from[e]+(t.to-t.from[e])*i}t.current=s,e.draw(s,xv(s),!1),t.frame=requestAnimationFrame(i)};return{play(n){if(t?.to===n)return;let a=Array.from(e.order()),o=e.rates(),s=o.length,c=t?.current??e.drawnStretches?.(),l=c?.length===s?c.slice():new Float64Array(s).fill(e.start?.()??e.value());if(!t&&l.every(e=>e===n))return;t?.frame!==null&&t?.frame!==void 0&&cancelAnimationFrame(t.frame);let u=(n<xv(l)?a:a.reverse()).filter(e=>e>=0&&e<s&&l[e]!==n),d=new Float64Array(s),f=0;for(let e of u)d[e]=Math.abs(l[e]-n)*o[e],f+=d[e];let p=vv(e.accel()),m=yv(e.decay()),g=bv(e.snap());if(e.together?.()===!0){let a=0;for(let e=0;e<s;e+=1)a+=Math.abs(l[e]-n)*o[e];let c=t!==null;if(t={seq:[],from:l,to:n,ex:new Float64Array(s),L0:a,driver:new lv(p,m,g,{value:0}),last:null,frame:null,current:l,warp:null,together:{probe:new lv(p,m,g,{value:0}),startedAt:null}},c||e.playing(!0),e.reducedMotion()||!(Number.isFinite(a)&&a>0)){r(s,n);return}t.frame=requestAnimationFrame(i);return}let _=new lv(p,m,g,{value:Number.isFinite(f)?f:0});_.to(0);let v=e.pull?.()??0,y=e.pullDelay?.()??0,b=(e.speed?.()??h.stretchSpeed)*y/1e3,x=null;if(v>0&&b!==1/0){let e=Float64Array.from(l);for(let t of u)d[t]>0||(e[t]=n);x={solver:Dv(u,e,n,d,Float64Array.from(o),f,v,b>0?b:0),probe:new lv(p,m,g,{value:Number.isFinite(f)?f:0}),startedAt:null}}let S=t!==null;t={seq:u,from:l,to:n,ex:d,L0:f,driver:_,last:null,frame:null,current:l,warp:x,together:null},S||e.playing(!0),e.reducedMotion()||!(Number.isFinite(f)&&f>0)?r(s,n):t.frame=requestAnimationFrame(i)},stop:n}}var kv=e=>Number.isFinite(e)&&e>0?e:h.stretchSmoothAccel,Av=e=>e>0&&e<1?e:h.stretchSmoothDecay,jv=e=>Number.isFinite(e)&&e>0?e:h.stretchSmoothSnap,Mv=e=>Number.isFinite(e)?e>0?e:0:h.stretchSectionLag,Nv=e=>typeof e==`number`&&Number.isFinite(e)&&e>0?e:Q_;function Pv(e){if(e.length===0)return 0;let t=0;for(let n=0;n<e.length;n+=1)t+=e[n];return t/e.length}function Fv(e,t){if(e.length<1||e[0]!==0||e[e.length-1]!==t)return!1;for(let t=1;t<e.length;t+=1){let n=e[t];if(!Number.isInteger(n)||!(n>e[t-1]))return!1}return!0}function Iv(e,t,n){for(let r=0;r<e.length;r+=1)n[e[r]]=t[r]}function Lv(e,t,n){for(let r of e)n[r]=t}function Rv(e,t,n,r,i,a,o){let s=e.length;if(o.timing===`speed`){let s=uv(n,i,r,o.speed),c=dv(s,o.together),l=Number.isFinite(c)&&c>0,u=o.together?0:o.pull,d=o.together?0:o.pullDelay;return{lines:e,start:a,frame(r,a){return!l||r>=c?(Lv(e,i,a),!0):(Iv(e,mv(t,n,i,s,r,o.together,u,d),a),!1)}}}if(o.timing===`duration`&&!o.together){let r=o.lineDuration,c=0;for(let e=0;e<s;e+=1)n[e]!==i&&(c+=1);let l=Number.isFinite(r)&&r>0?c*r:0;return{lines:e,start:a,frame(a,s){return a>=l?(Lv(e,i,s),!0):(Iv(e,iv(t,n,i,r,a,o.pull,o.pullDelay),s),!1)}}}if(o.timing===`duration`){let t=Nv(o.duration);return{lines:e,start:a,frame(r,a){if(r>=t)return Lv(e,i,a),!0;for(let o=0;o<s;o+=1)a[e[o]]=$_(r,{from:n[o],to:i,duration:t});return!1}}}if(o.together){let t=0;for(let e=0;e<s;e+=1)t+=Math.abs(n[e]-i)*r[e];let c=new lv(o.accel,o.decay,o.snap,{value:0});return{lines:e,start:a,frame(r,a){if(!(r>0))return Iv(e,n,a),!1;if(c.jump(t),c.to(0),c.step(r),c.idle)return Lv(e,i,a),!0;let o=1-c.value/t;for(let t=0;t<s;t+=1){let r=e[t],s=n[t];a[r]=o>=1?i:o>0?s+(i-s)*o:s}return!1}}}let c=t.filter(e=>n[e]!==i),l=new Float64Array(s),u=0;for(let e of c)l[e]=Math.abs(n[e]-i)*r[e],u+=l[e];let d=o.speed*o.pullDelay/1e3;if(o.pull>0&&d!==1/0){let t=Float64Array.from(n);for(let e of c)l[e]>0||(t[e]=i);let s=null,f=new lv(o.accel,o.decay,o.snap,{value:Number.isFinite(u)?u:0});return{lines:e,start:a,frame(a,p){return a>0?(f.jump(u),f.to(0),f.step(a),f.idle?(Lv(e,i,p),!0):(s??=Dv(c,t,i,l,r,u,o.pull,d>0?d:0),Iv(e,s.stretches(f.value),p),!1)):(Iv(e,n,p),!1)}}}let f=new lv(o.accel,o.decay,o.snap,{value:Number.isFinite(u)?u:0});f.to(0);let p=0,m=!1;return{lines:e,start:a,frame(t,r){return m?(Lv(e,i,r),!0):t>p&&(f.step(t-p),p=t,f.idle)?(m=!0,Lv(e,i,r),!0):(Iv(e,Sv(c,n,i,l,u-f.value),r),!1)}}}function zv(e,t,n,r,i,a){let o=t.length,s=Array.from(e.order),c=Fv(e.starts,s.length)?Array.from(e.starts):Array.from({length:s.length+1},(e,t)=>t),l=n<Pv(t),u=[];for(let e=0;e+1<c.length;e+=1)u.push(s.slice(c[e],c[e+1]).filter(e=>Number.isInteger(e)&&e>=0&&e<o));l||u.reverse();let d=[],f=[];for(let e of u){let o=[...e].sort((e,t)=>e-t),s=new Float64Array(o.length),c=new Float64Array(o.length),u=new Map,p=0;for(let e=0;e<o.length;e+=1){let i=o[e];u.set(i,e),s[e]=t[i],c[e]=r[i],p+=Math.abs(t[i]-n)*r[i]}if(!(Number.isFinite(p)&&p>0)){f.push(...e);continue}let m=(l?e:[...e].reverse()).map(e=>u.get(e));d.push(Rv(o,m,s,c,n,d.length*i,a))}return{runners:d,still:f}}function Bv(e){let t=null,n=()=>{t&&(t.frame!==null&&cancelAnimationFrame(t.frame),t=null,e.playing(!1))},r=(n,r)=>{let i=new Float64Array(n).fill(r);t=null,e.draw(i,r,!0),e.finish(r)},i=n=>{let a=t;if(!a)return;a.startedAt===null&&(a.startedAt=n);let o=n-a.startedAt,s=Float64Array.from(a.from);o>0&&Lv(a.plan.still,a.to,s);let c=!0;for(let e of a.plan.runners){let t=o-e.start;t<0?c=!1:e.frame(t,s)||(c=!1)}c?r(a.from.length,a.to):(a.current=s,e.draw(s,Pv(s),!1),a.frame=requestAnimationFrame(i))};return{play(n){if(t?.to===n)return;let a=e.sections(),o=e.rates(),s=o.length,c=t?.current??e.drawnStretches?.(),l=c?.length===s?c.slice():new Float64Array(s).fill(e.start?.()??e.value());if(!t&&l.every(e=>e===n))return;t?.frame!==null&&t?.frame!==void 0&&cancelAnimationFrame(t.frame);let u=e.timing(),d={timing:u===`duration`||u===`smooth`?u:`speed`,together:e.together(),speed:e.speed(),duration:e.duration(),lineDuration:e.lineDuration(),pull:e.pull(),pullDelay:e.pullDelay(),accel:kv(e.accel()),decay:Av(e.decay()),snap:jv(e.snap())},f=zv(a,l,n,o,Mv(e.lag()),d),p=t!==null;t={plan:f,from:l,to:n,startedAt:null,frame:null,current:l},p||e.playing(!0),e.reducedMotion()||f.runners.length===0?r(s,n):t.frame=requestAnimationFrame(i)},stop:n}}async function Vv(e){let t=await createImageBitmap(e,{premultiplyAlpha:`none`,colorSpaceConversion:`none`});try{let{width:e,height:n}=t,r=document.createElement(`canvas`);r.width=e,r.height=n;let i=r.getContext(`2d`);if(!i)throw Error(`2D canvas unavailable`);return i.drawImage(t,0,0),{kind:`equirect`,width:e,height:n,data:i.getImageData(0,0,e,n).data}}finally{t.close()}}async function Hv(){let e=await fetch(new URL(`surround/kloofendal_48d_partly_cloudy.jpg`,document.baseURI));if(!e.ok)throw Error(`Surround image unavailable`);return Vv(await e.blob())}function Uv(e){return Kv(e,Wv(e))}function Wv(e){return Gv(e.stretch)}function Gv(e){return e>0?Math.min(e,3):0}function Kv(e,t){return e.stretchMin>0?Math.min(e.stretchMin,t):0}function qv(e){let t=Wv(e);return{speed:e.sewSpeed,backScale:e.sewBackScale,relaxLag:e.sewRelaxLag,relaxRatio:e.sewRelaxRatio,relaxCurve:e.sewRelaxCurve,groupLag:e.stretchSectionLag,start:t,lower:Kv(e,t)}}function Jv(e,t){let n=Wv(t);return e===`stretch`?n:Kv(t,n)}function Yv(e,t,n){return{together:{value:()=>e().stretch,start:n,duration:()=>e().stretchDuration},sequence:{value:()=>e().stretch,start:n,order:()=>t()?.stitchOrder??[],lineDuration:()=>Number.isFinite(e().stretchLineDuration)&&e().stretchLineDuration>0?e().stretchLineDuration:h.stretchLineDuration,pull:()=>y(e()),pullDelay:()=>Number.isFinite(e().stretchPullDelay)?e().stretchPullDelay:h.stretchPullDelay},speed:{value:()=>e().stretch,start:n,order:()=>t()?.stitchOrder??[],rates:()=>{let n=t()?.stitches;return n?Mh(n,Ph(e())):[]},speed:()=>Ph(e()).stretchSpeed,together:()=>!N(e()),pull:()=>y(e()),pullDelay:()=>Number.isFinite(e().stretchPullDelay)?e().stretchPullDelay:h.stretchPullDelay},smooth:{value:()=>e().stretch,start:n,order:()=>t()?.stitchOrder??[],rates:()=>{let n=t()?.stitches;return n?Mh(n,Ph(e())):[]},accel:()=>Ph(e()).stretchSmoothAccel,decay:()=>Ph(e()).stretchSmoothDecay,snap:()=>Ph(e()).stretchSmoothSnap,pull:()=>y(e()),pullDelay:()=>o(e()),speed:()=>Ph(e()).stretchSpeed,together:()=>!N(e())},section:{value:()=>e().stretch,start:n,sections:()=>{let e=t();return{order:e?.stitchOrder??[],starts:e?.stitchSectionStarts??[0]}},rates:()=>{let n=t()?.stitches;return n?Mh(n,Ph(e())):[]},timing:()=>Te(e()),together:()=>!N(e()),speed:()=>Ph(e()).stretchSpeed,duration:()=>e().stretchDuration,lineDuration:()=>Number.isFinite(e().stretchLineDuration)&&e().stretchLineDuration>0?e().stretchLineDuration:h.stretchLineDuration,pull:()=>y(e()),pullDelay:()=>o(e()),accel:()=>Ph(e()).stretchSmoothAccel,decay:()=>Ph(e()).stretchSmoothDecay,snap:()=>Ph(e()).stretchSmoothSnap,lag:()=>Ph(e()).stretchSectionLag}}}function Xv(e){return V(e)?`section`:ve(e)?`smooth`:Ce(e)?`speed`:N(e)?`sequence`:`together`}function Zv(e){let t={};for(let n of Array.from(e.attributes))t[n.name]=n.value;return{tag:e.localName,attrs:t,children:Array.from(e.children,Zv)}}function Qv(e){if(typeof e!=`string`||e.trim()===``)return null;let t;try{t=new DOMParser().parseFromString(e,`image/svg+xml`)}catch{return null}if(t.getElementsByTagName(`parsererror`).length>0)return null;let n=t.documentElement;return!n||n.localName!==`svg`?null:Zv(n)}function $v(e){let t=Qv(e);return t?{q:A(t),notes:j(t)}:{q:null,notes:[`SVG として読めなかった`]}}var ey=1,ty=2,ny=class{bytes=[];unsigned(e){let t=e;for(;t>=128;)this.bytes.push(t%128|128),t=Math.floor(t/128);this.bytes.push(t)}signed(e){let t=e<0,n=Math.abs(e),r=n%64;n=Math.floor(n/64),this.bytes.push(r|(t?64:0)|(n>0?128:0)),n>0&&this.unsigned(n)}byte(e){this.bytes.push(e)}result(){return Uint8Array.from(this.bytes)}},ry=class extends Error{},iy=class{bytes;at=0;constructor(e){this.bytes=e}get remaining(){return this.bytes.length-this.at}byte(){if(this.at>=this.bytes.length)throw new ry;return this.bytes[this.at++]}more(e,t){let n=e,r=t;for(;;){let e=this.byte();if(n+=(e&127)*r,!Number.isSafeInteger(n))throw new ry;if(!(e&128))return n;if(r*=128,r>2**53-1)throw new ry}}unsigned(){return this.more(0,1)}signed(){let e=this.byte(),t=e&128?this.more(e&63,64):e&63;return e&64?t===0?0:-t:t}done(){return this.at===this.bytes.length}};function ay(e,t){let n=new ny;n.byte(t.length>0?ty:ey),n.unsigned(e.width),n.unsigned(e.height),n.unsigned(e.lines.length);for(let t of e.lines){n.byte(+!!t.closed),n.unsigned(t.ops.length);for(let e of t.ops)n.byte(+(e===`C`));for(let e=0;e<t.pts.length;e+=1)n.signed(t.pts[e])}if(t.length>0){n.unsigned(t.length);for(let e of t)n.byte(e)}return n.result()}function oy(e){let t=new iy(e),n=t.byte();if(n!==ey&&n!==ty)throw new ry;let r=t.unsigned(),i=t.unsigned(),a=t.unsigned();if(a*4>t.remaining)throw new ry;let o=[];for(let e=0;e<a;e+=1){let e=t.byte();if(e!==0&&e!==1)throw new ry;let n=t.unsigned();if(n>t.remaining)throw new ry;let r=``,i=2;for(let e=0;e<n;e+=1){let e=t.byte();if(e===0)r+=`L`,i+=2;else if(e===1)r+=`C`,i+=6;else throw new ry}if(i>t.remaining)throw new ry;let a=Array(i);for(let e=0;e<i;e+=1)a[e]=t.signed();o.push({closed:e===1,ops:r,pts:a})}let s=[];if(n===ty){let e=t.unsigned();if(e===0||e>pe.length)throw new ry;let n=new Set;for(let r=0;r<e;r+=1){let e=t.byte();if(e>=pe.length||n.has(e))throw new ry;n.add(e),s.push(pe[e])}}if(!t.done())throw new ry;return{q:{width:r,height:i,lines:o},notes:s}}var sy=`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`,cy=new Map(Array.from(sy,(e,t)=>[e,t]));function ly(e){let t=``;for(let n=0;n<e.length;n+=3){let r=e[n],i=n+1<e.length?e[n+1]:0,a=n+2<e.length?e[n+2]:0,o=r<<16|i<<8|a;t+=sy[o>>18&63]+sy[o>>12&63],n+1<e.length&&(t+=sy[o>>6&63]),n+2<e.length&&(t+=sy[o&63])}return t}function uy(e){if(e.length%4==1)return null;let t=new Uint8Array(Math.floor(e.length*3/4)),n=0,r=0,i=0;for(let a of e){let e=cy.get(a);if(e===void 0)return null;r=(r<<6|e)&16777215,n+=6,n>=8&&(n-=8,t[i++]=r>>n&255)}return i===t.length?t:null}async function dy(e,t){let n=new Blob([e]).stream().pipeThrough(t);return new Uint8Array(await new Response(n).arrayBuffer())}async function fy(e,t=[]){let n=[];for(let e of t){let t=pe.indexOf(e);t>=0&&!n.includes(t)&&n.push(t)}return ly(await dy(ay(e,n),new CompressionStream(`deflate-raw`)))}async function py(e){try{if(typeof e!=`string`||e===``)return null;let t=uy(e);return!t||t.length===0?null:oy(await dy(t,new DecompressionStream(`deflate-raw`)))}catch{return null}}var my=e=>oe(e)?e:`standard`;function hy(e){let t={};for(let[r,i]of Object.entries(e))n(r)===null&&(t[r]=i);return t}function gy(e,t=h){let r={};if(!oe(e))return r;for(let[i,a]of Object.entries(t))n(i)===e&&(r[i]=a);let i=l(e)?.ui;if(i)for(let e of i.keys)e in r||(r[e]=i.defaults[e]);return r}function _y(e,t=h){let r=n(e);return r===null?t[e]:gy(r,t)[e]}function vy(e,t){let r=new URLSearchParams(e.startsWith(`?`)?e.slice(1):e),i=r.get(`material`),a=my(i===null?t.material:i),o={...Dt(e,hy(t)),...Dt(e,gy(a,t)),material:a},s=new Map;for(let[e,t]of r){if(s.has(e)||wt.has(e))continue;let r=n(e);r!==null&&r!==a&&s.set(e,t)}return{params:o,carry:s}}function yy(e,t,r=h){let i=my(e.params.material),a=my(t),o={...e.params},s=new Map(e.carry);if(i!==a){if(i!==`standard`){let e=gy(i,r);for(let t of Object.keys(o))n(t)===i&&(o[t]===e[t]?s.delete(t):s.set(t,String(o[t])),delete o[t])}if(a!==`standard`){let e=new URLSearchParams;for(let[t,r]of[...s])n(t)===a&&(e.set(t,r),s.delete(t));Object.assign(o,Dt(e.toString(),gy(a,r)))}}return o.material=a,{params:o,carry:s}}function by(e,t){let{params:r}=e,i=my(r.material),a=gy(i,t),o={};for(let[e,r]of Object.entries(t)){let t=n(e);(t===null||t===i)&&(o[e]=r)}for(let[e,t]of Object.entries(a))e in o||(o[e]=t);let c=new URLSearchParams;for(let[e,t]of Object.entries(o))!wt.has(e)&&e in r&&(typeof t!=`string`&&typeof t!=`number`||r[e]===t||c.set(e,String(r[e])));let l=e=>s.findIndex(t=>t.name===n(e)),u=[...e.carry.keys()].filter(e=>n(e)!==i).sort((e,t)=>l(e)-l(t)||(e<t?-1:+(e>t)));for(let t of u)c.set(t,e.carry.get(t));return c.toString()}function xy(e,t,n){if(t in e.params)return e.params[t];let r=_y(t,n),i=e.carry.get(t);return i===void 0?r:Dt(new URLSearchParams([[t,i]]).toString(),{[t]:r})[t]}var Sy=e=>e===`standard`?`index.html`:`${e}.html`;function Cy(e){return new URLSearchParams(e.startsWith(`?`)?e.slice(1):e).get(`material`)}function wy(e,t){let n=Cy(e);return n===null?t:oe(n)?n:`standard`}function Ty(e){let t=e.startsWith(`?`)?e.slice(1):e;if(t===``)return``;let n=t.split(`&`).filter(e=>{if(e===``)return!1;let t=e.indexOf(`=`),n=t<0?e:e.slice(0,t),r;try{r=decodeURIComponent(n.replace(/\+/g,` `))}catch{r=n}return r!==`material`});return n.length>0?`?${n.join(`&`)}`:``}function Ey(e,t,n){let r=wy(e,n);return r===n?null:`./${Sy(r)}${Ty(e)}${t}`}var Dy=`lineSvg`,Oy=`text.font.background.pitch.width.angle.stitchLayout.flowSigma.flowCoherence.flowStop.flowTurn.flowSplit.strokePrune.strokeMerge.strokeJoin.strokeReach.strokeOver.strokeRow.strokeSigma.strokeOverlap.strokeOverlapBend.strokeOverlapBack.strokeOverlapPress.strokeOverTrim.strokePhase.strokePhaseAngle.strokeEdgeInset.strokePhaseSpread.strokePhaseStretch.strokeTipFill.strokeTipGap.strokeTipStop.strokeTCut.strokeTBack.strokeCornerMinSep.strokeRunLen.lineStitch.lineGap.lineMinLength.linePlace.lineCornerAngle.lineCornerWindow.lineSource.lineSvgSize.lineFlatten.lineCloseGap.threadShow.printShow.printColor.printOpacity.printWidth.perfOverlay.strokeSource.strokeFoldBend.strokeTurnMax.strokeFoldWindow.strokeFoldMinBox.strokeFitGlobalIter.strokeFitGlobalReach.strokeFitSearch.strokeFitSearchCost.strokeFitStrokeIter.strokeFitStrokeReach.strokeFitAngle.strokeFitSnapIter.strokeFitSnapReach.strokeFitSmooth.strokeFitTip.strokeFitJoinReach.strokeFitJoinBand.strokeFitCrossTol.threadColor.model.stretch.stretchMin.stretchMode.stretchUnit.stretchTiming.stretchSpeed.stretchSmoothAccel.stretchSmoothDecay.stretchSmoothSnap.stretchGroup.stretchSectionLag.sewSpeed.sewBackScale.sewRelaxLag.sewRelaxRatio.sewRelaxCurve.stretchDuration.stretchOrder.stretchLineDuration.stitchStyle.stretchPull.stretchPullDelay.twist.align.p.phiMax.phiRef.gravityBeta.gravityAlpha.wireSmax.wireLref.lightAzimuth.elevation.shadowStrength.lightSize.shadowPenumbraDownscale.shadowCoreDownscale.heightMode.shadowRatio.k.heightMax.shade.ply.plyPitch.plySlope.plyContrast.plyMode.plyProfile.plyGain.plyNotch.step.mergeGap.minLen.alignScale.section.bandWidth.bandFront.bandBack.bandThickness.material.fuzzAmount.fuzzLength.fuzzCurl.fuzzLean.fuzzWidth.fuzzOpacity.fuzzRootDark.fuzzTolerance.fuzzShadow.fuzzShadowDownscale.fuzzShadowTolerance.fuzzShadowTaps.fuzzFlowReach.fuzzHoleWindow.cameraDragTilt.cameraDragTurn.cameraWheelZoom.cameraFov.threadWiden.threadMinRadius.tuckRatio.threadPoints`.split(`.`).filter(e=>n(e)===null),ky=[[`together`,`同時`],[`sequence`,`順番`]],Ay=[[`on`,`見せる`],[`off`,`隠す`]],jy=[[`absolute`,`絶対値`],[`ratio`,`割合`]],My=[[`speed`,`同じ速さ`],[`duration`,`一定の時間`],[`smooth`,`なめらか`]],Ny=[[`all`,`全体`],[`section`,`区画ごと`]],Py=[[`machine`,`端から`],[`hand`,`中ほどから`]],Fy=[[`flat`,`平行`],[`flow`,`流れ`],[`stroke`,`画`],[`line`,`線に沿う`]],Iy=[[`even`,`等間隔`],[`corner`,`角に合わせる`]],Ly=[[`text`,`字の輪郭`],[`svg`,`SVG の線`]],Ry=[[`off`,`折れの小さい方が上`],[`on`,`折れの大きい方が上`]],zy=[[`exclusive`,`重ねない`],[`stack`,`重ねる`]],By=[[`on`,`削る`],[`off`,`削らない`]],Vy=[[`on`,`揃える`],[`off`,`揃えない`]],Hy=[[`on`,`足す`],[`off`,`足さない`]],Uy=[[`on`,`切る`],[`off`,`切らない`]],Wy=[[`outline`,`字の輪郭`],[`kanjivg`,`書き順のデータ`]],Gy=[[`gap`,`隙間で抑える`],[`free`,`上限で抑える`]],Ky=[[`round`,`丸`],[`band`,`帯`]],qy=[[`standard`,`標準`],...s.map(e=>[e.name,e.label])],Jy=[[`shade`,`明るさの縞`],[`normal`,`溝の凹凸`]],Yy=[[`wave`,`なだらか`],[`notch`,`切れ込み`],[`scallop`,`丸い膨らみ`]],Xy=r(``),Zy={model:le.filter(([e])=>e===`bezier`||r(e)!==Xy),section:Ky,material:qy,plyMode:Jy,plyProfile:Yy,stretchOrder:ky,stretchMode:jy,stretchTiming:My,stretchGroup:Ny,sewRelaxCurve:[[`linear`,`一定`],[`smooth`,`なめらか`],[`easeOut`,`初めに速く`]],stitchLayout:Fy,linePlace:Iy,lineSource:Ly,threadShow:Ay,printShow:Ay,perfOverlay:Ay,strokeOver:Ry,strokeOverlap:zy,strokeOverTrim:By,strokePhase:Vy,strokeTipFill:Hy,strokeTCut:Uy,strokeSource:Wy,heightMode:Gy,stitchStyle:Py},Qy=new Set([`gravityBeta`,`angle`,`lightAzimuth`,`elevation`,`phiMax`,`gravityAlpha`,`twist`,`cameraDragTilt`,`cameraDragTurn`,`lightSize`,`fuzzLean`,`flowTurn`]),$y={width:`px`,bandWidth:`px`,bandThickness:`px`,threadWiden:`画素`,threadMinRadius:`画素`,tuckRatio:`× 糸の半径`,threadPoints:`個`,pitch:`px`,angle:`度`,step:`px`,mergeGap:`px`,minLen:`px`,flowSigma:`px`,flowStop:`× 糸の間隔`,flowTurn:`度`,flowSplit:`× 糸の間隔`,strokePrune:`× 画の半幅`,strokeMerge:`× 画の半幅`,strokeJoin:`度`,strokeReach:`× 画の半幅`,strokeRow:`px`,strokeSigma:`px`,strokeOverlapBend:`度`,strokeOverlapBack:`× 画の半幅`,strokeOverlapPress:`倍`,strokeTBack:`× 画の半幅`,strokeCornerMinSep:`度`,strokePhaseAngle:`度`,strokeEdgeInset:`× 糸の間隔`,strokePhaseSpread:`× 糸の間隔`,strokePhaseStretch:`割合`,strokeTipGap:`× 糸の間隔`,strokeTipStop:`× 糸の間隔`,strokeRunLen:`px`,strokeFoldBend:`度`,strokeTurnMax:`度`,strokeFoldWindow:`データの単位`,strokeFoldMinBox:`データの単位`,strokeFitGlobalIter:`回`,strokeFitGlobalReach:`× 半幅の中央値`,strokeFitSearch:`× 半幅の中央値`,strokeFitStrokeIter:`回`,strokeFitStrokeReach:`× 半幅の中央値`,strokeFitAngle:`度`,strokeFitSnapIter:`回`,strokeFitSnapReach:`× 半幅の中央値`,strokeFitSmooth:`× 半幅の中央値`,strokeFitTip:`× 半幅の中央値`,strokeFitJoinReach:`× 画の半幅`,strokeFitJoinBand:`× 相手の画の半幅`,strokeFitCrossTol:`個`,lineStitch:`px`,lineGap:`px`,lineMinLength:`px`,lineCornerAngle:`度`,lineCornerWindow:`px`,lineSvgSize:`px`,lineFlatten:`px`,lineCloseGap:`px`,printOpacity:`割合`,printWidth:`px`,lightAzimuth:`度`,elevation:`度`,lightSize:`度`,shadowPenumbraDownscale:`分の 1`,shadowCoreDownscale:`分の 1`,plyPitch:`× 糸の太さ`,plyNotch:`割合`,fuzzAmount:`本 / 糸の太さ`,fuzzLength:`× 糸の太さ`,fuzzLean:`度`,fuzzWidth:`× 糸の太さ`,fuzzOpacity:`割合`,fuzzRootDark:`割合`,fuzzTolerance:`画素`,fuzzShadow:`× 糸の影`,fuzzShadowDownscale:`分の 1`,fuzzShadowTolerance:`影の画素`,fuzzShadowTaps:`個`,fuzzFlowReach:`縫い目`,fuzzHoleWindow:`× 糸の太さ`,stretchUnit:`px`,stretchPullDelay:`ms`,stretchSpeed:`px/秒`,stretchDuration:`ms`,stretchLineDuration:`ms`,stretchSmoothAccel:`px/コマ²`,stretchSmoothDecay:`割合/コマ`,stretchSmoothSnap:`px`,stretchSectionLag:`ms`,sewSpeed:`px/秒`,sewBackScale:`倍`,sewRelaxLag:`px`,sewRelaxRatio:`× 縫う速さ`,shadowRatio:`倍`,k:`× 縫い目の長さ`,heightMax:`px`,phiMax:`度`,twist:`度`,gravityBeta:`度`,gravityAlpha:`度`,wireLref:`px`,alignScale:`px`,phiRef:`伸びと同じ`,cameraDragTilt:`度/px`,cameraDragTurn:`度/px`,cameraWheelZoom:`1/px`,cameraFov:`度`},eb={stretch:e=>e.stretchMode===`absolute`?`× 伸びの単位`:`割合`},tb=2*Math.PI,nb=5,rb=1e3,ib=e=>Math.min(Math.PI/2,Math.max(0,e)),ab=e=>{let t=(e%tb+tb)%tb;return t<tb?t:0},ob=e=>{let t=n(e);return t===null?void 0:l(t)?.ui},sb=e=>Qy.has(e)||(ob(e)?.degreeKeys?.includes(e)??!1);function cb(e,t){return sb(e)?String(Math.round(t*180/Math.PI*1e9)/1e9):String(t)}function lb(e,t,n){let r=_y(e);if(typeof r!=`number`)return t;if(t.trim()===``)return;let i=Number(t);return sb(e)&&(i=typeof n==`number`&&t===cb(e,n)?n:t===cb(e,r)?r:i*Math.PI/180),Et(e,i)?i:void 0}function ub(e){let t=e.trim(),n=/e-(\d+)$/i.exec(t);if(n)return Number(n[1]);let r=t.indexOf(`.`);return r<0?0:t.length-r-1}function db(e,t=e.value){return Number(t).toFixed(ub(e.step))}function fb(e,t){let n=Math.max(db(e,e.min).length,db(e,e.max).length);t.style.setProperty(`--output-characters`,String(n))}function pb(e,t,n=e.value){t&&(t.textContent=db(e,n))}var mb=e=>oe(e)&&!a(e);function hb(e){if(!mb(e))return null;let t=St(e);return t?t.then(()=>void 0):sg()}function gb(e){return e.trim()?`${e} を糸で刺繍した図`:`糸で刺繍した図(空)`}function _b(e){let t=document.documentElement;t.style.backgroundColor=e,t.style.setProperty(`--page-bg`,getComputedStyle(t).backgroundColor),document.body.style.backgroundColor=`transparent`}function vb(e,t){let n=null,r=!1,i=()=>{n&&=(typeof n.removeEventListener==`function`?n.removeEventListener(`change`,o):n.removeListener(o),null)},a=()=>{n=e.matchMedia(`(resolution: ${e.devicePixelRatio}dppx)`),typeof n.addEventListener==`function`?n.addEventListener(`change`,o):n.addListener(o)},o=()=>{i(),r||(t(e.devicePixelRatio),r||a())};return a(),()=>{r=!0,i()}}function yb(){let e=new Map;for(let t of document.querySelectorAll(`form fieldset > legend > button[aria-expanded]`)){let n=t.closest(`fieldset`);if(!n)continue;let r=e=>{t.setAttribute(`aria-expanded`,String(e)),n.toggleAttribute(`data-collapsed`,!e)},i=t.getAttribute(`aria-expanded`)!==`false`;r(i),t.addEventListener(`click`,()=>r(t.getAttribute(`aria-expanded`)!==`true`)),e.set(n,()=>r(i))}return{resetAll:()=>{for(let t of e.values())t()},reset:t=>e.get(t)?.()}}function bb(){for(let e of document.querySelectorAll(`[data-build-version]`))e.textContent=`版 d3b29d3 2026-12-22 16:18`}async function xb(e){let r=yb();Ne(),bb();let a=e??document.querySelector(`canvas`)??void 0,o=Xm(window.location.search),s=Ym(),d=window.location.pathname,f=e=>{if(s===null)return;let t=my(e);Jm(t),o=Xm(window.location.search);let n=t===s?d:new URL(Sy(t),window.location.href).pathname;n!==window.location.pathname&&(history.replaceState(null,``,`${n}${window.location.search}${window.location.hash}`),Ie=null)},m=vy(window.location.search,o),h=new Map(m.carry),y=m.params,b=Nh(y),S,T,D,O=()=>{let e=l(W(b))?.ui?.surroundImage;return e&&b[e.modeKey]===`image`?e:void 0},k=()=>{let e=l(D)?.ui?.surroundImage;if(!e)return;let t=document.getElementById(e.fileId);if(t instanceof HTMLInputElement)return{control:e,input:t}},A=()=>{T=void 0;let e=k();e&&(e.input.value=``)},j=b!==y,M=0,P=()=>({params:b,carry:h}),F=()=>{let e={...b};for(let t of be)t in e||(e[t]=xy(P(),t,o));return e},L=null,ee=async()=>{let e=new URLSearchParams(window.location.search).get(Dy);if(e===null)return;let t=await py(e);t&&(ih({q:t.q,notes:t.notes}),L=await fy(t.q,t.notes).catch(()=>null))};await ee();let te=null,B=!1,H=!1;for(let[e,t]of Object.entries(Zy)){let n=document.querySelector(`select[data-param="${e}"]`);if(!n)throw Error(`Missing control for ${e}`);for(let[e,r]of t)n.add(new Option(r,e))}let re=document.querySelector(`input[data-param="stretch"]`);if(!re)throw Error(`Missing control for stretch`);re.max=`3`;let ie=document.querySelector(`input[data-param="stretchMin"]`);if(!ie)throw Error(`Missing control for stretchMin`);ie.max=`3`;let oe=document.querySelector(`input[data-param="cameraFov"]`);if(!oe)throw Error(`Missing control for cameraFov`);oe.max=`60`;let G=new Map,ce=new Map,le=new Map,ue=()=>{for(let[e,t]of le.values()){let n=t(b);e.textContent!==n&&(e.textContent=n),e.hidden=n===``}},K=new Map,fe=new Map,pe=new Map,me=new Map,he=e=>{let t=e.summary.getAttribute(`aria-expanded`)===`true`,n=t?JSON.stringify(e.bundles):``;n!==e.shown&&(e.shown=n,t?e.list.replaceChildren(...e.bundles.map(e=>{let t=document.createElement(`div`);t.className=`hidden-bundle`;let n=document.createElement(`p`);n.className=`hidden-bundle-text`,n.textContent=e.text;let r=document.createElement(`ul`);for(let t of e.keys){let e=document.createElement(`li`);e.textContent=Oe(t),r.append(e)}return t.append(n,r),t})):e.list.replaceChildren())},ge=e=>{if(me.has(e))return;let t=document.createElement(`div`);t.className=`hidden-controls`,t.hidden=!0;let n=document.createElement(`button`);n.type=`button`,n.className=`hidden-summary`,n.setAttribute(`aria-expanded`,`false`);let r=document.createElement(`div`);r.className=`hidden-list`,r.id=`hidden-list-${me.size}`,r.hidden=!0,n.setAttribute(`aria-controls`,r.id);let i={row:t,summary:n,list:r,bundles:[],shown:``};n.addEventListener(`click`,()=>{let e=n.getAttribute(`aria-expanded`)!==`true`;n.setAttribute(`aria-expanded`,e?`true`:`false`),r.hidden=!e,he(i)}),t.append(n,r),e.append(t),me.set(e,i)},_e=(e,t,n)=>{let r=document.createElement(`button`);r.type=`button`,r.className=`note`,r.id=`${t.id}-note`,r.hidden=!0,r.setAttribute(`aria-expanded`,`false`),n&&(r.dataset.reserve=``),r.addEventListener(`click`,()=>{r.setAttribute(`aria-expanded`,r.getAttribute(`aria-expanded`)===`true`?`false`:`true`)}),(t.closest(`.control`)??t.parentElement)?.append(r),t.setAttribute(`aria-describedby`,[t.getAttribute(`aria-describedby`),r.id].filter(Boolean).join(` `)),K.set(e,r)},ve=e=>{let t=document.querySelector(`[data-param="${e}"]`);if(!t)throw Error(`Missing control for ${e}`);G.set(e,t);let n=document.querySelector(`output[for~="${t.id}"]`);n&&(ce.set(e,n),t instanceof HTMLInputElement&&t.type===`range`&&fb(t,n));let r=ob(e),i=r?.selects?.[e];if(i&&t instanceof HTMLSelectElement)for(let[e,n]of i)t.add(new Option(n,e));let a=r?.units?.[e]??$y[e],o=r?.dynamicUnits?.[e],s=o?e=>o(e):eb[e];if(a!==void 0||s){let n=document.createElement(`span`);n.className=`unit`,n.id=`${t.id}-unit`,a!==void 0&&(n.textContent=a),(ce.get(e)??t).after(n),t.setAttribute(`aria-describedby`,n.id),s&&le.set(e,[n,s])}let c=E(e),l=z(e);if((c||l)&&_e(e,t,l||(c??[]).some(e=>e.kind!==`config`)),(c??[]).some(e=>e.kind!==`dim`)){let n=t.closest(`.control`)??t.parentElement,r=n.closest(`fieldset`);fe.set(e,n),pe.set(e,r),r&&ge(r)}},ye=e=>{G.delete(e),ce.delete(e),le.delete(e),K.delete(e),fe.delete(e),pe.delete(e)},be=[...Oy];for(let e of Oy)ve(e);let Se=new Map,Ce=e=>Array.from(e.querySelectorAll(`[data-param]`),e=>e.dataset.param),we=new Map;for(let e of document.querySelectorAll(`form fieldset`)){Se.set(e,Ce(e));for(let t of e.querySelectorAll(`:scope > h3.group-heading`)){let e=[];for(let n=t.nextElementSibling;n&&!n.matches(`h3.group-heading`);n=n.nextElementSibling)n.matches(`.control`)&&e.push(n);we.set(t,e)}}let Ee=document.querySelector(`[data-stroke-source-credit]`),De=[`#line-svg-file-control`,`#line-svg-paste-control`].map(e=>{let t=document.querySelector(e);return t.closest(`.control`)??t.parentElement}),Oe=e=>{let t=G.get(e);return(document.querySelector(`label[for="${t.id}"]`)?.textContent??e).trim()},ke=new Set,Ae=e=>ke.has(e),je=e=>{ke=w(b,ke,e,be);for(let[e,t]of fe)t.hidden=Ae(e);for(let e of De)e.hidden=ke.has(`lineSvgSize`);let t=k(),n=t?.input.closest(`.control`);if(t&&n){let{brightnessKey:e,hideWhenDisabled:r}=t.control;n.hidden=Ae(e)||!!r&&se(e,{params:b,webgl:yg(a)})!==null;let i=n.querySelector(`[data-surround-image-note]`);if(i){let e=(T??S)?.note??``;i.textContent!==e&&(i.textContent=e),i.hidden=!e}}for(let[e,t]of we)e.hidden=t.length>0&&t.every(e=>e.hidden);Ee&&(Ee.hidden=ke.has(`strokeSource`));for(let[e,t]of Se){let n=0,r=me.get(e);if(r){let t=de(b,new Set([...ke].filter(t=>pe.get(t)===e)),be);n=t.reduce((e,t)=>e+t.keys.length,0),r.bundles=t,r.row.hidden=n===0,n===0&&(r.summary.setAttribute(`aria-expanded`,`false`),r.list.hidden=!0);let i=`隠れているつまみ ${n} 個`;r.summary.textContent!==i&&(r.summary.textContent=i),he(r)}e.hidden=!q(t,ke,n)}},J=(e={kind:`input`})=>{je(e),ue();let t={params:b,webgl:yg(a),materialNote:Mg(a),stitchLayoutNote:Eg(a),strokeOverlapNote:bg(a),strokeSourceNote:xg(a),strokeSourceDataChars:Sg(a),hairNote:Ag(a),hairLayerNote:jg(a),lineSourceNote:Tg(a),lineSourceDrawn:Cg(a),lineSvgRead:wg(a)};for(let[e,n]of K){let r=R(e,t),a=G.get(e);a.disabled=r!==null,a.closest(`.control`)?.classList.toggle(`is-off`,r!==null);let o=r??i(e,t);n.hidden=o===null,o===null&&n.setAttribute(`aria-expanded`,`false`),n.textContent!==(o??``)&&(n.textContent=o??``)}},Me=e=>{let n=F();for(let r of be){if(e&&!e.has(r))continue;let i=r===`threadShow`?C(n):r===`printShow`?c(n):r===`stretchOrder`?N(n)?`sequence`:`together`:r===`stretchMode`?U(n)?`ratio`:`absolute`:r===`stretchTiming`?Te(n):r===`stretchGroup`?V(n)?`section`:`all`:r===`material`?W(n):r===`heightMode`?ne(n):r===`stitchLayout`?t(n):r===`linePlace`?I(n):r===`lineSource`?xe(n):r===`strokeOver`?ae(n):r===`strokeOverlap`?v(n):r===`strokeOverTrim`?_(n):r===`strokePhase`?x(n):r===`strokeTipFill`?g(n):r===`strokeTCut`?p(n):r===`strokeSource`?u(n):r===`sewRelaxCurve`?Xd(n.sewRelaxCurve):cb(r,n[r]),a=G.get(r);a.value=i,a instanceof HTMLSelectElement&&a.selectedIndex===-1&&ob(r)?.selects?.[r]?.length&&(a.selectedIndex=0);let o=ce.get(r);a instanceof HTMLInputElement&&a.type===`range`?pb(a,o):o&&(o.textContent=a.value)}},Pe=null,Fe=[],Ie=null,Y=()=>{let e=by(P(),o),t=L===null?``:`${Dy}=${L}`,n=e&&t?`${e}&${t}`:e||t,r=`${location.pathname}${n?`?${n}`:``}${location.hash}`;if(r===Ie)return;let i=performance.now(),a=Fe.length<nb?i:Fe[0]+rb;if(a>i)Pe===null&&(Pe=setTimeout(()=>{Pe=null,Y()},a-i));else{Pe!==null&&(clearTimeout(Pe),Pe=null),Fe.push(i),Fe.length>nb&&Fe.shift();try{history.replaceState(null,``,r),Ie=r}catch{}}},Le=Uv(b),Re=null,ze=Yv(()=>b,()=>window.__textweaving,()=>Le),Be=(e,t,n)=>{Le=e,Re=t?null:n??null,Z_(e,t,a,Re??void 0)},Ve={reducedMotion:()=>window.matchMedia(`(prefers-reduced-motion: reduce)`).matches,playing:e=>Ng(e,a),finish:()=>{}},He=()=>Re,Ue={...Ve,drawnStretches:He,draw:(e,t,n)=>Be(t,n,e)},We=ev({...ze.together,...Ve,drawnStretches:He,draw:Be}),Ge=cv({...ze.sequence,...Ue}),Ke=_v({...ze.speed,...Ue}),qe=Ov({...ze.smooth,...Ue}),Je=Bv({...ze.section,...Ue}),Ye={together:We,sequence:Ge,speed:Ke,smooth:qe,section:Je},Xe=null,Ze=null,Qe=()=>Xe!==null&&(cancelAnimationFrame(Xe),Xe=null,Ze=null,Ng(!1,a),!0),$e={play(e){Qe()&&(Z_(Le,!1,a,Re??void 0),Ng(!1,a)),Ye[Xv(b)].play(e)},stop(){Qe(),We.stop(),Ge.stop(),Ke.stop(),qe.stop(),Je.stop()},sew(){if(!a)return;let e=H_(a);$e.stop(),W_(a);let t=qv(Ph(b)),n,r,i,o=e.pressAt,s,c=e=>{s=e};Ng(!0,a);let l=u=>{let d=e.firstVisibleAt===null,f=d?c:void 0;if(d){let t=performance.now(),n=t-o;e.ticks+=1,e.longestTickMs=Math.max(e.longestTickMs,n),s!==void 0&&(e.waits[s]+=n),o=t,s=void 0}if(B){s=`drawing`,Xe=requestAnimationFrame(l);return}if(!n){Ng(!0,a);let r=K_(a);if(!r){Xe=null,Ng(!1,a);return}n=sf(r,t),e.planAt=performance.now()}let p=r===void 0&&G_(a,f);if(r===void 0&&!p&&Ze){s??=`other`,Xe=requestAnimationFrame(l);return}let m=p?performance.now():void 0,h=n.frameAt(r===void 0?0:(i??u)-r);X_(h,a,!0,p||r!==void 0,f)===`pending`?(s??=`other`,i??=u,Xe=requestAnimationFrame(l)):(m===void 0?r!==void 0&&i!==void 0&&(r+=u-i):(U_(a,m),r=Math.max(u,performance.now())+16),i=void 0,Ze=h.done?null:h,Re=h.done?null:h.stretch,Le=h.done?t.lower:h.stretch.reduce((e,t)=>e+t,0)/Math.max(1,h.stretch.length),Xe=h.done?requestAnimationFrame(()=>{Xe=null,Ng(!1,a)}):requestAnimationFrame(l))};Xe=requestAnimationFrame(l)}},et=e=>{$e.stop();for(let t of[`cameraTilt`,`cameraTurn`,`cameraZoom`,`cameraPanX`,`cameraPanY`]){let n=e[t];n!==void 0&&n!==b[t]&&ot(t,n)}b={...b,...e},lt(!1)},tt=[],nt=[],rt=!1;a&&rh(a,()=>{let e=O(),t=T??S;if(e&&(!t||t.pending)||(e||rt)&&(B||H))return new Promise(e=>nt.push(e))}),ph(e=>new Promise(t=>{let n={};for(let t of[`cameraTilt`,`cameraTurn`,`cameraZoom`,`cameraPanX`,`cameraPanY`])e[t]!==void 0&&(n[t]=e[t]);tt.push(t),et(n)}));let it=()=>{let e=yg(a);return e===!0&&se(`cameraDragTilt`,{params:b,webgl:e})===null},at=e=>{Number.isFinite(e)&&e>0&&et({cameraZoom:e})},st=e=>{let t=new Map,n=null,r=null,i=null,a=()=>{let[e,n]=[...t.values()];return Math.hypot(n.x-e.x,n.y-e.y)},o=()=>{let[e,n]=[...t.values()];return{x:(e.x+n.x)/2,y:(e.y+n.y)/2}},s=t=>{try{e.setPointerCapture(t.pointerId)}catch{}t.preventDefault()};e.addEventListener(`contextmenu`,e=>e.preventDefault()),e.addEventListener(`pointerdown`,e=>{let c=e.pointerType===`mouse`;if(c&&(e.button===2||e.button===0&&e.shiftKey)){if(i||t.size>0)return;i={id:e.pointerId,x:e.clientX,y:e.clientY,panX:b.cameraPanX,panY:b.cameraPanY},s(e)}else(!c||e.button===0&&it())&&(i||t.size>=2||(t.set(e.pointerId,{x:e.clientX,y:e.clientY}),s(e),t.size===1?(n=it()?{x:e.clientX,y:e.clientY,tilt:b.cameraTilt,turn:b.cameraTurn}:null,r=null):(n=null,r={distance:a(),zoom:b.cameraZoom,mid:o(),panX:b.cameraPanX,panY:b.cameraPanY})))}),e.addEventListener(`pointermove`,e=>{if(i&&e.pointerId===i.id){et({cameraPanX:i.panX+(e.clientX-i.x),cameraPanY:i.panY+(e.clientY-i.y)});return}let s=t.get(e.pointerId);if(s){if(s.x=e.clientX,s.y=e.clientY,n&&t.size===1){if(!it())return;et({cameraTilt:ib(n.tilt+b.cameraDragTilt*(e.clientY-n.y)),cameraTurn:ab(n.turn+b.cameraDragTurn*(e.clientX-n.x))})}else if(r&&t.size===2){let e=o(),t={cameraPanX:r.panX+(e.x-r.mid.x),cameraPanY:r.panY+(e.y-r.mid.y)};if(it()){let e=r.zoom*Math.exp(b.cameraWheelZoom*(a()-r.distance));Number.isFinite(e)&&e>0&&(t.cameraZoom=e)}et(t)}}});let c=e=>{i&&e.pointerId===i.id?i=null:t.delete(e.pointerId)&&(t.size<2&&(r=null),t.size===0&&(n=null))};e.addEventListener(`pointerup`,c),e.addEventListener(`pointercancel`,c),e.addEventListener(`wheel`,e=>{if(!it())return;e.preventDefault();let t=e.deltaMode===WheelEvent.DOM_DELTA_LINE?16:e.deltaMode===WheelEvent.DOM_DELTA_PAGE?window.innerHeight:1;at(b.cameraZoom*Math.exp(-b.cameraWheelZoom*e.deltaY*t))},{passive:!1})},X=!1,ct=async e=>{H=!1,X=!1,B=!0;let t=b,n=!!O();rt||=n;let r=tt;tt=[];try{e&&Y(),n?(T||(S??=ut(Hv(),`同梱の景色の画像を読み込めませんでした。勾配で描きます。`)),th((T??S)?.image)):th(void 0);let r=await _g(t,a,Re??void 0,Le);r.params.stretch=Wv(b),a&&Ze?X_(Ze,a):Xe!==null&&Ng(!0,a),a?.setAttribute(`aria-label`,gb(t.text)),J()}finally{B=!1,rt=n,C_(H);for(let e of r)e();let e=nt;nt=[];for(let t of e)t();H&&lt(X)}},lt=(e=!0)=>{H=!0,e&&(X=!0),C_(!0),te!==null||B||(te=requestAnimationFrame(async()=>{te=null,await ct(X)}))},ut=(e,t)=>{let n={pending:!0};return e.then(e=>{n.image=e},()=>{n.note=t}).then(()=>{n.pending=!1,O()&&n===(T??S)&&lt(!1)}),n};document.addEventListener(`change`,e=>{let t=e.target,n=O();if(!n||!(t instanceof HTMLInputElement)||t.id!==n.fileId)return;let r=t.files?.[0];T=r?ut(Vv(r),`景色の画像ファイルを読み込めませんでした。勾配で描きます。`):void 0,lt(!1)});let dt=e=>{G.get(e).addEventListener(`input`,t=>{let r=t.currentTarget,i=xy(P(),e,o),a=lb(e,r.value,i);if(a===void 0)return;if((e===`stretch`||e===`stretchMin`)&&r instanceof HTMLInputElement){b={...b,[e]:Number(a)},b[e]!==i&&ot(e,b[e]);let t=window.__textweaving;t&&(e===`stretch`?t.params.stretch=Wv(b):t.params.stretchMin=b.stretchMin),pb(r,ce.get(e)),J(),Y();return}if($e.stop(),e===`material`){let t=M+=1;C_(!0);let n=()=>{if(t!==M)return;if(mb(a)){C_(H||B);return}let n=yy(P(),a,o);n.params.material!==b.material&&ot(e,String(n.params.material)),b=n.params,h=new Map(n.carry),f(a);let r=ht();Me(new Set(r)),J(),lt()},r=hb(a);r?r.then(n):n();return}let s=n(e);s!==null&&s!==W(b)?(h=new Map(h),a===_y(e,o)?h.delete(e):h.set(e,String(a))):(b={...b,[e]:a},a!==i&&ot(e,a)),e===`background`&&_b(b.background);let c=ce.get(e);r instanceof HTMLInputElement&&r.type===`range`?pb(r,c):c&&(c.textContent=r.value),J(),lt()}),G.get(e).addEventListener(`change`,t=>{let n=t.currentTarget,r=xy(P(),e,o);if(lb(e,n.value,r)===void 0){n.value=cb(e,r);let t=ce.get(e);n instanceof HTMLInputElement&&n.type===`range`?pb(n,t):t&&(t.textContent=n.value)}n instanceof HTMLSelectElement&&J({kind:`select`,key:e}),Y()})};for(let e of Oy)dt(e);let ft=new Map;for(let e of document.querySelectorAll(`form [data-slot]`))ft.set(e.dataset.slot,e);let pt=[],mt=e=>{let t=new Set;for(let e of ft.values()){if(!e.firstChild)continue;let n=e.closest(`fieldset`);n&&t.add(n),e.replaceChildren()}for(let e of pt)ye(e);let n=new Set(pe.values());for(let e of t){let t=me.get(e);t&&!n.has(e)&&(t.row.remove(),me.delete(e))}let i=l(e)?.ui;for(let e of i?.panels??[]){let n=ft.get(e.slot);if(!n)throw Error(`Missing panel slot ${e.slot}`);n.insertAdjacentHTML(`beforeend`,e.html);let r=n.closest(`fieldset`);r&&t.add(r)}D=e,pt=[...ft.values()].flatMap(e=>[...e.querySelectorAll(`[data-param]`)].map(e=>e.dataset.param)),be=[...Oy,...pt];for(let e of pt)ve(e),dt(e);for(let e of Object.keys(i?.notices??{})){let t=G.get(e);t&&!K.has(e)&&_e(e,t,!0)}let a=w(b,ke,{kind:`all`},be),o=new Set([...ke].filter(e=>!pt.includes(e)));for(let e of pt)a.has(e)&&o.add(e);ke=o;for(let e of t){Se.set(e,Ce(e)),r.reset(e);let t=me.get(e);t&&(t.summary.setAttribute(`aria-expanded`,`false`),t.list.hidden=!0,he(t))}return pt},ht=()=>{let e=W(b);return e===D?[]:mt(e)},gt=0,_t=e=>{$e.stop();let t=$v(e);ih(t),L=null;let n=gt+=1;t.q&&fy(t.q,t.notes).then(e=>{n===gt&&(L=e,Y())},()=>void 0),b={...b,stitchLayout:`line`,lineSource:`svg`},Me(),J({kind:`select`,key:`stitchLayout`}),lt()},vt=document.querySelector(`#line-svg-file-control`),yt=document.querySelector(`#line-svg-paste-control`);if(!vt||!yt)throw Error(`Missing SVG controls`);vt.addEventListener(`change`,()=>{let e=vt.files?.[0];e&&e.text().then(e=>_t(e),()=>_t(``))}),yt.addEventListener(`input`,()=>_t(yt.value));let bt=document.querySelector(`[data-stretch-to="max"]`),xt=document.querySelector(`[data-stretch-to="min"]`),St=document.querySelector(`[data-sew]`);if(!bt||!xt||!St)throw Error(`Missing stretch animation buttons`);bt.addEventListener(`click`,()=>$e.play(Jv(`stretch`,b))),xt.addEventListener(`click`,()=>$e.play(Jv(`shrink`,b))),St.addEventListener(`click`,()=>$e.sew());let Ct=document.querySelector(`[data-reset]`);if(!Ct)throw Error(`Missing reset button`);Ct.addEventListener(`click`,()=>{$e.stop(),W_(a),M+=1,b=vy(``,Xm(window.location.search)).params,Le=Uv(b),Re=null,h=new Map,A(),_b(b.background),ht(),Me(),J({kind:`all`}),lt()}),a?.addEventListener(Dg,()=>J()),a&&st(a),window.addEventListener(`resize`,()=>lt()),vb(window,()=>lt());let wt=async e=>{_b(b.background),mt(W(b)),Me(),J({kind:`all`});try{await ct(e)}finally{let e=document.querySelector(`details`);e&&(e.open=window.innerWidth>=640)}},Tt=async e=>{for($e.stop(),W_(a);B||te!==null;)te!==null&&(cancelAnimationFrame(te),te=null),B&&await new Promise(e=>nt.push(e));H=!1,X=!1,Pe!==null&&(clearTimeout(Pe),Pe=null),Fe.length=0,Ie=null;let t=e===``||e.startsWith(`?`)?e:`?${e}`;if(history.replaceState(null,``,`${location.pathname}${t}${location.hash}`),M+=1,s!==null){let e=wy(window.location.search,s);history.replaceState(null,``,`${location.pathname}${Ty(location.search)}${location.hash}`),f(e)}o=Xm(window.location.search);let n=hb(vy(window.location.search,o).params.material);n&&await n;let i=vy(window.location.search,o);h=new Map(i.carry);let c=i.params;b=Nh(c),gt+=1,L=null,ih(null),vt.value=``,yt.value=``,A(),await ee(),Le=Uv(b),Re=null,Ng(!1,a),r.resetAll();for(let e of K.values())e.setAttribute(`aria-expanded`,`false`);for(let e of me.values())e.summary.setAttribute(`aria-expanded`,`false`),e.list.hidden=!0;ke=new Set,document.activeElement instanceof HTMLElement&&document.activeElement.blur();let l=document.createElement(`span`);l.tabIndex=-1,document.body.prepend(l),l.focus({preventScroll:!0}),l.blur(),l.remove(),window.getSelection()?.removeAllRanges();let u=document.querySelector(`details`);u&&(u.open=!1,u.scrollTop=0),window.scrollTo(0,0),await wt(b!==c)},Et=Promise.resolve();window.__textweavingReopen=e=>{let t=Et.then(()=>Tt(e));return Et=t.catch(()=>void 0),t};let Dt=hb(b.material);if(Dt){let e=M;if(await Dt,e===M){let e=vy(window.location.search,o);h=new Map(e.carry),b=Nh(e.params)}}await wt(j)}var Sb=`modulepreload`,Cb=function(e,t){return new URL(e,t).href},wb={},Tb=function(e){return e.pathname.endsWith(`.css`)},Eb=function(e,t,n){if(t in e)return e[t];let r=n();if(!r){e[t]=void 0;return}let i=r.then(()=>{e[t]=void 0},n=>{throw e[t]=void 0,n});return e[t]=i,i},Db=function(e,t,n){let r=Promise.resolve();if(t&&t.length>0){let e,i=document.querySelector(`meta[property=csp-nonce]`),a=i?.nonce||i?.getAttribute(`nonce`);function o(e){return Promise.all(e.map(e=>Promise.resolve(e).then(e=>({status:`fulfilled`,value:e}),e=>({status:`rejected`,reason:e}))))}function s(e){return import.meta.resolve?new URL(import.meta.resolve(e)):new URL(e,import.meta.url)}r=o(t.map(t=>{t=Cb(t,n);let r=s(t),i=Tb(r);return Eb(wb,r.href,()=>{if(e===void 0){e={all:new Set,styles:new Set};let t=document.getElementsByTagName(`link`);for(let n=t.length-1;n>=0;n--){let r=t[n];e.all.add(r.href),r.rel===`stylesheet`&&e.styles.add(r.href)}}if((i?e.styles:e.all).has(r.href))return;let t=document.createElement(`link`);if(t.rel=i?`stylesheet`:Sb,i||(t.as=`script`),t.crossOrigin=``,t.href=r.href,a&&t.setAttribute(`nonce`,a),document.head.appendChild(t),i)return new Promise((e,n)=>{let i=a=>{t.removeEventListener(`load`,i),t.removeEventListener(`error`,i),a.type===`error`?n(Error(`Unable to preload CSS for ${r}`)):e(a)};t.addEventListener(`load`,i),t.addEventListener(`error`,i)})})}).filter(e=>e!==void 0))}function i(e){let t=new Event(`vite:preloadError`,{cancelable:!0});if(t.payload=e,window.dispatchEvent(t),!t.defaultPrevented)throw e}return r.then(t=>{for(let e of t||[])e.status===`rejected`&&i(e.reason);return e().catch(i)})},Ob={irid:()=>Db(()=>import(`./irid-DNeOJA2G.js`),__vite__mapDeps([0,1,2,3]),import.meta.url),silk:()=>Db(()=>import(`./silk-CbyHPvi2.js`),__vite__mapDeps([4,5,2,3]),import.meta.url),rubber:()=>Db(()=>import(`./rubber-GajtxSWl.js`),__vite__mapDeps([6,7,3,2]),import.meta.url),neon:()=>Db(()=>import(`./neon-CLIBgZ1w.js`),__vite__mapDeps([8,9,2,3]),import.meta.url),glass:()=>Db(()=>import(`./glass-CS6gDUPI.js`),__vite__mapDeps([10,11,2,12,13,14,3]),import.meta.url),thinfilm:()=>Db(()=>import(`./thinfilm-DUVufsj1.js`),__vite__mapDeps([15,16,2,13,12]),import.meta.url)},kb=600,Ab=()=>new Promise(e=>requestAnimationFrame(()=>e()));async function jb(){let e=()=>new Promise(e=>{typeof requestIdleCallback==`function`?requestIdleCallback(()=>e(),{timeout:500}):setTimeout(e,50)});do await e();while(T_())}async function Mb(){let e=window.__textweavingProbe;for(let t=0;t<kb&&e&&e.firstImageAt()===null;t+=1)await Ab();for(let e of b)!a(e)&&Ob[e]&&(await jb(),await St(e))}async function Nb(e){let t=Ey(location.search,location.hash,e);t===null?(Jm(e),yt(Ob),await xb(),Mb()):location.replace(t)}export{Nb as t};
