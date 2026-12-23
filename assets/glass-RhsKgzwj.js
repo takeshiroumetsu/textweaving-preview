@@ -1,12 +1,12 @@
-import{Tt as e,a as t,i as n,m as r,o as i,r as a,s as o,t as s,w as ee}from"./dependencies-ubRfBYx7.js";import{a as te,i as c,n as ne,o as re,r as ie,s as l,t as ae}from"./stages-CqTdBrJQ.js";import{d as u,g as d,h as f,m as p,n as m,t as h,u as g}from"./bandGl-BkDaRtGH.js";import{r as oe}from"./invert4-DkzV8seK.js";import{i as _,n as v,r as y}from"./sheen-CJ3xrtGi.js";var b=.001,x=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),S=e=>Number.isNaN(e)||!(e>0)?0:e,C=e=>Number.isNaN(e)?b:Math.min(1,Math.max(e,b));function w(e,t){return!(e>0)||t===1/0?0:e===1/0?1:x(e/(e+Math.max(0,t)))}function T(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function E(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return ie(e)?`image`:`procedural`;default:return`uniform`}}var D=e=>e===`uniform`?``:`
-${te(e===`image`)}
+import{a as e,i as t,n,o as r,p as i,r as a,wt as o}from"./dependencies-C1lV60HO.js";import{a as s,i as ee,n as te,o as ne,r as re,s as c,t as ie}from"./stages-D6HrTGQV.js";import{d as l,g as u,h as d,m as f,n as p,t as m,u as h}from"./bandGl-DXu5122q.js";import{r as ae}from"./invert4-B_8tjh3G.js";var g=.001,_=e=>Number.isNaN(e)?0:Math.min(1,Math.max(0,e)),v=e=>Number.isNaN(e)||!(e>0)?0:e,y=e=>Number.isNaN(e)?g:Math.min(1,Math.max(e,g));function b(e,t){return!(e>0)||t===1/0?0:e===1/0?1:_(e/(e+Math.max(0,t)))}function x(e,t){return t===0||e===1?0:e===0?1/0:t*-Math.log(e)}function S(e){let t=e?.mirror??0;if(t===0||!Number.isFinite(t))return`uniform`;switch(e?.surroundMode){case`gradient`:case`room`:return`procedural`;case`image`:return re(e)?`image`:`procedural`;default:return`uniform`}}var C=e=>e===`uniform`?``:`
+${s(e===`image`)}
 uniform bool uGlassUseSurround;
 
 vec3 glassReflection(float highlight, float mirror, vec3 N, vec3 V) {
   if (!uGlassUseSurround || mirror == 0.0) return vec3(highlight + mirror);
   return vec3(highlight) + mirror * thinfilmSurround(reflect(-V, N));
 }
-`,O=e=>e===`uniform`?`vec3(highlight + fresnel * uGlass.z)`:`glassReflection(highlight, fresnel * uGlass.z, N, V)`;function se(e,t,n){let r=t(`uGlassUseSurround`),i=re(e,t,n);return(t,a,o,s=!0)=>{(s||n)&&i(s?t:void 0,a,o),e.uniform1i(r,+!!s)}}var ce=`#version 300 es
+`,w=e=>e===`uniform`?`vec3(highlight + fresnel * uGlass.z)`:`glassReflection(highlight, fresnel * uGlass.z, N, V)`;function oe(e,t,n){let r=t(`uGlassUseSurround`),i=ne(e,t,n);return(t,a,o,s=!0)=>{(s||n)&&i(s?t:void 0,a,o),e.uniform1i(r,+!!s)}}var se=`#version 300 es
 layout(location = 0) in vec3 aPosition;
 layout(location = 1) in vec3 aNormal;
 layout(location = 2) in float aAcross;
@@ -38,7 +38,7 @@ void main() {
   vec4 clip = uProj * (uView * vec4(aPosition, 1.0));
   clip.z = (aDepth * 2.0 - 1.0) * clip.w;
   gl_Position = clip;
-}`,le=e=>`#version 300 es
+}`,ce=e=>`#version 300 es
 precision highp float;
 
 in vec3 vNormal;
@@ -56,7 +56,7 @@ uniform vec4 uGlass;
 // (照りの鋭さ, 屈折率 η, 0, shift の形のずれの角 rad。trt では 0)。
 uniform vec4 uGlassB;
 // (Δη, 内の照りの強さ, 幅, 1 = shift の形・0 = trt の形)。
-uniform vec4 uGlassC;${D(e)}
+uniform vec4 uGlassC;${C(e)}
 
 out vec4 outColor;
 
@@ -120,8 +120,8 @@ void main() {
       second = weight * exp(-ang * ang / width2);
     }
   }
-  outColor = vec4((${O(e)} + second) * coverage, 0.0);
-}`,ue=e=>`#version 300 es
+  outColor = vec4((${w(e)} + second) * coverage, 0.0);
+}`,le=e=>`#version 300 es
 precision highp float;
 
 in vec3 vNormal;
@@ -150,7 +150,7 @@ uniform vec4 uGlassC;
 uniform vec4 uThick;
 
 out vec4 outColor;
-${g}${D(e)}
+${h}${C(e)}
 
 void main() {
   // P151(D2・D4): 箱の枝。法線の属性は外向きの法線 N_out(表 +N・裏 −N・壁 ±b)で、目に向かない面は捨てる。
@@ -267,8 +267,8 @@ void main() {
       second = mix(second, thickF * secondM, thickM);
     }
   }
-  outColor = vec4((${O(e)} + second) * coverage, 0.0);
-}`,de=`#version 300 es
+  outColor = vec4((${w(e)} + second) * coverage, 0.0);
+}`,ue=`#version 300 es
 precision highp float;
 
 in vec3 vNormal;
@@ -333,22 +333,22 @@ void main() {
   float E = uScatter.z + uScatter.w * (max(0.0, nl) + max(0.0, -nl) * exp(-h / max(abs(nl), 1e-3)));
   vec3 glow = C * omega * E * (1.0 - 0.5 * T) * (1.0 - fresnel);
   outColor = vec4(max(glow, vec3(0.0)), 1.0);
-}`,fe=de.replace(`#version 300 es
+}`,de=ue.replace(`#version 300 es
 `,`#version 300 es
 #define SCATTER_BOX
-`);function pe(e,t,n){let r=S(n),i=T(e,t),a=r===0?1:Math.exp(-r),o=w(r,Number.isNaN(i)?0:i),s=Math.exp(-(i+r))+(o===0?0:e*o*(1-a)*a/2);return s>0?-Math.log(s):1/0}function me(e,t,n){let r=C(e),i=r>=1?0:t*-Math.log(r),a=(Number.isNaN(i)?0:i)+S(n);return Number.isNaN(a)?0:a}function he(e){let t=e.map(e=>e===1/0?1/0:Number.isNaN(e)?0:e===-1/0?-Number.MAX_VALUE:e),n=t.reduce((e,t)=>t!==1/0&&Math.abs(t)>e?Math.abs(t):e,0);if(!t.some(e=>e===1/0)&&n===0)return{color:[1,1,1],tint:0};let r=n>0?n:1;return{color:t.map(e=>e===1/0?0:e===0?1:Math.exp(-e/r)),tint:r}}var ge=4,_e=6,ve=Float32Array.BYTES_PER_ELEMENT,ye=/^#[0-9a-f]{6}$/i,k=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function be(e,t){let{gl:n,baseProgramOf:r,programOf:i,uniformOf:a,createBoxProgram:o,boxLocations:s,boxSamplers:ee,rebindBoxUnits:te,releaseBoxUnits:re,attributes:ie,eyeUniform:l,shapeVersion:ae}=e,d=le(t),f=ue(t),[,,p,g]=oe.hairPrecompute,_=t===`image`?c(n,[p,g]):void 0,v=(e,r)=>{if(t!==`uniform`){_&&n.useProgram(e);try{return se(n,r,_)}finally{_&&n.useProgram(null)}}},y,b=!1,x=()=>{if(y||b)return y;let e;try{e=r(m,d)}catch{b=!0;return}let t=n.createBuffer();if(!t){n.deleteProgram(e),b=!0;return}let i=t=>a(e,t);return y={program:e,view:i(`uView`),proj:i(`uProj`),pass:i(`uPass`),front:i(`uFront`),back:i(`uBack`),light:i(`uLight`),eye:i(`uEye`),glass:i(`uGlass`),glassB:i(`uGlassB`),glassC:i(`uGlassC`),bindSurround:v(e,i),tangentBuffer:t},y},S,C=!1,w=!1,T=()=>{if(S||C)return S;let e;try{e=i(ce,f)}catch{C=!0;return}let t=n.createBuffer();if(!t){n.deleteProgram(e),C=!0;return}let r=t=>a(e,t);try{S={program:e,view:r(`uView`),proj:r(`uProj`),pass:r(`uPass`),front:r(`uFront`),back:r(`uBack`),light:r(`uLight`),eye:r(`uEye`),glass:r(`uGlass`),glassB:r(`uGlassB`),glassC:r(`uGlassC`),bindSurround:v(e,r),thick:r(`uThick`),slopeBuffer:t}}catch{n.deleteProgram(e),n.deleteBuffer(t),C=!0;return}return S},E,D=!1,O=!1,be=()=>{if(E||D)return E;let e;try{e=r(m,de)}catch{D=!0;return}let t=t=>a(e,t);try{E={program:e,view:t(`uView`),proj:t(`uProj`),pass:t(`uPass`),light:t(`uLight`),eye:t(`uEye`),scatter:t(`uScatter`),scatterColor:t(`uScatterColor`),scatterB:t(`uScatterB`)}}catch{n.deleteProgram(e),D=!0;return}return E},A,j=!1,M=!1,xe=()=>(A||j||(A=o(f,(e,t)=>({program:t,view:e(`uView`),proj:e(`uProj`),pass:e(`uPass`),front:e(`uFront`),back:e(`uBack`),light:e(`uLight`),eye:e(`uEye`),glass:e(`uGlass`),glassB:e(`uGlassB`),glassC:e(`uGlassC`),bindSurround:v(t,e),thick:e(`uThick`),box:s(e)})),j=!A),A),N,P=!1,Se=()=>(N||P||(N=o(fe,(e,t)=>({program:t,view:e(`uView`),proj:e(`uProj`),pass:e(`uPass`),light:e(`uLight`),eye:e(`uEye`),scatter:e(`uScatter`),scatterColor:e(`uScatterColor`),scatterB:e(`uScatterB`),thick:e(`uThick`),box:s(e)})),P=!N),N),F=0,I=!1,L=!1,Ce=e=>e.band?.glassMode===`scatter`,R,z,B,V,H,U=1,W=0,G,K,we=null,q=new Float32Array,J=new Float32Array,Y=new Float64Array,X=-1,Z=(e,t)=>{let n=ae(e);return Y.length<t*3&&(Y=new Float64Array(t*3),X=-1),X!==n&&(u({count:e.count,start:e.start,center:e.center,bandNormal:e.bandNormal},Y),X=n),Y};return{baseSource:()=>!y&&!b?[m,d]:void 0,baseReady:()=>y!==void 0,ensureBase:()=>x()!==void 0,flatSources(e,t){let n=[];return t.dispersionMode===`plate`&&!S&&!C&&n.push([ce,f]),e.band?.glassMode===`scatter`&&!E&&!D&&n.push([m,de]),n},boxSources(e){let t=[];return!A&&!j&&t.push([h,f]),e&&!N&&!P&&t.push([h,fe]),t},unavailable:()=>b||C&&w||M||O,begin(e,t,n){F=n,I=t.dispersionMode===`plate`,w=F>0||I,L=Ce(e),M=!1,O=!1},wantsScatter:Ce,tangent:!0,ensureBoxFace:()=>xe()!==void 0,boxResult(e){M=!e},prepareFace(e){R=x(),B=e?A:void 0,z=R&&w&&!B?T():void 0;let t=R&&L&&!(F>0)?be():void 0;return V=R&&L&&F>0&&B?Se():void 0,H=t??V,O=!!(R&&L&&!H),R!==void 0},prepareColors(e,t,n){let r=n(e.glassColor&&ye.test(e.glassColor)?e.glassColor:`#ffffff`),i=e.glassHaze;if(U=typeof i==`number`&&Number.isFinite(i)?Math.max(0,i):1,W=k(t.tint,0),G=void 0,K=void 0,H){let e=e=>[e(r[0],W,U),e(r[1],W,U),e(r[2],W,U)];G=he(e(pe)),K=he(e(me))}return{face:r,shadow:G?[...G.color,1]:r}},shadowPlate:(e,t,r)=>{let i=e.bandNormal,a=e.start[e.count];q.length<a*6&&(q=new Float32Array(a*6));for(let e=0;e<a;e+=1)for(let t=0;t<3;t+=1){let n=i?i[e*3+t]:0,r=Number.isFinite(n)?n:0;q[e*6+t]=r,q[e*6+3+t]=r}n.uniform4f(r,k(t.eta,1),k(t.dispersion,0),G?.tint??k(t.tint,0),1),we??=n.createBuffer(),n.bindBuffer(n.ARRAY_BUFFER,we),n.bufferData(n.ARRAY_BUFFER,q.subarray(0,a*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(5,3,n.FLOAT,!1,3*ve,0),n.enableVertexAttribArray(5)},drawFace(e,t){if(!R)return;let{items:r,points:i,halfWidth:a,indexCount:o,vao:s,boxVao:c,tangents:ae,camera:u,view32:d,proj32:f,lightX:p,lightY:m,elevation:h,lighting:g,cloth:oe,front:v,back:y,behind:b}=e,x=Math.cos(h),S=u.view,C=B??z??R;n.useProgram(C.program),C.bindSurround?.(t,p,m,!L),_&&n.activeTexture(n.TEXTURE0),n.uniformMatrix4fv(C.view,!1,d),n.uniformMatrix4fv(C.proj,!1,f),n.uniform4f(C.front,v[0],v[1],v[2],v[3]),n.uniform4f(C.back,y[0],y[1],y[2],y[3]),n.uniform3f(C.light,p*x,m*x,Math.sin(h)),l(C.eye,u,S),n.uniform4f(C.glass,k(t.tint,0),k(t.edge,1),k(t.mirror,0),k(t.gloss,0));let w=t.dispersionMode===`shift`;n.uniform4f(C.glassB,k(t.sharpness,1),k(t.eta,1),0,w?k(t.secondShift,0):0),n.uniform4f(C.glassC,k(t.dispersion,0),k(t.secondGloss,0),k(t.secondWidth,0),+!!w);let T=B??z;if(T&&n.uniform4f(T.thick,F,a,+!!I,+!!B),B&&c)n.bindVertexArray(c),ee(B.box,0);else if(ie(0),n.bindBuffer(n.ARRAY_BUFFER,R.tangentBuffer),n.bufferData(n.ARRAY_BUFFER,ae.subarray(0,i*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(4,3,n.FLOAT,!1,3*ve,0),n.enableVertexAttribArray(4),z){let e=Z(r,i);J.length<i*6&&(J=new Float32Array(i*6));for(let t=0;t<i;t+=1)for(let n=0;n<2;n+=1){let r=(t*2+n)*3;J[r]=e[t*3],J[r+1]=e[t*3+1],J[r+2]=e[t*3+2]}n.bindBuffer(n.ARRAY_BUFFER,z.slopeBuffer),n.bufferData(n.ARRAY_BUFFER,J.subarray(0,i*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(_e,3,n.FLOAT,!1,3*ve,0),n.enableVertexAttribArray(_e)}let E=()=>{B?n.drawElementsInstanced(n.TRIANGLES,o,n.UNSIGNED_INT,0,4):n.drawElements(n.TRIANGLES,o,n.UNSIGNED_INT,0)},D=H!==void 0;if(b&&(n.enable(n.DEPTH_TEST),n.depthFunc(n.LESS),n.depthMask(!0),n.colorMask(!1,!1,!1,!1),n.disable(n.BLEND),D&&(n.enable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,ge)),n.uniform1i(C.pass,0),E(),D&&(n.disable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,0)),n.colorMask(!0,!0,!0,!0),b(),n.bindFramebuffer(n.FRAMEBUFFER,null),n.viewport(0,0,n.drawingBufferWidth,n.drawingBufferHeight),n.useProgram(C.program),C.bindSurround?.(t,p,m,!L),_&&n.activeTexture(n.TEXTURE0),B&&c?(n.bindVertexArray(c),te()):n.bindVertexArray(s),n.enable(n.BLEND),n.blendEquation(n.FUNC_ADD),n.colorMask(!0,!0,!0,!0),n.depthMask(!0),n.depthFunc(n.LESS),D&&n.clear(n.DEPTH_BUFFER_BIT)),ne(n,C.pass,E,()=>{if(!H||!K)return;let[e,r,i]=K.color;n.uniform4f(C.front,e,r,i,1),n.uniform4f(C.back,e,r,i,1),n.uniform4f(C.glass,K.tint,k(t.edge,1),k(t.mirror,0),k(t.gloss,0))}),H){let e=H;n.useProgram(e.program),n.uniformMatrix4fv(e.view,!1,d),n.uniformMatrix4fv(e.proj,!1,f),n.uniform3f(e.light,p*x,m*x,Math.sin(h)),l(e.eye,u,S),n.uniform4f(e.scatter,U,W,g.ambient,g.diffuse),n.uniform4f(e.scatterColor,v[0],v[1],v[2],oe[3]),n.uniform4f(e.scatterB,k(t.eta,1),k(t.edge,1),0,0),V&&(n.uniform4f(V.thick,F,a,+!!I,1),ee(V.box,0)),n.uniform1i(e.pass,2),n.enable(n.DEPTH_TEST),n.depthMask(!0),n.depthFunc(n.LESS),n.enable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,ge),n.colorMask(!1,!1,!1,!0),n.blendFuncSeparate(n.ZERO,n.ONE,n.ONE,n.ZERO),E(),n.disable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,0),n.disable(n.DEPTH_TEST),n.colorMask(!0,!0,!0,!0),n.uniform1i(e.pass,0),n.blendFuncSeparate(n.ZERO,n.SRC_COLOR,n.ZERO,n.SRC_ALPHA),E(),n.useProgram(C.program),n.enable(n.DEPTH_TEST),n.depthFunc(n.LEQUAL),n.depthMask(!1),n.blendFuncSeparate(n.ONE_MINUS_DST_ALPHA,n.ONE,n.ZERO,n.ONE),E(),n.useProgram(e.program),n.uniform1i(e.pass,3),n.blendFuncSeparate(n.ONE_MINUS_DST_ALPHA,n.ONE,n.ONE,n.ZERO),E(),oe[3]<1&&(n.disable(n.DEPTH_TEST),n.colorMask(!1,!1,!1,!0),n.uniform1i(e.pass,4),n.blendFuncSeparate(n.ZERO,n.ONE,n.ONE,n.ZERO),E(),n.colorMask(!0,!0,!0,!0)),n.disable(n.DEPTH_TEST),n.depthMask(!0),n.depthFunc(n.LESS)}B?re():(n.disableVertexAttribArray(4),z&&n.disableVertexAttribArray(_e)),_?.unbind(),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE)}}}var A=e=>{let t=be(e,`uniform`),n={uniform:t},r=t,i=t=>{let r=E(t);return n[r]??=be(e,r)};return{...t,baseSource:e=>i(e).baseSource(e),baseReady:e=>i(e).baseReady(e),ensureBase:e=>i(e).ensureBase(e),flatSources:(e,t)=>i(t).flatSources(e,t),boxSources:(e,t)=>i(t).boxSources(e),begin(e,t,n){r=i(t),r.begin(e,t,n)},unavailable:()=>r.unavailable(),ensureBoxFace:()=>r.ensureBoxFace(),boxResult:e=>r.boxResult(e),prepareFace:e=>r.prepareFace(e),prepareColors:(...e)=>r.prepareColors(...e),shadowPlate:(...e)=>r.shadowPlate(...e),drawFace:(e,t)=>r.drawFace(e,t)}},j=`
+`);function fe(e,t,n){let r=v(n),i=x(e,t),a=r===0?1:Math.exp(-r),o=b(r,Number.isNaN(i)?0:i),s=Math.exp(-(i+r))+(o===0?0:e*o*(1-a)*a/2);return s>0?-Math.log(s):1/0}function pe(e,t,n){let r=y(e),i=r>=1?0:t*-Math.log(r),a=(Number.isNaN(i)?0:i)+v(n);return Number.isNaN(a)?0:a}function me(e){let t=e.map(e=>e===1/0?1/0:Number.isNaN(e)?0:e===-1/0?-Number.MAX_VALUE:e),n=t.reduce((e,t)=>t!==1/0&&Math.abs(t)>e?Math.abs(t):e,0);if(!t.some(e=>e===1/0)&&n===0)return{color:[1,1,1],tint:0};let r=n>0?n:1;return{color:t.map(e=>e===1/0?0:e===0?1:Math.exp(-e/r)),tint:r}}var he=4,T=6,ge=Float32Array.BYTES_PER_ELEMENT,_e=/^#[0-9a-f]{6}$/i,E=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function ve(e,t){let{gl:n,baseProgramOf:r,programOf:i,uniformOf:a,createBoxProgram:o,boxLocations:s,boxSamplers:ne,releaseBoxUnits:re,attributes:c,eyeUniform:ie,shapeVersion:u}=e,d=ce(t),f=le(t),[,,h,g]=ae.hairPrecompute,_=t===`image`?ee(n,[h,g]):void 0,v=(e,r)=>{if(t!==`uniform`){_&&n.useProgram(e);try{return oe(n,r,_)}finally{_&&n.useProgram(null)}}},y,b=!1,x=()=>{if(y||b)return y;let e;try{e=r(p,d)}catch{b=!0;return}let t=n.createBuffer();if(!t){n.deleteProgram(e),b=!0;return}let i=t=>a(e,t);return y={program:e,view:i(`uView`),proj:i(`uProj`),pass:i(`uPass`),front:i(`uFront`),back:i(`uBack`),light:i(`uLight`),eye:i(`uEye`),glass:i(`uGlass`),glassB:i(`uGlassB`),glassC:i(`uGlassC`),bindSurround:v(e,i),tangentBuffer:t},y},S,C=!1,w=!1,ve=()=>{if(S||C)return S;let e;try{e=i(se,f)}catch{C=!0;return}let t=n.createBuffer();if(!t){n.deleteProgram(e),C=!0;return}let r=t=>a(e,t);try{S={program:e,view:r(`uView`),proj:r(`uProj`),pass:r(`uPass`),front:r(`uFront`),back:r(`uBack`),light:r(`uLight`),eye:r(`uEye`),glass:r(`uGlass`),glassB:r(`uGlassB`),glassC:r(`uGlassC`),bindSurround:v(e,r),thick:r(`uThick`),slopeBuffer:t}}catch{n.deleteProgram(e),n.deleteBuffer(t),C=!0;return}return S},D,O=!1,k=!1,ye=()=>{if(D||O)return D;let e;try{e=r(p,ue)}catch{O=!0;return}let t=t=>a(e,t);try{D={program:e,view:t(`uView`),proj:t(`uProj`),pass:t(`uPass`),light:t(`uLight`),eye:t(`uEye`),scatter:t(`uScatter`),scatterColor:t(`uScatterColor`),scatterB:t(`uScatterB`)}}catch{n.deleteProgram(e),O=!0;return}return D},A,j=!1,M=!1,be=()=>(A||j||(A=o(f,(e,t)=>({program:t,view:e(`uView`),proj:e(`uProj`),pass:e(`uPass`),front:e(`uFront`),back:e(`uBack`),light:e(`uLight`),eye:e(`uEye`),glass:e(`uGlass`),glassB:e(`uGlassB`),glassC:e(`uGlassC`),bindSurround:v(t,e),thick:e(`uThick`),box:s(e)})),j=!A),A),N,P=!1,xe=()=>(N||P||(N=o(de,(e,t)=>({program:t,view:e(`uView`),proj:e(`uProj`),pass:e(`uPass`),light:e(`uLight`),eye:e(`uEye`),scatter:e(`uScatter`),scatterColor:e(`uScatterColor`),scatterB:e(`uScatterB`),thick:e(`uThick`),box:s(e)})),P=!N),N),F=0,I=!1,L=!1,R=e=>e.band?.glassMode===`scatter`,z,B,V,H,U,W=1,G=0,K,q,Se=null,J=new Float32Array,Y=new Float32Array,X=new Float64Array,Z=-1,Q=(e,t)=>{let n=u(e);return X.length<t*3&&(X=new Float64Array(t*3),Z=-1),Z!==n&&(l({count:e.count,start:e.start,center:e.center,bandNormal:e.bandNormal},X),Z=n),X};return{baseSource:()=>!y&&!b?[p,d]:void 0,baseReady:()=>y!==void 0,ensureBase:()=>x()!==void 0,flatSources(e,t){let n=[];return t.dispersionMode===`plate`&&!S&&!C&&n.push([se,f]),e.band?.glassMode===`scatter`&&!D&&!O&&n.push([p,ue]),n},boxSources(e){let t=[];return!A&&!j&&t.push([m,f]),e&&!N&&!P&&t.push([m,de]),t},unavailable:()=>b||C&&w||M||k,begin(e,t,n){F=n,I=t.dispersionMode===`plate`,w=F>0||I,L=R(e),M=!1,k=!1},wantsScatter:R,tangent:!0,ensureBoxFace:()=>be()!==void 0,boxResult(e){M=!e},prepareFace(e){z=x(),V=e?A:void 0,B=z&&w&&!V?ve():void 0;let t=z&&L&&!(F>0)?ye():void 0;return H=z&&L&&F>0&&V?xe():void 0,U=t??H,k=!!(z&&L&&!U),z!==void 0},prepareColors(e,t,n){let r=n(e.glassColor&&_e.test(e.glassColor)?e.glassColor:`#ffffff`),i=e.glassHaze;if(W=typeof i==`number`&&Number.isFinite(i)?Math.max(0,i):1,G=E(t.tint,0),K=void 0,q=void 0,U){let e=e=>[e(r[0],G,W),e(r[1],G,W),e(r[2],G,W)];K=me(e(fe)),q=me(e(pe))}return{face:r,shadow:K?[...K.color,1]:r}},shadowPlate:(e,t,r)=>{let i=e.bandNormal,a=e.start[e.count];J.length<a*6&&(J=new Float32Array(a*6));for(let e=0;e<a;e+=1)for(let t=0;t<3;t+=1){let n=i?i[e*3+t]:0,r=Number.isFinite(n)?n:0;J[e*6+t]=r,J[e*6+3+t]=r}n.uniform4f(r,E(t.eta,1),E(t.dispersion,0),K?.tint??E(t.tint,0),1),Se??=n.createBuffer(),n.bindBuffer(n.ARRAY_BUFFER,Se),n.bufferData(n.ARRAY_BUFFER,J.subarray(0,a*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(5,3,n.FLOAT,!1,3*ge,0),n.enableVertexAttribArray(5)},drawFace(e,t){if(!z)return;let{items:r,points:i,halfWidth:a,indexCount:o,boxVao:s,tangents:ee,camera:l,view32:u,proj32:d,lightX:f,lightY:p,elevation:m,lighting:h,cloth:ae,front:g,back:v}=e,y=Math.cos(m),b=l.view,x=V??B??z;n.useProgram(x.program),x.bindSurround?.(t,f,p,!L),_&&n.activeTexture(n.TEXTURE0),n.uniformMatrix4fv(x.view,!1,u),n.uniformMatrix4fv(x.proj,!1,d),n.uniform4f(x.front,g[0],g[1],g[2],g[3]),n.uniform4f(x.back,v[0],v[1],v[2],v[3]),n.uniform3f(x.light,f*y,p*y,Math.sin(m)),ie(x.eye,l,b),n.uniform4f(x.glass,E(t.tint,0),E(t.edge,1),E(t.mirror,0),E(t.gloss,0));let S=t.dispersionMode===`shift`;n.uniform4f(x.glassB,E(t.sharpness,1),E(t.eta,1),0,S?E(t.secondShift,0):0),n.uniform4f(x.glassC,E(t.dispersion,0),E(t.secondGloss,0),E(t.secondWidth,0),+!!S);let C=V??B;if(C&&n.uniform4f(C.thick,F,a,+!!I,+!!V),V&&s)n.bindVertexArray(s),ne(V.box,0);else if(c(0),n.bindBuffer(n.ARRAY_BUFFER,z.tangentBuffer),n.bufferData(n.ARRAY_BUFFER,ee.subarray(0,i*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(4,3,n.FLOAT,!1,3*ge,0),n.enableVertexAttribArray(4),B){let e=Q(r,i);Y.length<i*6&&(Y=new Float32Array(i*6));for(let t=0;t<i;t+=1)for(let n=0;n<2;n+=1){let r=(t*2+n)*3;Y[r]=e[t*3],Y[r+1]=e[t*3+1],Y[r+2]=e[t*3+2]}n.bindBuffer(n.ARRAY_BUFFER,B.slopeBuffer),n.bufferData(n.ARRAY_BUFFER,Y.subarray(0,i*6),n.DYNAMIC_DRAW),n.vertexAttribPointer(T,3,n.FLOAT,!1,3*ge,0),n.enableVertexAttribArray(T)}let w=()=>{V?n.drawElementsInstanced(n.TRIANGLES,o,n.UNSIGNED_INT,0,4):n.drawElements(n.TRIANGLES,o,n.UNSIGNED_INT,0)};if(te(n,x.pass,w,()=>{if(!U||!q)return;let[e,r,i]=q.color;n.uniform4f(x.front,e,r,i,1),n.uniform4f(x.back,e,r,i,1),n.uniform4f(x.glass,q.tint,E(t.edge,1),E(t.mirror,0),E(t.gloss,0))}),U){let e=U;n.useProgram(e.program),n.uniformMatrix4fv(e.view,!1,u),n.uniformMatrix4fv(e.proj,!1,d),n.uniform3f(e.light,f*y,p*y,Math.sin(m)),ie(e.eye,l,b),n.uniform4f(e.scatter,W,G,h.ambient,h.diffuse),n.uniform4f(e.scatterColor,g[0],g[1],g[2],ae[3]),n.uniform4f(e.scatterB,E(t.eta,1),E(t.edge,1),0,0),H&&(n.uniform4f(H.thick,F,a,+!!I,1),ne(H.box,0)),n.uniform1i(e.pass,2),n.enable(n.DEPTH_TEST),n.depthMask(!0),n.depthFunc(n.LESS),n.enable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,he),n.colorMask(!1,!1,!1,!0),n.blendFuncSeparate(n.ZERO,n.ONE,n.ONE,n.ZERO),w(),n.disable(n.POLYGON_OFFSET_FILL),n.polygonOffset(0,0),n.disable(n.DEPTH_TEST),n.colorMask(!0,!0,!0,!0),n.uniform1i(e.pass,0),n.blendFuncSeparate(n.ZERO,n.SRC_COLOR,n.ZERO,n.SRC_ALPHA),w(),n.useProgram(x.program),n.enable(n.DEPTH_TEST),n.depthFunc(n.LEQUAL),n.depthMask(!1),n.blendFuncSeparate(n.ONE_MINUS_DST_ALPHA,n.ONE,n.ZERO,n.ONE),w(),n.useProgram(e.program),n.uniform1i(e.pass,3),n.blendFuncSeparate(n.ONE_MINUS_DST_ALPHA,n.ONE,n.ONE,n.ZERO),w(),ae[3]<1&&(n.disable(n.DEPTH_TEST),n.colorMask(!1,!1,!1,!0),n.uniform1i(e.pass,4),n.blendFuncSeparate(n.ZERO,n.ONE,n.ONE,n.ZERO),w(),n.colorMask(!0,!0,!0,!0)),n.disable(n.DEPTH_TEST),n.depthMask(!0),n.depthFunc(n.LESS)}V?re():(n.disableVertexAttribArray(4),B&&n.disableVertexAttribArray(T)),_?.unbind(),n.blendFuncSeparate(n.ONE,n.ONE_MINUS_SRC_ALPHA,n.ZERO,n.ONE)}}}var D=e=>{let t=ve(e,`uniform`),n={uniform:t},r=t,i=t=>{let r=S(t);return n[r]??=ve(e,r)};return{...t,baseSource:e=>i(e).baseSource(e),baseReady:e=>i(e).baseReady(e),ensureBase:e=>i(e).ensureBase(e),flatSources:(e,t)=>i(t).flatSources(e,t),boxSources:(e,t)=>i(t).boxSources(e),begin(e,t,n){r=i(t),r.begin(e,t,n)},unavailable:()=>r.unavailable(),ensureBoxFace:()=>r.ensureBoxFace(),boxResult:e=>r.boxResult(e),prepareFace:e=>r.prepareFace(e),prepareColors:(...e)=>r.prepareColors(...e),shadowPlate:(...e)=>r.shadowPlate(...e),drawFace:(e,t)=>r.drawFace(e,t)}},O=`
 // P130: 集光の関数(src/render/caustic.ts と同じ式・同じ定数)。
-const float CAUSTIC_PERP_MIN = ${d(1e-4)};
-const float CAUSTIC_LAND_MIN = ${d(.001)};
-const float CAUSTIC_FAR = ${d(1e4)};
-const float CAUSTIC_SPREAD_MIN = ${d(1e-6)};
-const float CAUSTIC_NORMAL_MIN2 = ${d(1e-12)};
-const float CAUSTIC_SPLIT_HALF = ${d(.25)};
-const float CAUSTIC_FAST_SPLIT_HALF = ${d(1/64)};
-const float CAUSTIC_THIN = ${d(f)};
-const float CAUSTIC_THIN_SMOOTH = ${d(.001)};
-const float CAUSTIC_ETA_MIN = ${d(1e-6)};
-const float CAUSTIC_LIGHT_Z_MIN = ${d(1e-12)};
+const float CAUSTIC_PERP_MIN = ${u(1e-4)};
+const float CAUSTIC_LAND_MIN = ${u(.001)};
+const float CAUSTIC_FAR = ${u(1e4)};
+const float CAUSTIC_SPREAD_MIN = ${u(1e-6)};
+const float CAUSTIC_NORMAL_MIN2 = ${u(1e-12)};
+const float CAUSTIC_SPLIT_HALF = ${u(.25)};
+const float CAUSTIC_FAST_SPLIT_HALF = ${u(1/64)};
+const float CAUSTIC_THIN = ${u(d)};
+const float CAUSTIC_THIN_SMOOTH = ${u(.001)};
+const float CAUSTIC_ETA_MIN = ${u(1e-6)};
+const float CAUSTIC_LIGHT_Z_MIN = ${u(1e-12)};
 
 // 点の基底(causticFrame が置く)。
 vec3 cfC;
@@ -425,7 +425,7 @@ void causticFrame(vec3 C, vec3 T0, float r, vec3 L, vec2 a) {
   cfA = a;
 }
 
-`,M=`${j}
+`,k=`${O}
 float causticLanding(float etaP, float ratio, float h) {
   float eta = max(etaP, CAUSTIC_ETA_MIN);
   float c = sqrt(max(0.0, 1.0 - h * h));
@@ -585,7 +585,7 @@ vec3 causticExposure(float x, float rPx, float w, float a, float b, float bend, 
   return bend * (1.0 - cov + T) + (1.0 - bend) * uniformE;
 }
 
-`,xe=`${j}
+`,ye=`${O}
 // ---- P132(issue #242): 軽い路。causticExposure・causticUntouched と同じ量を、軽い式で数える(結果の差は float の丸めの程度)。
 // - 素通し(η′ = 1)の着地は直線の光の影なので閉じた式 x1(h) = r·(h·A_p − √(1 − h²)·A_d)(A = a·(v.xy − v.z/L_z·L.xy)、
 //   v は断面の基底 p・d)。閉じた式が P130 の数値の着地と同じ点にならない極端(光が軸に沿う・布にほぼ平行)は、素通しの組の着地で数える。
@@ -856,7 +856,7 @@ vec3 causticExposureFast(float x, float rPx, float w, float a, float b, float be
   vec3 uniformE = 1.0 - cov * (1.0 - sum * invK);
   return bend * (1.0 - cov + T) + (1.0 - bend) * uniformE;
 }
-`,N=`
+`,A=`
 // 縁の均しの重み(点 at の影の折れ線の外接円の曲率と r・c から。片側の長さ 0 は +∞ = 0、一直線は 1)。
 float causticBendWeight(vec2 prev, vec2 at, vec2 next, float r, float c) {
   if (!(c > 0.0) || !(r > 0.0)) return 1.0;
@@ -875,10 +875,10 @@ float causticBendWeight(vec2 prev, vec2 at, vec2 next, float r, float c) {
   float t = clamp((num / den - 0.5) / 1.5, 0.0, 1.0);
   return 1.0 - t * t * (3.0 - 2.0 * t);
 }
-`,P=`precision highp sampler2D;
-`,Se=`    vBlurPx = blurPx;
+`,j=`precision highp sampler2D;
+`,M=`    vBlurPx = blurPx;
     return;
-  }`;function F(e){if(e.split(P).length!==2||e.split(Se).length!==2)throw Error(`mesh: the caustic vertex shader anchors are missing`);return e.replace(P,`${P}invariant gl_Position;
+  }`;function be(e){if(e.split(j).length!==2||e.split(M).length!==2)throw Error(`mesh: the caustic vertex shader anchors are missing`);return e.replace(j,`${j}invariant gl_Position;
 // P130: 縁の均しのつまみ c。
 uniform float uCausticBend;
 out vec3 vCausticCenter;
@@ -886,7 +886,7 @@ out vec3 vCausticTangent;
 out vec2 vCausticNormal;
 out float vCausticRadius;
 out float vCausticBend;
-${N}`).replace(Se,`    vBlurPx = blurPx;
+${A}`).replace(M,`    vBlurPx = blurPx;
     // P130: 集光の varying(点の中心・接線・帯の法線・世界の半径・縁の均しの重み)。
     // P212(issue #413): 中心・接線は潜りの後(tuckFrame。切では何も変えない)。帯の法線と前後の影の点は、影の路で潜りの後へ寄せた値。
     vec3 causticAt = fetchPoint(p * 3).xyz;
@@ -901,7 +901,7 @@ ${N}`).replace(Se,`    vBlurPx = blurPx;
     vCausticRadius = r;
     vCausticBend = causticBendWeight(shadowA, s.xy, shadowC, r, uCausticBend);
     return;
-  }`)}var I=`// P133: channel ごとの η_c。
+  }`)}var N=`// P133: channel ごとの η_c。
 vec3 causticEtaRGB() {
   return vec3(uCausticOptics.x) + uCausticDispersion * vec3(-1.0, 0.0, 1.0);
 }
@@ -910,7 +910,7 @@ vec3 causticExposureRGB(float bend, float wide, float thin) {
 }
 vec3 causticUntouchedRGB(float wide, float thin) {
   return causticUntouchedFast(vAcrossPx, vRadiusPx, vBlurPx, wide, thin, causticEtaRGB(), uCausticColor, uCausticOptics.y, uCausticSamples, uCausticOptics.w > 0.5);
-}`,L=`// P131: 帯の画素の光の倍率 E を η で 1 度数える(P130 の路)。
+}`,P=`// P131: 帯の画素の光の倍率 E を η で 1 度数える(P130 の路)。
 vec3 causticExposureEta(float eta, float bend, float wide, float thin) {
   return causticExposure(vAcrossPx, vRadiusPx, vBlurPx, wide, thin, bend, eta, uCausticColor, uCausticOptics.y, uCausticSamples, uCausticOptics.w > 0.5);
 }
@@ -937,7 +937,7 @@ vec3 causticUntouchedRGB(float wide, float thin) {
     causticUntouchedEta(eta - de, wide, thin).r,
     causticUntouchedEta(eta, wide, thin).g,
     causticUntouchedEta(eta + de, wide, thin).b);
-}`,Ce=e=>`#version 300 es
+}`,xe=e=>`#version 300 es
 precision highp float;
 precision highp int;
 precision highp sampler2D;
@@ -973,9 +973,9 @@ in float vCausticBend;
 layout(location = 0) out vec4 outDark;
 layout(location = 1) out vec4 outBright;
 
-${p}
-${e?M:xe}
-${e?L:I}
+${f}
+${e?k:ye}
+${e?P:N}
 void main() {
   vec2 grad = vec2(dFdx(vAcrossPx), dFdy(vAcrossPx));
   float gradLength = length(grad);
@@ -1005,121 +1005,7 @@ void main() {
   vec3 E = causticExposureRGB(clamp(vCausticBend, 0.0, 1.0), wide, thin);
   outDark = vec4(min(E, vec3(1.0)), 1.0);
   outBright = vec4(-max(E, vec3(1.0)), -1.0);
-}`,R=(e,t,n)=>`vec4 ${e}(HairGlassPixel p) {
-  vec4 sum = vec4(0.0);
-${y(t).map((e,t)=>`  sum += ${e.weight} * hairGlassAt(p, ${e.u}, ${e.c}, ${n?`uHairGlassTrt${t}`:`vec3(0.0)`});`).join(`
-`)}
-  return sum;
-}
-`,z=`uniform vec4 uHairGlass;
-uniform vec4 uHairGlassB;
-uniform vec4 uHairGlassC;
-${Array.from({length:3},(e,t)=>`uniform vec3 uHairGlassTrt${t};`).join(`
-`)}
-${v}
-// 画素の上で一定の値(上の頭書き)。
-struct HairGlassPixel {
-  float f0;
-  float vv;
-  float hs;
-  float hv;
-  float ls;
-  float lv;
-  vec3 tinted;
-  // 0 = 内の照りなし、1 = shift、2 = trt。
-  int second;
-  vec3 offCos;
-  vec3 offSin;
-  float phiL;
-  vec3 etaC;
-  float along;
-};
-
-HairGlassPixel hairGlassPixel(vec3 S, vec3 vp, vec3 T, vec3 L, vec3 V, vec3 color) {
-  HairGlassPixel p;
-  float eta = max(uHairGlassB.y, 1e-3);
-  p.f0 = (eta - 1.0) * (eta - 1.0) / ((eta + 1.0) * (eta + 1.0));
-  vec3 halfway = L + V;
-  float halfwayLength = length(halfway);
-  halfway = halfwayLength > 1e-9 ? halfway / halfwayLength : V;
-  p.vv = dot(vp, V);
-  p.hs = dot(S, halfway);
-  p.hv = dot(vp, halfway);
-  p.ls = dot(S, L);
-  p.lv = dot(vp, L);
-  p.tinted = pow(max(color, vec3(1e-3)), vec3(2.0 * uHairGlass.x));
-  p.second = 0;
-  p.offCos = vec3(1.0);
-  p.offSin = vec3(0.0);
-  p.phiL = 0.0;
-  p.etaC = vec3(1.0);
-  p.along = 0.0;
-  if (uHairGlassC.y != 0.0 && uHairGlassC.w > 0.5) {
-    p.second = 1;
-    vec3 offs = vec3(uHairGlassB.w) + uHairGlassC.x * vec3(-1.0, 0.0, 1.0);
-    p.offCos = cos(offs);
-    p.offSin = sin(offs);
-  } else if (uHairGlassC.y != 0.0) {
-    vec3 lAcross = L - dot(L, T) * T;
-    float lAcrossLength = length(lAcross);
-    if (lAcrossLength > 1e-6) {
-      p.second = 2;
-      vec3 lp = lAcross / lAcrossLength;
-      vec3 sideP = cross(T, vp);
-      p.phiL = atan(dot(lp, sideP), dot(lp, vp));
-      p.etaC = max(vec3(eta) + uHairGlassC.x * vec3(-1.0, 0.0, 1.0), vec3(1e-3));
-      float thetaV = asin(clamp(dot(V, T), -1.0, 1.0));
-      float thetaL = asin(clamp(dot(L, T), -1.0, 1.0));
-      float spread = 2.0 * uHairGlassC.z + 0.3;
-      float spread2 = max(spread * spread, 1e-8);
-      float sumTheta = thetaV + thetaL;
-      p.along = exp(-sumTheta * sumTheta / spread2);
-    }
-  }
-  return p;
-}
-
-// 断面の 1 点(u、c = √(1 − u²)、gammaI = asin(u))の照りの項。
-vec4 hairGlassAt(HairGlassPixel p, float u, float c, vec3 trt) {
-  float facing = clamp(c * p.vv, 0.0, 1.0);
-  float fresnel = clamp(p.f0 + (1.0 - p.f0) * pow(max(1.0 - facing, 0.0), max(uHairGlass.y, 1e-3)), 0.0, 1.0);
-  float nh = u * p.hs + c * p.hv;
-  float litStep = smoothstep(-0.05, 0.05, u * p.ls + c * p.lv);
-  float highlight = uHairGlass.w * pow(max(nh, 0.0), max(uHairGlassB.x, 1e-3)) * litStep;
-  vec3 second = vec3(0.0);
-  float width2 = max(uHairGlassC.z * uHairGlassC.z, 1e-8);
-  if (p.second == 1) {
-    vec3 cosH = nh * p.offCos + (c * p.hs - u * p.hv) * p.offSin;
-    vec3 ang = acos(clamp(cosH, -1.0, 1.0));
-    vec3 lobe = exp(-ang * ang / width2);
-    second = uHairGlassC.y * lobe * litStep * (1.0 - fresnel) * p.tinted;
-  } else if (p.second == 2) {
-    vec3 diff = vec3(p.phiL) - trt;
-    diff = diff - 6.28318530718 * floor((diff + 3.14159265359) / 6.28318530718);
-    vec3 lobe = exp(-diff * diff / width2);
-    second = uHairGlassC.y * lobe * p.along * (1.0 - fresnel) * p.tinted;
-  }
-  return vec4(vec3(highlight + fresnel * uHairGlass.z) + second, 1.0);
-}
-
-${R(`hairGlassMean`,3,!0)}${R(`hairGlassMeanFine`,6,!1)}
-vec4 hairSheen(vec3 T, vec3 L, vec3 V, vec3 color, vec2 shading, vec2 across) {
-  vec3 S;
-  vec3 vp;
-  if (!hairCrossFrame(T, V, S, vp)) return vec4(0.0, 0.0, 0.0, 1.0);
-  HairGlassPixel p = hairGlassPixel(S, vp, T, L, V, color);
-  float k = hairAcrossMix(across.y);
-  vec4 point = vec4(0.0);
-  vec4 mean = vec4(0.0);
-  if (k > 0.0) {
-    float u = clamp(across.x, -1.0, 1.0);
-    vec3 trt = p.second == 2 ? vec3(2.0 * asin(u)) - 4.0 * asin(clamp(vec3(u) / p.etaC, -1.0, 1.0)) : vec3(0.0);
-    point = hairGlassAt(p, u, sqrt(max(0.0, 1.0 - u * u)), trt);
-  }
-  if (k < 1.0) mean = p.second == 1 ? hairGlassMeanFine(p) : hairGlassMean(p);
-  return mix(mean, point, k);
-}
-`,B=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;function V(e,t){let n=Math.max(e,.001),{x:r}=_(3),i={};return r.forEach((e,r)=>{i[`uHairGlassTrt${r}`]=[-1,0,1].map(r=>{let i=Math.max(n+t*r,.001);return 2*Math.asin(e)-4*Math.asin(Math.min(1,Math.max(-1,e/i)))})}),i}function H(e,t){let n=e.material;if(n?.name!==`glass`)return;let r=0;if(t===`band`&&e.band?.glassMode===`scatter`){let t=e.band.glassHaze;r=typeof t==`number`&&Number.isFinite(t)?Math.max(0,t):1}return{form:t,tint:B(n.tint,0),eta:B(n.eta,1),edge:B(n.edge,1),haze:r}}var U=/^#[0-9a-f]{6}$/i;function W(e){let t=e.band?.glassColor;return typeof t==`string`&&U.test(t)?t:`#ffffff`}var G={layerAbove:e=>e.fuzz?.glassLayerAbove,sheen:{glsl:z,uniforms:[`uHairGlass`,`uHairGlassB`,`uHairGlassC`,...Array.from({length:3},(e,t)=>`uHairGlassTrt${t}`)],values:e=>{let t=e.dispersionMode===`shift`;return{uHairGlass:[B(e.tint,0),B(e.edge,1),B(e.mirror,0),B(e.gloss,0)],uHairGlassB:[B(e.sharpness,1),B(e.eta,1),0,t?B(e.secondShift,0):0],uHairGlassC:[B(e.dispersion,0),B(e.secondGloss,0),B(e.secondWidth,0),+!!t],...V(B(e.eta,1),B(e.dispersion,0))}},fine:e=>e.dispersionMode===`shift`&&B(e.secondGloss,0)!==0},transmit:H,bandColor:W},K=e=>({windowSampler:`uWin`,windowDeclaration:`uniform sampler2D uWin;`,composeSelector:`uWhich`,composeDeclaration:`uniform int uWhich;`,uniforms:`uniform vec3 uLight;
+}`,F=e=>({windowSampler:`uWin`,windowDeclaration:`uniform sampler2D uWin;`,composeSelector:`uWhich`,composeDeclaration:`uniform int uWhich;`,uniforms:`uniform vec3 uLight;
 uniform vec3 uColor;
 // 撚り: (濃さ, 間隔 × 太さ, 波の強さ, 傾き)。
 uniform vec4 uPly;
@@ -1130,7 +1016,7 @@ uniform vec4 uGlass;
 // ガラス: (照りの鋭さ, 屈折率 η, 線の数, P120: shift の形のずれの角 rad。trt では 0)。
 uniform vec4 uGlassB;
 // P118(issue #213、計画 c9 の D6): 分光 (Δη, 内の照りの強さ, 幅, P120: 1 = shift の形・0 = trt の形)。
-uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
+uniform vec4 uGlassC;${C(e)}`,shade:t=>`float acrossN = dot(N, across);
   float ply = 1.0;
   if (!cut && uPlyNormal.w > 0.5) {
     float plyPhase = 6.28318530718 * (arc / max(uPly.y, 1e-6) + uPly.w * acrossN);
@@ -1181,7 +1067,7 @@ uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
   halfway = halfwayLength > 1e-9 ? halfway / halfwayLength : V;
   float lit = dot(N, uLight);
   float highlight = uGlass.w * pow(max(dot(N, halfway), 0.0), max(uGlassB.x, 1e-3)) * smoothstep(-0.05, 0.05, lit);
-  reflected = ${O(e)};
+  reflected = ${w(e)};
   // 切断面での表の照りに、奥の曲面で反射して戻る成分を足す。
   if (cut) {
     N = farN;
@@ -1236,7 +1122,7 @@ uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
       second = uGlassC.y * lobe * along * (1.0 - fresnel) * pow(max(uColor, vec3(1e-3)), vec3(2.0 * uGlass.x));
     }
   }
-  reflected += second;`}),we=[{slot:`material`,html:`
+  reflected += second;`}),I=[{slot:`material`,html:`
           <!-- P153(issue #288): 帯のガラスの色(透け・影の色。表裏で同じ)。WebGL の帯のガラスでだけ効く。 -->
           <div class="control">
             <label for="glass-color-control">ガラスの色</label>
@@ -1369,10 +1255,4 @@ uniform vec4 uGlassC;${D(e)}`,shade:t=>`float acrossN = dot(N, across);
             <label for="glass-caustic-bend-control">ガラスの集光の縁の均し</label>
             <input id="glass-caustic-bend-control" data-param="glassCausticBend" type="number" step="any" />
           </div>
-`},{slot:`fuzz`,html:`
-          <div class="control">
-            <!-- P357(issue #688): ガラスの毛の描きの路の境(毛の描き 1 回の量 = 毛 1 本の頂点の数 × 本数)。越えたら層の路、越えなければ 2 回の描き。上限を置かない。Infinity でいつも 2 回の描き。 -->
-            <label for="glass-hair-layer-above-control">ガラスの毛の描き方を切り替える量</label>
-            <input id="glass-hair-layer-above-control" data-param="glassHairLayerAbove" type="number" step="any" />
-          </div>
-`}],q={glassColor:`#ffffff`,glassTint:.5,glassMode:`absorb`,glassHaze:1,glassEdge:5,glassMirror:0,glassSurroundMode:`uniform`,glassSurroundBright:l.thinfilmSurroundBright,glassSurroundDark:l.thinfilmSurroundDark,glassRoomWallColor:l.thinfilmRoomWallColor,glassRoomWallBright:l.thinfilmRoomWallBright,glassRoomFloorColor:l.thinfilmRoomFloorColor,glassRoomFloorBright:l.thinfilmRoomFloorBright,glassRoomCeilingColor:l.thinfilmRoomCeilingColor,glassRoomCeilingBright:l.thinfilmRoomCeilingBright,glassRoomWindowColor:l.thinfilmRoomWindowColor,glassRoomWindowBright:l.thinfilmRoomWindowBright,glassSurroundImageBright:l.thinfilmSurroundImageBright,glassGloss:.5,glassSharpness:30,glassEta:1.5,glassDispersion:0,glassSecondGloss:.5,glassSecondWidth:.3,glassDispersionMode:`trt`,glassSecondShift:.35,glassShadowClear:.5,glassCausticGain:1,glassCausticSamples:8,glassCausticBend:1,glassHairLayerAbove:25e5},J=e=>e,Y=e=>e.material===`glass`,X=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,Z=/^#[0-9a-f]{6}$/i,Te=(e,t)=>typeof e==`string`&&Z.test(e)?e:t,Ee=e=>e===`gradient`||e===`room`||e===`image`?e:q.glassSurroundMode,De=e=>typeof e==`string`&&Z.test(e)&&e.toLowerCase()!==q.glassColor,Oe=e=>e.glassDispersionMode===`shift`?`shift`:e.glassDispersionMode===`plate`?`plate`:`trt`,ke=e=>e.glassMode===`scatter`?`scatter`:`absorb`,Ae=[[`trt`,`跳ね返りの屈折`],[`shift`,`照りのずらし`],[`plate`,`平行な板`]],je=[[`absorb`,`吸収`],[`scatter`,`散乱`]],Q=[...t,o(`素材をガラスにする`,({params:e})=>Y(e),[`material`])],Me=[...Q,i(`ガラスの映り込みを 0 以外にする`,({params:e})=>X(J(e).glassMirror,q.glassMirror)!==0)],Ne=(e,t)=>[...Me,o(`ガラスの周りの景色を${t}にする`,({params:t})=>Ee(J(t).glassSurroundMode)===e,[`glassSurroundMode`])],Pe=Ne(`gradient`,`勾配`),$=Ne(`room`,`部屋`),Fe=Ne(`image`,`画像`),Ie=[...Q,i(`糸の色を白以外にする`,({params:e})=>r(e)||De(e.threadColor),[`section`]),i(`ガラスの色を白以外にする`,({params:e})=>!r(e)||De(J(e).glassColor),[`section`])],Le=[...Q,o(`ガラスの分光の作り方を照りのずらしにする`,({params:e})=>Oe(J(e))===`shift`,[`glassDispersionMode`])],Re=[...Q,a],ze=[...Re,o(`ガラスの透け方を散乱にする`,({params:e})=>ke(J(e))===`scatter`,[`glassMode`])],Be=[...Q,n],Ve={keys:Object.keys(q),defaults:q,infinityKeys:[`glassHairLayerAbove`],normalize:e=>{let t=e;return{glassColor:Z.test(t.glassColor)?t.glassColor:q.glassColor,glassTint:X(t.glassTint,q.glassTint),glassMode:ke(e),glassHaze:Number.isFinite(t.glassHaze)?Math.max(0,t.glassHaze):q.glassHaze,glassEdge:X(t.glassEdge,q.glassEdge),glassMirror:X(t.glassMirror,q.glassMirror),glassSurroundMode:Ee(t.glassSurroundMode),glassSurroundBright:X(t.glassSurroundBright,q.glassSurroundBright),glassSurroundDark:X(t.glassSurroundDark,q.glassSurroundDark),glassRoomWallColor:Te(t.glassRoomWallColor,q.glassRoomWallColor),glassRoomWallBright:X(t.glassRoomWallBright,q.glassRoomWallBright),glassRoomFloorColor:Te(t.glassRoomFloorColor,q.glassRoomFloorColor),glassRoomFloorBright:X(t.glassRoomFloorBright,q.glassRoomFloorBright),glassRoomCeilingColor:Te(t.glassRoomCeilingColor,q.glassRoomCeilingColor),glassRoomCeilingBright:X(t.glassRoomCeilingBright,q.glassRoomCeilingBright),glassRoomWindowColor:Te(t.glassRoomWindowColor,q.glassRoomWindowColor),glassRoomWindowBright:X(t.glassRoomWindowBright,q.glassRoomWindowBright),glassSurroundImageBright:X(t.glassSurroundImageBright,q.glassSurroundImageBright),glassGloss:X(t.glassGloss,q.glassGloss),glassSharpness:X(t.glassSharpness,q.glassSharpness),glassEta:X(t.glassEta,q.glassEta),glassDispersion:X(t.glassDispersion,q.glassDispersion),glassSecondGloss:X(t.glassSecondGloss,q.glassSecondGloss),glassSecondWidth:X(t.glassSecondWidth,q.glassSecondWidth),glassDispersionMode:Oe(e),glassSecondShift:X(t.glassSecondShift,q.glassSecondShift),glassShadowClear:X(t.glassShadowClear,q.glassShadowClear),glassCausticGain:X(t.glassCausticGain,q.glassCausticGain),glassCausticSamples:Number.isFinite(t.glassCausticSamples)?Math.max(1,Math.round(t.glassCausticSamples)):q.glassCausticSamples,glassCausticBend:X(t.glassCausticBend,q.glassCausticBend),glassHairLayerAbove:typeof t.glassHairLayerAbove==`number`&&(Number.isFinite(t.glassHairLayerAbove)||t.glassHairLayerAbove===1/0)?t.glassHairLayerAbove:q.glassHairLayerAbove}},style:(e,t)=>{let n=e;t.band&&(t.band.glassColor=n.glassColor,n.glassMode===`scatter`&&(t.band.glassMode=`scatter`,t.band.glassHaze=n.glassHaze)),t.material={name:`glass`,tint:n.glassTint,edge:n.glassEdge,mirror:n.glassMirror,surroundMode:n.glassSurroundMode,surroundBright:n.glassSurroundBright,surroundDark:n.glassSurroundDark,roomWallColor:n.glassRoomWallColor,roomWallBright:n.glassRoomWallBright,roomFloorColor:n.glassRoomFloorColor,roomFloorBright:n.glassRoomFloorBright,roomCeilingColor:n.glassRoomCeilingColor,roomCeilingBright:n.glassRoomCeilingBright,roomWindowColor:n.glassRoomWindowColor,roomWindowBright:n.glassRoomWindowBright,surroundImageBright:n.glassSurroundImageBright,gloss:n.glassGloss,sharpness:n.glassSharpness,eta:n.glassEta,dispersion:n.glassDispersion,secondGloss:n.glassSecondGloss,secondWidth:n.glassSecondWidth,dispersionMode:n.glassDispersionMode,secondShift:n.glassSecondShift,shadowClear:n.glassShadowClear,causticGain:n.glassCausticGain,causticSamples:n.glassCausticSamples,causticBend:n.glassCausticBend}},fuzzStyle:(e,t)=>{let n=e.glassHairLayerAbove;Y(e)&&typeof n==`number`&&(t.glassLayerAbove=n)},dependencies:{glassColor:Re,glassTint:Ie,glassMode:Re,glassHaze:ze,glassEdge:Q,glassMirror:Q,glassSurroundMode:Me,glassSurroundBright:Pe,glassSurroundDark:Pe,glassRoomWallColor:$,glassRoomWallBright:$,glassRoomFloorColor:$,glassRoomFloorBright:$,glassRoomCeilingColor:$,glassRoomCeilingBright:$,glassRoomWindowColor:$,glassRoomWindowBright:$,glassSurroundImageBright:Fe,glassGloss:Q,glassSharpness:Q,glassEta:Q,glassDispersion:Q,glassSecondGloss:Q,glassSecondWidth:Q,glassDispersionMode:Q,glassSecondShift:Le,glassShadowClear:Q,glassCausticGain:Be,glassCausticSamples:Be,glassCausticBend:Be,glassHairLayerAbove:[...Q,s]},dependencyBefore:e=>e===`glassColor`?`bandFront`:e===`glassHairLayerAbove`?`bandThickness`:`fuzzAmount`,coreGates:{bandFace:e=>e.webgl===!1,splitShadow:()=>!1,hairShadow:({params:e})=>{let t=J(e).glassShadowClear;return!(typeof t==`number`&&Number.isFinite(t)&&t>=1)},hairSelfShadow:()=>!1,hairRootDark:o(`素材をガラス以外にする`,({params:e})=>!Y(e),[`material`])},notices:{shade:e=>e.webgl!==!1&&Y(e.params)?`ガラスでは影にだけ効く`:null,glassHairLayerAbove:e=>Y(e.params)&&ee(e.params.fuzzAmount)?e.hairLayerNote??null:null,glassDispersionMode:e=>e.webgl!==!1&&Y(e.params)&&!r(e.params)&&Oe(J(e.params))===`plate`?`平行な板は断面が帯のときだけ効く。断面が丸のときは跳ね返りの屈折で描く`:null},selects:{glassSurroundMode:[[`uniform`,`一様`],[`gradient`,`勾配`],[`room`,`部屋`],[`image`,`画像`]],glassDispersionMode:Ae,glassMode:je},units:{glassSecondWidth:`度`,glassSecondShift:`度`,glassShadowClear:`割合`,glassCausticGain:`倍`,glassCausticSamples:`個`},degreeKeys:[`glassSecondWidth`,`glassSecondShift`],surroundImage:{modeKey:`glassSurroundMode`,brightnessKey:`glassSurroundImageBright`,fileId:`glass-surround-image-file-control`,hideWhenDisabled:!0},dynamicUnits:{glassDispersion:e=>e.glassDispersionMode===`shift`?`rad`:``},panels:we};function He(e){let t=t=>{let n=t===`image`?c(e.gl):void 0;return ae(e,{shader:K(t),glassSurround:t===`uniform`?void 0:t=>{let r=se(e.gl,t,n);return({style:e,dir:t})=>r(e.material,t.x,t.y)},afterLine:n?.unbind,transmit:e=>G.transmit(e,`round`),caustics:{fragment:Ce,vertex:F,samples:8,phaseMin:0,phaseCompose:1}})},n=t(`uniform`),r={uniform:n},i=n,a=e=>{let n=E(e.material);return r[n]??=t(n)};return{warm:n.warm,ready:e=>a(e).ready(e),sewProgramsReady:(e,t)=>a(t).sewProgramsReady?.(e,t)??!0,begin(e){return i=a(e.style),i.begin(e)},failed:()=>i.failed()}}e({name:`glass`,mesh:{stages:He},traits:{shadowClear:e=>e.shadowClear,tablePlay:!1,cameraFast:!1},band:{strategy:A,warmScatter:e=>e.band?.glassMode===`scatter`},hair:G,ui:Ve});
+`}],L={glassColor:`#ffffff`,glassTint:.5,glassMode:`absorb`,glassHaze:1,glassEdge:5,glassMirror:0,glassSurroundMode:`uniform`,glassSurroundBright:c.thinfilmSurroundBright,glassSurroundDark:c.thinfilmSurroundDark,glassRoomWallColor:c.thinfilmRoomWallColor,glassRoomWallBright:c.thinfilmRoomWallBright,glassRoomFloorColor:c.thinfilmRoomFloorColor,glassRoomFloorBright:c.thinfilmRoomFloorBright,glassRoomCeilingColor:c.thinfilmRoomCeilingColor,glassRoomCeilingBright:c.thinfilmRoomCeilingBright,glassRoomWindowColor:c.thinfilmRoomWindowColor,glassRoomWindowBright:c.thinfilmRoomWindowBright,glassSurroundImageBright:c.thinfilmSurroundImageBright,glassGloss:.5,glassSharpness:30,glassEta:1.5,glassDispersion:0,glassSecondGloss:.5,glassSecondWidth:.3,glassDispersionMode:`trt`,glassSecondShift:.35,glassShadowClear:.5,glassCausticGain:1,glassCausticSamples:8,glassCausticBend:1},R=e=>e,z=e=>e.material===`glass`,B=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t,V=/^#[0-9a-f]{6}$/i,H=(e,t)=>typeof e==`string`&&V.test(e)?e:t,U=e=>e===`gradient`||e===`room`||e===`image`?e:L.glassSurroundMode,W=e=>typeof e==`string`&&V.test(e)&&e.toLowerCase()!==L.glassColor,G=e=>e.glassDispersionMode===`shift`?`shift`:e.glassDispersionMode===`plate`?`plate`:`trt`,K=e=>e.glassMode===`scatter`?`scatter`:`absorb`,q=[[`trt`,`跳ね返りの屈折`],[`shift`,`照りのずらし`],[`plate`,`平行な板`]],Se=[[`absorb`,`吸収`],[`scatter`,`散乱`]],J=[...t,r(`素材をガラスにする`,({params:e})=>z(e),[`material`])],Y=[...J,e(`ガラスの映り込みを 0 以外にする`,({params:e})=>B(R(e).glassMirror,L.glassMirror)!==0)],X=(e,t)=>[...Y,r(`ガラスの周りの景色を${t}にする`,({params:t})=>U(R(t).glassSurroundMode)===e,[`glassSurroundMode`])],Z=X(`gradient`,`勾配`),Q=X(`room`,`部屋`),Ce=X(`image`,`画像`),we=[...J,e(`糸の色を白以外にする`,({params:e})=>i(e)||W(e.threadColor),[`section`]),e(`ガラスの色を白以外にする`,({params:e})=>!i(e)||W(R(e).glassColor),[`section`])],Te=[...J,r(`ガラスの分光の作り方を照りのずらしにする`,({params:e})=>G(R(e))===`shift`,[`glassDispersionMode`])],Ee=[...J,n],De=[...Ee,r(`ガラスの透け方を散乱にする`,({params:e})=>K(R(e))===`scatter`,[`glassMode`])],$=[...J,a],Oe={keys:Object.keys(L),defaults:L,normalize:e=>{let t=e;return{glassColor:V.test(t.glassColor)?t.glassColor:L.glassColor,glassTint:B(t.glassTint,L.glassTint),glassMode:K(e),glassHaze:Number.isFinite(t.glassHaze)?Math.max(0,t.glassHaze):L.glassHaze,glassEdge:B(t.glassEdge,L.glassEdge),glassMirror:B(t.glassMirror,L.glassMirror),glassSurroundMode:U(t.glassSurroundMode),glassSurroundBright:B(t.glassSurroundBright,L.glassSurroundBright),glassSurroundDark:B(t.glassSurroundDark,L.glassSurroundDark),glassRoomWallColor:H(t.glassRoomWallColor,L.glassRoomWallColor),glassRoomWallBright:B(t.glassRoomWallBright,L.glassRoomWallBright),glassRoomFloorColor:H(t.glassRoomFloorColor,L.glassRoomFloorColor),glassRoomFloorBright:B(t.glassRoomFloorBright,L.glassRoomFloorBright),glassRoomCeilingColor:H(t.glassRoomCeilingColor,L.glassRoomCeilingColor),glassRoomCeilingBright:B(t.glassRoomCeilingBright,L.glassRoomCeilingBright),glassRoomWindowColor:H(t.glassRoomWindowColor,L.glassRoomWindowColor),glassRoomWindowBright:B(t.glassRoomWindowBright,L.glassRoomWindowBright),glassSurroundImageBright:B(t.glassSurroundImageBright,L.glassSurroundImageBright),glassGloss:B(t.glassGloss,L.glassGloss),glassSharpness:B(t.glassSharpness,L.glassSharpness),glassEta:B(t.glassEta,L.glassEta),glassDispersion:B(t.glassDispersion,L.glassDispersion),glassSecondGloss:B(t.glassSecondGloss,L.glassSecondGloss),glassSecondWidth:B(t.glassSecondWidth,L.glassSecondWidth),glassDispersionMode:G(e),glassSecondShift:B(t.glassSecondShift,L.glassSecondShift),glassShadowClear:B(t.glassShadowClear,L.glassShadowClear),glassCausticGain:B(t.glassCausticGain,L.glassCausticGain),glassCausticSamples:Number.isFinite(t.glassCausticSamples)?Math.max(1,Math.round(t.glassCausticSamples)):L.glassCausticSamples,glassCausticBend:B(t.glassCausticBend,L.glassCausticBend)}},style:(e,t)=>{let n=e;t.band&&(t.band.glassColor=n.glassColor,n.glassMode===`scatter`&&(t.band.glassMode=`scatter`,t.band.glassHaze=n.glassHaze)),t.material={name:`glass`,tint:n.glassTint,edge:n.glassEdge,mirror:n.glassMirror,surroundMode:n.glassSurroundMode,surroundBright:n.glassSurroundBright,surroundDark:n.glassSurroundDark,roomWallColor:n.glassRoomWallColor,roomWallBright:n.glassRoomWallBright,roomFloorColor:n.glassRoomFloorColor,roomFloorBright:n.glassRoomFloorBright,roomCeilingColor:n.glassRoomCeilingColor,roomCeilingBright:n.glassRoomCeilingBright,roomWindowColor:n.glassRoomWindowColor,roomWindowBright:n.glassRoomWindowBright,surroundImageBright:n.glassSurroundImageBright,gloss:n.glassGloss,sharpness:n.glassSharpness,eta:n.glassEta,dispersion:n.glassDispersion,secondGloss:n.glassSecondGloss,secondWidth:n.glassSecondWidth,dispersionMode:n.glassDispersionMode,secondShift:n.glassSecondShift,shadowClear:n.glassShadowClear,causticGain:n.glassCausticGain,causticSamples:n.glassCausticSamples,causticBend:n.glassCausticBend}},dependencies:{glassColor:Ee,glassTint:we,glassMode:Ee,glassHaze:De,glassEdge:J,glassMirror:J,glassSurroundMode:Y,glassSurroundBright:Z,glassSurroundDark:Z,glassRoomWallColor:Q,glassRoomWallBright:Q,glassRoomFloorColor:Q,glassRoomFloorBright:Q,glassRoomCeilingColor:Q,glassRoomCeilingBright:Q,glassRoomWindowColor:Q,glassRoomWindowBright:Q,glassSurroundImageBright:Ce,glassGloss:J,glassSharpness:J,glassEta:J,glassDispersion:J,glassSecondGloss:J,glassSecondWidth:J,glassDispersionMode:J,glassSecondShift:Te,glassShadowClear:J,glassCausticGain:$,glassCausticSamples:$,glassCausticBend:$},dependencyBefore:e=>e===`glassColor`?`bandFront`:`fuzzAmount`,coreGates:{bandFace:e=>e.webgl===!1,splitShadow:()=>!1},notices:{shade:e=>e.webgl!==!1&&z(e.params)?`ガラスでは影にだけ効く`:null,glassDispersionMode:e=>e.webgl!==!1&&z(e.params)&&!i(e.params)&&G(R(e.params))===`plate`?`平行な板は断面が帯のときだけ効く。断面が丸のときは跳ね返りの屈折で描く`:null},selects:{glassSurroundMode:[[`uniform`,`一様`],[`gradient`,`勾配`],[`room`,`部屋`],[`image`,`画像`]],glassDispersionMode:q,glassMode:Se},units:{glassSecondWidth:`度`,glassSecondShift:`度`,glassShadowClear:`割合`,glassCausticGain:`倍`,glassCausticSamples:`個`},degreeKeys:[`glassSecondWidth`,`glassSecondShift`],surroundImage:{modeKey:`glassSurroundMode`,brightnessKey:`glassSurroundImageBright`,fileId:`glass-surround-image-file-control`,hideWhenDisabled:!0},dynamicUnits:{glassDispersion:e=>e.glassDispersionMode===`shift`?`rad`:``},panels:I};function ke(e){let t=t=>{let n=t===`image`?ee(e.gl):void 0;return ie(e,{shader:F(t),glassSurround:t===`uniform`?void 0:t=>{let r=oe(e.gl,t,n);return({style:e,dir:t})=>r(e.material,t.x,t.y)},afterLine:n?.unbind,caustics:{fragment:xe,vertex:be,samples:8,phaseMin:0,phaseCompose:1}})},n=t(`uniform`),r={uniform:n},i=n,a=e=>{let n=S(e.material);return r[n]??=t(n)};return{warm:n.warm,ready:e=>a(e).ready(e),sewProgramsReady:(e,t)=>a(t).sewProgramsReady?.(e,t)??!0,begin(e){return i=a(e.style),i.begin(e)},failed:()=>i.failed()}}o({name:`glass`,mesh:{stages:ke},traits:{shadowClear:e=>e.shadowClear,tablePlay:!1,cameraFast:!1},band:{strategy:D,warmScatter:e=>e.band?.glassMode===`scatter`},ui:Oe});
