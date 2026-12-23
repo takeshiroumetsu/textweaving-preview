@@ -1,0 +1,1 @@
+import{t as e}from"./start-BDSiAffu.js";await e(`standard`);

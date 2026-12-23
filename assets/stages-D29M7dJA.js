@@ -438,8 +438,10 @@ int windowEnd(int p, int hi, vec4 a) {
   return groupStart(p, a) == p && end <= hi + 1 ? end : p + 1;
 }
 `,ve=`
-// 弦の上の位置を、元の点の間へ戻してから弧長と接線を引く。点の間隔が不均一でも位相を保つ。
-// 戻した区間は針の門にも使う。弦全体の両端では、門の届き方が元の区間と変わってしまう。
+// 弧長と接線は弦の上の位置に比例するので、元の区間へ戻さなくても色の位相は合う。
+// 元の区間に戻すのは、針の門を元の区間で判じるため。弦の両端で判じると門の範囲が形の細かさに依る。
+// P550 の量りでは、この処理を外すと針の点のまわりの 15 画素ほどが最大 18 LSB 変わる。
+// この画素差は検査では縛っていない。
 void originalCoordinate(inout int a, inout int b, vec3 start, vec3 end, inout float t) {
   if (b <= a + 1) return;
   vec3 axis = end - start;
@@ -711,46 +713,6 @@ float screenDistance(vec4 a, vec4 b, vec2 q, out float t, out float r, out vec2 
   off = q - center;
   return length(off);
 }
-${s?`
-// 外形が消える帯だけ、弦で候補を絞り、元の画面の区間で被覆を出し直す。
-// 画面の距離だけなので、ここでは視線の交点を解かない。
-void refineSilhouette(vec2 q, int lo, int hi, out int m, out int mEnd,
-                      out float tm, out float dm, out float rm, out vec2 off) {
-  float best = 1e30;
-  m = lo;
-  mEnd = lo;
-  tm = 0.0;
-  dm = 0.0;
-  rm = 0.0;
-  off = vec2(0.0);
-  vec4 a = groupScreen(lo);
-  for (int j = lo, end = lo; j <= hi; j = max(j + 1, end)) {
-    end = windowEnd(j, hi, a);
-    vec4 b = end == j ? a : groupScreen(end);
-    if (end <= j + 1 || outerReach(a.xyz, b.xyz, q) + 0.71 < best) {
-      for (int p = j; p <= max(j, end - 1); p++) {
-        int next = min(p + 1, end);
-        vec4 samplePoint = next == end ? b : groupScreen(next);
-        float t;
-        float r;
-        vec2 o;
-        float d = screenDistance(a, samplePoint, q, t, r, o);
-        if (d - r < best) {
-          best = d - r;
-          m = p;
-          mEnd = next;
-          tm = t;
-          dm = d;
-          rm = r;
-          off = o;
-        }
-        a = samplePoint;
-      }
-    }
-    a = b;
-  }
-}
-`:``}
 float sphereAlong(vec3 origin, vec3 ray, vec4 sphere) {
   vec3 offset = origin - sphere.xyz;
   float b = dot(offset, ray);
@@ -920,8 +882,7 @@ ${s?Y+ge:`${ge}  int k = vSegment;
   int hitSegment = -1;
   int hitEnd = -1;
   float hitT = 0.0;
-${s?`  bool usedChord = false;
-`:``}  // P128(issue #232): 画面の d − r の最小と capsule の交点を、窓の 1 回のループで求める(texel は区間ごとに 1 度だけ読む)。
+  // P128(issue #232): 画面の d − r の最小と capsule の交点を、窓の 1 回のループで求める(texel は区間ごとに 1 度だけ読む)。
   // P139: 区間の終わりの texel は次の区間への入力に渡す。弦でも窓の最後まで同じ順に進む。
   vec4 aNext = ${s?`groupScreen(lo)`:`winAt(3 * lo)`};
   vec4 paNext = winAt(3 * lo + 2);
@@ -929,8 +890,6 @@ ${s?`  bool usedChord = false;
     vec4 a = aNext;
     vec4 pa = paNext;
     end = ${s?`windowEnd(j, hi, a)`:`lastPoint(a) ? j : j + 1`};
-${s?`    usedChord = usedChord || end > j + 1;
-`:``}
     bool jLast = end == j;
     vec4 b = jLast ? a : ${s?`groupScreen(end)`:`winAt(3 * end)`};
     vec4 pb = jLast ? pa : winAt(3 * end + 2);
@@ -987,9 +946,8 @@ ${s?`    usedChord = usedChord || end > j + 1;
       hitT = tj;
     }
   }
-${s?`  if (usedChord && best >= 0.5 - 2.0 * ${K}) {
-    refineSilhouette(q, lo, hi, m, mEnd, tm, dm, rm, off);
-  }
+${s?`  // P550: 消しても、まとめた画と元の細かさの画の差の増えは 58 場面で
+  // 平均 0.01 LSB 以下・>32 の画素の割合 0 ポイントだったので消した。
 `:``}  // 被覆(画素から m への最近点の向きで、台形の分布の面積。D2)。
   vec2 dir = dm > 1e-6 ? abs(off / dm) : vec2(1.0, 0.0);
   float coverage = pixelBelow(rm - dm, max(dir.x, dir.y), min(dir.x, dir.y));
