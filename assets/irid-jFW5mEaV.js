@@ -1,4 +1,4 @@
-import{D as e,a as t,i as n,o as r,wt as i}from"./dependencies-BSh_OfzZ.js";var a=[650,532,450],o=.1;function s(e){let t=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;return{a:[t(e.thickness,0),t(e.range,0),t(e.eta,1),t(e.mix,0)],b:[t(e.layer,0),t(e.film,0),t(e.gloss,0),t(e.sharpness,0)]}}var c=`uniform vec4 uIridA;
+import{D as e,a as t,i as n,o as r,wt as i}from"./dependencies-xfix4O2a.js";var a=[650,532,450],o=.1;function s(e){let t=(e,t)=>typeof e==`number`&&Number.isFinite(e)?e:t;return{a:[t(e.thickness,0),t(e.range,0),t(e.eta,1),t(e.mix,0)],b:[t(e.layer,0),t(e.film,0),t(e.gloss,0),t(e.sharpness,0)]}}var c=`uniform vec4 uIridA;
 uniform vec4 uIridB;
 
 // P343: 膜の照り返し R_λ(c)(3 波長 650 / 532 / 450 nm)。src/render/irid.ts の iridFilmReflect と同じ式。

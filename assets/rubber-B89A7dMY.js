@@ -1,4 +1,4 @@
-import{D as e,a as t,i as n,o as r,wt as i}from"./dependencies-BSh_OfzZ.js";var a=`
+import{D as e,a as t,i as n,o as r,wt as i}from"./dependencies-xfix4O2a.js";var a=`
           <div class="control">
             <label for="rubber-gloss-control">ゴムの照りの強さ</label>
             <input id="rubber-gloss-control" data-param="rubberGloss" type="number" step="any" />

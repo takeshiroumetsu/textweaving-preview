@@ -1,0 +1,1 @@
+import{t as e}from"./start-BjquYotF.js";await e(`standard`);
