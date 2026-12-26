@@ -1,0 +1,1 @@
+import{t as e}from"./start-DjIV2eDO.js";import"./neon-bFxOksux.js";await e(`neon`);
