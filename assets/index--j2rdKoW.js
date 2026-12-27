@@ -1,0 +1,1 @@
+import{t as e}from"./start-DU4JpGrZ.js";await e(`standard`);
