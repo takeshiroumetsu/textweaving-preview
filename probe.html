@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>context の試し</title>
+<button id="b">試す</button><pre id="o"></pre>
+<script>
+// 重ねの頁が描けなかった直後に、同じ Safari の別タブで開いて押す。
+// 見立てどおりなら「既定・low-power = 喪失、high-performance = 生」。3 つとも生なら見立ては外れ。
+const o = document.getElementById('o');
+async function one(name) {
+  const gl = document.createElement('canvas').getContext('webgl2', name ? { powerPreference: name } : undefined);
+  if (!gl) return 'null';
+  if (gl.isContextLost()) return '作成時喪失';
+  gl.clearColor(1, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT);
+  const s = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); gl.flush();
+  const t = performance.now(); let done = false;
+  while (!done && performance.now() - t < 3000) {
+    await new Promise((r) => setTimeout(r, 20));
+    done = gl.getSyncParameter(s, gl.SYNC_STATUS) === gl.SIGNALED;
+  }
+  const px = new Uint8Array(4); if (done) gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+  const r = `生 fence=${done ? '済' : '3 秒で未済'} 画素=${[...px]} 喪失=${gl.isContextLost()}`;
+  gl.getExtension('WEBGL_lose_context')?.loseContext();
+  return r;
+}
+document.getElementById('b').onclick = async () => {
+  o.textContent += navigator.userAgent + '\n';
+  for (const n of ['', 'low-power', 'high-performance']) o.textContent += `${n || '既定'}: ${await one(n)}\n`;
+};
+</script>
