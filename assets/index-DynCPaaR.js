@@ -1,0 +1,1 @@
+import{t as e}from"./start-ChHzBbS2.js";await e(`standard`);
