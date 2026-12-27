@@ -1,0 +1,1 @@
+import{t as e}from"./start-CHBB_9-q.js";await e(`standard`);
