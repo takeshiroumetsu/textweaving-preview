@@ -1,0 +1,1 @@
+import{t as e}from"./start-DXGarAhy.js";await e(`standard`);
