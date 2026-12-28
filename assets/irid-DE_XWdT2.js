@@ -1,0 +1,1 @@
+import{t as e}from"./start-CmRY-fQu.js";import"./irid-jFW5mEaV.js";await e(`irid`);
